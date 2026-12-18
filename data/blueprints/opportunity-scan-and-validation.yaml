@@ -1,0 +1,119 @@
+title: Opportunity scan and validation
+domain: research
+status: draft
+summary: >
+  Continuously watch trends, competitors and search demand in a market, let a
+  small model triage the noise into candidate opportunities, deep-research the
+  promising ones, and end with a go/no-go brief against criteria set up front.
+when_to_use: >
+  Exploring where to build next, validating a product or service idea before
+  investing, or keeping watch on a market you already serve. Not a substitute
+  for talking to customers; it tells you who to talk to and what to ask.
+parameters:
+  - name: market_thesis
+    description: The market or problem space and why you think there's an opening.
+  - name: watchlist
+    description: Keywords, competitors' sites, communities and sources to watch.
+  - name: validation_criteria
+    description: What must be true to go (demand size, competition gap, fit with your skills).
+inputs: [market thesis]
+outputs: [go/no-go brief, ongoing signal feed]
+roles:
+  - role: trend-monitor
+    why: Track rising topics and public opinion across news and social platforms.
+    candidates: [sansan0/TrendRadar, koala73/worldmonitor]
+    required: true
+  - role: social-listening
+    why: Hear the complaints and wishes people post about the space.
+    candidates: [mvanhorn/last30days-skill, Panniantong/Agent-Reach]
+  - role: web-change-monitor
+    why: Alert on competitor pricing, feature and positioning changes.
+    candidates: [dgtlmoon/changedetection.io]
+  - role: seo-research
+    why: Measure search demand and who ranks for it.
+    candidates: [every-app/open-seo]
+    required: true
+  - role: workflow-engine
+    why: Run the watchers on a schedule and collect signals in one place.
+    candidates: [n8n-io/n8n, huginn/huginn]
+  - role: llm-gateway
+    why: Cheap model for triage, stronger model for the brief.
+    candidates: [BerriAI/litellm]
+  - role: research-agent
+    why: Multi-step research on each candidate opportunity.
+    candidates: [bytedance/deer-flow, ItzCrazyKns/Vane]
+    required: true
+  - role: web-crawler
+    why: Pull competitor sites and sources the research agent cites.
+    candidates: [unclecode/crawl4ai]
+steps:
+  - id: frame
+    name: Frame the thesis
+    executor: human
+    does: Write the thesis, the watchlist and the go/no-go criteria before looking at data.
+    in: [market thesis]
+    out: [watchlist, validation criteria]
+  - id: trends
+    name: Watch trends and talk
+    executor: tool
+    roles: [trend-monitor, social-listening, workflow-engine]
+    does: Daily collection of rising topics and recurring complaints for the watchlist.
+    in: [watchlist]
+    out: [trend signals]
+  - id: competitors
+    name: Watch competitors
+    executor: tool
+    roles: [web-change-monitor, workflow-engine]
+    does: Alert on changes to competitors' pricing, features and landing pages.
+    in: [watchlist]
+    out: [competitor changes]
+  - id: demand
+    name: Measure demand
+    executor: tool
+    roles: [seo-research]
+    does: Search volume and difficulty for the problem's keywords; who ranks today.
+    in: [watchlist]
+    out: [search demand data]
+  - id: triage
+    name: Triage signals
+    executor: small-model
+    roles: [llm-gateway]
+    does: >
+      A small, cheap model clusters signals and flags clusters that recur and
+      match the thesis. Most signals are noise; this keeps the expensive step rare.
+    in: [trend signals, competitor changes]
+    out: [candidate opportunities]
+  - id: research
+    name: Deep research
+    executor: agent
+    roles: [research-agent, web-crawler]
+    does: For each candidate, research the problem, existing solutions, pricing and gaps.
+    in: [candidate opportunities, search demand data]
+    out: [research dossier]
+  - id: brief
+    name: Go/no-go brief
+    executor: agent
+    roles: [llm-gateway]
+    does: >
+      Score the dossier against the criteria, list what's unknown, and name the
+      5 people or communities to interview next. A human makes the call.
+    in: [research dossier, validation criteria]
+    out: [go/no-go brief]
+variants:
+  - name: One-off scan
+    changes: Skip scheduling; run trends/competitors/demand once over the last 90 days.
+  - name: Business idea evaluator
+    changes: Start from a specific idea instead of a market; triage is skipped and research runs on the idea directly.
+wrapper:
+  fit: mcp
+  sketch: >
+    Exposing `signals(market, since)` and `brief(opportunity)` as MCP tools would
+    let Claude or other agents pull fresh market evidence into any conversation,
+    which is the most reusable output here.
+risks:
+  - Confirmation bias if criteria are written after seeing data
+  - Trend tools skew toward loud platforms; quiet B2B demand is underrepresented
+related: [lead-generation-pipeline, content-research-to-publish]
+notes: >
+  The output of a "go" feeds the other blueprints: lead generation to find the
+  first customers and content to build an audience for the idea.

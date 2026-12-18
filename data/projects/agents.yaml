@@ -12,6 +12,7 @@ projects:
     purpose: Local autonomous agent
   - name: Vane
     repo: ItzCrazyKns/Vane
+    capabilities: [research-agent]
     purpose: AI search engine
   - name: OpenClaw
     repo: openclaw/openclaw
@@ -75,6 +76,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: DeerFlow
     repo: bytedance/deer-flow
+    capabilities: [research-agent]
     purpose: "Long-horizon research and coding super-agent harness"
     tags: [agents, research]
     status: candidate

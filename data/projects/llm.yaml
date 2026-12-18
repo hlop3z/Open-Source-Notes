@@ -5,9 +5,11 @@ projects:
     purpose: Distributed AI/LLM
   - name: MiniMind
     repo: jingyaogong/minimind
+    capabilities: [small-llm]
     purpose: LLM training & learning
   - name: Open WebUI
     repo: open-webui/open-webui
+    capabilities: [chat-ui]
     replaces: [ChatGPT]
     purpose: Self-hosted chat UI for local and API models
     tags: [llm, chat, self-hosted]
@@ -17,6 +19,7 @@ projects:
     notes: No clear license
   - name: Ollama
     repo: ollama/ollama
+    capabilities: [local-llm-runtime]
     purpose: Run open LLMs locally
     tags: [llm, local]
     status: candidate
@@ -24,6 +27,7 @@ projects:
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: llama.cpp
     repo: ggml-org/llama.cpp
+    capabilities: [local-llm-runtime]
     purpose: LLM inference in C/C++
     tags: [llm, local, inference]
     status: candidate
@@ -46,6 +50,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: AnythingLLM
     repo: Mintplex-Labs/anything-llm
+    capabilities: [chat-ui, rag-engine]
     replaces: [ChatGPT]
     purpose: "Private all-in-one AI app with RAG and agents"
     tags: [agents, rag, self-hosted]
@@ -61,6 +66,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: PrivateGPT
     repo: zylon-ai/private-gpt
+    capabilities: [rag-engine]
     purpose: "API layer for private AI on local models"
     tags: [llm, rag, local]
     status: candidate
@@ -68,6 +74,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: LiteLLM
     repo: BerriAI/litellm
+    capabilities: [llm-gateway]
     purpose: "AI gateway for 100+ LLM APIs"
     tags: [llm, gateway]
     status: candidate
@@ -83,6 +90,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: OmniRoute
     repo: cheaper-inference/OmniRoute
+    capabilities: [llm-gateway]
     purpose: "Gateway that combines providers' free tiers and your keys"
     tags: [llm, gateway, cost]
     status: candidate
@@ -122,6 +130,7 @@ projects:
     notes: Uses your own subscriptions; may conflict with provider terms
   - name: vLLM
     repo: vllm-project/vllm
+    capabilities: [local-llm-runtime]
     purpose: "High-throughput LLM serving"
     tags: [llm, inference]
     status: candidate
@@ -129,6 +138,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: LocalAI
     repo: mudler/LocalAI
+    capabilities: [local-llm-runtime]
     replaces: [OpenAI API]
     purpose: "Local engine for LLM, vision, voice and image models"
     tags: [llm, local, self-hosted]
@@ -151,6 +161,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Unsloth
     repo: unslothai/unsloth
+    capabilities: [model-finetuning]
     purpose: "Local LLM fine-tuning and running"
     tags: [llm, training]
     status: candidate
@@ -158,6 +169,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: LlamaFactory
     repo: hiyouga/LlamaFactory
+    capabilities: [model-finetuning]
     purpose: "Fine-tune 100+ LLMs and VLMs"
     tags: [llm, training]
     status: candidate
@@ -165,6 +177,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: nanochat
     repo: karpathy/nanochat
+    capabilities: [small-llm]
     purpose: "Train a small ChatGPT for about $100"
     tags: [llm, training]
     status: candidate

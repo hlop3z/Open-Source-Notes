@@ -14,6 +14,7 @@ projects:
     purpose: AI agent management
   - name: CRM
     repo: trycompai/crm
+    capabilities: [crm]
     purpose: CRM
   - name: LocalSend
     repo: localsend/localsend
@@ -26,9 +27,11 @@ projects:
     replaces: [Otter.ai]
   - name: Stalwart
     repo: stalwartlabs/stalwart
+    capabilities: [email-server]
     purpose: Email & collaboration server
   - name: Mailflare
     repo: coworkinc/mailflare
+    capabilities: [email-server]
     purpose: Email infrastructure
   - name: Excalidraw
     repo: excalidraw/excalidraw
@@ -73,6 +76,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Twenty
     repo: twentyhq/twenty
+    capabilities: [crm]
     replaces: [Salesforce]
     purpose: "CRM"
     tags: [crm, self-hosted]
@@ -109,6 +113,7 @@ projects:
     notes: No clear license
   - name: Ghost
     repo: TryGhost/Ghost
+    capabilities: [cms]
     replaces: [Substack]
     purpose: "Publishing, newsletters and memberships"
     tags: [publishing, newsletter]
@@ -181,6 +186,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: World Monitor
     repo: koala73/worldmonitor
+    capabilities: [trend-monitor]
     purpose: "Real-time global intelligence dashboard and MCP"
     tags: [intelligence, dashboard, mcp]
     status: candidate
@@ -188,6 +194,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: TrendRadar
     repo: sansan0/TrendRadar
+    capabilities: [trend-monitor]
     purpose: "AI trend and public-opinion monitor"
     tags: [monitoring, marketing]
     status: candidate

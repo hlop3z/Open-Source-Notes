@@ -1,0 +1,120 @@
+title: Content research to publish
+domain: content
+status: draft
+summary: >
+  Turn a topic into a researched, edited article, publish it, and repurpose it
+  into short videos and social posts, with a human editor in the loop.
+when_to_use: >
+  Teams or solo creators who publish regularly around a few content pillars and
+  want research and repurposing done for them. Not for news that must be fact-
+  checked in minutes, or for content where the author's own voice is the product
+  and drafting shouldn't be delegated.
+parameters:
+  - name: content_pillars
+    description: The 3-5 themes you publish around.
+  - name: audience
+    description: Who reads it and what they already know.
+  - name: voice_guide
+    description: Tone, words to use and avoid, examples of past pieces.
+  - name: channels
+    description: Where it goes (blog/newsletter, short video, social).
+inputs: [content pillars, voice guide]
+outputs: [published article, short videos, social posts]
+roles:
+  - role: social-listening
+    why: Find what people are actually asking and saying about the topic right now.
+    candidates: [mvanhorn/last30days-skill, Panniantong/Agent-Reach]
+    required: true
+  - role: web-crawler
+    why: Pull primary sources and competitor articles into clean text.
+    candidates: [unclecode/crawl4ai, firecrawl/firecrawl]
+  - role: llm-gateway
+    why: Outline and draft with the best model for the job, one API.
+    candidates: [BerriAI/litellm]
+  - role: writing-assistant
+    why: Catch grammar issues and strip AI-sounding prose before publishing.
+    candidates: [blader/humanizer, automattic/harper]
+    required: true
+  - role: cms
+    why: Publish the article and the newsletter.
+    candidates: [TryGhost/Ghost, strapi/strapi]
+    required: true
+  - role: video-generation
+    why: Turn the article into short vertical videos.
+    candidates: [harry0703/MoneyPrinterTurbo, remotion-dev/remotion]
+  - role: workflow-engine
+    why: Schedule distribution across channels.
+    candidates: [n8n-io/n8n]
+steps:
+  - id: pick
+    name: Pick topic
+    executor: human
+    does: Choose a topic within a pillar and write a two-line brief (angle, reader takeaway).
+    in: [content pillars]
+    out: [topic brief]
+  - id: research
+    name: Research
+    executor: agent
+    roles: [social-listening, web-crawler]
+    does: >
+      Gather recent discussion, common questions, and 5-10 primary sources;
+      save quotes with links.
+    in: [topic brief]
+    out: [research notes]
+  - id: outline
+    name: Outline
+    executor: agent
+    roles: [llm-gateway]
+    does: Propose a structure that answers the questions found, citing notes per section.
+    in: [research notes, topic brief]
+    out: [outline]
+  - id: draft
+    name: Draft
+    executor: agent
+    roles: [llm-gateway]
+    does: Write the draft from the outline in the voice guide.
+    in: [outline, voice guide]
+    out: [draft]
+  - id: edit
+    name: Edit
+    executor: human
+    roles: [writing-assistant]
+    does: Run the writing tools, then edit for accuracy and voice. This is where facts get checked.
+    in: [draft]
+    out: [final article]
+  - id: publish
+    name: Publish
+    executor: tool
+    roles: [cms]
+    does: Publish to the site and send as newsletter if configured.
+    in: [final article]
+    out: [published article]
+  - id: repurpose
+    name: Repurpose
+    executor: tool
+    roles: [video-generation, llm-gateway]
+    does: Cut the article into 3-5 short scripts, render videos, and write matching social posts.
+    in: [final article]
+    out: [short videos, social posts]
+  - id: distribute
+    name: Distribute
+    executor: tool
+    roles: [workflow-engine]
+    does: Schedule videos and posts over the following week, linking back to the article.
+    in: [published article, short videos, social posts]
+    out: [scheduled distribution]
+variants:
+  - name: Newsletter-only
+    changes: Drop repurpose and distribute; publish through the CMS newsletter.
+  - name: Code-rendered video
+    changes: Use Remotion templates for consistent branded videos instead of generated stock footage.
+wrapper:
+  fit: none
+  sketch: >
+    The workflow engine already coordinates this. A wrapper only helps if the
+    research step is reused elsewhere (it is, in opportunity scanning); then a
+    shared research skill beats a new CLI.
+risks:
+  - Factual errors from drafting; the edit step must check claims against notes
+  - Platform rules on AI-generated media disclosure
+related: [opportunity-scan-and-validation, lead-generation-pipeline]

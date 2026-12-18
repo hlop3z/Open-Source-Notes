@@ -1,0 +1,111 @@
+title: Private document AI service
+domain: products
+status: draft
+summary: >
+  A sellable service: ingest a client's documents, run a private question-
+  answering assistant over them on local models, and hand over a deployed
+  instance with an accuracy report. Data never leaves the client's control.
+when_to_use: >
+  Clients with lots of internal documents and a reason not to send them to
+  hosted AI (legal, healthcare, finance, government, or just policy). Not a fit
+  when the client's documents are mostly images or handwriting, or when they
+  need hosted-model quality and are fine with the data policy.
+parameters:
+  - name: client_sector
+    description: Sector and the document types it uses (contracts, manuals, policies).
+  - name: deployment
+    description: On the client's hardware, or a managed box you run for them.
+  - name: pricing
+    description: Setup fee plus monthly support, per-seat, or per-corpus.
+  - name: hardware_budget
+    description: GPU/CPU available, which sets model size.
+inputs: [client document set, client questions, hardware budget]
+outputs: [deployed client instance, accuracy report]
+roles:
+  - role: document-parser
+    why: Turn PDFs and office files into clean, structured text.
+    candidates: [opendatalab/MinerU, docling-project/docling, microsoft/markitdown]
+    required: true
+  - role: ocr
+    why: Handle scanned pages.
+    candidates: [PaddlePaddle/PaddleOCR, tesseract-ocr/tesseract]
+  - role: rag-engine
+    why: Chunk, index and retrieve with citations.
+    candidates: [infiniflow/ragflow, run-llama/llama_index, Mintplex-Labs/anything-llm, zylon-ai/private-gpt]
+    required: true
+  - role: local-llm-runtime
+    why: Serve the answer model on the client's hardware.
+    candidates: [ollama/ollama, mudler/LocalAI, vllm-project/vllm]
+    required: true
+  - role: chat-ui
+    why: The interface users actually log into.
+    candidates: [open-webui/open-webui, Mintplex-Labs/anything-llm]
+  - role: deploy-platform
+    why: Repeatable installs across clients.
+    candidates: [coollabsio/coolify]
+steps:
+  - id: intake
+    name: Scope with client
+    executor: human
+    does: Agree the document set, 20-50 real questions with known answers, and success criteria.
+    in: [client document set, client questions]
+    out: [scoped corpus, evaluation questions]
+  - id: parse
+    name: Parse documents
+    executor: tool
+    roles: [document-parser, ocr]
+    does: Convert everything to Markdown with page references; OCR scanned pages.
+    in: [scoped corpus]
+    out: [clean markdown]
+  - id: index
+    name: Index
+    executor: tool
+    roles: [rag-engine]
+    does: Chunk and embed with source links; tune chunking per document type.
+    in: [clean markdown]
+    out: [document index]
+  - id: model
+    name: Serve model
+    executor: tool
+    roles: [local-llm-runtime]
+    does: Pick the largest model the hardware runs at acceptable speed; expose an API.
+    in: [hardware budget]
+    out: [model endpoint]
+  - id: assemble
+    name: Assemble assistant
+    executor: tool
+    roles: [rag-engine, chat-ui]
+    does: Connect the index and model behind the chat UI with citations on every answer.
+    in: [document index, model endpoint]
+    out: [private assistant]
+  - id: evaluate
+    name: Evaluate
+    executor: human
+    does: Run the evaluation questions, score answers, fix retrieval misses, repeat.
+    in: [private assistant, evaluation questions]
+    out: [accuracy report]
+  - id: handover
+    name: Deploy and hand over
+    executor: human
+    roles: [deploy-platform]
+    does: Install on the target, train admins, agree the update and support cadence.
+    in: [accuracy report, private assistant]
+    out: [deployed client instance]
+variants:
+  - name: All-in-one
+    changes: Use AnythingLLM as both RAG engine and chat UI for small clients; faster setup, less tuning.
+  - name: Internal tool
+    changes: Same blueprint for your own company's docs; skip pricing and handover.
+wrapper:
+  fit: cli
+  sketch: >
+    An `ingest` CLI (parse + index a folder, print a coverage report) and an
+    `eval` CLI (run the question set, output a scored report) are what make this
+    repeatable per client. Both are thin glue over the chosen tools.
+risks:
+  - Local model quality below client expectations; set them with the evaluation
+  - Document permissions (who may see what) are not handled by default
+related: [self-hosted-saas-foundation]
+notes: >
+  The evaluation step is the product: the accuracy report is what the client
+  pays for confidence in. Keep the question set and reuse it on every update.

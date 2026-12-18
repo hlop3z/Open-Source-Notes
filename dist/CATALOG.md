@@ -7,12 +7,12 @@ _Generated from `data/` — do not edit._
 | Project | Alternative to / Purpose | Status | Blueprints |
 | --- | --- | --- | --- |
 | [Browser Use](https://github.com/browser-use/browser-use) | Browser automation for AI agents | candidate |  |
-| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Let agents read and search social sites and the web | candidate |  |
+| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Let agents read and search social sites and the web | candidate | [Content research to publish](blueprints/content-research-to-publish.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
 | [Claude-Mem](https://github.com/thedotmack/claude-mem) | Persistent memory across agent sessions | candidate |  |
 | [Graphify](https://github.com/Graphify-Labs/graphify) | Codebase and docs as a queryable knowledge graph | candidate |  |
 | [REA](https://github.com/morluto/rea) | Agent tools to reverse engineer apps and binaries | candidate |  |
-| [LlamaIndex](https://github.com/run-llama/llama_index) | Document processing and RAG framework for agents | candidate |  |
-| [RAGFlow](https://github.com/infiniflow/ragflow) | RAG engine with deep document understanding | candidate |  |
+| [LlamaIndex](https://github.com/run-llama/llama_index) | Document processing and RAG framework for agents | candidate | [Private document AI service](blueprints/private-document-ai-service.md) |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | RAG engine with deep document understanding | candidate | [Private document AI service](blueprints/private-document-ai-service.md) |
 | [Serviette](https://github.com/pathwaycom/serviette) | No-code RAG server synced with your documents | candidate |  |
 | [Craft Anything](https://github.com/storytold/craft-anything) | Agent tooling to understand how software works and rebuild it | candidate |  |
 | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Make any software agent-usable via generated CLIs | candidate |  |
@@ -23,7 +23,7 @@ _Generated from `data/` — do not edit._
 | [CodeGraph](https://github.com/colbymchenry/codegraph) | Pre-indexed code graph for coding agents | candidate |  |
 | [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) | Local code intelligence for agents | candidate |  |
 | [Context7](https://github.com/upstash/context7) | Up-to-date library docs for agents | candidate |  |
-| [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) | Reference MCP servers | candidate |  |
+| [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) | Reference MCP servers | candidate | [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents | candidate |  |
 | [Agent Browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for agents | candidate |  |
 | [RTK](https://github.com/rtk-ai/rtk) | CLI proxy that cuts LLM tokens on dev commands | candidate |  |
@@ -36,7 +36,7 @@ _Generated from `data/` — do not edit._
 | [Open Generative AI](https://github.com/anil-matcha/open-generative-ai) | Midjourney | idea |  |
 | [Agency-Agents](https://github.com/msitarzewski/agency-agents) | AI agency | idea |  |
 | [AgenticSeek](https://github.com/Fosowl/agenticSeek) | Manus AI | idea |  |
-| [Vane](https://github.com/ItzCrazyKns/Vane) | AI search engine | idea |  |
+| [Vane](https://github.com/ItzCrazyKns/Vane) | AI search engine | idea | [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
 | [OpenClaw](https://github.com/openclaw/openclaw) | Personal AI agent for any OS | candidate |  |
 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Self-improving personal agent | candidate |  |
 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | Autonomous agent platform for business tasks | candidate |  |
@@ -45,7 +45,7 @@ _Generated from `data/` — do not edit._
 | [LangChain](https://github.com/langchain-ai/langchain) | Agent engineering framework | candidate |  |
 | [TradingAgents](https://github.com/TauricResearch/TradingAgents) | Multi-agent financial research and trading | candidate |  |
 | [OpenManus](https://github.com/FoundationAgents/OpenManus) | Manus AI | candidate |  |
-| [DeerFlow](https://github.com/bytedance/deer-flow) | Long-horizon research and coding super-agent harness | candidate |  |
+| [DeerFlow](https://github.com/bytedance/deer-flow) | Long-horizon research and coding super-agent harness | candidate | [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
 | [Ruflo](https://github.com/ruvnet/ruflo) | Multi-agent swarm orchestration | candidate |  |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | Role-based multi-agent framework | candidate |  |
 | [Nanobot](https://github.com/HKUDS/nanobot) | Lightweight personal agent | candidate |  |
@@ -95,22 +95,22 @@ _Generated from `data/` — do not edit._
 | [Cal.com](https://github.com/calcom/cal.diy) | Calendly | idea |  |
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | Intercom | idea |  |
 | [Paperclip](https://github.com/paperclipai/paperclip) | AI agent management | idea |  |
-| [CRM](https://github.com/trycompai/crm) | CRM | idea |  |
+| [CRM](https://github.com/trycompai/crm) | CRM | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
 | [LocalSend](https://github.com/localsend/localsend) | Local file sharing | idea |  |
 | [Open Notebook](https://github.com/lfnovo/open-notebook) | AI knowledge management | idea |  |
 | [Meetily](https://github.com/Zackriya-Solutions/meetily) | Otter.ai | idea |  |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Email & collaboration server | idea |  |
-| [Mailflare](https://github.com/coworkinc/mailflare) | Email infrastructure | idea |  |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Email & collaboration server | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Mailflare](https://github.com/coworkinc/mailflare) | Email infrastructure | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | Miro | candidate |  |
 | [Awesome Self-Hosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Directory of self-hostable software | candidate |  |
 | [Free for Dev](https://github.com/ripienaar/free-for-dev) | SaaS/PaaS/IaaS services with free tiers | candidate |  |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | Notion, Miro | candidate |  |
 | [Plane](https://github.com/makeplane/plane) | Jira, Linear | candidate |  |
-| [Twenty](https://github.com/twentyhq/twenty) | Salesforce | candidate |  |
+| [Twenty](https://github.com/twentyhq/twenty) | Salesforce | candidate | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
 | [Odoo](https://github.com/odoo/odoo) | SAP, NetSuite | candidate |  |
 | [NocoDB](https://github.com/nocodb/nocodb) | Airtable | candidate |  |
 | [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Adobe Acrobat | candidate |  |
-| [Ghost](https://github.com/TryGhost/Ghost) | Substack | candidate |  |
+| [Ghost](https://github.com/TryGhost/Ghost) | Substack | candidate | [Content research to publish](blueprints/content-research-to-publish.md) |
 | [Memos](https://github.com/usememos/memos) | Self-hosted quick notes | candidate |  |
 | [Joplin](https://github.com/laurent22/joplin) | Evernote | candidate |  |
 | [draw.io Desktop](https://github.com/jgraph/drawio-desktop) | Visio, Lucidchart | candidate |  |
@@ -119,8 +119,8 @@ _Generated from `data/` — do not edit._
 | [OpenBB](https://github.com/openbq-org/OpenBB) | Bloomberg Terminal | candidate |  |
 | [Qlib](https://github.com/microsoft/qlib) | AI quant investment platform | candidate |  |
 | [Freqtrade](https://github.com/freqtrade/freqtrade) | Crypto trading bot | candidate |  |
-| [World Monitor](https://github.com/koala73/worldmonitor) | Real-time global intelligence dashboard and MCP | candidate |  |
-| [TrendRadar](https://github.com/sansan0/TrendRadar) | AI trend and public-opinion monitor | candidate |  |
+| [World Monitor](https://github.com/koala73/worldmonitor) | Real-time global intelligence dashboard and MCP | candidate | [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
+| [TrendRadar](https://github.com/sansan0/TrendRadar) | AI trend and public-opinion monitor | candidate | [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
 
 ## Coding Agents & Agentic Dev Workflow
 
@@ -153,74 +153,74 @@ _Generated from `data/` — do not edit._
 | Project | Alternative to / Purpose | Status | Blueprints |
 | --- | --- | --- | --- |
 | [DrawDB](https://github.com/drawdb-io/drawdb) | Database diagrams | idea |  |
-| [Scrapling](https://github.com/d4vinci/Scrapling) | Web crawling | idea |  |
-| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | OCR | idea |  |
-| [ChangeDetection](https://github.com/dgtlmoon/changedetection.io) | Website monitoring | idea |  |
+| [Scrapling](https://github.com/d4vinci/Scrapling) | Web crawling | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
+| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | OCR | idea | [Private document AI service](blueprints/private-document-ai-service.md) |
+| [ChangeDetection](https://github.com/dgtlmoon/changedetection.io) | Website monitoring | idea | [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
 | [Web Cloner](https://github.com/JCodesMore/ai-website-cloner-template) | AI website cloning | idea |  |
-| [Open SEO](https://github.com/every-app/open-seo) | Semrush | idea |  |
-| [Harper](https://github.com/automattic/harper) | Grammarly | idea |  |
-| [n8n](https://github.com/n8n-io/n8n) | Zapier | candidate |  |
-| [Supabase](https://github.com/supabase/supabase) | Firebase | candidate |  |
-| [Firecrawl](https://github.com/firecrawl/firecrawl) | Web crawling and extraction for agents | candidate |  |
-| [MarkItDown](https://github.com/microsoft/markitdown) | Convert office docs and files to Markdown | candidate |  |
+| [Open SEO](https://github.com/every-app/open-seo) | Semrush | idea | [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
+| [Harper](https://github.com/automattic/harper) | Grammarly | idea | [Content research to publish](blueprints/content-research-to-publish.md) |
+| [n8n](https://github.com/n8n-io/n8n) | Zapier | candidate | [Content research to publish](blueprints/content-research-to-publish.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Supabase](https://github.com/supabase/supabase) | Firebase | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Firecrawl](https://github.com/firecrawl/firecrawl) | Web crawling and extraction for agents | candidate | [Content research to publish](blueprints/content-research-to-publish.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
+| [MarkItDown](https://github.com/microsoft/markitdown) | Convert office docs and files to Markdown | candidate | [Private document AI service](blueprints/private-document-ai-service.md) |
 | [Playwright](https://github.com/microsoft/playwright) | Browser testing and automation | candidate |  |
 | [frp](https://github.com/fatedier/frp) | ngrok | candidate |  |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Software reverse engineering framework | candidate |  |
 | [Public APIs](https://github.com/public-apis/public-apis) | List of free public APIs | candidate |  |
-| [Crawl4AI](https://github.com/unclecode/crawl4ai) | LLM-friendly web crawler | candidate |  |
+| [Crawl4AI](https://github.com/unclecode/crawl4ai) | LLM-friendly web crawler | candidate | [Content research to publish](blueprints/content-research-to-publish.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
 | [Scrapy](https://github.com/scrapy/scrapy) | Web crawling framework | candidate |  |
-| [MinerU](https://github.com/opendatalab/MinerU) | PDFs and office docs to LLM-ready Markdown/JSON | candidate |  |
-| [Docling](https://github.com/docling-project/docling) | Document parsing for gen AI | candidate |  |
-| [Tesseract](https://github.com/tesseract-ocr/tesseract) | OCR engine | candidate |  |
+| [MinerU](https://github.com/opendatalab/MinerU) | PDFs and office docs to LLM-ready Markdown/JSON | candidate | [Private document AI service](blueprints/private-document-ai-service.md) |
+| [Docling](https://github.com/docling-project/docling) | Document parsing for gen AI | candidate | [Private document AI service](blueprints/private-document-ai-service.md) |
+| [Tesseract](https://github.com/tesseract-ocr/tesseract) | OCR engine | candidate | [Private document AI service](blueprints/private-document-ai-service.md) |
 | [Screenshot to Code](https://github.com/abi/screenshot-to-code) | Turn screenshots into frontend code | candidate |  |
 | [Mermaid](https://github.com/mermaid-js/mermaid) | Diagrams from text | candidate |  |
 | [Hoppscotch](https://github.com/hoppscotch/hoppscotch) | Postman | candidate |  |
 | [code-server](https://github.com/coder/code-server) | GitHub Codespaces | candidate |  |
 | [Warp](https://github.com/warpdotdev/warp) | Agentic terminal | candidate |  |
-| [Coolify](https://github.com/coollabsio/coolify) | Vercel, Heroku, Netlify | candidate |  |
-| [Appwrite](https://github.com/appwrite/appwrite) | Firebase | candidate |  |
-| [Meilisearch](https://github.com/meilisearch/meilisearch) | Algolia | candidate |  |
-| [Gitea](https://github.com/go-gitea/gitea) | GitHub | candidate |  |
+| [Coolify](https://github.com/coollabsio/coolify) | Vercel, Heroku, Netlify | candidate | [Private document AI service](blueprints/private-document-ai-service.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Appwrite](https://github.com/appwrite/appwrite) | Firebase | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Meilisearch](https://github.com/meilisearch/meilisearch) | Algolia | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Gitea](https://github.com/go-gitea/gitea) | GitHub | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [DBeaver](https://github.com/dbeaver/dbeaver) | DataGrip | candidate |  |
-| [Uptime Kuma](https://github.com/louislam/uptime-kuma) | UptimeRobot | candidate |  |
-| [Grafana](https://github.com/grafana/grafana) | Datadog | candidate |  |
-| [Netdata](https://github.com/netdata/netdata) | Datadog | candidate |  |
-| [Huginn](https://github.com/huginn/huginn) | IFTTT | candidate |  |
+| [Uptime Kuma](https://github.com/louislam/uptime-kuma) | UptimeRobot | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Grafana](https://github.com/grafana/grafana) | Datadog | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Netdata](https://github.com/netdata/netdata) | Datadog | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Huginn](https://github.com/huginn/huginn) | IFTTT | candidate | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
 | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Web security payloads and bypasses | candidate |  |
 | [SecLists](https://github.com/danielmiessler/SecLists) | Security testing wordlists | candidate |  |
 | [jadx](https://github.com/skylot/jadx) | Android DEX to Java decompiler | candidate |  |
 | [x64dbg](https://github.com/x64dbg/x64dbg) | Windows debugger for reverse engineering | candidate |  |
 | [ImHex](https://github.com/WerWolv/ImHex) | Hex editor for reverse engineers | candidate |  |
-| [Strapi](https://github.com/strapi/strapi) | Contentful | candidate |  |
+| [Strapi](https://github.com/strapi/strapi) | Contentful | candidate | [Content research to publish](blueprints/content-research-to-publish.md) |
 
 ## LLMs: Local Models, Inference, Gateways & Chat UIs
 
 | Project | Alternative to / Purpose | Status | Blueprints |
 | --- | --- | --- | --- |
 | [Mesh-LLM](https://github.com/Mesh-LLM/mesh-llm) | Distributed AI/LLM | idea |  |
-| [MiniMind](https://github.com/jingyaogong/minimind) | LLM training & learning | idea |  |
-| [Open WebUI](https://github.com/open-webui/open-webui) | ChatGPT | candidate |  |
-| [Ollama](https://github.com/ollama/ollama) | Run open LLMs locally | candidate |  |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | candidate |  |
+| [MiniMind](https://github.com/jingyaogong/minimind) | LLM training & learning | idea | [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
+| [Open WebUI](https://github.com/open-webui/open-webui) | ChatGPT | candidate | [Private document AI service](blueprints/private-document-ai-service.md) |
+| [Ollama](https://github.com/ollama/ollama) | Run open LLMs locally | candidate | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Private document AI service](blueprints/private-document-ai-service.md), [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | candidate | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
 | [LobeHub](https://github.com/lobehub/lobehub) | Team chat workspace with AI agents | candidate |  |
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | Desktop AI workspace for models and agents | candidate |  |
-| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | ChatGPT | candidate |  |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | ChatGPT | candidate | [Private document AI service](blueprints/private-document-ai-service.md) |
 | [Odysseus](https://github.com/odysseus-dev/odysseus) | Self-hosted AI workspace for chat, agents, docs, email, calendar | candidate |  |
-| [PrivateGPT](https://github.com/zylon-ai/private-gpt) | API layer for private AI on local models | candidate |  |
-| [LiteLLM](https://github.com/BerriAI/litellm) | AI gateway for 100+ LLM APIs | candidate |  |
+| [PrivateGPT](https://github.com/zylon-ai/private-gpt) | API layer for private AI on local models | candidate | [Private document AI service](blueprints/private-document-ai-service.md) |
+| [LiteLLM](https://github.com/BerriAI/litellm) | AI gateway for 100+ LLM APIs | candidate | [Content research to publish](blueprints/content-research-to-publish.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md), [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
 | [New API](https://github.com/QuantumNous/new-api) | Self-hosted LLM gateway | candidate |  |
-| [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Gateway that combines providers' free tiers and your keys | candidate |  |
+| [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Gateway that combines providers' free tiers and your keys | candidate | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
 | [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) | Router over providers' free LLM tiers | candidate |  |
 | [Free Claude Code](https://github.com/Alishahryar1/free-claude-code) | Route coding harnesses to any model provider | candidate |  |
 | [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | Expose your coding-agent subscriptions as an API | candidate |  |
 | [Magpie](https://github.com/yetone/magpie) | Pool your AI plans across agents | candidate |  |
-| [vLLM](https://github.com/vllm-project/vllm) | High-throughput LLM serving | candidate |  |
-| [LocalAI](https://github.com/mudler/LocalAI) | OpenAI API | candidate |  |
+| [vLLM](https://github.com/vllm-project/vllm) | High-throughput LLM serving | candidate | [Private document AI service](blueprints/private-document-ai-service.md) |
+| [LocalAI](https://github.com/mudler/LocalAI) | OpenAI API | candidate | [Private document AI service](blueprints/private-document-ai-service.md) |
 | [Strata](https://github.com/Niko1221/Strata) | One-click big models on consumer hardware | candidate |  |
 | [Colibri](https://github.com/JustVugg/colibri) | MoE inference with GPU/CPU expert split | candidate |  |
-| [Unsloth](https://github.com/unslothai/unsloth) | Local LLM fine-tuning and running | candidate |  |
-| [LlamaFactory](https://github.com/hiyouga/LlamaFactory) | Fine-tune 100+ LLMs and VLMs | candidate |  |
-| [nanochat](https://github.com/karpathy/nanochat) | Train a small ChatGPT for about $100 | candidate |  |
+| [Unsloth](https://github.com/unslothai/unsloth) | Local LLM fine-tuning and running | candidate | [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
+| [LlamaFactory](https://github.com/hiyouga/LlamaFactory) | Fine-tune 100+ LLMs and VLMs | candidate | [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
+| [nanochat](https://github.com/karpathy/nanochat) | Train a small ChatGPT for about $100 | candidate | [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | ChatGPT | candidate |  |
 
 ## Video, Images & Presentations
@@ -237,13 +237,13 @@ _Generated from `data/` — do not edit._
 | [Archify](https://github.com/tt-a1i/archify) | Interactive diagrams | idea |  |
 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-based diffusion image and video generation | candidate |  |
 | [Open Design](https://github.com/nexu-io/open-design) | Local-first AI design agent workspace | candidate |  |
-| [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generate short videos from a topic with AI | candidate |  |
+| [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generate short videos from a topic with AI | candidate | [Content research to publish](blueprints/content-research-to-publish.md) |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | CapCut | candidate |  |
 | [Immich](https://github.com/immich-app/immich) | Google Photos | candidate |  |
 | [PhotoCraft](https://github.com/storytold/photocraft) | Photoshop | candidate |  |
 | [Upscayl](https://github.com/upscayl/upscayl) | AI image upscaler | candidate |  |
 | [OBS Studio](https://github.com/obsproject/obs-studio) | Live streaming and screen recording | candidate |  |
-| [Remotion](https://github.com/remotion-dev/remotion) | Programmatic video with React | candidate |  |
+| [Remotion](https://github.com/remotion-dev/remotion) | Programmatic video with React | candidate | [Content research to publish](blueprints/content-research-to-publish.md) |
 | [Penpot](https://github.com/penpot/penpot) | Figma | candidate |  |
 | [Typst](https://github.com/typst/typst) | LaTeX | candidate |  |
 | [reveal.js](https://github.com/hakimel/reveal.js) | PowerPoint | candidate |  |
@@ -254,8 +254,8 @@ _Generated from `data/` — do not edit._
 | Project | Alternative to / Purpose | Status | Blueprints |
 | --- | --- | --- | --- |
 | [Superpowers](https://github.com/obra/superpowers) | Agent skills | idea |  |
-| [Humanizer](https://github.com/blader/humanizer) | Agent writing skill | idea |  |
-| [Last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI-powered research | idea |  |
+| [Humanizer](https://github.com/blader/humanizer) | Agent writing skill | idea | [Content research to publish](blueprints/content-research-to-publish.md) |
+| [Last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI-powered research | idea | [Content research to publish](blueprints/content-research-to-publish.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
 | [SkillSpector](https://github.com/NVIDIA/SkillSpector) | Agent skills scanner | idea |  |
 | [Gstack](https://github.com/garrytan/gstack) | Code QA & development | idea |  |
 | [Matt Pocock Skills](https://github.com/mattpocock/skills) | Engineering skills for coding agents | candidate |  |
@@ -273,7 +273,7 @@ _Generated from `data/` — do not edit._
 | [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | Multi-phase security audit skill | candidate |  |
 | [Hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill | candidate |  |
 | [Emil Kowalski Skills](https://github.com/emilkowalski/skills) | Design and engineering skills | candidate |  |
-| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | Marketing skills (CRO, copy, SEO, analytics) | candidate |  |
+| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | Marketing skills (CRO, copy, SEO, analytics) | candidate | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
 | [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) | Research-to-paper skills | candidate |  |
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Science skills library | candidate |  |
 | [Nature Skills](https://github.com/Yuan1z0825/nature-skills) | Academic writing and figure skills | candidate |  |

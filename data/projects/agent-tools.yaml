@@ -9,6 +9,7 @@ projects:
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: Agent-Reach
     repo: Panniantong/Agent-Reach
+    capabilities: [social-listening]
     purpose: Let agents read and search social sites and the web
     tags: [agents, research]
     status: candidate
@@ -37,6 +38,7 @@ projects:
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: LlamaIndex
     repo: run-llama/llama_index
+    capabilities: [rag-engine]
     purpose: "Document processing and RAG framework for agents"
     tags: [agents, rag, library]
     status: candidate
@@ -44,6 +46,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: RAGFlow
     repo: infiniflow/ragflow
+    capabilities: [rag-engine]
     purpose: "RAG engine with deep document understanding"
     tags: [rag, agents, self-hosted]
     status: candidate
@@ -121,6 +124,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: MCP Reference Servers
     repo: modelcontextprotocol/servers
+    capabilities: [mcp-server-kit]
     purpose: "Reference MCP servers"
     tags: [agents, mcp]
     status: candidate

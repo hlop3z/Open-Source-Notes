@@ -1,0 +1,117 @@
+title: Repo scout mini-bot
+domain: agents
+status: draft
+summary: >
+  A small fine-tuned model that triages GitHub repos (does it work, is it
+  useful, which role does it fill) served locally and exposed to Claude over
+  MCP, so discovery can screen hundreds of repos for almost nothing.
+when_to_use: >
+  Any agent workflow that repeatedly makes the same narrow judgment over many
+  items, using this catalog's own discovery as the example. The pattern fits
+  classification, extraction and scoring; it does not fit open-ended reasoning.
+parameters:
+  - name: task
+    description: The narrow judgment (here keep/skip + role for a repo; elsewhere any label set).
+  - name: label_source
+    description: Where ground-truth decisions come from (here data/projects and data/seen.yaml).
+  - name: hardware_budget
+    description: Machine to train and serve on; sets base model size.
+inputs: [catalog decisions, seen list, hardware budget, discovery candidates]
+outputs: [triage_repo MCP tool, keep/skip verdicts]
+roles:
+  - role: llm-gateway
+    why: A strong model labels or explains extra examples to grow the training set.
+    candidates: [BerriAI/litellm]
+  - role: small-llm
+    why: The base model to fine-tune, small enough to train on one GPU.
+    candidates: [jingyaogong/minimind, karpathy/nanochat]
+    required: true
+  - role: model-finetuning
+    why: Fine-tune the base model on the labeled examples.
+    candidates: [unslothai/unsloth, hiyouga/LlamaFactory]
+    required: true
+  - role: local-llm-runtime
+    why: Serve the fine-tuned model locally.
+    candidates: [ollama/ollama, ggml-org/llama.cpp]
+    required: true
+  - role: mcp-server-kit
+    why: Expose the model as one tool Claude can call.
+    candidates: [modelcontextprotocol/servers]
+    required: true
+steps:
+  - id: collect
+    name: Collect labels
+    executor: agent
+    does: >
+      Turn existing decisions into examples: repo metadata + README excerpt ->
+      keep/skip, category and roles. Kept projects come from data/projects,
+      skips from data/seen.yaml.
+    in: [catalog decisions, seen list]
+    out: [labeled examples]
+  - id: augment
+    name: Augment with a teacher
+    executor: agent
+    roles: [llm-gateway]
+    does: A strong model labels a few hundred more repos and writes short reasons; a human spot-checks.
+    in: [labeled examples]
+    out: [training set]
+  - id: base
+    name: Choose base model
+    executor: human
+    roles: [small-llm]
+    does: Pick the smallest base model that clears a held-out accuracy bar after a quick trial.
+    in: [hardware budget]
+    out: [base model]
+  - id: finetune
+    name: Fine-tune
+    executor: tool
+    roles: [model-finetuning]
+    does: Fine-tune on the training set; keep 15% held out for evaluation.
+    in: [training set, base model]
+    out: [repo-scout model]
+  - id: serve
+    name: Serve locally
+    executor: tool
+    roles: [local-llm-runtime]
+    does: Quantize if needed and serve behind a local API.
+    in: [repo-scout model]
+    out: [local endpoint]
+  - id: wrap
+    name: Wrap as MCP tool
+    executor: tool
+    roles: [mcp-server-kit]
+    does: One tool, `triage_repo(repo)`, returning verdict, role guesses and confidence.
+    in: [local endpoint]
+    out: [triage_repo MCP tool]
+  - id: use
+    name: Use in discovery
+    executor: agent
+    does: >
+      The discover-projects skill calls the tool on every candidate and only
+      reads READMEs for low-confidence or "keep" verdicts.
+    in: [triage_repo MCP tool, discovery candidates]
+    out: [keep/skip verdicts]
+  - id: review
+    name: Review and retrain
+    executor: human
+    does: Your accept/reject decisions become new labels; retrain monthly.
+    in: [keep/skip verdicts]
+    out: [catalog decisions]
+variants:
+  - name: Business idea scorer
+    changes: Same pipeline with ideas as items and go/no-go briefs as labels (see opportunity scanning).
+  - name: No fine-tuning
+    changes: Use an off-the-shelf small instruct model with a few-shot prompt; skip collect/augment/finetune to test the idea first.
+wrapper:
+  fit: mcp
+  sketch: >
+    The MCP tool is the product of this blueprint. The same wrapper shape
+    (one narrow tool over a local model) generalizes into a family of mini-bots.
+risks:
+  - Too few labels; the "No fine-tuning" variant is the honest first step
+  - Model learns the curator's taste, including its blind spots
+related: [opportunity-scan-and-validation]
+notes: >
+  This dogfoods the repo: it's the judgment step of discover-projects turned
+  into a mini-bot. The pattern (labels from past decisions -> small model ->
+  MCP tool -> human review feeds labels) is the reusable part.

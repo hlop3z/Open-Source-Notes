@@ -5,9 +5,11 @@ projects:
     purpose: Agent skills
   - name: Humanizer
     repo: blader/humanizer
+    capabilities: [writing-assistant]
     purpose: Agent writing skill
   - name: Last30days-skill
     repo: mvanhorn/last30days-skill
+    capabilities: [social-listening]
     purpose: AI-powered research
   - name: SkillSpector
     repo: NVIDIA/SkillSpector
@@ -124,6 +126,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Marketing Skills
     repo: coreyhaines31/marketingskills
+    capabilities: [agent-skills]
     purpose: "Marketing skills (CRO, copy, SEO, analytics)"
     tags: [agents, skills, marketing]
     status: candidate

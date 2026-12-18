@@ -21,6 +21,9 @@
         {
           "name": "Agent-Reach",
           "repo": "Panniantong/Agent-Reach",
+          "capabilities": [
+            "social-listening"
+          ],
           "purpose": "Let agents read and search social sites and the web",
           "tags": [
             "agents",
@@ -78,6 +81,9 @@
         {
           "name": "LlamaIndex",
           "repo": "run-llama/llama_index",
+          "capabilities": [
+            "rag-engine"
+          ],
           "purpose": "Document processing and RAG framework for agents",
           "tags": [
             "agents",
@@ -93,6 +99,9 @@
         {
           "name": "RAGFlow",
           "repo": "infiniflow/ragflow",
+          "capabilities": [
+            "rag-engine"
+          ],
           "purpose": "RAG engine with deep document understanding",
           "tags": [
             "rag",
@@ -250,6 +259,9 @@
         {
           "name": "MCP Reference Servers",
           "repo": "modelcontextprotocol/servers",
+          "capabilities": [
+            "mcp-server-kit"
+          ],
           "purpose": "Reference MCP servers",
           "tags": [
             "agents",
@@ -357,6 +369,9 @@
         {
           "name": "Vane",
           "repo": "ItzCrazyKns/Vane",
+          "capabilities": [
+            "research-agent"
+          ],
           "purpose": "AI search engine",
           "status": "idea",
           "url": "https://github.com/ItzCrazyKns/Vane",
@@ -484,6 +499,9 @@
         {
           "name": "DeerFlow",
           "repo": "bytedance/deer-flow",
+          "capabilities": [
+            "research-agent"
+          ],
           "purpose": "Long-horizon research and coding super-agent harness",
           "tags": [
             "agents",
@@ -918,6 +936,9 @@
         {
           "name": "CRM",
           "repo": "trycompai/crm",
+          "capabilities": [
+            "crm"
+          ],
           "purpose": "CRM",
           "status": "idea",
           "url": "https://github.com/trycompai/crm",
@@ -952,6 +973,9 @@
         {
           "name": "Stalwart",
           "repo": "stalwartlabs/stalwart",
+          "capabilities": [
+            "email-server"
+          ],
           "purpose": "Email & collaboration server",
           "status": "idea",
           "url": "https://github.com/stalwartlabs/stalwart",
@@ -960,6 +984,9 @@
         {
           "name": "Mailflare",
           "repo": "coworkinc/mailflare",
+          "capabilities": [
+            "email-server"
+          ],
           "purpose": "Email infrastructure",
           "status": "idea",
           "url": "https://github.com/coworkinc/mailflare",
@@ -1053,6 +1080,9 @@
         {
           "name": "Twenty",
           "repo": "twentyhq/twenty",
+          "capabilities": [
+            "crm"
+          ],
           "replaces": [
             "Salesforce"
           ],
@@ -1126,6 +1156,9 @@
         {
           "name": "Ghost",
           "repo": "TryGhost/Ghost",
+          "capabilities": [
+            "cms"
+          ],
           "replaces": [
             "Substack"
           ],
@@ -1274,6 +1307,9 @@
         {
           "name": "World Monitor",
           "repo": "koala73/worldmonitor",
+          "capabilities": [
+            "trend-monitor"
+          ],
           "purpose": "Real-time global intelligence dashboard and MCP",
           "tags": [
             "intelligence",
@@ -1289,6 +1325,9 @@
         {
           "name": "TrendRadar",
           "repo": "sansan0/TrendRadar",
+          "capabilities": [
+            "trend-monitor"
+          ],
           "purpose": "AI trend and public-opinion monitor",
           "tags": [
             "monitoring",
@@ -1631,6 +1670,9 @@
         {
           "name": "Scrapling",
           "repo": "d4vinci/Scrapling",
+          "capabilities": [
+            "web-crawler"
+          ],
           "purpose": "Web crawling",
           "status": "idea",
           "url": "https://github.com/d4vinci/Scrapling",
@@ -1639,6 +1681,9 @@
         {
           "name": "PaddleOCR",
           "repo": "PaddlePaddle/PaddleOCR",
+          "capabilities": [
+            "ocr"
+          ],
           "purpose": "OCR",
           "status": "idea",
           "url": "https://github.com/PaddlePaddle/PaddleOCR",
@@ -1647,6 +1692,9 @@
         {
           "name": "ChangeDetection",
           "repo": "dgtlmoon/changedetection.io",
+          "capabilities": [
+            "web-change-monitor"
+          ],
           "purpose": "Website monitoring",
           "status": "idea",
           "url": "https://github.com/dgtlmoon/changedetection.io",
@@ -1663,6 +1711,9 @@
         {
           "name": "Open SEO",
           "repo": "every-app/open-seo",
+          "capabilities": [
+            "seo-research"
+          ],
           "replaces": [
             "Semrush"
           ],
@@ -1673,6 +1724,9 @@
         {
           "name": "Harper",
           "repo": "automattic/harper",
+          "capabilities": [
+            "writing-assistant"
+          ],
           "replaces": [
             "Grammarly"
           ],
@@ -1683,6 +1737,9 @@
         {
           "name": "n8n",
           "repo": "n8n-io/n8n",
+          "capabilities": [
+            "workflow-engine"
+          ],
           "replaces": [
             "Zapier"
           ],
@@ -1701,6 +1758,9 @@
         {
           "name": "Supabase",
           "repo": "supabase/supabase",
+          "capabilities": [
+            "backend-platform"
+          ],
           "replaces": [
             "Firebase"
           ],
@@ -1719,6 +1779,9 @@
         {
           "name": "Firecrawl",
           "repo": "firecrawl/firecrawl",
+          "capabilities": [
+            "web-crawler"
+          ],
           "purpose": "Web crawling and extraction for agents",
           "tags": [
             "scraping",
@@ -1733,6 +1796,9 @@
         {
           "name": "MarkItDown",
           "repo": "microsoft/markitdown",
+          "capabilities": [
+            "document-parser"
+          ],
           "purpose": "Convert office docs and files to Markdown",
           "tags": [
             "documents",
@@ -1806,6 +1872,9 @@
         {
           "name": "Crawl4AI",
           "repo": "unclecode/crawl4ai",
+          "capabilities": [
+            "web-crawler"
+          ],
           "purpose": "LLM-friendly web crawler",
           "tags": [
             "scraping",
@@ -1833,6 +1902,9 @@
         {
           "name": "MinerU",
           "repo": "opendatalab/MinerU",
+          "capabilities": [
+            "document-parser"
+          ],
           "purpose": "PDFs and office docs to LLM-ready Markdown/JSON",
           "tags": [
             "documents",
@@ -1848,6 +1920,9 @@
         {
           "name": "Docling",
           "repo": "docling-project/docling",
+          "capabilities": [
+            "document-parser"
+          ],
           "purpose": "Document parsing for gen AI",
           "tags": [
             "documents",
@@ -1862,6 +1937,9 @@
         {
           "name": "Tesseract",
           "repo": "tesseract-ocr/tesseract",
+          "capabilities": [
+            "ocr"
+          ],
           "purpose": "OCR engine",
           "tags": [
             "ocr"
@@ -1949,6 +2027,9 @@
         {
           "name": "Coolify",
           "repo": "coollabsio/coolify",
+          "capabilities": [
+            "deploy-platform"
+          ],
           "replaces": [
             "Vercel",
             "Heroku",
@@ -1968,6 +2049,9 @@
         {
           "name": "Appwrite",
           "repo": "appwrite/appwrite",
+          "capabilities": [
+            "backend-platform"
+          ],
           "replaces": [
             "Firebase"
           ],
@@ -1985,6 +2069,9 @@
         {
           "name": "Meilisearch",
           "repo": "meilisearch/meilisearch",
+          "capabilities": [
+            "search-engine"
+          ],
           "replaces": [
             "Algolia"
           ],
@@ -2002,6 +2089,9 @@
         {
           "name": "Gitea",
           "repo": "go-gitea/gitea",
+          "capabilities": [
+            "git-hosting"
+          ],
           "replaces": [
             "GitHub"
           ],
@@ -2035,6 +2125,9 @@
         {
           "name": "Uptime Kuma",
           "repo": "louislam/uptime-kuma",
+          "capabilities": [
+            "uptime-monitoring"
+          ],
           "replaces": [
             "UptimeRobot"
           ],
@@ -2052,6 +2145,9 @@
         {
           "name": "Grafana",
           "repo": "grafana/grafana",
+          "capabilities": [
+            "observability"
+          ],
           "replaces": [
             "Datadog"
           ],
@@ -2068,6 +2164,9 @@
         {
           "name": "Netdata",
           "repo": "netdata/netdata",
+          "capabilities": [
+            "observability"
+          ],
           "replaces": [
             "Datadog"
           ],
@@ -2084,6 +2183,9 @@
         {
           "name": "Huginn",
           "repo": "huginn/huginn",
+          "capabilities": [
+            "workflow-engine"
+          ],
           "replaces": [
             "IFTTT"
           ],
@@ -2170,6 +2272,9 @@
         {
           "name": "Strapi",
           "repo": "strapi/strapi",
+          "capabilities": [
+            "cms"
+          ],
           "replaces": [
             "Contentful"
           ],
@@ -2202,6 +2307,9 @@
         {
           "name": "MiniMind",
           "repo": "jingyaogong/minimind",
+          "capabilities": [
+            "small-llm"
+          ],
           "purpose": "LLM training & learning",
           "status": "idea",
           "url": "https://github.com/jingyaogong/minimind",
@@ -2210,6 +2318,9 @@
         {
           "name": "Open WebUI",
           "repo": "open-webui/open-webui",
+          "capabilities": [
+            "chat-ui"
+          ],
           "replaces": [
             "ChatGPT"
           ],
@@ -2229,6 +2340,9 @@
         {
           "name": "Ollama",
           "repo": "ollama/ollama",
+          "capabilities": [
+            "local-llm-runtime"
+          ],
           "purpose": "Run open LLMs locally",
           "tags": [
             "llm",
@@ -2243,6 +2357,9 @@
         {
           "name": "llama.cpp",
           "repo": "ggml-org/llama.cpp",
+          "capabilities": [
+            "local-llm-runtime"
+          ],
           "purpose": "LLM inference in C/C++",
           "tags": [
             "llm",
@@ -2289,6 +2406,10 @@
         {
           "name": "AnythingLLM",
           "repo": "Mintplex-Labs/anything-llm",
+          "capabilities": [
+            "chat-ui",
+            "rag-engine"
+          ],
           "replaces": [
             "ChatGPT"
           ],
@@ -2322,6 +2443,9 @@
         {
           "name": "PrivateGPT",
           "repo": "zylon-ai/private-gpt",
+          "capabilities": [
+            "rag-engine"
+          ],
           "purpose": "API layer for private AI on local models",
           "tags": [
             "llm",
@@ -2337,6 +2461,9 @@
         {
           "name": "LiteLLM",
           "repo": "BerriAI/litellm",
+          "capabilities": [
+            "llm-gateway"
+          ],
           "purpose": "AI gateway for 100+ LLM APIs",
           "tags": [
             "llm",
@@ -2367,6 +2494,9 @@
         {
           "name": "OmniRoute",
           "repo": "cheaper-inference/OmniRoute",
+          "capabilities": [
+            "llm-gateway"
+          ],
           "purpose": "Gateway that combines providers' free tiers and your keys",
           "tags": [
             "llm",
@@ -2443,6 +2573,9 @@
         {
           "name": "vLLM",
           "repo": "vllm-project/vllm",
+          "capabilities": [
+            "local-llm-runtime"
+          ],
           "purpose": "High-throughput LLM serving",
           "tags": [
             "llm",
@@ -2457,6 +2590,9 @@
         {
           "name": "LocalAI",
           "repo": "mudler/LocalAI",
+          "capabilities": [
+            "local-llm-runtime"
+          ],
           "replaces": [
             "OpenAI API"
           ],
@@ -2503,6 +2639,9 @@
         {
           "name": "Unsloth",
           "repo": "unslothai/unsloth",
+          "capabilities": [
+            "model-finetuning"
+          ],
           "purpose": "Local LLM fine-tuning and running",
           "tags": [
             "llm",
@@ -2517,6 +2656,9 @@
         {
           "name": "LlamaFactory",
           "repo": "hiyouga/LlamaFactory",
+          "capabilities": [
+            "model-finetuning"
+          ],
           "purpose": "Fine-tune 100+ LLMs and VLMs",
           "tags": [
             "llm",
@@ -2531,6 +2673,9 @@
         {
           "name": "nanochat",
           "repo": "karpathy/nanochat",
+          "capabilities": [
+            "small-llm"
+          ],
           "purpose": "Train a small ChatGPT for about $100",
           "tags": [
             "llm",
@@ -2665,6 +2810,9 @@
         {
           "name": "MoneyPrinterTurbo",
           "repo": "harry0703/MoneyPrinterTurbo",
+          "capabilities": [
+            "video-generation"
+          ],
           "purpose": "Generate short videos from a topic with AI",
           "tags": [
             "video",
@@ -2758,6 +2906,9 @@
         {
           "name": "Remotion",
           "repo": "remotion-dev/remotion",
+          "capabilities": [
+            "video-generation"
+          ],
           "purpose": "Programmatic video with React",
           "tags": [
             "video"
@@ -2851,6 +3002,9 @@
         {
           "name": "Humanizer",
           "repo": "blader/humanizer",
+          "capabilities": [
+            "writing-assistant"
+          ],
           "purpose": "Agent writing skill",
           "status": "idea",
           "url": "https://github.com/blader/humanizer",
@@ -2859,6 +3013,9 @@
         {
           "name": "Last30days-skill",
           "repo": "mvanhorn/last30days-skill",
+          "capabilities": [
+            "social-listening"
+          ],
           "purpose": "AI-powered research",
           "status": "idea",
           "url": "https://github.com/mvanhorn/last30days-skill",
@@ -3104,6 +3261,9 @@
         {
           "name": "Marketing Skills",
           "repo": "coreyhaines31/marketingskills",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Marketing skills (CRO, copy, SEO, analytics)",
           "tags": [
             "agents",
@@ -3624,8 +3784,1538 @@
       ]
     }
   ],
-  "capabilities": [],
-  "blueprints": [],
+  "capabilities": [
+    {
+      "id": "web-crawler",
+      "title": "Web crawler",
+      "description": "Fetches and extracts content from websites into structured or LLM-ready form."
+    },
+    {
+      "id": "document-parser",
+      "title": "Document parser",
+      "description": "Turns PDFs, office files and other documents into clean Markdown or JSON."
+    },
+    {
+      "id": "ocr",
+      "title": "OCR",
+      "description": "Extracts text from images and scanned documents."
+    },
+    {
+      "id": "social-listening",
+      "title": "Social listening",
+      "description": "Searches and summarizes what people say on social sites, forums and the recent web."
+    },
+    {
+      "id": "trend-monitor",
+      "title": "Trend monitor",
+      "description": "Tracks trending topics, news and public opinion over time."
+    },
+    {
+      "id": "web-change-monitor",
+      "title": "Web change monitor",
+      "description": "Watches specific pages and alerts when they change."
+    },
+    {
+      "id": "seo-research",
+      "title": "SEO research",
+      "description": "Keyword, search-demand and competitor search data."
+    },
+    {
+      "id": "llm-gateway",
+      "title": "LLM gateway",
+      "description": "One API in front of many model providers, with routing, keys and cost control."
+    },
+    {
+      "id": "local-llm-runtime",
+      "title": "Local LLM runtime",
+      "description": "Runs open models on your own hardware and exposes an API."
+    },
+    {
+      "id": "small-llm",
+      "title": "Small LLM",
+      "description": "A tiny model you can train or fine-tune cheaply for one narrow task."
+    },
+    {
+      "id": "model-finetuning",
+      "title": "Model fine-tuning",
+      "description": "Trains or fine-tunes models on your own data."
+    },
+    {
+      "id": "rag-engine",
+      "title": "RAG engine",
+      "description": "Indexes documents and answers questions grounded in them."
+    },
+    {
+      "id": "research-agent",
+      "title": "Research agent",
+      "description": "Agent that plans and runs multi-step web research and writes up findings."
+    },
+    {
+      "id": "agent-skills",
+      "title": "Agent skills",
+      "description": "Packaged instructions that give a general agent domain expertise."
+    },
+    {
+      "id": "mcp-server-kit",
+      "title": "MCP server kit",
+      "description": "Building blocks for exposing a tool or model to agents over MCP."
+    },
+    {
+      "id": "chat-ui",
+      "title": "Chat UI",
+      "description": "Self-hostable chat interface over local or API models."
+    },
+    {
+      "id": "crm",
+      "title": "CRM",
+      "description": "Contacts, companies, deals and pipeline."
+    },
+    {
+      "id": "email-server",
+      "title": "Email server",
+      "description": "Sends and receives email you control (transactional, outreach, inboxes)."
+    },
+    {
+      "id": "cms",
+      "title": "CMS / publishing",
+      "description": "Stores and publishes content such as posts, pages and newsletters."
+    },
+    {
+      "id": "writing-assistant",
+      "title": "Writing assistant",
+      "description": "Grammar, style and tone checking or rewriting of drafts."
+    },
+    {
+      "id": "video-generation",
+      "title": "Video generation",
+      "description": "Produces videos from scripts, templates or code."
+    },
+    {
+      "id": "workflow-engine",
+      "title": "Workflow engine",
+      "description": "Runs multi-step automations triggered by events or schedules."
+    },
+    {
+      "id": "backend-platform",
+      "title": "Backend platform",
+      "description": "Database, APIs, storage and functions for an app."
+    },
+    {
+      "id": "identity",
+      "title": "Identity & auth",
+      "description": "Users, login, SSO, organizations and tenants."
+    },
+    {
+      "id": "deploy-platform",
+      "title": "Deploy platform",
+      "description": "Self-hosted PaaS that builds and runs apps and databases on your servers."
+    },
+    {
+      "id": "git-hosting",
+      "title": "Git hosting",
+      "description": "Repositories, pull requests and CI you host yourself."
+    },
+    {
+      "id": "search-engine",
+      "title": "Search engine",
+      "description": "Fast full-text or hybrid search for app content."
+    },
+    {
+      "id": "uptime-monitoring",
+      "title": "Uptime monitoring",
+      "description": "Checks that services respond and alerts when they don't."
+    },
+    {
+      "id": "observability",
+      "title": "Observability",
+      "description": "Metrics, logs and dashboards for running systems."
+    }
+  ],
+  "blueprints": [
+    {
+      "title": "Content research to publish",
+      "domain": "content",
+      "status": "draft",
+      "summary": "Turn a topic into a researched, edited article, publish it, and repurpose it into short videos and social posts, with a human editor in the loop.\n",
+      "when_to_use": "Teams or solo creators who publish regularly around a few content pillars and want research and repurposing done for them. Not for news that must be fact- checked in minutes, or for content where the author's own voice is the product and drafting shouldn't be delegated.\n",
+      "parameters": [
+        {
+          "name": "content_pillars",
+          "description": "The 3-5 themes you publish around."
+        },
+        {
+          "name": "audience",
+          "description": "Who reads it and what they already know."
+        },
+        {
+          "name": "voice_guide",
+          "description": "Tone, words to use and avoid, examples of past pieces."
+        },
+        {
+          "name": "channels",
+          "description": "Where it goes (blog/newsletter, short video, social)."
+        }
+      ],
+      "inputs": [
+        "content pillars",
+        "voice guide"
+      ],
+      "outputs": [
+        "published article",
+        "short videos",
+        "social posts"
+      ],
+      "roles": [
+        {
+          "role": "social-listening",
+          "why": "Find what people are actually asking and saying about the topic right now.",
+          "candidates": [
+            "mvanhorn/last30days-skill",
+            "Panniantong/Agent-Reach"
+          ],
+          "required": true
+        },
+        {
+          "role": "web-crawler",
+          "why": "Pull primary sources and competitor articles into clean text.",
+          "candidates": [
+            "unclecode/crawl4ai",
+            "firecrawl/firecrawl"
+          ]
+        },
+        {
+          "role": "llm-gateway",
+          "why": "Outline and draft with the best model for the job, one API.",
+          "candidates": [
+            "BerriAI/litellm"
+          ]
+        },
+        {
+          "role": "writing-assistant",
+          "why": "Catch grammar issues and strip AI-sounding prose before publishing.",
+          "candidates": [
+            "blader/humanizer",
+            "automattic/harper"
+          ],
+          "required": true
+        },
+        {
+          "role": "cms",
+          "why": "Publish the article and the newsletter.",
+          "candidates": [
+            "TryGhost/Ghost",
+            "strapi/strapi"
+          ],
+          "required": true
+        },
+        {
+          "role": "video-generation",
+          "why": "Turn the article into short vertical videos.",
+          "candidates": [
+            "harry0703/MoneyPrinterTurbo",
+            "remotion-dev/remotion"
+          ]
+        },
+        {
+          "role": "workflow-engine",
+          "why": "Schedule distribution across channels.",
+          "candidates": [
+            "n8n-io/n8n"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "pick",
+          "name": "Pick topic",
+          "executor": "human",
+          "does": "Choose a topic within a pillar and write a two-line brief (angle, reader takeaway).",
+          "in": [
+            "content pillars"
+          ],
+          "out": [
+            "topic brief"
+          ]
+        },
+        {
+          "id": "research",
+          "name": "Research",
+          "executor": "agent",
+          "roles": [
+            "social-listening",
+            "web-crawler"
+          ],
+          "does": "Gather recent discussion, common questions, and 5-10 primary sources; save quotes with links.\n",
+          "in": [
+            "topic brief"
+          ],
+          "out": [
+            "research notes"
+          ]
+        },
+        {
+          "id": "outline",
+          "name": "Outline",
+          "executor": "agent",
+          "roles": [
+            "llm-gateway"
+          ],
+          "does": "Propose a structure that answers the questions found, citing notes per section.",
+          "in": [
+            "research notes",
+            "topic brief"
+          ],
+          "out": [
+            "outline"
+          ]
+        },
+        {
+          "id": "draft",
+          "name": "Draft",
+          "executor": "agent",
+          "roles": [
+            "llm-gateway"
+          ],
+          "does": "Write the draft from the outline in the voice guide.",
+          "in": [
+            "outline",
+            "voice guide"
+          ],
+          "out": [
+            "draft"
+          ]
+        },
+        {
+          "id": "edit",
+          "name": "Edit",
+          "executor": "human",
+          "roles": [
+            "writing-assistant"
+          ],
+          "does": "Run the writing tools, then edit for accuracy and voice. This is where facts get checked.",
+          "in": [
+            "draft"
+          ],
+          "out": [
+            "final article"
+          ]
+        },
+        {
+          "id": "publish",
+          "name": "Publish",
+          "executor": "tool",
+          "roles": [
+            "cms"
+          ],
+          "does": "Publish to the site and send as newsletter if configured.",
+          "in": [
+            "final article"
+          ],
+          "out": [
+            "published article"
+          ]
+        },
+        {
+          "id": "repurpose",
+          "name": "Repurpose",
+          "executor": "tool",
+          "roles": [
+            "video-generation",
+            "llm-gateway"
+          ],
+          "does": "Cut the article into 3-5 short scripts, render videos, and write matching social posts.",
+          "in": [
+            "final article"
+          ],
+          "out": [
+            "short videos",
+            "social posts"
+          ]
+        },
+        {
+          "id": "distribute",
+          "name": "Distribute",
+          "executor": "tool",
+          "roles": [
+            "workflow-engine"
+          ],
+          "does": "Schedule videos and posts over the following week, linking back to the article.",
+          "in": [
+            "published article",
+            "short videos",
+            "social posts"
+          ],
+          "out": [
+            "scheduled distribution"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "Newsletter-only",
+          "changes": "Drop repurpose and distribute; publish through the CMS newsletter."
+        },
+        {
+          "name": "Code-rendered video",
+          "changes": "Use Remotion templates for consistent branded videos instead of generated stock footage."
+        }
+      ],
+      "wrapper": {
+        "fit": "none",
+        "sketch": "The workflow engine already coordinates this. A wrapper only helps if the research step is reused elsewhere (it is, in opportunity scanning); then a shared research skill beats a new CLI.\n"
+      },
+      "risks": [
+        "Factual errors from drafting; the edit step must check claims against notes",
+        "Platform rules on AI-generated media disclosure"
+      ],
+      "related": [
+        "opportunity-scan-and-validation",
+        "lead-generation-pipeline"
+      ],
+      "id": "content-research-to-publish"
+    },
+    {
+      "title": "Outbound lead generation pipeline",
+      "domain": "business",
+      "status": "draft",
+      "summary": "Find companies that match an ideal customer profile, enrich them from public sources, score fit with a small local model, load the good ones into a CRM, and draft personalized outreach for a human to review and send.\n",
+      "when_to_use": "B2B products or services that sell to identifiable companies with a public web presence. Not a fit for consumer products or markets where buyers aren't findable online. Check local rules on cold outreach (GDPR, CAN-SPAM) first.\n",
+      "parameters": [
+        {
+          "name": "offer",
+          "description": "What you sell and the problem it solves."
+        },
+        {
+          "name": "target_market",
+          "description": "Industry, region and company size to prospect."
+        },
+        {
+          "name": "channels",
+          "description": "Outreach channels (email first; LinkedIn or calls are manual add-ons)."
+        },
+        {
+          "name": "volume",
+          "description": "Leads per week; sets crawl budget and review load."
+        }
+      ],
+      "inputs": [
+        "business offer",
+        "seed sources (directories",
+        "lists",
+        "search queries)"
+      ],
+      "outputs": [
+        "scored leads in the CRM",
+        "reviewed outreach sequences"
+      ],
+      "roles": [
+        {
+          "role": "web-crawler",
+          "why": "Discover companies from directories and search results, then pull detail from their sites.",
+          "candidates": [
+            "unclecode/crawl4ai",
+            "firecrawl/firecrawl",
+            "d4vinci/Scrapling"
+          ],
+          "required": true
+        },
+        {
+          "role": "local-llm-runtime",
+          "why": "Run the small scoring model cheaply over every lead.",
+          "candidates": [
+            "ollama/ollama",
+            "ggml-org/llama.cpp"
+          ]
+        },
+        {
+          "role": "llm-gateway",
+          "why": "Route outreach drafting to a stronger hosted model and track cost.",
+          "candidates": [
+            "BerriAI/litellm",
+            "cheaper-inference/OmniRoute"
+          ]
+        },
+        {
+          "role": "agent-skills",
+          "why": "Copywriting and conversion know-how for the drafting agent.",
+          "candidates": [
+            "coreyhaines31/marketingskills"
+          ]
+        },
+        {
+          "role": "crm",
+          "why": "System of record for leads, status and follow-ups.",
+          "candidates": [
+            "twentyhq/twenty",
+            "trycompai/crm"
+          ],
+          "required": true
+        },
+        {
+          "role": "workflow-engine",
+          "why": "Schedule the crawl, move scored leads into the CRM, trigger drafting.",
+          "candidates": [
+            "n8n-io/n8n",
+            "huginn/huginn"
+          ],
+          "required": true
+        },
+        {
+          "role": "email-server",
+          "why": "Send from your own domain with control over deliverability.",
+          "candidates": [
+            "stalwartlabs/stalwart",
+            "coworkinc/mailflare"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "define",
+          "name": "Define ICP and rubric",
+          "executor": "human",
+          "does": "Write the ideal customer profile (firmographics, signals of need) and a 1-5 scoring rubric with examples of good and bad fits.\n",
+          "in": [
+            "business offer"
+          ],
+          "out": [
+            "ideal customer profile",
+            "scoring rubric"
+          ]
+        },
+        {
+          "id": "discover",
+          "name": "Discover companies",
+          "executor": "tool",
+          "roles": [
+            "web-crawler",
+            "workflow-engine"
+          ],
+          "does": "Crawl seed sources on a schedule and dedupe by domain.",
+          "in": [
+            "ideal customer profile"
+          ],
+          "out": [
+            "raw company list"
+          ]
+        },
+        {
+          "id": "enrich",
+          "name": "Enrich profiles",
+          "executor": "tool",
+          "roles": [
+            "web-crawler"
+          ],
+          "does": "Visit each company site; extract what they do, size hints, tech used, hiring pages and a public contact route into a structured profile.\n",
+          "in": [
+            "raw company list"
+          ],
+          "out": [
+            "company profiles"
+          ]
+        },
+        {
+          "id": "score",
+          "name": "Score fit",
+          "executor": "small-model",
+          "roles": [
+            "local-llm-runtime"
+          ],
+          "does": "A small local model applies the rubric to each profile and returns a score plus one-line reason. Cheap enough to run on every lead.\n",
+          "in": [
+            "company profiles",
+            "scoring rubric"
+          ],
+          "out": [
+            "scored leads"
+          ]
+        },
+        {
+          "id": "load",
+          "name": "Load into CRM",
+          "executor": "tool",
+          "roles": [
+            "workflow-engine",
+            "crm"
+          ],
+          "does": "Push leads above the threshold into the CRM with score, reason and source.",
+          "in": [
+            "scored leads"
+          ],
+          "out": [
+            "crm records"
+          ]
+        },
+        {
+          "id": "draft",
+          "name": "Draft outreach",
+          "executor": "agent",
+          "roles": [
+            "llm-gateway",
+            "agent-skills"
+          ],
+          "does": "An agent writes a short personalized first email and two follow-ups per lead, grounded in the enriched profile.\n",
+          "in": [
+            "crm records"
+          ],
+          "out": [
+            "outreach drafts"
+          ]
+        },
+        {
+          "id": "send",
+          "name": "Review and send",
+          "executor": "human",
+          "roles": [
+            "email-server",
+            "crm"
+          ],
+          "does": "Approve, edit or reject drafts; send approved ones; log replies in the CRM.",
+          "in": [
+            "outreach drafts"
+          ],
+          "out": [
+            "sent sequences",
+            "reply outcomes"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "Fully local",
+          "changes": "Draft with the local runtime too; drop the gateway. Lower quality copy, zero API cost."
+        },
+        {
+          "name": "Inbound-only",
+          "changes": "Replace discover/enrich with form submissions or chat leads (e.g. Chatwoot); keep score and load."
+        }
+      ],
+      "wrapper": {
+        "fit": "cli",
+        "sketch": "A `leads` CLI with `discover`, `score` and `export` subcommands would let an agent run the pipeline in pieces and re-score with a new rubric, without clicking through the workflow engine.\n"
+      },
+      "risks": [
+        "Scraping terms of service and robots.txt",
+        "Cold-email law and deliverability (warm up the sending domain)",
+        "Scoring drift if the rubric has too few examples"
+      ],
+      "related": [
+        "opportunity-scan-and-validation",
+        "content-research-to-publish"
+      ],
+      "notes": "The score step is where a mini-bot pays off: the rubric is narrow and stable, so a small model works and it keeps cost proportional to volume. The human review before sending is deliberate; don't automate it away.\n",
+      "id": "lead-generation-pipeline"
+    },
+    {
+      "title": "Opportunity scan and validation",
+      "domain": "research",
+      "status": "draft",
+      "summary": "Continuously watch trends, competitors and search demand in a market, let a small model triage the noise into candidate opportunities, deep-research the promising ones, and end with a go/no-go brief against criteria set up front.\n",
+      "when_to_use": "Exploring where to build next, validating a product or service idea before investing, or keeping watch on a market you already serve. Not a substitute for talking to customers; it tells you who to talk to and what to ask.\n",
+      "parameters": [
+        {
+          "name": "market_thesis",
+          "description": "The market or problem space and why you think there's an opening."
+        },
+        {
+          "name": "watchlist",
+          "description": "Keywords, competitors' sites, communities and sources to watch."
+        },
+        {
+          "name": "validation_criteria",
+          "description": "What must be true to go (demand size, competition gap, fit with your skills)."
+        }
+      ],
+      "inputs": [
+        "market thesis"
+      ],
+      "outputs": [
+        "go/no-go brief",
+        "ongoing signal feed"
+      ],
+      "roles": [
+        {
+          "role": "trend-monitor",
+          "why": "Track rising topics and public opinion across news and social platforms.",
+          "candidates": [
+            "sansan0/TrendRadar",
+            "koala73/worldmonitor"
+          ],
+          "required": true
+        },
+        {
+          "role": "social-listening",
+          "why": "Hear the complaints and wishes people post about the space.",
+          "candidates": [
+            "mvanhorn/last30days-skill",
+            "Panniantong/Agent-Reach"
+          ]
+        },
+        {
+          "role": "web-change-monitor",
+          "why": "Alert on competitor pricing, feature and positioning changes.",
+          "candidates": [
+            "dgtlmoon/changedetection.io"
+          ]
+        },
+        {
+          "role": "seo-research",
+          "why": "Measure search demand and who ranks for it.",
+          "candidates": [
+            "every-app/open-seo"
+          ],
+          "required": true
+        },
+        {
+          "role": "workflow-engine",
+          "why": "Run the watchers on a schedule and collect signals in one place.",
+          "candidates": [
+            "n8n-io/n8n",
+            "huginn/huginn"
+          ]
+        },
+        {
+          "role": "llm-gateway",
+          "why": "Cheap model for triage, stronger model for the brief.",
+          "candidates": [
+            "BerriAI/litellm"
+          ]
+        },
+        {
+          "role": "research-agent",
+          "why": "Multi-step research on each candidate opportunity.",
+          "candidates": [
+            "bytedance/deer-flow",
+            "ItzCrazyKns/Vane"
+          ],
+          "required": true
+        },
+        {
+          "role": "web-crawler",
+          "why": "Pull competitor sites and sources the research agent cites.",
+          "candidates": [
+            "unclecode/crawl4ai"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "frame",
+          "name": "Frame the thesis",
+          "executor": "human",
+          "does": "Write the thesis, the watchlist and the go/no-go criteria before looking at data.",
+          "in": [
+            "market thesis"
+          ],
+          "out": [
+            "watchlist",
+            "validation criteria"
+          ]
+        },
+        {
+          "id": "trends",
+          "name": "Watch trends and talk",
+          "executor": "tool",
+          "roles": [
+            "trend-monitor",
+            "social-listening",
+            "workflow-engine"
+          ],
+          "does": "Daily collection of rising topics and recurring complaints for the watchlist.",
+          "in": [
+            "watchlist"
+          ],
+          "out": [
+            "trend signals"
+          ]
+        },
+        {
+          "id": "competitors",
+          "name": "Watch competitors",
+          "executor": "tool",
+          "roles": [
+            "web-change-monitor",
+            "workflow-engine"
+          ],
+          "does": "Alert on changes to competitors' pricing, features and landing pages.",
+          "in": [
+            "watchlist"
+          ],
+          "out": [
+            "competitor changes"
+          ]
+        },
+        {
+          "id": "demand",
+          "name": "Measure demand",
+          "executor": "tool",
+          "roles": [
+            "seo-research"
+          ],
+          "does": "Search volume and difficulty for the problem's keywords; who ranks today.",
+          "in": [
+            "watchlist"
+          ],
+          "out": [
+            "search demand data"
+          ]
+        },
+        {
+          "id": "triage",
+          "name": "Triage signals",
+          "executor": "small-model",
+          "roles": [
+            "llm-gateway"
+          ],
+          "does": "A small, cheap model clusters signals and flags clusters that recur and match the thesis. Most signals are noise; this keeps the expensive step rare.\n",
+          "in": [
+            "trend signals",
+            "competitor changes"
+          ],
+          "out": [
+            "candidate opportunities"
+          ]
+        },
+        {
+          "id": "research",
+          "name": "Deep research",
+          "executor": "agent",
+          "roles": [
+            "research-agent",
+            "web-crawler"
+          ],
+          "does": "For each candidate, research the problem, existing solutions, pricing and gaps.",
+          "in": [
+            "candidate opportunities",
+            "search demand data"
+          ],
+          "out": [
+            "research dossier"
+          ]
+        },
+        {
+          "id": "brief",
+          "name": "Go/no-go brief",
+          "executor": "agent",
+          "roles": [
+            "llm-gateway"
+          ],
+          "does": "Score the dossier against the criteria, list what's unknown, and name the 5 people or communities to interview next. A human makes the call.\n",
+          "in": [
+            "research dossier",
+            "validation criteria"
+          ],
+          "out": [
+            "go/no-go brief"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "One-off scan",
+          "changes": "Skip scheduling; run trends/competitors/demand once over the last 90 days."
+        },
+        {
+          "name": "Business idea evaluator",
+          "changes": "Start from a specific idea instead of a market; triage is skipped and research runs on the idea directly."
+        }
+      ],
+      "wrapper": {
+        "fit": "mcp",
+        "sketch": "Exposing `signals(market, since)` and `brief(opportunity)` as MCP tools would let Claude or other agents pull fresh market evidence into any conversation, which is the most reusable output here.\n"
+      },
+      "risks": [
+        "Confirmation bias if criteria are written after seeing data",
+        "Trend tools skew toward loud platforms; quiet B2B demand is underrepresented"
+      ],
+      "related": [
+        "lead-generation-pipeline",
+        "content-research-to-publish"
+      ],
+      "notes": "The output of a \"go\" feeds the other blueprints: lead generation to find the first customers and content to build an audience for the idea.\n",
+      "id": "opportunity-scan-and-validation"
+    },
+    {
+      "title": "Private document AI service",
+      "domain": "products",
+      "status": "draft",
+      "summary": "A sellable service: ingest a client's documents, run a private question- answering assistant over them on local models, and hand over a deployed instance with an accuracy report. Data never leaves the client's control.\n",
+      "when_to_use": "Clients with lots of internal documents and a reason not to send them to hosted AI (legal, healthcare, finance, government, or just policy). Not a fit when the client's documents are mostly images or handwriting, or when they need hosted-model quality and are fine with the data policy.\n",
+      "parameters": [
+        {
+          "name": "client_sector",
+          "description": "Sector and the document types it uses (contracts, manuals, policies)."
+        },
+        {
+          "name": "deployment",
+          "description": "On the client's hardware, or a managed box you run for them."
+        },
+        {
+          "name": "pricing",
+          "description": "Setup fee plus monthly support, per-seat, or per-corpus."
+        },
+        {
+          "name": "hardware_budget",
+          "description": "GPU/CPU available, which sets model size."
+        }
+      ],
+      "inputs": [
+        "client document set",
+        "client questions",
+        "hardware budget"
+      ],
+      "outputs": [
+        "deployed client instance",
+        "accuracy report"
+      ],
+      "roles": [
+        {
+          "role": "document-parser",
+          "why": "Turn PDFs and office files into clean, structured text.",
+          "candidates": [
+            "opendatalab/MinerU",
+            "docling-project/docling",
+            "microsoft/markitdown"
+          ],
+          "required": true
+        },
+        {
+          "role": "ocr",
+          "why": "Handle scanned pages.",
+          "candidates": [
+            "PaddlePaddle/PaddleOCR",
+            "tesseract-ocr/tesseract"
+          ]
+        },
+        {
+          "role": "rag-engine",
+          "why": "Chunk, index and retrieve with citations.",
+          "candidates": [
+            "infiniflow/ragflow",
+            "run-llama/llama_index",
+            "Mintplex-Labs/anything-llm",
+            "zylon-ai/private-gpt"
+          ],
+          "required": true
+        },
+        {
+          "role": "local-llm-runtime",
+          "why": "Serve the answer model on the client's hardware.",
+          "candidates": [
+            "ollama/ollama",
+            "mudler/LocalAI",
+            "vllm-project/vllm"
+          ],
+          "required": true
+        },
+        {
+          "role": "chat-ui",
+          "why": "The interface users actually log into.",
+          "candidates": [
+            "open-webui/open-webui",
+            "Mintplex-Labs/anything-llm"
+          ]
+        },
+        {
+          "role": "deploy-platform",
+          "why": "Repeatable installs across clients.",
+          "candidates": [
+            "coollabsio/coolify"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "intake",
+          "name": "Scope with client",
+          "executor": "human",
+          "does": "Agree the document set, 20-50 real questions with known answers, and success criteria.",
+          "in": [
+            "client document set",
+            "client questions"
+          ],
+          "out": [
+            "scoped corpus",
+            "evaluation questions"
+          ]
+        },
+        {
+          "id": "parse",
+          "name": "Parse documents",
+          "executor": "tool",
+          "roles": [
+            "document-parser",
+            "ocr"
+          ],
+          "does": "Convert everything to Markdown with page references; OCR scanned pages.",
+          "in": [
+            "scoped corpus"
+          ],
+          "out": [
+            "clean markdown"
+          ]
+        },
+        {
+          "id": "index",
+          "name": "Index",
+          "executor": "tool",
+          "roles": [
+            "rag-engine"
+          ],
+          "does": "Chunk and embed with source links; tune chunking per document type.",
+          "in": [
+            "clean markdown"
+          ],
+          "out": [
+            "document index"
+          ]
+        },
+        {
+          "id": "model",
+          "name": "Serve model",
+          "executor": "tool",
+          "roles": [
+            "local-llm-runtime"
+          ],
+          "does": "Pick the largest model the hardware runs at acceptable speed; expose an API.",
+          "in": [
+            "hardware budget"
+          ],
+          "out": [
+            "model endpoint"
+          ]
+        },
+        {
+          "id": "assemble",
+          "name": "Assemble assistant",
+          "executor": "tool",
+          "roles": [
+            "rag-engine",
+            "chat-ui"
+          ],
+          "does": "Connect the index and model behind the chat UI with citations on every answer.",
+          "in": [
+            "document index",
+            "model endpoint"
+          ],
+          "out": [
+            "private assistant"
+          ]
+        },
+        {
+          "id": "evaluate",
+          "name": "Evaluate",
+          "executor": "human",
+          "does": "Run the evaluation questions, score answers, fix retrieval misses, repeat.",
+          "in": [
+            "private assistant",
+            "evaluation questions"
+          ],
+          "out": [
+            "accuracy report"
+          ]
+        },
+        {
+          "id": "handover",
+          "name": "Deploy and hand over",
+          "executor": "human",
+          "roles": [
+            "deploy-platform"
+          ],
+          "does": "Install on the target, train admins, agree the update and support cadence.",
+          "in": [
+            "accuracy report",
+            "private assistant"
+          ],
+          "out": [
+            "deployed client instance"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "All-in-one",
+          "changes": "Use AnythingLLM as both RAG engine and chat UI for small clients; faster setup, less tuning."
+        },
+        {
+          "name": "Internal tool",
+          "changes": "Same blueprint for your own company's docs; skip pricing and handover."
+        }
+      ],
+      "wrapper": {
+        "fit": "cli",
+        "sketch": "An `ingest` CLI (parse + index a folder, print a coverage report) and an `eval` CLI (run the question set, output a scored report) are what make this repeatable per client. Both are thin glue over the chosen tools.\n"
+      },
+      "risks": [
+        "Local model quality below client expectations; set them with the evaluation",
+        "Document permissions (who may see what) are not handled by default"
+      ],
+      "related": [
+        "self-hosted-saas-foundation"
+      ],
+      "notes": "The evaluation step is the product: the accuracy report is what the client pays for confidence in. Keep the question set and reuse it on every update.\n",
+      "id": "private-document-ai-service"
+    },
+    {
+      "title": "Repo scout mini-bot",
+      "domain": "agents",
+      "status": "draft",
+      "summary": "A small fine-tuned model that triages GitHub repos (does it work, is it useful, which role does it fill) served locally and exposed to Claude over MCP, so discovery can screen hundreds of repos for almost nothing.\n",
+      "when_to_use": "Any agent workflow that repeatedly makes the same narrow judgment over many items, using this catalog's own discovery as the example. The pattern fits classification, extraction and scoring; it does not fit open-ended reasoning.\n",
+      "parameters": [
+        {
+          "name": "task",
+          "description": "The narrow judgment (here keep/skip + role for a repo; elsewhere any label set)."
+        },
+        {
+          "name": "label_source",
+          "description": "Where ground-truth decisions come from (here data/projects and data/seen.yaml)."
+        },
+        {
+          "name": "hardware_budget",
+          "description": "Machine to train and serve on; sets base model size."
+        }
+      ],
+      "inputs": [
+        "catalog decisions",
+        "seen list",
+        "hardware budget",
+        "discovery candidates"
+      ],
+      "outputs": [
+        "triage_repo MCP tool",
+        "keep/skip verdicts"
+      ],
+      "roles": [
+        {
+          "role": "llm-gateway",
+          "why": "A strong model labels or explains extra examples to grow the training set.",
+          "candidates": [
+            "BerriAI/litellm"
+          ]
+        },
+        {
+          "role": "small-llm",
+          "why": "The base model to fine-tune, small enough to train on one GPU.",
+          "candidates": [
+            "jingyaogong/minimind",
+            "karpathy/nanochat"
+          ],
+          "required": true
+        },
+        {
+          "role": "model-finetuning",
+          "why": "Fine-tune the base model on the labeled examples.",
+          "candidates": [
+            "unslothai/unsloth",
+            "hiyouga/LlamaFactory"
+          ],
+          "required": true
+        },
+        {
+          "role": "local-llm-runtime",
+          "why": "Serve the fine-tuned model locally.",
+          "candidates": [
+            "ollama/ollama",
+            "ggml-org/llama.cpp"
+          ],
+          "required": true
+        },
+        {
+          "role": "mcp-server-kit",
+          "why": "Expose the model as one tool Claude can call.",
+          "candidates": [
+            "modelcontextprotocol/servers"
+          ],
+          "required": true
+        }
+      ],
+      "steps": [
+        {
+          "id": "collect",
+          "name": "Collect labels",
+          "executor": "agent",
+          "does": "Turn existing decisions into examples: repo metadata + README excerpt -> keep/skip, category and roles. Kept projects come from data/projects, skips from data/seen.yaml.\n",
+          "in": [
+            "catalog decisions",
+            "seen list"
+          ],
+          "out": [
+            "labeled examples"
+          ]
+        },
+        {
+          "id": "augment",
+          "name": "Augment with a teacher",
+          "executor": "agent",
+          "roles": [
+            "llm-gateway"
+          ],
+          "does": "A strong model labels a few hundred more repos and writes short reasons; a human spot-checks.",
+          "in": [
+            "labeled examples"
+          ],
+          "out": [
+            "training set"
+          ]
+        },
+        {
+          "id": "base",
+          "name": "Choose base model",
+          "executor": "human",
+          "roles": [
+            "small-llm"
+          ],
+          "does": "Pick the smallest base model that clears a held-out accuracy bar after a quick trial.",
+          "in": [
+            "hardware budget"
+          ],
+          "out": [
+            "base model"
+          ]
+        },
+        {
+          "id": "finetune",
+          "name": "Fine-tune",
+          "executor": "tool",
+          "roles": [
+            "model-finetuning"
+          ],
+          "does": "Fine-tune on the training set; keep 15% held out for evaluation.",
+          "in": [
+            "training set",
+            "base model"
+          ],
+          "out": [
+            "repo-scout model"
+          ]
+        },
+        {
+          "id": "serve",
+          "name": "Serve locally",
+          "executor": "tool",
+          "roles": [
+            "local-llm-runtime"
+          ],
+          "does": "Quantize if needed and serve behind a local API.",
+          "in": [
+            "repo-scout model"
+          ],
+          "out": [
+            "local endpoint"
+          ]
+        },
+        {
+          "id": "wrap",
+          "name": "Wrap as MCP tool",
+          "executor": "tool",
+          "roles": [
+            "mcp-server-kit"
+          ],
+          "does": "One tool, `triage_repo(repo)`, returning verdict, role guesses and confidence.",
+          "in": [
+            "local endpoint"
+          ],
+          "out": [
+            "triage_repo MCP tool"
+          ]
+        },
+        {
+          "id": "use",
+          "name": "Use in discovery",
+          "executor": "agent",
+          "does": "The discover-projects skill calls the tool on every candidate and only reads READMEs for low-confidence or \"keep\" verdicts.\n",
+          "in": [
+            "triage_repo MCP tool",
+            "discovery candidates"
+          ],
+          "out": [
+            "keep/skip verdicts"
+          ]
+        },
+        {
+          "id": "review",
+          "name": "Review and retrain",
+          "executor": "human",
+          "does": "Your accept/reject decisions become new labels; retrain monthly.",
+          "in": [
+            "keep/skip verdicts"
+          ],
+          "out": [
+            "catalog decisions"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "Business idea scorer",
+          "changes": "Same pipeline with ideas as items and go/no-go briefs as labels (see opportunity scanning)."
+        },
+        {
+          "name": "No fine-tuning",
+          "changes": "Use an off-the-shelf small instruct model with a few-shot prompt; skip collect/augment/finetune to test the idea first."
+        }
+      ],
+      "wrapper": {
+        "fit": "mcp",
+        "sketch": "The MCP tool is the product of this blueprint. The same wrapper shape (one narrow tool over a local model) generalizes into a family of mini-bots.\n"
+      },
+      "risks": [
+        "Too few labels; the \"No fine-tuning\" variant is the honest first step",
+        "Model learns the curator's taste, including its blind spots"
+      ],
+      "related": [
+        "opportunity-scan-and-validation"
+      ],
+      "notes": "This dogfoods the repo: it's the judgment step of discover-projects turned into a mini-bot. The pattern (labels from past decisions -> small model -> MCP tool -> human review feeds labels) is the reusable part.\n",
+      "id": "repo-scout-minibot"
+    },
+    {
+      "title": "Self-hosted SaaS foundation",
+      "domain": "software",
+      "status": "draft",
+      "summary": "The reusable base for a multi-tenant SaaS on your own servers: deploy platform, git and CI, backend, tenant-aware auth, search, transactional email and monitoring, so each new product starts from features instead of plumbing.\n",
+      "when_to_use": "You'll build more than one product, or one product with tenants (organizations, workspaces), and want control over cost and data location. Not worth it for a weekend prototype; a hosted free tier is faster there.\n",
+      "parameters": [
+        {
+          "name": "tenancy",
+          "description": "Single-tenant, shared database with tenant ids, or database per tenant."
+        },
+        {
+          "name": "hosting",
+          "description": "Number and size of servers, region, backups."
+        },
+        {
+          "name": "domain",
+          "description": "Root domain and subdomain scheme per tenant."
+        }
+      ],
+      "inputs": [
+        "servers",
+        "domain"
+      ],
+      "outputs": [
+        "deployed multi-tenant app skeleton",
+        "monitoring and alerts"
+      ],
+      "roles": [
+        {
+          "role": "deploy-platform",
+          "why": "Build and run every service and database from git pushes.",
+          "candidates": [
+            "coollabsio/coolify"
+          ],
+          "required": true
+        },
+        {
+          "role": "git-hosting",
+          "why": "Private repos and CI that trigger deploys.",
+          "candidates": [
+            "go-gitea/gitea"
+          ]
+        },
+        {
+          "role": "backend-platform",
+          "why": "Postgres, APIs, storage and functions without writing the plumbing.",
+          "candidates": [
+            "supabase/supabase",
+            "appwrite/appwrite"
+          ],
+          "required": true
+        },
+        {
+          "role": "identity",
+          "why": "Organizations, roles, SSO and per-tenant login, beyond basic app auth.",
+          "candidates": [],
+          "required": true
+        },
+        {
+          "role": "search-engine",
+          "why": "Fast in-app search over tenant content.",
+          "candidates": [
+            "meilisearch/meilisearch"
+          ]
+        },
+        {
+          "role": "email-server",
+          "why": "Transactional email (invites, resets, notifications).",
+          "candidates": [
+            "stalwartlabs/stalwart",
+            "coworkinc/mailflare"
+          ]
+        },
+        {
+          "role": "workflow-engine",
+          "why": "Background jobs and integrations without custom workers.",
+          "candidates": [
+            "n8n-io/n8n"
+          ]
+        },
+        {
+          "role": "uptime-monitoring",
+          "why": "Know when something is down before customers do.",
+          "candidates": [
+            "louislam/uptime-kuma"
+          ],
+          "required": true
+        },
+        {
+          "role": "observability",
+          "why": "Metrics and dashboards for capacity and debugging.",
+          "candidates": [
+            "grafana/grafana",
+            "netdata/netdata"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "provision",
+          "name": "Provision platform",
+          "executor": "human",
+          "roles": [
+            "deploy-platform"
+          ],
+          "does": "Install the deploy platform on the servers, point the domain, set up backups.",
+          "in": [
+            "servers",
+            "domain"
+          ],
+          "out": [
+            "platform host"
+          ]
+        },
+        {
+          "id": "repos",
+          "name": "Set up git and CI",
+          "executor": "tool",
+          "roles": [
+            "git-hosting"
+          ],
+          "does": "Host repos and connect push-to-deploy for each service.",
+          "in": [
+            "platform host"
+          ],
+          "out": [
+            "repos with CI"
+          ]
+        },
+        {
+          "id": "backend",
+          "name": "Deploy backend",
+          "executor": "tool",
+          "roles": [
+            "backend-platform"
+          ],
+          "does": "Deploy the backend platform; define the tenant table and row-level security.",
+          "in": [
+            "platform host"
+          ],
+          "out": [
+            "database and APIs"
+          ]
+        },
+        {
+          "id": "auth",
+          "name": "Add tenant-aware auth",
+          "executor": "tool",
+          "roles": [
+            "identity"
+          ],
+          "does": "Connect an identity provider for organizations, roles and SSO; map its organization id to the tenant id in the database.\n",
+          "in": [
+            "database and APIs"
+          ],
+          "out": [
+            "tenant-aware auth"
+          ]
+        },
+        {
+          "id": "features",
+          "name": "Build product features",
+          "executor": "agent",
+          "does": "Coding agents build the product on the skeleton; specs and review stay with a human.\n",
+          "in": [
+            "tenant-aware auth",
+            "repos with CI"
+          ],
+          "out": [
+            "deployed app"
+          ]
+        },
+        {
+          "id": "search",
+          "name": "Add search",
+          "executor": "tool",
+          "roles": [
+            "search-engine"
+          ],
+          "does": "Index tenant content with the tenant id as a filter.",
+          "in": [
+            "deployed app"
+          ],
+          "out": [
+            "search index"
+          ]
+        },
+        {
+          "id": "email",
+          "name": "Wire email and jobs",
+          "executor": "tool",
+          "roles": [
+            "email-server",
+            "workflow-engine"
+          ],
+          "does": "Invites, password resets and notifications via jobs.",
+          "in": [
+            "deployed app"
+          ],
+          "out": [
+            "transactional email"
+          ]
+        },
+        {
+          "id": "monitor",
+          "name": "Monitor",
+          "executor": "tool",
+          "roles": [
+            "uptime-monitoring",
+            "observability"
+          ],
+          "does": "Health checks per service, dashboards, alert routing.",
+          "in": [
+            "deployed app"
+          ],
+          "out": [
+            "alerts and dashboards"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "Single-tenant / simple auth",
+          "changes": "Use the backend platform's built-in auth and skip the identity step; add it later when tenants appear."
+        },
+        {
+          "name": "Managed backend",
+          "changes": "Use the hosted tier of the backend platform, keep everything else self-hosted."
+        }
+      ],
+      "wrapper": {
+        "fit": "cli",
+        "sketch": "A `saas new <name>` CLI that creates the repo, the deploy app, the backend project and the monitors in one go is the reuse payoff: the second product takes minutes. Build it only after doing this by hand once.\n"
+      },
+      "risks": [
+        "Operating your own servers (patching, backups) is real ongoing work",
+        "Tenant isolation bugs are the costliest class of bug here; test them first"
+      ],
+      "related": [
+        "private-document-ai-service"
+      ],
+      "notes": "Gap: no identity provider is in the catalog yet. Zitadel (zitadel/zitadel) is the intended candidate for multi-tenant organizations and SSO; add it to the catalog, then list it here. Supabase Auth covers simple cases (see variant).\n",
+      "id": "self-hosted-saas-foundation"
+    }
+  ],
   "sources": [
     {
       "name": "Trendshift",

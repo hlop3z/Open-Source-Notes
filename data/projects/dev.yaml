@@ -5,24 +5,30 @@ projects:
     purpose: Database diagrams
   - name: Scrapling
     repo: d4vinci/Scrapling
+    capabilities: [web-crawler]
     purpose: Web crawling
   - name: PaddleOCR
     repo: PaddlePaddle/PaddleOCR
+    capabilities: [ocr]
     purpose: OCR
   - name: ChangeDetection
     repo: dgtlmoon/changedetection.io
+    capabilities: [web-change-monitor]
     purpose: Website monitoring
   - name: Web Cloner
     repo: JCodesMore/ai-website-cloner-template
     purpose: AI website cloning
   - name: Open SEO
     repo: every-app/open-seo
+    capabilities: [seo-research]
     replaces: [Semrush]
   - name: Harper
     repo: automattic/harper
+    capabilities: [writing-assistant]
     replaces: [Grammarly]
   - name: n8n
     repo: n8n-io/n8n
+    capabilities: [workflow-engine]
     replaces: [Zapier]
     purpose: Workflow automation with AI
     tags: [automation, self-hosted]
@@ -32,6 +38,7 @@ projects:
     notes: Fair-code (Sustainable Use License), not OSI
   - name: Supabase
     repo: supabase/supabase
+    capabilities: [backend-platform]
     replaces: [Firebase]
     purpose: Postgres development platform
     tags: [database, backend, self-hosted]
@@ -40,6 +47,7 @@ projects:
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: Firecrawl
     repo: firecrawl/firecrawl
+    capabilities: [web-crawler]
     purpose: Web crawling and extraction for agents
     tags: [scraping, agents]
     status: candidate
@@ -47,6 +55,7 @@ projects:
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: MarkItDown
     repo: microsoft/markitdown
+    capabilities: [document-parser]
     purpose: Convert office docs and files to Markdown
     tags: [documents, llm]
     status: candidate
@@ -83,6 +92,7 @@ projects:
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: Crawl4AI
     repo: unclecode/crawl4ai
+    capabilities: [web-crawler]
     purpose: "LLM-friendly web crawler"
     tags: [scraping, agents]
     status: candidate
@@ -97,6 +107,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: MinerU
     repo: opendatalab/MinerU
+    capabilities: [document-parser]
     purpose: "PDFs and office docs to LLM-ready Markdown/JSON"
     tags: [documents, llm]
     status: candidate
@@ -105,6 +116,7 @@ projects:
     notes: No clear license
   - name: Docling
     repo: docling-project/docling
+    capabilities: [document-parser]
     purpose: "Document parsing for gen AI"
     tags: [documents, llm]
     status: candidate
@@ -112,6 +124,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Tesseract
     repo: tesseract-ocr/tesseract
+    capabilities: [ocr]
     purpose: "OCR engine"
     tags: [ocr]
     status: candidate
@@ -156,6 +169,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Coolify
     repo: coollabsio/coolify
+    capabilities: [deploy-platform]
     replaces: [Vercel, Heroku, Netlify]
     purpose: "Self-hostable PaaS"
     tags: [paas, self-hosted]
@@ -164,6 +178,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Appwrite
     repo: appwrite/appwrite
+    capabilities: [backend-platform]
     replaces: [Firebase]
     purpose: "Backend cloud for apps and agents"
     tags: [backend, self-hosted]
@@ -172,6 +187,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Meilisearch
     repo: meilisearch/meilisearch
+    capabilities: [search-engine]
     replaces: [Algolia]
     purpose: "Hybrid AI search engine"
     tags: [search]
@@ -181,6 +197,7 @@ projects:
     notes: No clear license
   - name: Gitea
     repo: go-gitea/gitea
+    capabilities: [git-hosting]
     replaces: [GitHub]
     purpose: "Self-hosted Git service"
     tags: [git, self-hosted]
@@ -197,6 +214,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Uptime Kuma
     repo: louislam/uptime-kuma
+    capabilities: [uptime-monitoring]
     replaces: [UptimeRobot]
     purpose: "Self-hosted uptime monitoring"
     tags: [monitoring, self-hosted]
@@ -205,6 +223,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Grafana
     repo: grafana/grafana
+    capabilities: [observability]
     replaces: [Datadog]
     purpose: "Observability and dashboards"
     tags: [monitoring]
@@ -213,6 +232,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Netdata
     repo: netdata/netdata
+    capabilities: [observability]
     replaces: [Datadog]
     purpose: "Full-stack observability"
     tags: [monitoring]
@@ -221,6 +241,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Huginn
     repo: huginn/huginn
+    capabilities: [workflow-engine]
     replaces: [IFTTT]
     purpose: "Agents that monitor and act for you"
     tags: [automation, self-hosted]
@@ -265,6 +286,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Strapi
     repo: strapi/strapi
+    capabilities: [cms]
     replaces: [Contentful]
     purpose: "Headless CMS"
     tags: [cms, self-hosted]

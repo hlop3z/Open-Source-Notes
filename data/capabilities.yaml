@@ -1,2 +1,96 @@
 title: Capabilities
-capabilities: []
+# Roles a project can fill in a blueprint. A role is a function in a solution,
+# not a category. Keep them coarse: extend a description before adding a
+# near-duplicate id.
+capabilities:
+  # Data in
+  - id: web-crawler
+    title: Web crawler
+    description: Fetches and extracts content from websites into structured or LLM-ready form.
+  - id: document-parser
+    title: Document parser
+    description: Turns PDFs, office files and other documents into clean Markdown or JSON.
+  - id: ocr
+    title: OCR
+    description: Extracts text from images and scanned documents.
+  - id: social-listening
+    title: Social listening
+    description: Searches and summarizes what people say on social sites, forums and the recent web.
+  - id: trend-monitor
+    title: Trend monitor
+    description: Tracks trending topics, news and public opinion over time.
+  - id: web-change-monitor
+    title: Web change monitor
+    description: Watches specific pages and alerts when they change.
+  - id: seo-research
+    title: SEO research
+    description: Keyword, search-demand and competitor search data.
+  # AI
+  - id: llm-gateway
+    title: LLM gateway
+    description: One API in front of many model providers, with routing, keys and cost control.
+  - id: local-llm-runtime
+    title: Local LLM runtime
+    description: Runs open models on your own hardware and exposes an API.
+  - id: small-llm
+    title: Small LLM
+    description: A tiny model you can train or fine-tune cheaply for one narrow task.
+  - id: model-finetuning
+    title: Model fine-tuning
+    description: Trains or fine-tunes models on your own data.
+  - id: rag-engine
+    title: RAG engine
+    description: Indexes documents and answers questions grounded in them.
+  - id: research-agent
+    title: Research agent
+    description: Agent that plans and runs multi-step web research and writes up findings.
+  - id: agent-skills
+    title: Agent skills
+    description: Packaged instructions that give a general agent domain expertise.
+  - id: mcp-server-kit
+    title: MCP server kit
+    description: Building blocks for exposing a tool or model to agents over MCP.
+  - id: chat-ui
+    title: Chat UI
+    description: Self-hostable chat interface over local or API models.
+  # Business apps
+  - id: crm
+    title: CRM
+    description: Contacts, companies, deals and pipeline.
+  - id: email-server
+    title: Email server
+    description: Sends and receives email you control (transactional, outreach, inboxes).
+  - id: cms
+    title: CMS / publishing
+    description: Stores and publishes content such as posts, pages and newsletters.
+  - id: writing-assistant
+    title: Writing assistant
+    description: Grammar, style and tone checking or rewriting of drafts.
+  - id: video-generation
+    title: Video generation
+    description: Produces videos from scripts, templates or code.
+  # Automation and platform
+  - id: workflow-engine
+    title: Workflow engine
+    description: Runs multi-step automations triggered by events or schedules.
+  - id: backend-platform
+    title: Backend platform
+    description: Database, APIs, storage and functions for an app.
+  - id: identity
+    title: Identity & auth
+    description: Users, login, SSO, organizations and tenants.
+  - id: deploy-platform
+    title: Deploy platform
+    description: Self-hosted PaaS that builds and runs apps and databases on your servers.
+  - id: git-hosting
+    title: Git hosting
+    description: Repositories, pull requests and CI you host yourself.
+  - id: search-engine
+    title: Search engine
+    description: Fast full-text or hybrid search for app content.
+  - id: uptime-monitoring
+    title: Uptime monitoring
+    description: Checks that services respond and alerts when they don't.
+  - id: observability
+    title: Observability
+    description: Metrics, logs and dashboards for running systems.

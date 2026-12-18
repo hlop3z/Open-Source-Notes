@@ -1,0 +1,131 @@
+title: Self-hosted SaaS foundation
+domain: software
+status: draft
+summary: >
+  The reusable base for a multi-tenant SaaS on your own servers: deploy
+  platform, git and CI, backend, tenant-aware auth, search, transactional email
+  and monitoring, so each new product starts from features instead of plumbing.
+when_to_use: >
+  You'll build more than one product, or one product with tenants
+  (organizations, workspaces), and want control over cost and data location.
+  Not worth it for a weekend prototype; a hosted free tier is faster there.
+parameters:
+  - name: tenancy
+    description: Single-tenant, shared database with tenant ids, or database per tenant.
+  - name: hosting
+    description: Number and size of servers, region, backups.
+  - name: domain
+    description: Root domain and subdomain scheme per tenant.
+inputs: [servers, domain]
+outputs: [deployed multi-tenant app skeleton, monitoring and alerts]
+roles:
+  - role: deploy-platform
+    why: Build and run every service and database from git pushes.
+    candidates: [coollabsio/coolify]
+    required: true
+  - role: git-hosting
+    why: Private repos and CI that trigger deploys.
+    candidates: [go-gitea/gitea]
+  - role: backend-platform
+    why: Postgres, APIs, storage and functions without writing the plumbing.
+    candidates: [supabase/supabase, appwrite/appwrite]
+    required: true
+  - role: identity
+    why: Organizations, roles, SSO and per-tenant login, beyond basic app auth.
+    candidates: []
+    required: true
+  - role: search-engine
+    why: Fast in-app search over tenant content.
+    candidates: [meilisearch/meilisearch]
+  - role: email-server
+    why: Transactional email (invites, resets, notifications).
+    candidates: [stalwartlabs/stalwart, coworkinc/mailflare]
+  - role: workflow-engine
+    why: Background jobs and integrations without custom workers.
+    candidates: [n8n-io/n8n]
+  - role: uptime-monitoring
+    why: Know when something is down before customers do.
+    candidates: [louislam/uptime-kuma]
+    required: true
+  - role: observability
+    why: Metrics and dashboards for capacity and debugging.
+    candidates: [grafana/grafana, netdata/netdata]
+steps:
+  - id: provision
+    name: Provision platform
+    executor: human
+    roles: [deploy-platform]
+    does: Install the deploy platform on the servers, point the domain, set up backups.
+    in: [servers, domain]
+    out: [platform host]
+  - id: repos
+    name: Set up git and CI
+    executor: tool
+    roles: [git-hosting]
+    does: Host repos and connect push-to-deploy for each service.
+    in: [platform host]
+    out: [repos with CI]
+  - id: backend
+    name: Deploy backend
+    executor: tool
+    roles: [backend-platform]
+    does: Deploy the backend platform; define the tenant table and row-level security.
+    in: [platform host]
+    out: [database and APIs]
+  - id: auth
+    name: Add tenant-aware auth
+    executor: tool
+    roles: [identity]
+    does: >
+      Connect an identity provider for organizations, roles and SSO; map its
+      organization id to the tenant id in the database.
+    in: [database and APIs]
+    out: [tenant-aware auth]
+  - id: features
+    name: Build product features
+    executor: agent
+    does: >
+      Coding agents build the product on the skeleton; specs and review stay
+      with a human.
+    in: [tenant-aware auth, repos with CI]
+    out: [deployed app]
+  - id: search
+    name: Add search
+    executor: tool
+    roles: [search-engine]
+    does: Index tenant content with the tenant id as a filter.
+    in: [deployed app]
+    out: [search index]
+  - id: email
+    name: Wire email and jobs
+    executor: tool
+    roles: [email-server, workflow-engine]
+    does: Invites, password resets and notifications via jobs.
+    in: [deployed app]
+    out: [transactional email]
+  - id: monitor
+    name: Monitor
+    executor: tool
+    roles: [uptime-monitoring, observability]
+    does: Health checks per service, dashboards, alert routing.
+    in: [deployed app]
+    out: [alerts and dashboards]
+variants:
+  - name: Single-tenant / simple auth
+    changes: Use the backend platform's built-in auth and skip the identity step; add it later when tenants appear.
+  - name: Managed backend
+    changes: Use the hosted tier of the backend platform, keep everything else self-hosted.
+wrapper:
+  fit: cli
+  sketch: >
+    A `saas new <name>` CLI that creates the repo, the deploy app, the backend
+    project and the monitors in one go is the reuse payoff: the second product
+    takes minutes. Build it only after doing this by hand once.
+risks:
+  - Operating your own servers (patching, backups) is real ongoing work
+  - Tenant isolation bugs are the costliest class of bug here; test them first
+related: [private-document-ai-service]
+notes: >
+  Gap: no identity provider is in the catalog yet. Zitadel (zitadel/zitadel) is
+  the intended candidate for multi-tenant organizations and SSO; add it to the
+  catalog, then list it here. Supabase Auth covers simple cases (see variant).

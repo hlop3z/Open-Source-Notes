@@ -1,0 +1,124 @@
+title: Outbound lead generation pipeline
+domain: business
+status: draft
+summary: >
+  Find companies that match an ideal customer profile, enrich them from public
+  sources, score fit with a small local model, load the good ones into a CRM,
+  and draft personalized outreach for a human to review and send.
+when_to_use: >
+  B2B products or services that sell to identifiable companies with a public web
+  presence. Not a fit for consumer products or markets where buyers aren't
+  findable online. Check local rules on cold outreach (GDPR, CAN-SPAM) first.
+parameters:
+  - name: offer
+    description: What you sell and the problem it solves.
+  - name: target_market
+    description: Industry, region and company size to prospect.
+  - name: channels
+    description: Outreach channels (email first; LinkedIn or calls are manual add-ons).
+  - name: volume
+    description: Leads per week; sets crawl budget and review load.
+inputs: [business offer, seed sources (directories, lists, search queries)]
+outputs: [scored leads in the CRM, reviewed outreach sequences]
+roles:
+  - role: web-crawler
+    why: Discover companies from directories and search results, then pull detail from their sites.
+    candidates: [unclecode/crawl4ai, firecrawl/firecrawl, d4vinci/Scrapling]
+    required: true
+  - role: local-llm-runtime
+    why: Run the small scoring model cheaply over every lead.
+    candidates: [ollama/ollama, ggml-org/llama.cpp]
+  - role: llm-gateway
+    why: Route outreach drafting to a stronger hosted model and track cost.
+    candidates: [BerriAI/litellm, cheaper-inference/OmniRoute]
+  - role: agent-skills
+    why: Copywriting and conversion know-how for the drafting agent.
+    candidates: [coreyhaines31/marketingskills]
+  - role: crm
+    why: System of record for leads, status and follow-ups.
+    candidates: [twentyhq/twenty, trycompai/crm]
+    required: true
+  - role: workflow-engine
+    why: Schedule the crawl, move scored leads into the CRM, trigger drafting.
+    candidates: [n8n-io/n8n, huginn/huginn]
+    required: true
+  - role: email-server
+    why: Send from your own domain with control over deliverability.
+    candidates: [stalwartlabs/stalwart, coworkinc/mailflare]
+steps:
+  - id: define
+    name: Define ICP and rubric
+    executor: human
+    does: >
+      Write the ideal customer profile (firmographics, signals of need) and a
+      1-5 scoring rubric with examples of good and bad fits.
+    in: [business offer]
+    out: [ideal customer profile, scoring rubric]
+  - id: discover
+    name: Discover companies
+    executor: tool
+    roles: [web-crawler, workflow-engine]
+    does: Crawl seed sources on a schedule and dedupe by domain.
+    in: [ideal customer profile]
+    out: [raw company list]
+  - id: enrich
+    name: Enrich profiles
+    executor: tool
+    roles: [web-crawler]
+    does: >
+      Visit each company site; extract what they do, size hints, tech used,
+      hiring pages and a public contact route into a structured profile.
+    in: [raw company list]
+    out: [company profiles]
+  - id: score
+    name: Score fit
+    executor: small-model
+    roles: [local-llm-runtime]
+    does: >
+      A small local model applies the rubric to each profile and returns a score
+      plus one-line reason. Cheap enough to run on every lead.
+    in: [company profiles, scoring rubric]
+    out: [scored leads]
+  - id: load
+    name: Load into CRM
+    executor: tool
+    roles: [workflow-engine, crm]
+    does: Push leads above the threshold into the CRM with score, reason and source.
+    in: [scored leads]
+    out: [crm records]
+  - id: draft
+    name: Draft outreach
+    executor: agent
+    roles: [llm-gateway, agent-skills]
+    does: >
+      An agent writes a short personalized first email and two follow-ups per
+      lead, grounded in the enriched profile.
+    in: [crm records]
+    out: [outreach drafts]
+  - id: send
+    name: Review and send
+    executor: human
+    roles: [email-server, crm]
+    does: Approve, edit or reject drafts; send approved ones; log replies in the CRM.
+    in: [outreach drafts]
+    out: [sent sequences, reply outcomes]
+variants:
+  - name: Fully local
+    changes: Draft with the local runtime too; drop the gateway. Lower quality copy, zero API cost.
+  - name: Inbound-only
+    changes: Replace discover/enrich with form submissions or chat leads (e.g. Chatwoot); keep score and load.
+wrapper:
+  fit: cli
+  sketch: >
+    A `leads` CLI with `discover`, `score` and `export` subcommands would let an
+    agent run the pipeline in pieces and re-score with a new rubric, without
+    clicking through the workflow engine.
+risks:
+  - Scraping terms of service and robots.txt
+  - Cold-email law and deliverability (warm up the sending domain)
+  - Scoring drift if the rubric has too few examples
+related: [opportunity-scan-and-validation, content-research-to-publish]
+notes: >
+  The score step is where a mini-bot pays off: the rubric is narrow and stable,
+  so a small model works and it keeps cost proportional to volume. The human
+  review before sending is deliberate; don't automate it away.
