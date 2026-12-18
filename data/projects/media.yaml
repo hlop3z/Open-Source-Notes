@@ -1,0 +1,26 @@
+title: Video, Images & Presentations
+projects:
+  - name: Hyperframes
+    repo: heygen-com/hyperframes
+    purpose: AI video editor
+  - name: OpenMontage
+    repo: openmontageinc/openmontage
+    purpose: AI video editor
+  - name: FreeField
+    repo: neuregex/freefield
+    replaces: [Higgsfield]
+  - name: OpenJutsu
+    repo: D3voz/openjutsu
+    purpose: Character replacement
+  - name: Presenton
+    repo: presenton/presenton
+    replaces: [Decktopus]
+  - name: PPT-Master
+    repo: hugohe3/ppt-master
+    purpose: AI PowerPoint
+  - name: Diagram Design
+    repo: cathrynlavery/diagram-design
+    purpose: Editorial diagrams
+  - name: Archify
+    repo: tt-a1i/archify
+    purpose: Interactive diagrams

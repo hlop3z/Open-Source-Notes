@@ -1,0 +1,453 @@
+{
+  "categories": [
+    {
+      "id": "agents",
+      "title": "AI, Agents & LLMs",
+      "projects": [
+        {
+          "name": "Open Generative AI",
+          "repo": "anil-matcha/open-generative-ai",
+          "replaces": [
+            "Midjourney"
+          ],
+          "status": "idea",
+          "url": "https://github.com/anil-matcha/open-generative-ai"
+        },
+        {
+          "name": "Agency-Agents",
+          "repo": "msitarzewski/agency-agents",
+          "purpose": "AI agency",
+          "status": "idea",
+          "url": "https://github.com/msitarzewski/agency-agents"
+        },
+        {
+          "name": "AgenticSeek",
+          "repo": "Fosowl/agenticSeek",
+          "replaces": [
+            "Manus AI"
+          ],
+          "purpose": "Local autonomous agent",
+          "status": "idea",
+          "url": "https://github.com/Fosowl/agenticSeek"
+        },
+        {
+          "name": "Mesh-LLM",
+          "repo": "Mesh-LLM/mesh-llm",
+          "purpose": "Distributed AI/LLM",
+          "status": "idea",
+          "url": "https://github.com/Mesh-LLM/mesh-llm"
+        },
+        {
+          "name": "MiniMind",
+          "repo": "jingyaogong/minimind",
+          "purpose": "LLM training & learning",
+          "status": "idea",
+          "url": "https://github.com/jingyaogong/minimind"
+        },
+        {
+          "name": "Superpowers",
+          "repo": "obra/superpowers",
+          "purpose": "Agent skills",
+          "status": "idea",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "name": "Humanizer",
+          "repo": "blader/humanizer",
+          "purpose": "Agent writing skill",
+          "status": "idea",
+          "url": "https://github.com/blader/humanizer"
+        },
+        {
+          "name": "Last30days-skill",
+          "repo": "mvanhorn/last30days-skill",
+          "purpose": "AI-powered research",
+          "status": "idea",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "name": "SkillSpector",
+          "repo": "NVIDIA/SkillSpector",
+          "purpose": "Agent skills scanner",
+          "status": "idea",
+          "url": "https://github.com/NVIDIA/SkillSpector"
+        },
+        {
+          "name": "Gstack",
+          "repo": "garrytan/gstack",
+          "purpose": "Code QA & development",
+          "status": "idea",
+          "url": "https://github.com/garrytan/gstack"
+        },
+        {
+          "name": "Vane",
+          "repo": "ItzCrazyKns/Vane",
+          "purpose": "AI search engine",
+          "status": "idea",
+          "url": "https://github.com/ItzCrazyKns/Vane"
+        }
+      ]
+    },
+    {
+      "id": "animation",
+      "title": "AI Animation, Motion Capture & Digital Humans",
+      "projects": [
+        {
+          "name": "AnimateAnyone",
+          "repo": "HumanAIGC/AnimateAnyone",
+          "purpose": "AI character animation",
+          "status": "idea",
+          "url": "https://github.com/HumanAIGC/AnimateAnyone"
+        },
+        {
+          "name": "OpenPose",
+          "repo": "CMU-Perceptual-Computing-Lab/openpose",
+          "purpose": "Human pose estimation",
+          "status": "idea",
+          "url": "https://github.com/CMU-Perceptual-Computing-Lab/openpose"
+        },
+        {
+          "name": "MagicAnimate",
+          "repo": "magic-research/magic-animate",
+          "purpose": "AI video & character animation",
+          "status": "idea",
+          "url": "https://github.com/magic-research/magic-animate"
+        },
+        {
+          "name": "MediaPipe",
+          "repo": "google-ai-edge/mediapipe",
+          "purpose": "Real-time pose & body tracking",
+          "status": "idea",
+          "url": "https://github.com/google-ai-edge/mediapipe"
+        },
+        {
+          "name": "Awesome Seedance",
+          "repo": "ZeroLu/awesome-seedance",
+          "purpose": "Seedance resources & tools",
+          "status": "idea",
+          "url": "https://github.com/ZeroLu/awesome-seedance"
+        },
+        {
+          "name": "Motion2MixamoRig",
+          "repo": "MaxLiu22/Motion2MixamoRig",
+          "purpose": "Motion capture to 3D character rig",
+          "status": "idea",
+          "url": "https://github.com/MaxLiu22/Motion2MixamoRig"
+        },
+        {
+          "name": "Duix Avatar",
+          "repo": "duixcom/Duix-Avatar",
+          "purpose": "AI digital humans & avatars",
+          "status": "idea",
+          "url": "https://github.com/duixcom/Duix-Avatar"
+        }
+      ]
+    },
+    {
+      "id": "audio",
+      "title": "Audio, Speech & Voice",
+      "projects": [
+        {
+          "name": "VoiceStudio",
+          "repo": "debpalash/voicestudio",
+          "replaces": [
+            "ElevenLabs"
+          ],
+          "status": "idea",
+          "url": "https://github.com/debpalash/voicestudio"
+        },
+        {
+          "name": "Handy",
+          "repo": "cjpais/handy",
+          "purpose": "Speech-to-text",
+          "status": "idea",
+          "url": "https://github.com/cjpais/handy"
+        },
+        {
+          "name": "Chatterbox",
+          "repo": "resemble-ai/chatterbox",
+          "purpose": "Text-to-speech",
+          "status": "idea",
+          "url": "https://github.com/resemble-ai/chatterbox"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Productivity & Business",
+      "projects": [
+        {
+          "name": "AppFlowy",
+          "repo": "appflowy-io/appflowy",
+          "replaces": [
+            "Notion"
+          ],
+          "status": "idea",
+          "url": "https://github.com/appflowy-io/appflowy"
+        },
+        {
+          "name": "Cal.com",
+          "repo": "calcom/cal.diy",
+          "replaces": [
+            "Calendly"
+          ],
+          "status": "idea",
+          "url": "https://github.com/calcom/cal.diy"
+        },
+        {
+          "name": "Chatwoot",
+          "repo": "chatwoot/chatwoot",
+          "replaces": [
+            "Intercom"
+          ],
+          "status": "idea",
+          "url": "https://github.com/chatwoot/chatwoot"
+        },
+        {
+          "name": "Paperclip",
+          "repo": "paperclipai/paperclip",
+          "purpose": "AI agent management",
+          "status": "idea",
+          "url": "https://github.com/paperclipai/paperclip"
+        },
+        {
+          "name": "CRM",
+          "repo": "trycompai/crm",
+          "purpose": "CRM",
+          "status": "idea",
+          "url": "https://github.com/trycompai/crm"
+        },
+        {
+          "name": "LocalSend",
+          "repo": "localsend/localsend",
+          "purpose": "Local file sharing",
+          "status": "idea",
+          "url": "https://github.com/localsend/localsend"
+        },
+        {
+          "name": "Open Notebook",
+          "repo": "lfnovo/open-notebook",
+          "purpose": "AI knowledge management",
+          "status": "idea",
+          "url": "https://github.com/lfnovo/open-notebook"
+        },
+        {
+          "name": "Meetily",
+          "repo": "Zackriya-Solutions/meetily",
+          "replaces": [
+            "Otter.ai"
+          ],
+          "status": "idea",
+          "url": "https://github.com/Zackriya-Solutions/meetily"
+        },
+        {
+          "name": "Stalwart",
+          "repo": "stalwartlabs/stalwart",
+          "purpose": "Email & collaboration server",
+          "status": "idea",
+          "url": "https://github.com/stalwartlabs/stalwart"
+        },
+        {
+          "name": "Mailflare",
+          "repo": "coworkinc/mailflare",
+          "purpose": "Email infrastructure",
+          "status": "idea",
+          "url": "https://github.com/coworkinc/mailflare"
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "title": "Development, Data & Automation",
+      "projects": [
+        {
+          "name": "DrawDB",
+          "repo": "drawdb-io/drawdb",
+          "purpose": "Database diagrams",
+          "status": "idea",
+          "url": "https://github.com/drawdb-io/drawdb"
+        },
+        {
+          "name": "Scrapling",
+          "repo": "d4vinci/Scrapling",
+          "purpose": "Web crawling",
+          "status": "idea",
+          "url": "https://github.com/d4vinci/Scrapling"
+        },
+        {
+          "name": "PaddleOCR",
+          "repo": "PaddlePaddle/PaddleOCR",
+          "purpose": "OCR",
+          "status": "idea",
+          "url": "https://github.com/PaddlePaddle/PaddleOCR"
+        },
+        {
+          "name": "ChangeDetection",
+          "repo": "dgtlmoon/changedetection.io",
+          "purpose": "Website monitoring",
+          "status": "idea",
+          "url": "https://github.com/dgtlmoon/changedetection.io"
+        },
+        {
+          "name": "Web Cloner",
+          "repo": "JCodesMore/ai-website-cloner-template",
+          "purpose": "AI website cloning",
+          "status": "idea",
+          "url": "https://github.com/JCodesMore/ai-website-cloner-template"
+        },
+        {
+          "name": "Open SEO",
+          "repo": "every-app/open-seo",
+          "replaces": [
+            "Semrush"
+          ],
+          "status": "idea",
+          "url": "https://github.com/every-app/open-seo"
+        },
+        {
+          "name": "Harper",
+          "repo": "automattic/harper",
+          "replaces": [
+            "Grammarly"
+          ],
+          "status": "idea",
+          "url": "https://github.com/automattic/harper"
+        }
+      ]
+    },
+    {
+      "id": "media",
+      "title": "Video, Images & Presentations",
+      "projects": [
+        {
+          "name": "Hyperframes",
+          "repo": "heygen-com/hyperframes",
+          "purpose": "AI video editor",
+          "status": "idea",
+          "url": "https://github.com/heygen-com/hyperframes"
+        },
+        {
+          "name": "OpenMontage",
+          "repo": "openmontageinc/openmontage",
+          "purpose": "AI video editor",
+          "status": "idea",
+          "url": "https://github.com/openmontageinc/openmontage"
+        },
+        {
+          "name": "FreeField",
+          "repo": "neuregex/freefield",
+          "replaces": [
+            "Higgsfield"
+          ],
+          "status": "idea",
+          "url": "https://github.com/neuregex/freefield"
+        },
+        {
+          "name": "OpenJutsu",
+          "repo": "D3voz/openjutsu",
+          "purpose": "Character replacement",
+          "status": "idea",
+          "url": "https://github.com/D3voz/openjutsu"
+        },
+        {
+          "name": "Presenton",
+          "repo": "presenton/presenton",
+          "replaces": [
+            "Decktopus"
+          ],
+          "status": "idea",
+          "url": "https://github.com/presenton/presenton"
+        },
+        {
+          "name": "PPT-Master",
+          "repo": "hugohe3/ppt-master",
+          "purpose": "AI PowerPoint",
+          "status": "idea",
+          "url": "https://github.com/hugohe3/ppt-master"
+        },
+        {
+          "name": "Diagram Design",
+          "repo": "cathrynlavery/diagram-design",
+          "purpose": "Editorial diagrams",
+          "status": "idea",
+          "url": "https://github.com/cathrynlavery/diagram-design"
+        },
+        {
+          "name": "Archify",
+          "repo": "tt-a1i/archify",
+          "purpose": "Interactive diagrams",
+          "status": "idea",
+          "url": "https://github.com/tt-a1i/archify"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "title": "Utilities & Desktop Tools",
+      "projects": [
+        {
+          "name": "yt-dlp",
+          "repo": "yt-dlp/yt-dlp",
+          "purpose": "Video downloader",
+          "status": "idea",
+          "url": "https://github.com/yt-dlp/yt-dlp"
+        },
+        {
+          "name": "scrcpy",
+          "repo": "Genymobile/scrcpy",
+          "purpose": "Android screen mirroring",
+          "status": "idea",
+          "url": "https://github.com/Genymobile/scrcpy"
+        },
+        {
+          "name": "Arcane",
+          "repo": "getarcaneapp/arcane",
+          "purpose": "Container management",
+          "status": "idea",
+          "url": "https://github.com/getarcaneapp/arcane"
+        },
+        {
+          "name": "I Have ADHD",
+          "repo": "ayghri/i-have-adhd",
+          "purpose": "Productivity tool",
+          "status": "idea",
+          "url": "https://github.com/ayghri/i-have-adhd"
+        },
+        {
+          "name": "Artex",
+          "repo": "baarai/artex",
+          "purpose": "Creative tool",
+          "status": "idea",
+          "url": "https://github.com/baarai/artex"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Trendshift",
+      "url": "https://trendshift.io/",
+      "api": "https://api.trendshift.io/docs"
+    },
+    {
+      "name": "Trending.co",
+      "url": "https://trending.co/"
+    },
+    {
+      "name": "MostStarred",
+      "url": "https://moststarred.com/"
+    },
+    {
+      "name": "GitHub Trending",
+      "url": "https://github.com/trending"
+    },
+    {
+      "name": "GitTrend",
+      "url": "https://gittrend.io/"
+    },
+    {
+      "name": "Star History",
+      "url": "https://star-history.com/"
+    }
+  ]
+}

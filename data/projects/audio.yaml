@@ -1,0 +1,11 @@
+title: Audio, Speech & Voice
+projects:
+  - name: VoiceStudio
+    repo: debpalash/voicestudio
+    replaces: [ElevenLabs]
+  - name: Handy
+    repo: cjpais/handy
+    purpose: Speech-to-text
+  - name: Chatterbox
+    repo: resemble-ai/chatterbox
+    purpose: Text-to-speech

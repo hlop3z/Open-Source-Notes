@@ -1,0 +1,23 @@
+title: Development, Data & Automation
+projects:
+  - name: DrawDB
+    repo: drawdb-io/drawdb
+    purpose: Database diagrams
+  - name: Scrapling
+    repo: d4vinci/Scrapling
+    purpose: Web crawling
+  - name: PaddleOCR
+    repo: PaddlePaddle/PaddleOCR
+    purpose: OCR
+  - name: ChangeDetection
+    repo: dgtlmoon/changedetection.io
+    purpose: Website monitoring
+  - name: Web Cloner
+    repo: JCodesMore/ai-website-cloner-template
+    purpose: AI website cloning
+  - name: Open SEO
+    repo: every-app/open-seo
+    replaces: [Semrush]
+  - name: Harper
+    repo: automattic/harper
+    replaces: [Grammarly]

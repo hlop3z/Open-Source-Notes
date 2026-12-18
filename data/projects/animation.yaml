@@ -1,0 +1,23 @@
+title: AI Animation, Motion Capture & Digital Humans
+projects:
+  - name: AnimateAnyone
+    repo: HumanAIGC/AnimateAnyone
+    purpose: AI character animation
+  - name: OpenPose
+    repo: CMU-Perceptual-Computing-Lab/openpose
+    purpose: Human pose estimation
+  - name: MagicAnimate
+    repo: magic-research/magic-animate
+    purpose: AI video & character animation
+  - name: MediaPipe
+    repo: google-ai-edge/mediapipe
+    purpose: Real-time pose & body tracking
+  - name: Awesome Seedance
+    repo: ZeroLu/awesome-seedance
+    purpose: Seedance resources & tools
+  - name: Motion2MixamoRig
+    repo: MaxLiu22/Motion2MixamoRig
+    purpose: Motion capture to 3D character rig
+  - name: Duix Avatar
+    repo: duixcom/Duix-Avatar
+    purpose: AI digital humans & avatars

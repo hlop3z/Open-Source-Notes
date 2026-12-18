@@ -1,0 +1,36 @@
+title: AI, Agents & LLMs
+projects:
+  - name: Open Generative AI
+    repo: anil-matcha/open-generative-ai
+    replaces: [Midjourney]
+  - name: Agency-Agents
+    repo: msitarzewski/agency-agents
+    purpose: AI agency
+  - name: AgenticSeek
+    repo: Fosowl/agenticSeek
+    replaces: [Manus AI]
+    purpose: Local autonomous agent
+  - name: Mesh-LLM
+    repo: Mesh-LLM/mesh-llm
+    purpose: Distributed AI/LLM
+  - name: MiniMind
+    repo: jingyaogong/minimind
+    purpose: LLM training & learning
+  - name: Superpowers
+    repo: obra/superpowers
+    purpose: Agent skills
+  - name: Humanizer
+    repo: blader/humanizer
+    purpose: Agent writing skill
+  - name: Last30days-skill
+    repo: mvanhorn/last30days-skill
+    purpose: AI-powered research
+  - name: SkillSpector
+    repo: NVIDIA/SkillSpector
+    purpose: Agent skills scanner
+  - name: Gstack
+    repo: garrytan/gstack
+    purpose: Code QA & development
+  - name: Vane
+    repo: ItzCrazyKns/Vane
+    purpose: AI search engine

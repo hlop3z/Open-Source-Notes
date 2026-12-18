@@ -1,0 +1,25 @@
+title: Discovery Sources
+sources:
+  - name: Trendshift
+    url: https://trendshift.io/
+    api: https://api.trendshift.io/docs
+  - name: Trending.co
+    url: https://trending.co/
+  - name: MostStarred
+    url: https://moststarred.com/
+  - name: GitHub Trending
+    url: https://github.com/trending
+  - name: GitTrend
+    url: https://gittrend.io/
+  - name: Star History
+    url: https://star-history.com/
+
+# `gh search repos` queries run by scripts/discover.py ({since} = 90 days ago).
+searches:
+  - topic:ai-agents created:>{since} stars:>300
+  - topic:llm created:>{since} stars:>500
+  - topic:mcp created:>{since} stars:>300
+  - topic:self-hosted created:>{since} stars:>300
+  - topic:claude-code created:>{since} stars:>200
+  - topic:open-source-alternative stars:>500 pushed:>{since}
+  - topic:generative-ai created:>{since} stars:>500

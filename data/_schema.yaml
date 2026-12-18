@@ -1,0 +1,14 @@
+# Reference only (not loaded). One file per category in data/projects/;
+# the filename is the category id. Only name + repo are required.
+title: Category Title
+projects:
+  - name: Example            # required
+    repo: owner/name         # required, GitHub owner/name
+    replaces: [Notion]       # products it's an alternative to
+    purpose: What it does    # shown when `replaces` is empty
+    tags: [self-hosted]
+    status: idea             # candidate (found by discovery, unreviewed) | idea (default) | evaluating | using | dropped
+    found: 2026-12-18        # date discovery added it
+    via: GitHub Trending     # where discovery found it
+    usage: How we'd use it in the stack
+    notes: Anything else

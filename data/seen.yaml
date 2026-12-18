@@ -1,0 +1,3 @@
+# Repos reviewed by discovery and skipped, so they aren't proposed again.
+# Remove an entry to let it be reconsidered.
+seen: []

@@ -1,0 +1,32 @@
+title: Productivity & Business
+projects:
+  - name: AppFlowy
+    repo: appflowy-io/appflowy
+    replaces: [Notion]
+  - name: Cal.com
+    repo: calcom/cal.diy # verify: main repo is calcom/cal.com
+    replaces: [Calendly]
+  - name: Chatwoot
+    repo: chatwoot/chatwoot
+    replaces: [Intercom]
+  - name: Paperclip
+    repo: paperclipai/paperclip
+    purpose: AI agent management
+  - name: CRM
+    repo: trycompai/crm
+    purpose: CRM
+  - name: LocalSend
+    repo: localsend/localsend
+    purpose: Local file sharing
+  - name: Open Notebook
+    repo: lfnovo/open-notebook
+    purpose: AI knowledge management
+  - name: Meetily
+    repo: Zackriya-Solutions/meetily
+    replaces: [Otter.ai]
+  - name: Stalwart
+    repo: stalwartlabs/stalwart
+    purpose: Email & collaboration server
+  - name: Mailflare
+    repo: coworkinc/mailflare
+    purpose: Email infrastructure

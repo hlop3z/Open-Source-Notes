@@ -1,0 +1,17 @@
+title: Utilities & Desktop Tools
+projects:
+  - name: yt-dlp
+    repo: yt-dlp/yt-dlp
+    purpose: Video downloader
+  - name: scrcpy
+    repo: Genymobile/scrcpy
+    purpose: Android screen mirroring
+  - name: Arcane
+    repo: getarcaneapp/arcane
+    purpose: Container management
+  - name: I Have ADHD
+    repo: ayghri/i-have-adhd
+    purpose: Productivity tool
+  - name: Artex
+    repo: baarai/artex
+    purpose: Creative tool
