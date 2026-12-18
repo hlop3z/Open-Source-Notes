@@ -1,0 +1,38 @@
+# Reference only (not loaded). One file per blueprint in data/blueprints/;
+# the filename is the blueprint id. Required: title, domain, status, summary,
+# roles (>=1), steps (>=2). Everything else is optional.
+title: Outbound lead generation pipeline
+domain: business            # business | content | software | products | research | agents
+status: draft               # draft (written, unverified) | reviewed (user read it) | tried (someone ran it)
+summary: >
+  One paragraph: what job this does and the outcome.
+when_to_use: >
+  Who it's for, situations it fits, and when not to use it.
+parameters:                 # what you fill in to adapt it
+  - name: target_market
+    description: Industry/region/company size to prospect.
+inputs: [ideal customer profile]
+outputs: [enriched leads in CRM]
+roles:                      # role ids from data/capabilities.yaml
+  - role: web-crawler
+    why: Collect company info from public sites.
+    candidates: [unclecode/crawl4ai, firecrawl/firecrawl]   # catalog repos only; [] marks a gap
+    required: true
+steps:                      # data flows step to step: an `out` of one matching an `in` of another
+  - id: collect
+    name: Collect prospects
+    executor: tool          # human | tool | agent | small-model
+    roles: [web-crawler]    # must be declared under roles
+    does: >
+      What happens, in enough detail to plan from.
+    in: [ideal customer profile]
+    out: [raw company list]
+variants:
+  - name: Fully local
+    changes: Swap the hosted LLM for a local runtime.
+wrapper:
+  fit: cli                  # none | cli | api | mcp
+  sketch: What a thin coordinating wrapper would expose. A note, not a build instruction.
+risks: [scraping terms of service]
+related: [content-research-to-publish]   # other blueprint ids
+notes: Rationale and trade-offs.
