@@ -32,6 +32,17 @@ Instead of simply indexing repositories, the project focuses on understanding th
 - **Track:** Preserve historical information and monitor how projects evolve.
 - **Explore:** Enable semantic search and AI-assisted discovery across the collected knowledge.
 
+## Blueprints
+
+The catalog says what tools exist. **Blueprints** say what you can build or automate by combining them.
+
+A blueprint is a reusable recipe across six domains: business, content, software, products, research and agents. It names the **roles** a solution needs (web crawler, CRM, local LLM runtime, identity...), suggests catalog projects for each role, and lays out the steps with their inputs and outputs. Because blueprints point at roles rather than specific tools, the same project can appear in many blueprints and swapping tools is built in. Roles with no project in the catalog are reported as gaps.
+
+- Browse: [`dist/BLUEPRINTS.md`](dist/BLUEPRINTS.md) (index, role coverage, gaps)
+- Source: `data/blueprints/*.yaml`, roles in `data/capabilities.yaml`, shape in `data/_blueprint_schema.yaml`
+- Add one: ask Claude Code with `/draft-blueprint`
+- Build and validate: `uv run scripts/build.py`; tests: `uv run --with pytest --with pyyaml pytest tests`
+
 ## What Does It Collect?
 
 Open-Source-Notes can gather and process information from multiple sources.
