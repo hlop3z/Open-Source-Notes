@@ -88,3 +88,126 @@ def validate(bps, cap_ids, projects):
             if rel not in ids:
                 errors.append(f"{w}: related blueprint '{rel}' does not exist")
     return errors, warnings
+
+
+def _norm(s):
+    return str(s).strip().lower()
+
+
+def _label(text):
+    return str(text).replace('"', "'")
+
+
+def mermaid(steps):
+    """Flowchart with an edge A --> B when an `out` of A matches an `in` of B."""
+    lines = ["```mermaid", "flowchart TD"]
+    for s in steps:
+        lines.append(f'    {s["id"]}["{_label(s.get("name", s["id"]))}"]')
+    for a in steps:
+        outs = {_norm(x) for x in a.get("out") or []}
+        for b in steps:
+            if a is not b and outs & {_norm(x) for x in b.get("in") or []}:
+                lines.append(f"    {a['id']} --> {b['id']}")
+    lines.append("```")
+    return "\n".join(lines)
+
+
+def _project_link(repo, projects):
+    p = projects.get(str(repo).lower())
+    if p is None:
+        return str(repo)
+    link = f"[{p['name']}]({p['url']})"
+    return link + " (unreviewed)" if p.get("status") == "candidate" else link
+
+
+def _bullets(items):
+    return [f"- {i}" for i in items]
+
+
+def render(b, projects):
+    """One blueprint as Markdown; sections whose field is absent are omitted."""
+    out = [f"# {b['title']}", "", f"**Domain:** {b['domain']} · **Status:** {b['status']}", "",
+           str(b["summary"]).strip(), ""]
+    if b.get("when_to_use"):
+        out += ["## When to use", "", str(b["when_to_use"]).strip(), ""]
+    if b.get("parameters"):
+        out += ["## Parameters", ""]
+        out += [f"- `{p['name']}`: {p.get('description', '')}" for p in b["parameters"]] + [""]
+    if b.get("inputs") or b.get("outputs"):
+        out += ["## Inputs and outputs", ""]
+        if b.get("inputs"):
+            out.append(f"- **In:** {', '.join(b['inputs'])}")
+        if b.get("outputs"):
+            out.append(f"- **Out:** {', '.join(b['outputs'])}")
+        out.append("")
+    out += ["## Roles", "", "| Role | Why | Candidates | Required |", "| --- | --- | --- | --- |"]
+    for r in b["roles"]:
+        cands = ", ".join(_project_link(c, projects) for c in r.get("candidates") or []) or "_gap: none in catalog_"
+        req = "yes" if r.get("required") else "no"
+        out.append(f"| `{r['role']}` | {str(r.get('why', '')).strip()} | {cands} | {req} |")
+    out += ["", "## Flow", "", mermaid(b["steps"]), "", "## Steps", ""]
+    for n, s in enumerate(b["steps"], 1):
+        meta = " · ".join(x for x in [s.get("executor", ""), ", ".join(f"`{r}`" for r in s.get("roles") or [])] if x)
+        out.append(f"{n}. **{s.get('name', s['id'])}** · {meta}")
+        if s.get("does"):
+            out.append(f"   {str(s['does']).strip()}")
+        if s.get("in") or s.get("out"):
+            out.append(f"   _{', '.join(s.get('in') or ['—'])} → {', '.join(s.get('out') or ['—'])}_")
+        out.append("")
+    if b.get("variants"):
+        out += ["## Variants", ""] + [f"- **{v['name']}:** {str(v.get('changes', '')).strip()}" for v in b["variants"]] + [""]
+    if b.get("wrapper"):
+        w = b["wrapper"]
+        out += ["## Wrapper", "", f"**Fit:** {w.get('fit')}", ""]
+        if w.get("sketch"):
+            out += [str(w["sketch"]).strip(), ""]
+    if b.get("risks"):
+        out += ["## Risks", ""] + _bullets(b["risks"]) + [""]
+    if b.get("related"):
+        out += ["## Related", ""] + [f"- [{r}](./{r}.md)" for r in b["related"]] + [""]
+    if b.get("notes"):
+        out += ["## Notes", "", str(b["notes"]).strip(), ""]
+    return "\n".join(out)
+
+
+def usage(bps):
+    """Lowercased repo -> sorted ids of blueprints that cite it."""
+    out = {}
+    for b in bps:
+        for r in b.get("roles") or []:
+            for c in r.get("candidates") or []:
+                out.setdefault(str(c).lower(), set()).add(b["id"])
+    return {k: sorted(v) for k, v in out.items()}
+
+
+def _first_sentence(text):
+    text = " ".join(str(text).split())
+    return text.split(". ")[0].rstrip(".") + "."
+
+
+def index(bps, caps, projects):
+    """BLUEPRINTS.md: blueprints by domain, role coverage, and gaps."""
+    out = ["# Blueprints", "", "_Generated from `data/blueprints/` — do not edit._", ""]
+    for d in DOMAINS:
+        group = [b for b in bps if b.get("domain") == d]
+        if group:
+            out += [f"## {d.capitalize()}", ""]
+            out += [f"- [{b['title']}](blueprints/{b['id']}.md) — {b['status']} — {_first_sentence(b['summary'])}" for b in group]
+            out.append("")
+    by_role = {}
+    for p in projects.values():
+        for c in p.get("capabilities") or []:
+            by_role.setdefault(c, []).append(f"[{p['name']}]({p['url']})")
+    used_in = {}
+    for b in bps:
+        for r in b.get("roles") or []:
+            used_in.setdefault(r["role"], []).append(b["id"])
+    out += ["## Coverage", "", "| Role | Projects | Used in |", "| --- | --- | --- |"]
+    for c in caps:
+        out.append(f"| `{c['id']}` {c['title']} | {', '.join(by_role.get(c['id'], [])) or '—'} "
+                   f"| {', '.join(sorted(set(used_in.get(c['id'], [])))) or '—'} |")
+    gaps = [f"- `{c['id']}`: no catalog project has this role" for c in caps if c["id"] not in by_role]
+    gaps += [f"- {b['id']}: {r['role']} (required, no candidates)"
+             for b in bps for r in b.get("roles") or [] if r.get("required") and not r.get("candidates")]
+    out += ["", "## Gaps", ""] + (gaps or ["None."]) + [""]
+    return "\n".join(out)

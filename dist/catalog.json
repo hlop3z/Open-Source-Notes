@@ -15,7 +15,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/browser-use/browser-use"
+          "url": "https://github.com/browser-use/browser-use",
+          "category": "agent-tools"
         },
         {
           "name": "Agent-Reach",
@@ -28,7 +29,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/Panniantong/Agent-Reach"
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "category": "agent-tools"
         },
         {
           "name": "Claude-Mem",
@@ -41,7 +43,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/thedotmack/claude-mem"
+          "url": "https://github.com/thedotmack/claude-mem",
+          "category": "agent-tools"
         },
         {
           "name": "Graphify",
@@ -54,7 +57,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/Graphify-Labs/graphify"
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "category": "agent-tools"
         },
         {
           "name": "REA",
@@ -68,7 +72,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/morluto/rea"
+          "url": "https://github.com/morluto/rea",
+          "category": "agent-tools"
         },
         {
           "name": "LlamaIndex",
@@ -82,7 +87,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/run-llama/llama_index"
+          "url": "https://github.com/run-llama/llama_index",
+          "category": "agent-tools"
         },
         {
           "name": "RAGFlow",
@@ -96,7 +102,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/infiniflow/ragflow"
+          "url": "https://github.com/infiniflow/ragflow",
+          "category": "agent-tools"
         },
         {
           "name": "Serviette",
@@ -109,7 +116,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/pathwaycom/serviette"
+          "url": "https://github.com/pathwaycom/serviette",
+          "category": "agent-tools"
         },
         {
           "name": "Craft Anything",
@@ -122,7 +130,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/storytold/craft-anything"
+          "url": "https://github.com/storytold/craft-anything",
+          "category": "agent-tools"
         },
         {
           "name": "CLI-Anything",
@@ -135,7 +144,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/HKUDS/CLI-Anything"
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "category": "agent-tools"
         },
         {
           "name": "Mem0",
@@ -148,7 +158,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/mem0ai/mem0"
+          "url": "https://github.com/mem0ai/mem0",
+          "category": "agent-tools"
         },
         {
           "name": "Hindsight",
@@ -161,7 +172,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/hindsightai/hindsight"
+          "url": "https://github.com/hindsightai/hindsight",
+          "category": "agent-tools"
         },
         {
           "name": "MemPalace",
@@ -174,7 +186,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/MemPalace/mempalace"
+          "url": "https://github.com/MemPalace/mempalace",
+          "category": "agent-tools"
         },
         {
           "name": "Understand-Anything",
@@ -187,7 +200,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/KnowifyLab/Understand-Anything"
+          "url": "https://github.com/KnowifyLab/Understand-Anything",
+          "category": "agent-tools"
         },
         {
           "name": "CodeGraph",
@@ -200,7 +214,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/colbymchenry/codegraph"
+          "url": "https://github.com/colbymchenry/codegraph",
+          "category": "agent-tools"
         },
         {
           "name": "Codebase Memory MCP",
@@ -214,7 +229,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/DeusData/codebase-memory-mcp"
+          "url": "https://github.com/DeusData/codebase-memory-mcp",
+          "category": "agent-tools"
         },
         {
           "name": "Context7",
@@ -228,7 +244,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/upstash/context7"
+          "url": "https://github.com/upstash/context7",
+          "category": "agent-tools"
         },
         {
           "name": "MCP Reference Servers",
@@ -242,7 +259,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/modelcontextprotocol/servers"
+          "url": "https://github.com/modelcontextprotocol/servers",
+          "category": "agent-tools"
         },
         {
           "name": "Chrome DevTools MCP",
@@ -256,7 +274,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "category": "agent-tools"
         },
         {
           "name": "Agent Browser",
@@ -269,7 +288,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/vercel-labs/agent-browser"
+          "url": "https://github.com/vercel-labs/agent-browser",
+          "category": "agent-tools"
         },
         {
           "name": "RTK",
@@ -282,7 +302,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/rtk-ai/rtk"
+          "url": "https://github.com/rtk-ai/rtk",
+          "category": "agent-tools"
         },
         {
           "name": "Headroom",
@@ -295,7 +316,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/headroomlabs-ai/headroom"
+          "url": "https://github.com/headroomlabs-ai/headroom",
+          "category": "agent-tools"
         }
       ]
     },
@@ -310,14 +332,16 @@
             "Midjourney"
           ],
           "status": "idea",
-          "url": "https://github.com/anil-matcha/open-generative-ai"
+          "url": "https://github.com/anil-matcha/open-generative-ai",
+          "category": "agents"
         },
         {
           "name": "Agency-Agents",
           "repo": "msitarzewski/agency-agents",
           "purpose": "AI agency",
           "status": "idea",
-          "url": "https://github.com/msitarzewski/agency-agents"
+          "url": "https://github.com/msitarzewski/agency-agents",
+          "category": "agents"
         },
         {
           "name": "AgenticSeek",
@@ -327,14 +351,16 @@
           ],
           "purpose": "Local autonomous agent",
           "status": "idea",
-          "url": "https://github.com/Fosowl/agenticSeek"
+          "url": "https://github.com/Fosowl/agenticSeek",
+          "category": "agents"
         },
         {
           "name": "Vane",
           "repo": "ItzCrazyKns/Vane",
           "purpose": "AI search engine",
           "status": "idea",
-          "url": "https://github.com/ItzCrazyKns/Vane"
+          "url": "https://github.com/ItzCrazyKns/Vane",
+          "category": "agents"
         },
         {
           "name": "OpenClaw",
@@ -347,7 +373,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/openclaw/openclaw"
+          "url": "https://github.com/openclaw/openclaw",
+          "category": "agents"
         },
         {
           "name": "Hermes Agent",
@@ -361,7 +388,8 @@
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "No clear license",
-          "url": "https://github.com/NousResearch/hermes-agent"
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "category": "agents"
         },
         {
           "name": "AutoGPT",
@@ -375,7 +403,8 @@
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "No clear license",
-          "url": "https://github.com/Significant-Gravitas/AutoGPT"
+          "url": "https://github.com/Significant-Gravitas/AutoGPT",
+          "category": "agents"
         },
         {
           "name": "Dify",
@@ -391,7 +420,8 @@
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "No clear license (custom Dify license)",
-          "url": "https://github.com/langgenius/dify"
+          "url": "https://github.com/langgenius/dify",
+          "category": "agents"
         },
         {
           "name": "Langflow",
@@ -404,7 +434,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/langflow-ai/langflow"
+          "url": "https://github.com/langflow-ai/langflow",
+          "category": "agents"
         },
         {
           "name": "LangChain",
@@ -417,7 +448,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/langchain-ai/langchain"
+          "url": "https://github.com/langchain-ai/langchain",
+          "category": "agents"
         },
         {
           "name": "TradingAgents",
@@ -430,7 +462,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/TauricResearch/TradingAgents"
+          "url": "https://github.com/TauricResearch/TradingAgents",
+          "category": "agents"
         },
         {
           "name": "OpenManus",
@@ -445,7 +478,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/FoundationAgents/OpenManus"
+          "url": "https://github.com/FoundationAgents/OpenManus",
+          "category": "agents"
         },
         {
           "name": "DeerFlow",
@@ -458,7 +492,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/bytedance/deer-flow"
+          "url": "https://github.com/bytedance/deer-flow",
+          "category": "agents"
         },
         {
           "name": "Ruflo",
@@ -471,7 +506,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/ruvnet/ruflo"
+          "url": "https://github.com/ruvnet/ruflo",
+          "category": "agents"
         },
         {
           "name": "CrewAI",
@@ -484,7 +520,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/crewAIInc/crewAI"
+          "url": "https://github.com/crewAIInc/crewAI",
+          "category": "agents"
         },
         {
           "name": "Nanobot",
@@ -497,7 +534,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/HKUDS/nanobot"
+          "url": "https://github.com/HKUDS/nanobot",
+          "category": "agents"
         },
         {
           "name": "AIRI",
@@ -510,7 +548,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/moeru-ai/airi"
+          "url": "https://github.com/moeru-ai/airi",
+          "category": "agents"
         },
         {
           "name": "DeepTutor",
@@ -523,7 +562,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/HKUDS/DeepTutor"
+          "url": "https://github.com/HKUDS/DeepTutor",
+          "category": "agents"
         },
         {
           "name": "MiroFish",
@@ -536,7 +576,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/666ghj/MiroFish"
+          "url": "https://github.com/666ghj/MiroFish",
+          "category": "agents"
         },
         {
           "name": "Career-Ops",
@@ -549,7 +590,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/career-ops-hq/career-ops"
+          "url": "https://github.com/career-ops-hq/career-ops",
+          "category": "agents"
         },
         {
           "name": "AI Job Search",
@@ -562,7 +604,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/ai-job-search-dev/ai-job-search"
+          "url": "https://github.com/ai-job-search-dev/ai-job-search",
+          "category": "agents"
         },
         {
           "name": "AI Hedge Fund",
@@ -575,7 +618,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/virattt/ai-hedge-fund"
+          "url": "https://github.com/virattt/ai-hedge-fund",
+          "category": "agents"
         },
         {
           "name": "Daily Stock Analysis",
@@ -588,7 +632,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+          "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+          "category": "agents"
         },
         {
           "name": "Strix",
@@ -601,7 +646,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/usestrix/strix"
+          "url": "https://github.com/usestrix/strix",
+          "category": "agents"
         },
         {
           "name": "Shannon",
@@ -614,7 +660,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/KeygraphHQ/shannon"
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "category": "agents"
         }
       ]
     },
@@ -627,49 +674,56 @@
           "repo": "HumanAIGC/AnimateAnyone",
           "purpose": "AI character animation",
           "status": "idea",
-          "url": "https://github.com/HumanAIGC/AnimateAnyone"
+          "url": "https://github.com/HumanAIGC/AnimateAnyone",
+          "category": "animation"
         },
         {
           "name": "OpenPose",
           "repo": "CMU-Perceptual-Computing-Lab/openpose",
           "purpose": "Human pose estimation",
           "status": "idea",
-          "url": "https://github.com/CMU-Perceptual-Computing-Lab/openpose"
+          "url": "https://github.com/CMU-Perceptual-Computing-Lab/openpose",
+          "category": "animation"
         },
         {
           "name": "MagicAnimate",
           "repo": "magic-research/magic-animate",
           "purpose": "AI video & character animation",
           "status": "idea",
-          "url": "https://github.com/magic-research/magic-animate"
+          "url": "https://github.com/magic-research/magic-animate",
+          "category": "animation"
         },
         {
           "name": "MediaPipe",
           "repo": "google-ai-edge/mediapipe",
           "purpose": "Real-time pose & body tracking",
           "status": "idea",
-          "url": "https://github.com/google-ai-edge/mediapipe"
+          "url": "https://github.com/google-ai-edge/mediapipe",
+          "category": "animation"
         },
         {
           "name": "Awesome Seedance",
           "repo": "ZeroLu/awesome-seedance",
           "purpose": "Seedance resources & tools",
           "status": "idea",
-          "url": "https://github.com/ZeroLu/awesome-seedance"
+          "url": "https://github.com/ZeroLu/awesome-seedance",
+          "category": "animation"
         },
         {
           "name": "Motion2MixamoRig",
           "repo": "MaxLiu22/Motion2MixamoRig",
           "purpose": "Motion capture to 3D character rig",
           "status": "idea",
-          "url": "https://github.com/MaxLiu22/Motion2MixamoRig"
+          "url": "https://github.com/MaxLiu22/Motion2MixamoRig",
+          "category": "animation"
         },
         {
           "name": "Duix Avatar",
           "repo": "duixcom/Duix-Avatar",
           "purpose": "AI digital humans & avatars",
           "status": "idea",
-          "url": "https://github.com/duixcom/Duix-Avatar"
+          "url": "https://github.com/duixcom/Duix-Avatar",
+          "category": "animation"
         },
         {
           "name": "Deep-Live-Cam",
@@ -682,7 +736,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/hacksider/Deep-Live-Cam"
+          "url": "https://github.com/hacksider/Deep-Live-Cam",
+          "category": "animation"
         },
         {
           "name": "Faceswap",
@@ -695,7 +750,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/deepfakes/faceswap"
+          "url": "https://github.com/deepfakes/faceswap",
+          "category": "animation"
         },
         {
           "name": "Manim",
@@ -707,7 +763,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/3b1b/manim"
+          "url": "https://github.com/3b1b/manim",
+          "category": "animation"
         }
       ]
     },
@@ -722,21 +779,24 @@
             "ElevenLabs"
           ],
           "status": "idea",
-          "url": "https://github.com/debpalash/voicestudio"
+          "url": "https://github.com/debpalash/voicestudio",
+          "category": "audio"
         },
         {
           "name": "Handy",
           "repo": "cjpais/handy",
           "purpose": "Speech-to-text",
           "status": "idea",
-          "url": "https://github.com/cjpais/handy"
+          "url": "https://github.com/cjpais/handy",
+          "category": "audio"
         },
         {
           "name": "Chatterbox",
           "repo": "resemble-ai/chatterbox",
           "purpose": "Text-to-speech",
           "status": "idea",
-          "url": "https://github.com/resemble-ai/chatterbox"
+          "url": "https://github.com/resemble-ai/chatterbox",
+          "category": "audio"
         },
         {
           "name": "Whisper",
@@ -749,7 +809,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/openai/whisper"
+          "url": "https://github.com/openai/whisper",
+          "category": "audio"
         },
         {
           "name": "GPT-SoVITS",
@@ -762,7 +823,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/bilibili/GPT-SoVITS"
+          "url": "https://github.com/bilibili/GPT-SoVITS",
+          "category": "audio"
         },
         {
           "name": "Voicebox",
@@ -778,7 +840,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/jamiepine/voicebox"
+          "url": "https://github.com/jamiepine/voicebox",
+          "category": "audio"
         },
         {
           "name": "VibeVoice",
@@ -791,7 +854,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/microsoft/VibeVoice"
+          "url": "https://github.com/microsoft/VibeVoice",
+          "category": "audio"
         },
         {
           "name": "whisper.cpp",
@@ -804,7 +868,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/ggml-org/whisper.cpp"
+          "url": "https://github.com/ggml-org/whisper.cpp",
+          "category": "audio"
         }
       ]
     },
@@ -819,7 +884,8 @@
             "Notion"
           ],
           "status": "idea",
-          "url": "https://github.com/appflowy-io/appflowy"
+          "url": "https://github.com/appflowy-io/appflowy",
+          "category": "business"
         },
         {
           "name": "Cal.com",
@@ -828,7 +894,8 @@
             "Calendly"
           ],
           "status": "idea",
-          "url": "https://github.com/calcom/cal.diy"
+          "url": "https://github.com/calcom/cal.diy",
+          "category": "business"
         },
         {
           "name": "Chatwoot",
@@ -837,35 +904,40 @@
             "Intercom"
           ],
           "status": "idea",
-          "url": "https://github.com/chatwoot/chatwoot"
+          "url": "https://github.com/chatwoot/chatwoot",
+          "category": "business"
         },
         {
           "name": "Paperclip",
           "repo": "paperclipai/paperclip",
           "purpose": "AI agent management",
           "status": "idea",
-          "url": "https://github.com/paperclipai/paperclip"
+          "url": "https://github.com/paperclipai/paperclip",
+          "category": "business"
         },
         {
           "name": "CRM",
           "repo": "trycompai/crm",
           "purpose": "CRM",
           "status": "idea",
-          "url": "https://github.com/trycompai/crm"
+          "url": "https://github.com/trycompai/crm",
+          "category": "business"
         },
         {
           "name": "LocalSend",
           "repo": "localsend/localsend",
           "purpose": "Local file sharing",
           "status": "idea",
-          "url": "https://github.com/localsend/localsend"
+          "url": "https://github.com/localsend/localsend",
+          "category": "business"
         },
         {
           "name": "Open Notebook",
           "repo": "lfnovo/open-notebook",
           "purpose": "AI knowledge management",
           "status": "idea",
-          "url": "https://github.com/lfnovo/open-notebook"
+          "url": "https://github.com/lfnovo/open-notebook",
+          "category": "business"
         },
         {
           "name": "Meetily",
@@ -874,21 +946,24 @@
             "Otter.ai"
           ],
           "status": "idea",
-          "url": "https://github.com/Zackriya-Solutions/meetily"
+          "url": "https://github.com/Zackriya-Solutions/meetily",
+          "category": "business"
         },
         {
           "name": "Stalwart",
           "repo": "stalwartlabs/stalwart",
           "purpose": "Email & collaboration server",
           "status": "idea",
-          "url": "https://github.com/stalwartlabs/stalwart"
+          "url": "https://github.com/stalwartlabs/stalwart",
+          "category": "business"
         },
         {
           "name": "Mailflare",
           "repo": "coworkinc/mailflare",
           "purpose": "Email infrastructure",
           "status": "idea",
-          "url": "https://github.com/coworkinc/mailflare"
+          "url": "https://github.com/coworkinc/mailflare",
+          "category": "business"
         },
         {
           "name": "Excalidraw",
@@ -904,7 +979,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/excalidraw/excalidraw"
+          "url": "https://github.com/excalidraw/excalidraw",
+          "category": "business"
         },
         {
           "name": "Awesome Self-Hosted",
@@ -918,7 +994,8 @@
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "No clear license",
-          "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+          "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+          "category": "business"
         },
         {
           "name": "Free for Dev",
@@ -933,7 +1010,8 @@
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "No clear license",
-          "url": "https://github.com/ripienaar/free-for-dev"
+          "url": "https://github.com/ripienaar/free-for-dev",
+          "category": "business"
         },
         {
           "name": "AFFiNE",
@@ -951,7 +1029,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/toeverything/AFFiNE"
+          "url": "https://github.com/toeverything/AFFiNE",
+          "category": "business"
         },
         {
           "name": "Plane",
@@ -968,7 +1047,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/makeplane/plane"
+          "url": "https://github.com/makeplane/plane",
+          "category": "business"
         },
         {
           "name": "Twenty",
@@ -985,7 +1065,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/twentyhq/twenty"
+          "url": "https://github.com/twentyhq/twenty",
+          "category": "business"
         },
         {
           "name": "Odoo",
@@ -1003,7 +1084,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/odoo/odoo"
+          "url": "https://github.com/odoo/odoo",
+          "category": "business"
         },
         {
           "name": "NocoDB",
@@ -1020,7 +1102,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/nocodb/nocodb"
+          "url": "https://github.com/nocodb/nocodb",
+          "category": "business"
         },
         {
           "name": "Stirling-PDF",
@@ -1037,7 +1120,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/Stirling-Tools/Stirling-PDF"
+          "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+          "category": "business"
         },
         {
           "name": "Ghost",
@@ -1053,7 +1137,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/TryGhost/Ghost"
+          "url": "https://github.com/TryGhost/Ghost",
+          "category": "business"
         },
         {
           "name": "Memos",
@@ -1066,7 +1151,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/usememos/memos"
+          "url": "https://github.com/usememos/memos",
+          "category": "business"
         },
         {
           "name": "Joplin",
@@ -1082,7 +1168,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/laurent22/joplin"
+          "url": "https://github.com/laurent22/joplin",
+          "category": "business"
         },
         {
           "name": "draw.io Desktop",
@@ -1098,7 +1185,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/jgraph/drawio-desktop"
+          "url": "https://github.com/jgraph/drawio-desktop",
+          "category": "business"
         },
         {
           "name": "Metabase",
@@ -1115,7 +1203,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/metabase/metabase"
+          "url": "https://github.com/metabase/metabase",
+          "category": "business"
         },
         {
           "name": "Superset",
@@ -1132,7 +1221,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/apache/superset"
+          "url": "https://github.com/apache/superset",
+          "category": "business"
         },
         {
           "name": "OpenBB",
@@ -1149,7 +1239,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/openbq-org/OpenBB"
+          "url": "https://github.com/openbq-org/OpenBB",
+          "category": "business"
         },
         {
           "name": "Qlib",
@@ -1162,7 +1253,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/microsoft/qlib"
+          "url": "https://github.com/microsoft/qlib",
+          "category": "business"
         },
         {
           "name": "Freqtrade",
@@ -1176,7 +1268,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/freqtrade/freqtrade"
+          "url": "https://github.com/freqtrade/freqtrade",
+          "category": "business"
         },
         {
           "name": "World Monitor",
@@ -1190,7 +1283,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/koala73/worldmonitor"
+          "url": "https://github.com/koala73/worldmonitor",
+          "category": "business"
         },
         {
           "name": "TrendRadar",
@@ -1203,7 +1297,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/sansan0/TrendRadar"
+          "url": "https://github.com/sansan0/TrendRadar",
+          "category": "business"
         }
       ]
     },
@@ -1225,7 +1320,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/anomalyco/opencode"
+          "url": "https://github.com/anomalyco/opencode",
+          "category": "coding-agents"
         },
         {
           "name": "Codex",
@@ -1238,7 +1334,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/openai/codex"
+          "url": "https://github.com/openai/codex",
+          "category": "coding-agents"
         },
         {
           "name": "Gemini CLI",
@@ -1251,7 +1348,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/google-gemini/gemini-cli"
+          "url": "https://github.com/google-gemini/gemini-cli",
+          "category": "coding-agents"
         },
         {
           "name": "Pi",
@@ -1265,7 +1363,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/earendil-works/pi"
+          "url": "https://github.com/earendil-works/pi",
+          "category": "coding-agents"
         },
         {
           "name": "DeepSeek Harness",
@@ -1279,7 +1378,8 @@
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "Developer preview, breaking changes expected",
-          "url": "https://github.com/deepseek-ai/deepseek-harness"
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "category": "coding-agents"
         },
         {
           "name": "ECC",
@@ -1293,7 +1393,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/affaan-m/ECC"
+          "url": "https://github.com/affaan-m/ECC",
+          "category": "coding-agents"
         },
         {
           "name": "Orca",
@@ -1306,7 +1407,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/stablyai/orca"
+          "url": "https://github.com/stablyai/orca",
+          "category": "coding-agents"
         },
         {
           "name": "T3 Code",
@@ -1319,7 +1421,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/pingdotgg/t3code"
+          "url": "https://github.com/pingdotgg/t3code",
+          "category": "coding-agents"
         },
         {
           "name": "CC Switch",
@@ -1332,7 +1435,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/farion1231/cc-switch"
+          "url": "https://github.com/farion1231/cc-switch",
+          "category": "coding-agents"
         },
         {
           "name": "Spec Kit",
@@ -1345,7 +1449,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/github/spec-kit"
+          "url": "https://github.com/github/spec-kit",
+          "category": "coding-agents"
         },
         {
           "name": "OpenHands",
@@ -1361,7 +1466,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/OpenHands/OpenHands"
+          "url": "https://github.com/OpenHands/OpenHands",
+          "category": "coding-agents"
         },
         {
           "name": "Cline",
@@ -1374,7 +1480,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/cline/cline"
+          "url": "https://github.com/cline/cline",
+          "category": "coding-agents"
         },
         {
           "name": "Goose",
@@ -1387,7 +1494,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/aaif-goose/goose"
+          "url": "https://github.com/aaif-goose/goose",
+          "category": "coding-agents"
         },
         {
           "name": "Open Interpreter",
@@ -1401,7 +1509,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/openinterpreter/openinterpreter"
+          "url": "https://github.com/openinterpreter/openinterpreter",
+          "category": "coding-agents"
         },
         {
           "name": "Oh My OpenAgent",
@@ -1415,7 +1524,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/code-yeongyu/oh-my-openagent"
+          "url": "https://github.com/code-yeongyu/oh-my-openagent",
+          "category": "coding-agents"
         },
         {
           "name": "Herdr",
@@ -1428,7 +1538,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/herdrdev/herdr"
+          "url": "https://github.com/herdrdev/herdr",
+          "category": "coding-agents"
         },
         {
           "name": "Multica",
@@ -1442,7 +1553,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/multica-ai/multica"
+          "url": "https://github.com/multica-ai/multica",
+          "category": "coding-agents"
         },
         {
           "name": "dsh-Go",
@@ -1455,7 +1567,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go"
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "category": "coding-agents"
         },
         {
           "name": "Open Code Review",
@@ -1469,7 +1582,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/alibaba/open-code-review"
+          "url": "https://github.com/alibaba/open-code-review",
+          "category": "coding-agents"
         },
         {
           "name": "OpenSpec",
@@ -1482,7 +1596,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/Fission-AI/OpenSpec"
+          "url": "https://github.com/Fission-AI/OpenSpec",
+          "category": "coding-agents"
         },
         {
           "name": "BMAD Method",
@@ -1496,7 +1611,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/bmad-code-org/BMAD-METHOD"
+          "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+          "category": "coding-agents"
         }
       ]
     },
@@ -1509,35 +1625,40 @@
           "repo": "drawdb-io/drawdb",
           "purpose": "Database diagrams",
           "status": "idea",
-          "url": "https://github.com/drawdb-io/drawdb"
+          "url": "https://github.com/drawdb-io/drawdb",
+          "category": "dev"
         },
         {
           "name": "Scrapling",
           "repo": "d4vinci/Scrapling",
           "purpose": "Web crawling",
           "status": "idea",
-          "url": "https://github.com/d4vinci/Scrapling"
+          "url": "https://github.com/d4vinci/Scrapling",
+          "category": "dev"
         },
         {
           "name": "PaddleOCR",
           "repo": "PaddlePaddle/PaddleOCR",
           "purpose": "OCR",
           "status": "idea",
-          "url": "https://github.com/PaddlePaddle/PaddleOCR"
+          "url": "https://github.com/PaddlePaddle/PaddleOCR",
+          "category": "dev"
         },
         {
           "name": "ChangeDetection",
           "repo": "dgtlmoon/changedetection.io",
           "purpose": "Website monitoring",
           "status": "idea",
-          "url": "https://github.com/dgtlmoon/changedetection.io"
+          "url": "https://github.com/dgtlmoon/changedetection.io",
+          "category": "dev"
         },
         {
           "name": "Web Cloner",
           "repo": "JCodesMore/ai-website-cloner-template",
           "purpose": "AI website cloning",
           "status": "idea",
-          "url": "https://github.com/JCodesMore/ai-website-cloner-template"
+          "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+          "category": "dev"
         },
         {
           "name": "Open SEO",
@@ -1546,7 +1667,8 @@
             "Semrush"
           ],
           "status": "idea",
-          "url": "https://github.com/every-app/open-seo"
+          "url": "https://github.com/every-app/open-seo",
+          "category": "dev"
         },
         {
           "name": "Harper",
@@ -1555,7 +1677,8 @@
             "Grammarly"
           ],
           "status": "idea",
-          "url": "https://github.com/automattic/harper"
+          "url": "https://github.com/automattic/harper",
+          "category": "dev"
         },
         {
           "name": "n8n",
@@ -1572,7 +1695,8 @@
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "Fair-code (Sustainable Use License), not OSI",
-          "url": "https://github.com/n8n-io/n8n"
+          "url": "https://github.com/n8n-io/n8n",
+          "category": "dev"
         },
         {
           "name": "Supabase",
@@ -1589,7 +1713,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/supabase/supabase"
+          "url": "https://github.com/supabase/supabase",
+          "category": "dev"
         },
         {
           "name": "Firecrawl",
@@ -1602,7 +1727,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/firecrawl/firecrawl"
+          "url": "https://github.com/firecrawl/firecrawl",
+          "category": "dev"
         },
         {
           "name": "MarkItDown",
@@ -1615,7 +1741,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/microsoft/markitdown"
+          "url": "https://github.com/microsoft/markitdown",
+          "category": "dev"
         },
         {
           "name": "Playwright",
@@ -1628,7 +1755,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/microsoft/playwright"
+          "url": "https://github.com/microsoft/playwright",
+          "category": "dev"
         },
         {
           "name": "frp",
@@ -1644,7 +1772,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/fatedier/frp"
+          "url": "https://github.com/fatedier/frp",
+          "category": "dev"
         },
         {
           "name": "Ghidra",
@@ -1657,7 +1786,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/NationalSecurityAgency/ghidra"
+          "url": "https://github.com/NationalSecurityAgency/ghidra",
+          "category": "dev"
         },
         {
           "name": "Public APIs",
@@ -1670,7 +1800,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/public-apis/public-apis"
+          "url": "https://github.com/public-apis/public-apis",
+          "category": "dev"
         },
         {
           "name": "Crawl4AI",
@@ -1683,7 +1814,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/unclecode/crawl4ai"
+          "url": "https://github.com/unclecode/crawl4ai",
+          "category": "dev"
         },
         {
           "name": "Scrapy",
@@ -1695,7 +1827,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/scrapy/scrapy"
+          "url": "https://github.com/scrapy/scrapy",
+          "category": "dev"
         },
         {
           "name": "MinerU",
@@ -1709,7 +1842,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/opendatalab/MinerU"
+          "url": "https://github.com/opendatalab/MinerU",
+          "category": "dev"
         },
         {
           "name": "Docling",
@@ -1722,7 +1856,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/docling-project/docling"
+          "url": "https://github.com/docling-project/docling",
+          "category": "dev"
         },
         {
           "name": "Tesseract",
@@ -1734,7 +1869,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/tesseract-ocr/tesseract"
+          "url": "https://github.com/tesseract-ocr/tesseract",
+          "category": "dev"
         },
         {
           "name": "Screenshot to Code",
@@ -1747,7 +1883,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/abi/screenshot-to-code"
+          "url": "https://github.com/abi/screenshot-to-code",
+          "category": "dev"
         },
         {
           "name": "Mermaid",
@@ -1759,7 +1896,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/mermaid-js/mermaid"
+          "url": "https://github.com/mermaid-js/mermaid",
+          "category": "dev"
         },
         {
           "name": "Hoppscotch",
@@ -1774,7 +1912,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/hoppscotch/hoppscotch"
+          "url": "https://github.com/hoppscotch/hoppscotch",
+          "category": "dev"
         },
         {
           "name": "code-server",
@@ -1790,7 +1929,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/coder/code-server"
+          "url": "https://github.com/coder/code-server",
+          "category": "dev"
         },
         {
           "name": "Warp",
@@ -1803,7 +1943,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/warpdotdev/warp"
+          "url": "https://github.com/warpdotdev/warp",
+          "category": "dev"
         },
         {
           "name": "Coolify",
@@ -1821,7 +1962,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/coollabsio/coolify"
+          "url": "https://github.com/coollabsio/coolify",
+          "category": "dev"
         },
         {
           "name": "Appwrite",
@@ -1837,7 +1979,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/appwrite/appwrite"
+          "url": "https://github.com/appwrite/appwrite",
+          "category": "dev"
         },
         {
           "name": "Meilisearch",
@@ -1853,7 +1996,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/meilisearch/meilisearch"
+          "url": "https://github.com/meilisearch/meilisearch",
+          "category": "dev"
         },
         {
           "name": "Gitea",
@@ -1869,7 +2013,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/go-gitea/gitea"
+          "url": "https://github.com/go-gitea/gitea",
+          "category": "dev"
         },
         {
           "name": "DBeaver",
@@ -1884,7 +2029,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/dbeaver/dbeaver"
+          "url": "https://github.com/dbeaver/dbeaver",
+          "category": "dev"
         },
         {
           "name": "Uptime Kuma",
@@ -1900,7 +2046,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/louislam/uptime-kuma"
+          "url": "https://github.com/louislam/uptime-kuma",
+          "category": "dev"
         },
         {
           "name": "Grafana",
@@ -1915,7 +2062,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/grafana/grafana"
+          "url": "https://github.com/grafana/grafana",
+          "category": "dev"
         },
         {
           "name": "Netdata",
@@ -1930,7 +2078,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/netdata/netdata"
+          "url": "https://github.com/netdata/netdata",
+          "category": "dev"
         },
         {
           "name": "Huginn",
@@ -1946,7 +2095,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/huginn/huginn"
+          "url": "https://github.com/huginn/huginn",
+          "category": "dev"
         },
         {
           "name": "PayloadsAllTheThings",
@@ -1960,7 +2110,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/swisskyrepo/PayloadsAllTheThings"
+          "url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
+          "category": "dev"
         },
         {
           "name": "SecLists",
@@ -1973,7 +2124,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/danielmiessler/SecLists"
+          "url": "https://github.com/danielmiessler/SecLists",
+          "category": "dev"
         },
         {
           "name": "jadx",
@@ -1985,7 +2137,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/skylot/jadx"
+          "url": "https://github.com/skylot/jadx",
+          "category": "dev"
         },
         {
           "name": "x64dbg",
@@ -1998,7 +2151,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/x64dbg/x64dbg"
+          "url": "https://github.com/x64dbg/x64dbg",
+          "category": "dev"
         },
         {
           "name": "ImHex",
@@ -2010,7 +2164,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/WerWolv/ImHex"
+          "url": "https://github.com/WerWolv/ImHex",
+          "category": "dev"
         },
         {
           "name": "Strapi",
@@ -2027,7 +2182,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/strapi/strapi"
+          "url": "https://github.com/strapi/strapi",
+          "category": "dev"
         }
       ]
     },
@@ -2040,14 +2196,16 @@
           "repo": "Mesh-LLM/mesh-llm",
           "purpose": "Distributed AI/LLM",
           "status": "idea",
-          "url": "https://github.com/Mesh-LLM/mesh-llm"
+          "url": "https://github.com/Mesh-LLM/mesh-llm",
+          "category": "llm"
         },
         {
           "name": "MiniMind",
           "repo": "jingyaogong/minimind",
           "purpose": "LLM training & learning",
           "status": "idea",
-          "url": "https://github.com/jingyaogong/minimind"
+          "url": "https://github.com/jingyaogong/minimind",
+          "category": "llm"
         },
         {
           "name": "Open WebUI",
@@ -2065,7 +2223,8 @@
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "No clear license",
-          "url": "https://github.com/open-webui/open-webui"
+          "url": "https://github.com/open-webui/open-webui",
+          "category": "llm"
         },
         {
           "name": "Ollama",
@@ -2078,7 +2237,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/ollama/ollama"
+          "url": "https://github.com/ollama/ollama",
+          "category": "llm"
         },
         {
           "name": "llama.cpp",
@@ -2092,7 +2252,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/ggml-org/llama.cpp"
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "category": "llm"
         },
         {
           "name": "LobeHub",
@@ -2107,7 +2268,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/lobehub/lobehub"
+          "url": "https://github.com/lobehub/lobehub",
+          "category": "llm"
         },
         {
           "name": "Cherry Studio",
@@ -2121,7 +2283,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/CherryHQ/cherry-studio"
+          "url": "https://github.com/CherryHQ/cherry-studio",
+          "category": "llm"
         },
         {
           "name": "AnythingLLM",
@@ -2138,7 +2301,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/Mintplex-Labs/anything-llm"
+          "url": "https://github.com/Mintplex-Labs/anything-llm",
+          "category": "llm"
         },
         {
           "name": "Odysseus",
@@ -2152,7 +2316,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/odysseus-dev/odysseus"
+          "url": "https://github.com/odysseus-dev/odysseus",
+          "category": "llm"
         },
         {
           "name": "PrivateGPT",
@@ -2166,7 +2331,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/zylon-ai/private-gpt"
+          "url": "https://github.com/zylon-ai/private-gpt",
+          "category": "llm"
         },
         {
           "name": "LiteLLM",
@@ -2180,7 +2346,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/BerriAI/litellm"
+          "url": "https://github.com/BerriAI/litellm",
+          "category": "llm"
         },
         {
           "name": "New API",
@@ -2194,7 +2361,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/QuantumNous/new-api"
+          "url": "https://github.com/QuantumNous/new-api",
+          "category": "llm"
         },
         {
           "name": "OmniRoute",
@@ -2208,7 +2376,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/cheaper-inference/OmniRoute"
+          "url": "https://github.com/cheaper-inference/OmniRoute",
+          "category": "llm"
         },
         {
           "name": "FreeLLMAPI",
@@ -2223,7 +2392,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "Paid tier for live catalog",
-          "url": "https://github.com/tashfeenahmed/freellmapi"
+          "url": "https://github.com/tashfeenahmed/freellmapi",
+          "category": "llm"
         },
         {
           "name": "Free Claude Code",
@@ -2237,7 +2407,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/Alishahryar1/free-claude-code"
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "category": "llm"
         },
         {
           "name": "CLIProxyAPI",
@@ -2251,7 +2422,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "Uses your own subscriptions; may conflict with provider terms",
-          "url": "https://github.com/router-for-me/CLIProxyAPI"
+          "url": "https://github.com/router-for-me/CLIProxyAPI",
+          "category": "llm"
         },
         {
           "name": "Magpie",
@@ -2265,7 +2437,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "Uses your own subscriptions; may conflict with provider terms",
-          "url": "https://github.com/yetone/magpie"
+          "url": "https://github.com/yetone/magpie",
+          "category": "llm"
         },
         {
           "name": "vLLM",
@@ -2278,7 +2451,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/vllm-project/vllm"
+          "url": "https://github.com/vllm-project/vllm",
+          "category": "llm"
         },
         {
           "name": "LocalAI",
@@ -2295,7 +2469,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/mudler/LocalAI"
+          "url": "https://github.com/mudler/LocalAI",
+          "category": "llm"
         },
         {
           "name": "Strata",
@@ -2308,7 +2483,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/Niko1221/Strata"
+          "url": "https://github.com/Niko1221/Strata",
+          "category": "llm"
         },
         {
           "name": "Colibri",
@@ -2321,7 +2497,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/JustVugg/colibri"
+          "url": "https://github.com/JustVugg/colibri",
+          "category": "llm"
         },
         {
           "name": "Unsloth",
@@ -2334,7 +2511,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/unslothai/unsloth"
+          "url": "https://github.com/unslothai/unsloth",
+          "category": "llm"
         },
         {
           "name": "LlamaFactory",
@@ -2347,7 +2525,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/hiyouga/LlamaFactory"
+          "url": "https://github.com/hiyouga/LlamaFactory",
+          "category": "llm"
         },
         {
           "name": "nanochat",
@@ -2360,7 +2539,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/karpathy/nanochat"
+          "url": "https://github.com/karpathy/nanochat",
+          "category": "llm"
         },
         {
           "name": "NextChat",
@@ -2376,7 +2556,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/ChatGPTNextWeb/NextChat"
+          "url": "https://github.com/ChatGPTNextWeb/NextChat",
+          "category": "llm"
         }
       ]
     },
@@ -2389,14 +2570,16 @@
           "repo": "heygen-com/hyperframes",
           "purpose": "AI video editor",
           "status": "idea",
-          "url": "https://github.com/heygen-com/hyperframes"
+          "url": "https://github.com/heygen-com/hyperframes",
+          "category": "media"
         },
         {
           "name": "OpenMontage",
           "repo": "openmontageinc/openmontage",
           "purpose": "AI video editor",
           "status": "idea",
-          "url": "https://github.com/openmontageinc/openmontage"
+          "url": "https://github.com/openmontageinc/openmontage",
+          "category": "media"
         },
         {
           "name": "FreeField",
@@ -2405,14 +2588,16 @@
             "Higgsfield"
           ],
           "status": "idea",
-          "url": "https://github.com/neuregex/freefield"
+          "url": "https://github.com/neuregex/freefield",
+          "category": "media"
         },
         {
           "name": "OpenJutsu",
           "repo": "D3voz/openjutsu",
           "purpose": "Character replacement",
           "status": "idea",
-          "url": "https://github.com/D3voz/openjutsu"
+          "url": "https://github.com/D3voz/openjutsu",
+          "category": "media"
         },
         {
           "name": "Presenton",
@@ -2421,28 +2606,32 @@
             "Decktopus"
           ],
           "status": "idea",
-          "url": "https://github.com/presenton/presenton"
+          "url": "https://github.com/presenton/presenton",
+          "category": "media"
         },
         {
           "name": "PPT-Master",
           "repo": "hugohe3/ppt-master",
           "purpose": "AI PowerPoint",
           "status": "idea",
-          "url": "https://github.com/hugohe3/ppt-master"
+          "url": "https://github.com/hugohe3/ppt-master",
+          "category": "media"
         },
         {
           "name": "Diagram Design",
           "repo": "cathrynlavery/diagram-design",
           "purpose": "Editorial diagrams",
           "status": "idea",
-          "url": "https://github.com/cathrynlavery/diagram-design"
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "category": "media"
         },
         {
           "name": "Archify",
           "repo": "tt-a1i/archify",
           "purpose": "Interactive diagrams",
           "status": "idea",
-          "url": "https://github.com/tt-a1i/archify"
+          "url": "https://github.com/tt-a1i/archify",
+          "category": "media"
         },
         {
           "name": "ComfyUI",
@@ -2456,7 +2645,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/Comfy-Org/ComfyUI"
+          "url": "https://github.com/Comfy-Org/ComfyUI",
+          "category": "media"
         },
         {
           "name": "Open Design",
@@ -2469,7 +2659,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/nexu-io/open-design"
+          "url": "https://github.com/nexu-io/open-design",
+          "category": "media"
         },
         {
           "name": "MoneyPrinterTurbo",
@@ -2482,7 +2673,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+          "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+          "category": "media"
         },
         {
           "name": "OpenCut",
@@ -2498,7 +2690,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/OpenCut-app/OpenCut"
+          "url": "https://github.com/OpenCut-app/OpenCut",
+          "category": "media"
         },
         {
           "name": "Immich",
@@ -2514,7 +2707,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/immich-app/immich"
+          "url": "https://github.com/immich-app/immich",
+          "category": "media"
         },
         {
           "name": "PhotoCraft",
@@ -2530,7 +2724,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/storytold/photocraft"
+          "url": "https://github.com/storytold/photocraft",
+          "category": "media"
         },
         {
           "name": "Upscayl",
@@ -2543,7 +2738,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/upscayl/upscayl"
+          "url": "https://github.com/upscayl/upscayl",
+          "category": "media"
         },
         {
           "name": "OBS Studio",
@@ -2556,7 +2752,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/obsproject/obs-studio"
+          "url": "https://github.com/obsproject/obs-studio",
+          "category": "media"
         },
         {
           "name": "Remotion",
@@ -2569,7 +2766,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/remotion-dev/remotion"
+          "url": "https://github.com/remotion-dev/remotion",
+          "category": "media"
         },
         {
           "name": "Penpot",
@@ -2584,7 +2782,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/penpot/penpot"
+          "url": "https://github.com/penpot/penpot",
+          "category": "media"
         },
         {
           "name": "Typst",
@@ -2599,7 +2798,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/typst/typst"
+          "url": "https://github.com/typst/typst",
+          "category": "media"
         },
         {
           "name": "reveal.js",
@@ -2614,7 +2814,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/hakimel/reveal.js"
+          "url": "https://github.com/hakimel/reveal.js",
+          "category": "media"
         },
         {
           "name": "Jellyfin",
@@ -2630,7 +2831,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/jellyfin/jellyfin"
+          "url": "https://github.com/jellyfin/jellyfin",
+          "category": "media"
         }
       ]
     },
@@ -2643,35 +2845,40 @@
           "repo": "obra/superpowers",
           "purpose": "Agent skills",
           "status": "idea",
-          "url": "https://github.com/obra/superpowers"
+          "url": "https://github.com/obra/superpowers",
+          "category": "skills"
         },
         {
           "name": "Humanizer",
           "repo": "blader/humanizer",
           "purpose": "Agent writing skill",
           "status": "idea",
-          "url": "https://github.com/blader/humanizer"
+          "url": "https://github.com/blader/humanizer",
+          "category": "skills"
         },
         {
           "name": "Last30days-skill",
           "repo": "mvanhorn/last30days-skill",
           "purpose": "AI-powered research",
           "status": "idea",
-          "url": "https://github.com/mvanhorn/last30days-skill"
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "category": "skills"
         },
         {
           "name": "SkillSpector",
           "repo": "NVIDIA/SkillSpector",
           "purpose": "Agent skills scanner",
           "status": "idea",
-          "url": "https://github.com/NVIDIA/SkillSpector"
+          "url": "https://github.com/NVIDIA/SkillSpector",
+          "category": "skills"
         },
         {
           "name": "Gstack",
           "repo": "garrytan/gstack",
           "purpose": "Code QA & development",
           "status": "idea",
-          "url": "https://github.com/garrytan/gstack"
+          "url": "https://github.com/garrytan/gstack",
+          "category": "skills"
         },
         {
           "name": "Matt Pocock Skills",
@@ -2684,7 +2891,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/mattpocock/skills"
+          "url": "https://github.com/mattpocock/skills",
+          "category": "skills"
         },
         {
           "name": "Anthropic Skills",
@@ -2698,7 +2906,8 @@
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "No clear license",
-          "url": "https://github.com/anthropics/skills"
+          "url": "https://github.com/anthropics/skills",
+          "category": "skills"
         },
         {
           "name": "Addy Osmani Agent Skills",
@@ -2711,7 +2920,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/addyosmani/agent-skills"
+          "url": "https://github.com/addyosmani/agent-skills",
+          "category": "skills"
         },
         {
           "name": "Ponytail",
@@ -2724,7 +2934,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/DietrichGebert/ponytail"
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "category": "skills"
         },
         {
           "name": "Caveman",
@@ -2738,7 +2949,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/JuliusBrussee/caveman"
+          "url": "https://github.com/JuliusBrussee/caveman",
+          "category": "skills"
         },
         {
           "name": "UI UX Pro Max",
@@ -2752,7 +2964,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "category": "skills"
         },
         {
           "name": "Taste Skill",
@@ -2766,7 +2979,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/Leonxlnx/taste-skill"
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "category": "skills"
         },
         {
           "name": "Impeccable",
@@ -2780,7 +2994,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/pbakaus/impeccable"
+          "url": "https://github.com/pbakaus/impeccable",
+          "category": "skills"
         },
         {
           "name": "Awesome DESIGN.md",
@@ -2794,7 +3009,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/VoltAgent/awesome-design-md"
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "category": "skills"
         },
         {
           "name": "Awesome LLM Apps",
@@ -2807,7 +3023,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+          "category": "skills"
         },
         {
           "name": "prompts.chat",
@@ -2821,7 +3038,8 @@
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "No clear license",
-          "url": "https://github.com/f/prompts.chat"
+          "url": "https://github.com/f/prompts.chat",
+          "category": "skills"
         },
         {
           "name": "AI System Prompts",
@@ -2835,7 +3053,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools"
+          "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
+          "category": "skills"
         },
         {
           "name": "Security Audit Skill",
@@ -2849,7 +3068,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/cloudflare/security-audit-skill"
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "category": "skills"
         },
         {
           "name": "Hallmark",
@@ -2863,7 +3083,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/Nutlope/hallmark"
+          "url": "https://github.com/Nutlope/hallmark",
+          "category": "skills"
         },
         {
           "name": "Emil Kowalski Skills",
@@ -2877,7 +3098,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/emilkowalski/skills"
+          "url": "https://github.com/emilkowalski/skills",
+          "category": "skills"
         },
         {
           "name": "Marketing Skills",
@@ -2891,7 +3113,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/coreyhaines31/marketingskills"
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "category": "skills"
         },
         {
           "name": "Academic Research Skills",
@@ -2906,7 +3129,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/Imbad0202/academic-research-skills"
+          "url": "https://github.com/Imbad0202/academic-research-skills",
+          "category": "skills"
         },
         {
           "name": "Scientific Agent Skills",
@@ -2920,7 +3144,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+          "category": "skills"
         },
         {
           "name": "Nature Skills",
@@ -2934,7 +3159,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/Yuan1z0825/nature-skills"
+          "url": "https://github.com/Yuan1z0825/nature-skills",
+          "category": "skills"
         },
         {
           "name": "Obsidian Skills",
@@ -2948,7 +3174,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/obsidianmd/obsidian-skills"
+          "url": "https://github.com/obsidianmd/obsidian-skills",
+          "category": "skills"
         },
         {
           "name": "Claude Plugins Official",
@@ -2961,7 +3188,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/anthropics/claude-plugins-official"
+          "url": "https://github.com/anthropics/claude-plugins-official",
+          "category": "skills"
         },
         {
           "name": "Agentic Awesome Skills",
@@ -2975,7 +3203,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/sickn33/agentic-awesome-skills"
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "category": "skills"
         },
         {
           "name": "Awesome Claude Skills",
@@ -2990,7 +3219,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/ComposioHQ/awesome-claude-skills"
+          "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+          "category": "skills"
         },
         {
           "name": "Awesome OpenClaw Skills",
@@ -3004,7 +3234,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/VoltAgent/awesome-openclaw-skills"
+          "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
+          "category": "skills"
         },
         {
           "name": "Awesome Claude Code",
@@ -3018,7 +3249,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/hesreallyhim/awesome-claude-code"
+          "url": "https://github.com/hesreallyhim/awesome-claude-code",
+          "category": "skills"
         },
         {
           "name": "Awesome MCP Servers",
@@ -3032,7 +3264,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/punkpeye/awesome-mcp-servers"
+          "url": "https://github.com/punkpeye/awesome-mcp-servers",
+          "category": "skills"
         },
         {
           "name": "Claude Code Best Practice",
@@ -3045,7 +3278,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/shanraisshan/claude-code-best-practice"
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "category": "skills"
         },
         {
           "name": "Claude Cookbooks",
@@ -3058,7 +3292,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/anthropics/claude-cookbooks"
+          "url": "https://github.com/anthropics/claude-cookbooks",
+          "category": "skills"
         },
         {
           "name": "OpenAI Cookbook",
@@ -3071,7 +3306,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/openai/openai-cookbook"
+          "url": "https://github.com/openai/openai-cookbook",
+          "category": "skills"
         }
       ]
     },
@@ -3084,35 +3320,40 @@
           "repo": "yt-dlp/yt-dlp",
           "purpose": "Video downloader",
           "status": "idea",
-          "url": "https://github.com/yt-dlp/yt-dlp"
+          "url": "https://github.com/yt-dlp/yt-dlp",
+          "category": "utility"
         },
         {
           "name": "scrcpy",
           "repo": "Genymobile/scrcpy",
           "purpose": "Android screen mirroring",
           "status": "idea",
-          "url": "https://github.com/Genymobile/scrcpy"
+          "url": "https://github.com/Genymobile/scrcpy",
+          "category": "utility"
         },
         {
           "name": "Arcane",
           "repo": "getarcaneapp/arcane",
           "purpose": "Container management",
           "status": "idea",
-          "url": "https://github.com/getarcaneapp/arcane"
+          "url": "https://github.com/getarcaneapp/arcane",
+          "category": "utility"
         },
         {
           "name": "I Have ADHD",
           "repo": "ayghri/i-have-adhd",
           "purpose": "Productivity tool",
           "status": "idea",
-          "url": "https://github.com/ayghri/i-have-adhd"
+          "url": "https://github.com/ayghri/i-have-adhd",
+          "category": "utility"
         },
         {
           "name": "Artex",
           "repo": "baarai/artex",
           "purpose": "Creative tool",
           "status": "idea",
-          "url": "https://github.com/baarai/artex"
+          "url": "https://github.com/baarai/artex",
+          "category": "utility"
         },
         {
           "name": "RustDesk",
@@ -3128,7 +3369,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/rustdesk/rustdesk"
+          "url": "https://github.com/rustdesk/rustdesk",
+          "category": "utility"
         },
         {
           "name": "PowerToys",
@@ -3141,7 +3383,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/microsoft/PowerToys"
+          "url": "https://github.com/microsoft/PowerToys",
+          "category": "utility"
         },
         {
           "name": "Sherlock",
@@ -3154,7 +3397,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "url": "https://github.com/sherlock-project/sherlock"
+          "url": "https://github.com/sherlock-project/sherlock",
+          "category": "utility"
         },
         {
           "name": "RuView",
@@ -3169,7 +3413,8 @@
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "Needs ESP32 hardware; unsure it fits the catalog",
-          "url": "https://github.com/ruvnet/RuView"
+          "url": "https://github.com/ruvnet/RuView",
+          "category": "utility"
         },
         {
           "name": "Home Assistant",
@@ -3182,7 +3427,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/home-assistant/core"
+          "url": "https://github.com/home-assistant/core",
+          "category": "utility"
         },
         {
           "name": "Syncthing",
@@ -3198,7 +3444,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/syncthing/syncthing"
+          "url": "https://github.com/syncthing/syncthing",
+          "category": "utility"
         },
         {
           "name": "rclone",
@@ -3211,7 +3458,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/rclone/rclone"
+          "url": "https://github.com/rclone/rclone",
+          "category": "utility"
         },
         {
           "name": "AList",
@@ -3224,7 +3472,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/AlistGo/alist"
+          "url": "https://github.com/AlistGo/alist",
+          "category": "utility"
         },
         {
           "name": "Vaultwarden",
@@ -3241,7 +3490,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/dani-garcia/vaultwarden"
+          "url": "https://github.com/dani-garcia/vaultwarden",
+          "category": "utility"
         },
         {
           "name": "Pi-hole",
@@ -3255,7 +3505,8 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/pi-hole/pi-hole"
+          "url": "https://github.com/pi-hole/pi-hole",
+          "category": "utility"
         },
         {
           "name": "uBlock Origin",
@@ -3268,7 +3519,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/gorhill/uBlock"
+          "url": "https://github.com/gorhill/uBlock",
+          "category": "utility"
         },
         {
           "name": "Ventoy",
@@ -3281,7 +3533,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/ventoy/Ventoy"
+          "url": "https://github.com/ventoy/Ventoy",
+          "category": "utility"
         },
         {
           "name": "Windows in Docker",
@@ -3294,7 +3547,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/dockur/windows"
+          "url": "https://github.com/dockur/windows",
+          "category": "utility"
         },
         {
           "name": "WinUtil",
@@ -3306,7 +3560,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/ChrisTitusTech/winutil"
+          "url": "https://github.com/ChrisTitusTech/winutil",
+          "category": "utility"
         },
         {
           "name": "Win11Debloat",
@@ -3318,7 +3573,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/Raphire/Win11Debloat"
+          "url": "https://github.com/Raphire/Win11Debloat",
+          "category": "utility"
         },
         {
           "name": "Mole",
@@ -3334,7 +3590,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/tw93/Mole"
+          "url": "https://github.com/tw93/Mole",
+          "category": "utility"
         },
         {
           "name": "Pake",
@@ -3346,7 +3603,8 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "url": "https://github.com/tw93/Pake"
+          "url": "https://github.com/tw93/Pake",
+          "category": "utility"
         },
         {
           "name": "CleanYourTV",
@@ -3360,11 +3618,14 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "No clear license",
-          "url": "https://github.com/Gathin23/cleanyourtv"
+          "url": "https://github.com/Gathin23/cleanyourtv",
+          "category": "utility"
         }
       ]
     }
   ],
+  "capabilities": [],
+  "blueprints": [],
   "sources": [
     {
       "name": "Trendshift",

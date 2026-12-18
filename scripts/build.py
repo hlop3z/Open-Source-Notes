@@ -14,6 +14,8 @@ from pathlib import Path
 
 import yaml
 
+import blueprints
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA, DIST = ROOT / "data", ROOT / "dist"
 STATUSES = {"candidate", "idea", "evaluating", "using", "dropped"}
@@ -24,9 +26,9 @@ def load(path):
     return yaml.safe_load(path.read_text(encoding="utf-8"))
 
 
-def load_categories():
+def load_categories(data=DATA):
     cats, errors, seen = [], [], {}
-    for path in sorted((DATA / "projects").glob("*.yaml")):
+    for path in sorted((data / "projects").glob("*.yaml")):
         doc = load(path)
         for p in doc["projects"]:
             where = f"{path.name}: {p.get('name', '?')}"
@@ -84,13 +86,15 @@ def projects_by_repo(cats):
     return out
 
 
-def to_markdown(cats, sources):
+def to_markdown(cats, sources, used=None):
+    used = used or {}
     out = ["# Open-Source Projects & Alternatives", "", "_Generated from `data/` — do not edit._", ""]
     for c in cats:
-        out += [f"## {c['title']}", "", "| Project | Alternative to / Purpose | Status |", "| --- | --- | --- |"]
+        out += [f"## {c['title']}", "", "| Project | Alternative to / Purpose | Status | Blueprints |", "| --- | --- | --- | --- |"]
         for p in c["projects"]:
             what = ", ".join(p.get("replaces", [])) or p.get("purpose", "")
-            out.append(f"| [{p['name']}]({p['url']}) | {what} | {p['status']} |")
+            bps = ", ".join(f"[{t}](blueprints/{i}.md)" for i, t in used.get(p.get("repo", "").lower(), []))
+            out.append(f"| [{p['name']}]({p['url']}) | {what} | {p['status']} | {bps} |")
         out.append("")
     out += [f"## {sources['title']}", ""]
     for s in sources["sources"]:
@@ -99,18 +103,46 @@ def to_markdown(cats, sources):
     return "\n".join(out) + "\n"
 
 
-def main():
-    cats, errors = load_categories()
-    caps, cap_errors = load_capabilities(DATA / "capabilities.yaml")
-    errors += cap_errors + check_project_capabilities(cats, {c["id"] for c in caps})
+def run(data, dist):
+    """Validate data/ and write dist/. Returns a process exit code."""
+    cats, errors = load_categories(data)
+    caps, cap_errors = load_capabilities(data / "capabilities.yaml")
+    cap_ids = {c["id"] for c in caps}
+    errors += cap_errors + check_project_capabilities(cats, cap_ids)
+    projects = projects_by_repo(cats)
+    bps, bp_errors = blueprints.load_blueprints(data / "blueprints")
+    v_errors, warnings = blueprints.validate(bps, cap_ids, projects)
+    errors += bp_errors + v_errors
+    for w in warnings:
+        print(f"warning: {w}", file=sys.stderr)
     if errors:
-        sys.exit("\n".join(errors))
-    sources = load(DATA / "sources.yaml")
-    DIST.mkdir(exist_ok=True)
-    catalog = {"categories": cats, "sources": sources["sources"]}
-    (DIST / "catalog.json").write_text(json.dumps(catalog, indent=2, ensure_ascii=False, default=str) + "\n", encoding="utf-8")
-    (DIST / "CATALOG.md").write_text(to_markdown(cats, sources), encoding="utf-8")
-    print(f"{sum(len(c['projects']) for c in cats)} projects in {len(cats)} categories -> dist/")
+        print("\n".join(errors), file=sys.stderr)
+        return 1
+
+    sources = load(data / "sources.yaml")
+    titles = {b["id"]: b["title"] for b in bps}
+    used = {repo: [(i, titles[i]) for i in ids] for repo, ids in blueprints.usage(bps).items()}
+    out_dir = dist / "blueprints"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    keep = set()
+    for b in bps:
+        path = out_dir / f"{b['id']}.md"
+        path.write_text(blueprints.render(b, projects) + "\n", encoding="utf-8")
+        keep.add(path.name)
+    for stale in out_dir.glob("*.md"):
+        if stale.name not in keep:
+            stale.unlink()
+    (dist / "BLUEPRINTS.md").write_text(blueprints.index(bps, caps, projects), encoding="utf-8")
+    catalog = {"categories": cats, "capabilities": caps, "blueprints": bps, "sources": sources["sources"]}
+    (dist / "catalog.json").write_text(json.dumps(catalog, indent=2, ensure_ascii=False, default=str) + "\n", encoding="utf-8")
+    (dist / "CATALOG.md").write_text(to_markdown(cats, sources, used), encoding="utf-8")
+    n = sum(len(c["projects"]) for c in cats)
+    print(f"{n} projects in {len(cats)} categories, {len(bps)} blueprints -> {dist.name}/")
+    return 0
+
+
+def main():
+    sys.exit(run(DATA, DIST))
 
 
 if __name__ == "__main__":
