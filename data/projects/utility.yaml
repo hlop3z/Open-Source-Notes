@@ -15,3 +15,136 @@ projects:
   - name: Artex
     repo: baarai/artex
     purpose: Creative tool
+  - name: RustDesk
+    repo: rustdesk/rustdesk
+    replaces: [TeamViewer]
+    purpose: Self-hostable remote desktop
+    tags: [remote-desktop, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: PowerToys
+    repo: microsoft/PowerToys
+    purpose: Windows productivity utilities
+    tags: [windows, desktop]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Sherlock
+    repo: sherlock-project/sherlock
+    purpose: Find accounts by username across social networks
+    tags: [osint, security]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: RuView
+    repo: ruvnet/RuView
+    purpose: WiFi-based presence and vital-sign sensing
+    tags: [sensing, iot, home-assistant]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: Needs ESP32 hardware; unsure it fits the catalog
+  - name: Home Assistant
+    repo: home-assistant/core
+    purpose: "Local home automation"
+    tags: [home-automation, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Syncthing
+    repo: syncthing/syncthing
+    replaces: [Dropbox]
+    purpose: "Continuous file sync"
+    tags: [sync, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: rclone
+    repo: rclone/rclone
+    purpose: "Sync files to any cloud storage"
+    tags: [sync, cloud]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: AList
+    repo: AlistGo/alist
+    purpose: "File list and WebDAV over many storages"
+    tags: [storage, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Vaultwarden
+    repo: dani-garcia/vaultwarden
+    replaces: [1Password, Bitwarden]
+    purpose: "Bitwarden-compatible password server"
+    tags: [passwords, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Pi-hole
+    repo: pi-hole/pi-hole
+    purpose: "Network-wide ad blocking"
+    tags: [adblock, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: uBlock Origin
+    repo: gorhill/uBlock
+    purpose: "Browser content blocker"
+    tags: [adblock, browser]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Ventoy
+    repo: ventoy/Ventoy
+    purpose: "Multi-ISO bootable USB"
+    tags: [boot, usb]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Windows in Docker
+    repo: dockur/windows
+    purpose: "Run Windows in a Docker container"
+    tags: [windows, docker]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: WinUtil
+    repo: ChrisTitusTech/winutil
+    purpose: "Windows installs, tweaks and fixes"
+    tags: [windows]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Win11Debloat
+    repo: Raphire/Win11Debloat
+    purpose: "Remove Windows bloat"
+    tags: [windows]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Mole
+    repo: tw93/Mole
+    replaces: [CleanMyMac]
+    purpose: "Mac and PC cleaner"
+    tags: [cleanup, desktop]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Pake
+    repo: tw93/Pake
+    purpose: "Turn websites into desktop apps"
+    tags: [desktop]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: CleanYourTV
+    repo: Gathin23/cleanyourtv
+    purpose: "Debloat Android and Google TV"
+    tags: [android, tv]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license

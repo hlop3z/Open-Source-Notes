@@ -1,3 +1,741 @@
 # Repos reviewed by discovery and skipped, so they aren't proposed again.
 # Remove an entry to let it be reconsidered.
-seen: []
+seen:
+  - repo: codecrafters-io/build-your-own-x
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: sindresorhus/awesome
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: freeCodeCamp/freeCodeCamp
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: EbookFoundation/free-programming-books
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: donnemartin/system-design-primer
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: nilbuild/developer-roadmap
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: jwasham/coding-interview-university
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: vinta/awesome-python
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: practical-tutorials/project-based-learning
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: torvalds/linux
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: react/react
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: TheAlgorithms/Python
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: ossu/computer-science
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: DigitalPlatDev/FreeDomain
+    reason: info/docs repo; app source lives in Domain-OSS
+    date: '2026-12-18'
+  - repo: massgravel/Microsoft-Activation-Scripts
+    reason: software activation/licence bypass
+    date: '2026-12-18'
+  - repo: tensorflow/tensorflow
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: avelino/awesome-go
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: trekhleb/javascript-algorithms
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: 521xueweihan/HelloGitHub
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: microsoft/vscode
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: ultraworkers/claw-code
+    reason: agent-run 'museum exhibit', points to other repos
+    date: '2026-12-18'
+  - repo: ohmyzsh/ohmyzsh
+    reason: personal shell config framework
+    date: '2026-12-18'
+  - repo: jackfrued/Python-100-Days
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: CyC2018/CS-Notes
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: getify/You-Dont-Know-JS
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: flutter/flutter
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: github/gitignore
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: twbs/bootstrap
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: huggingface/transformers
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: clash-verge-rev/clash-verge-rev
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: Snailclimb/JavaGuide
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: anthropics/claude-code
+    reason: issues and plugins only; tool itself is not open source
+    date: '2026-12-18'
+  - repo: iptv-org/iptv
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: vercel/next.js
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: yangshun/tech-interview-handbook
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: ytdl-org/youtube-dl
+    reason: superseded by yt-dlp (already catalogued)
+    date: '2026-12-18'
+  - repo: golang/go
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: labuladong/fucking-algorithm
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: krahets/hello-algo
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: shadcn-ui/ui
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: Chalarangelo/30-seconds-of-code
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: Hack-with-Github/Awesome-Hacking
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: kubernetes/kubernetes
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: react/react-native
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: microsoft/generative-ai-for-beginners
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: electron/electron
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: 2dust/v2rayN
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: nodejs/node
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: godotengine/godot
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: rust-lang/rust
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: mrdoob/three.js
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: jaywcjlove/awesome-mac
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: justjavac/free-programming-books-zh_CN
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: d3/d3
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: tauri-apps/tauri
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: papers-we-love/papers-we-love
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: microsoft/TypeScript
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: ruanyf/weekly
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: rasbt/LLMs-from-scratch
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: axios/axios
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: denoland/deno
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: pytorch/pytorch
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: microsoft/terminal
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: fastapi/fastapi
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: Anduin2017/HowToCook
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: neovim/neovim
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: angular/angular
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: ant-design/ant-design
+    reason: generic dev infrastructure (language/framework/runtime)
+    date: '2026-12-18'
+  - repo: mui/material-ui
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: Ebony-Vinyl/dsh-our-free-model
+    reason: free access to paid models through an affiliate relay
+    date: '2026-12-18'
+  - repo: tailwindlabs/tailwindcss
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: oven-sh/bun
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: microsoft/Web-Dev-For-Beginners
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: zed-industries/zed
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: nvm-sh/nvm
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: puppeteer/puppeteer
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: iluwatar/java-design-patterns
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: astral-sh/uv
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: microsoft/ML-For-Beginners
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: MunGell/awesome-for-beginners
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: bitcoin/bitcoin
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: opencv/opencv
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: storybookjs/storybook
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: gohugoio/hugo
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: sveltejs/svelte
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: django/django
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: datawhalechina/hello-agents
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: gin-gonic/gin
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: TapXWorld/ChinaTextbook
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: laravel/laravel
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: Developer-Y/cs-video-courses
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: macrozheng/mall
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: junegunn/fzf
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: vitejs/vite
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: jesseduffield/lazygit
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: realworld-apps/realworld
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: rohitg00/ai-engineering-from-scratch
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: microsoft/ai-agents-for-beginners
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: Z4nzu/hackingtool
+    reason: menu wrapper around other tools
+    date: '2026-12-18'
+  - repo: tonsky/FiraCode
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: spring-projects/spring-boot
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: shareAI-lab/learn-claude-code
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: awesomedata/awesome-public-datasets
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: Asabeneh/30-Days-Of-Python
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: caddyserver/caddy
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: anuraghazra/github-readme-stats
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: eternity4719/HowToLiveBetter
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: elastic/elasticsearch
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: doocs/advanced-java
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: redis/redis
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: tensorflow/models
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: chrislgarry/Apollo-11
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: ocornut/imgui
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: nestjs/nest
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: PKUFlyingPig/cs-self-learning
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: FortAwesome/Font-Awesome
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: python/cpython
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: juliangarnier/anime
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: Eugeny/tabby
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: typicode/json-server
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: enaqx/awesome-react
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: thedaviddias/Front-End-Checklist
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: josephmisiti/awesome-machine-learning
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: fffaraz/awesome-cpp
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: asgeirtj/system_prompts_leaks
+    reason: duplicate of x1xhlol prompt collection already catalogued
+    date: '2026-12-18'
+  - repo: unionlabs/union
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: pallets/flask
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: vuejs/awesome-vue
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: nektos/act
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: moby/moby
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: protocolbuffers/protobuf
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: LadybirdBrowser/ladybird
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: microsoft/AI-For-Beginners
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: ansible/ansible
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: byoungd/up
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: BurntSushi/ripgrep
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: concord-net/FlClash
+    reason: proxy/circumvention client, off-theme
+    date: '2026-12-18'
+  - repo: swiftlang/swift
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: FFmpeg/FFmpeg
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: expressjs/express
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: bilawalsidhu/gods-eye-view
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: scikit-learn/scikit-learn
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: prometheus/prometheus
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: apache/echarts
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: 2dust/v2rayNG
+    reason: proxy/circumvention client, off-theme
+    date: '2026-12-18'
+  - repo: chartjs/Chart.js
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: labmlai/annotated_deep_learning_paper_implementations
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: sindresorhus/awesome-nodejs
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: bradtraversy/design-resources-for-developers
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: TheAlgorithms/Java
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: termux/termux-app
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: xtekky/gpt4free
+    reason: unofficial free access to paid LLM APIs
+    date: '2026-12-18'
+  - repo: meta/docusaurus
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: leonardomso/33-js-concepts
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: alacritty/alacritty
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: traefik/traefik
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: webpack/webpack
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: commaai/openpilot
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: ryanoasis/nerd-fonts
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: ghostty-org/ghostty
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: rust-lang/rustlings
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: marktext/marktext
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: topjohnwu/Magisk
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: git/git
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: withastro/astro
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: keras-team/keras
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: tldr-pages/tldr
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: ultralytics/ultralytics
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: boykopovar/AnyPS5
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: socketio/socket.io
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: youngyangyang04/leetcode-master
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: 1c7/chinese-independent-developer
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: Solido/awesome-flutter
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: pathwaycom/pathway
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: sharkdp/bat
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: bojieli/ai-agent-book
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: rust-unofficial/awesome-rust
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: reduxjs/redux
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: lodash/lodash
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: FuelLabs/sway
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: starship/starship
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: nuxt/nuxt
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: h5bp/Front-end-Developer-Interview-Questions
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: spring-projects/spring-framework
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: jquery/jquery
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: agalwood/Motrix
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: bannedbook/fanqiang
+    reason: proxy/circumvention client, off-theme
+    date: '2026-12-18'
+  - repo: pmndrs/zustand
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: rails/rails
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: ultralytics/yolov5
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: Textualize/rich
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: h5bp/html5-boilerplate
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: Zie619/n8n-workflows
+    reason: stale (no push since June)
+    date: '2026-12-18'
+  - repo: firstcontributions/first-contributions
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: ageitgey/face_recognition
+    reason: stale (no push since June)
+    date: '2026-12-18'
+  - repo: soimort/you-get
+    reason: covered by yt-dlp
+    date: '2026-12-18'
+  - repo: FuelLabs/fuel-core
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: remix-run/react-router
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: PowerShell/PowerShell
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: lyswhut/lx-music-desktop
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: lukasz-madon/awesome-remote-job
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: ngosang/trackerslist
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: gatsbyjs/gatsby
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: azl397985856/leetcode
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: romkatv/powerlevel10k
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: vuejs/core
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: psf/requests
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: wagoodman/dive
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: google/material-design-icons
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: DavidHDev/react-bits
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: poteto/hiring-without-whiteboards
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: vsouza/awesome-ios
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: mozilla/pdf.js
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: expo/expo
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: elder-plinius/CL4R1T4S
+    reason: duplicate of x1xhlol prompt collection already catalogued
+    date: '2026-12-18'
+  - repo: dkhamsing/open-source-ios-apps
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: JetBrains/kotlin
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: jesseduffield/lazydocker
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: ionic-team/ionic-framework
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: prettier/prettier
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: etcd-io/etcd
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: apple/container
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: serhii-londar/open-source-mac-os-apps
+    reason: general curated list, off-theme
+    date: '2026-12-18'
+  - repo: roboflow/supervision
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: astral-sh/ruff
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: google/guava
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: tldraw/tldraw
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: jekyll/jekyll
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: MHSanaei/3x-ui
+    reason: proxy/circumvention client, off-theme
+    date: '2026-12-18'
+  - repo: charlax/professional-programming
+    reason: learning material, not a tool
+    date: '2026-12-18'
+  - repo: ClickHouse/ClickHouse
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: DefinitelyTyped/DefinitelyTyped
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: ethereum/go-ethereum
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: team-spotube/spotube
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: chenglou/pretext
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: nlohmann/json
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: justjavac/wechat-miniapp-radar
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: cypress-io/cypress
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: tmux/tmux
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: pandas-dev/pandas
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: TanStack/query
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: mastodon/mastodon
+    reason: off-theme for business/enterprise/agents
+    date: '2026-12-18'
+  - repo: Homebrew/brew
+    reason: generic dev/terminal tool
+    date: '2026-12-18'
+  - repo: bevyengine/bevy
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: hashicorp/terraform
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'
+  - repo: jgthms/bulma
+    reason: generic dev infrastructure (language/framework/runtime/library)
+    date: '2026-12-18'

@@ -1,8 +1,307 @@
 {
   "categories": [
     {
+      "id": "agent-tools",
+      "title": "Agent Tooling: Memory, RAG, Context, Browser & MCP",
+      "projects": [
+        {
+          "name": "Browser Use",
+          "repo": "browser-use/browser-use",
+          "purpose": "Browser automation for AI agents",
+          "tags": [
+            "agents",
+            "browser"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/browser-use/browser-use"
+        },
+        {
+          "name": "Agent-Reach",
+          "repo": "Panniantong/Agent-Reach",
+          "purpose": "Let agents read and search social sites and the web",
+          "tags": [
+            "agents",
+            "research"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/Panniantong/Agent-Reach"
+        },
+        {
+          "name": "Claude-Mem",
+          "repo": "thedotmack/claude-mem",
+          "purpose": "Persistent memory across agent sessions",
+          "tags": [
+            "agents",
+            "memory"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/thedotmack/claude-mem"
+        },
+        {
+          "name": "Graphify",
+          "repo": "Graphify-Labs/graphify",
+          "purpose": "Codebase and docs as a queryable knowledge graph",
+          "tags": [
+            "agents",
+            "knowledge-graph"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/Graphify-Labs/graphify"
+        },
+        {
+          "name": "REA",
+          "repo": "morluto/rea",
+          "purpose": "Agent tools to reverse engineer apps and binaries",
+          "tags": [
+            "agents",
+            "reverse-engineering",
+            "skills"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/morluto/rea"
+        },
+        {
+          "name": "LlamaIndex",
+          "repo": "run-llama/llama_index",
+          "purpose": "Document processing and RAG framework for agents",
+          "tags": [
+            "agents",
+            "rag",
+            "library"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/run-llama/llama_index"
+        },
+        {
+          "name": "RAGFlow",
+          "repo": "infiniflow/ragflow",
+          "purpose": "RAG engine with deep document understanding",
+          "tags": [
+            "rag",
+            "agents",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/infiniflow/ragflow"
+        },
+        {
+          "name": "Serviette",
+          "repo": "pathwaycom/serviette",
+          "purpose": "No-code RAG server synced with your documents",
+          "tags": [
+            "rag",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/pathwaycom/serviette"
+        },
+        {
+          "name": "Craft Anything",
+          "repo": "storytold/craft-anything",
+          "purpose": "Agent tooling to understand how software works and rebuild it",
+          "tags": [
+            "agents",
+            "reverse-engineering"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/storytold/craft-anything"
+        },
+        {
+          "name": "CLI-Anything",
+          "repo": "HKUDS/CLI-Anything",
+          "purpose": "Make any software agent-usable via generated CLIs",
+          "tags": [
+            "agents",
+            "tools"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/HKUDS/CLI-Anything"
+        },
+        {
+          "name": "Mem0",
+          "repo": "mem0ai/mem0",
+          "purpose": "Memory layer for AI agents",
+          "tags": [
+            "agents",
+            "memory"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/mem0ai/mem0"
+        },
+        {
+          "name": "Hindsight",
+          "repo": "hindsightai/hindsight",
+          "purpose": "Agent memory that learns",
+          "tags": [
+            "agents",
+            "memory"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/hindsightai/hindsight"
+        },
+        {
+          "name": "MemPalace",
+          "repo": "MemPalace/mempalace",
+          "purpose": "AI memory system",
+          "tags": [
+            "agents",
+            "memory"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/MemPalace/mempalace"
+        },
+        {
+          "name": "Understand-Anything",
+          "repo": "KnowifyLab/Understand-Anything",
+          "purpose": "Interactive knowledge graph of any codebase",
+          "tags": [
+            "agents",
+            "knowledge-graph"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/KnowifyLab/Understand-Anything"
+        },
+        {
+          "name": "CodeGraph",
+          "repo": "colbymchenry/codegraph",
+          "purpose": "Pre-indexed code graph for coding agents",
+          "tags": [
+            "agents",
+            "knowledge-graph"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/colbymchenry/codegraph"
+        },
+        {
+          "name": "Codebase Memory MCP",
+          "repo": "DeusData/codebase-memory-mcp",
+          "purpose": "Local code intelligence for agents",
+          "tags": [
+            "agents",
+            "mcp",
+            "knowledge-graph"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/DeusData/codebase-memory-mcp"
+        },
+        {
+          "name": "Context7",
+          "repo": "upstash/context7",
+          "purpose": "Up-to-date library docs for agents",
+          "tags": [
+            "agents",
+            "mcp",
+            "docs"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/upstash/context7"
+        },
+        {
+          "name": "MCP Reference Servers",
+          "repo": "modelcontextprotocol/servers",
+          "purpose": "Reference MCP servers",
+          "tags": [
+            "agents",
+            "mcp"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/modelcontextprotocol/servers"
+        },
+        {
+          "name": "Chrome DevTools MCP",
+          "repo": "ChromeDevTools/chrome-devtools-mcp",
+          "purpose": "Chrome DevTools for coding agents",
+          "tags": [
+            "agents",
+            "mcp",
+            "browser"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        },
+        {
+          "name": "Agent Browser",
+          "repo": "vercel-labs/agent-browser",
+          "purpose": "Browser automation CLI for agents",
+          "tags": [
+            "agents",
+            "browser"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/vercel-labs/agent-browser"
+        },
+        {
+          "name": "RTK",
+          "repo": "rtk-ai/rtk",
+          "purpose": "CLI proxy that cuts LLM tokens on dev commands",
+          "tags": [
+            "agents",
+            "cost"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/rtk-ai/rtk"
+        },
+        {
+          "name": "Headroom",
+          "repo": "headroomlabs-ai/headroom",
+          "purpose": "Compress tool output and context before the LLM",
+          "tags": [
+            "agents",
+            "cost"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/headroomlabs-ai/headroom"
+        }
+      ]
+    },
+    {
       "id": "agents",
-      "title": "AI, Agents & LLMs",
+      "title": "AI Agents & Frameworks",
       "projects": [
         {
           "name": "Open Generative AI",
@@ -31,60 +330,291 @@
           "url": "https://github.com/Fosowl/agenticSeek"
         },
         {
-          "name": "Mesh-LLM",
-          "repo": "Mesh-LLM/mesh-llm",
-          "purpose": "Distributed AI/LLM",
-          "status": "idea",
-          "url": "https://github.com/Mesh-LLM/mesh-llm"
-        },
-        {
-          "name": "MiniMind",
-          "repo": "jingyaogong/minimind",
-          "purpose": "LLM training & learning",
-          "status": "idea",
-          "url": "https://github.com/jingyaogong/minimind"
-        },
-        {
-          "name": "Superpowers",
-          "repo": "obra/superpowers",
-          "purpose": "Agent skills",
-          "status": "idea",
-          "url": "https://github.com/obra/superpowers"
-        },
-        {
-          "name": "Humanizer",
-          "repo": "blader/humanizer",
-          "purpose": "Agent writing skill",
-          "status": "idea",
-          "url": "https://github.com/blader/humanizer"
-        },
-        {
-          "name": "Last30days-skill",
-          "repo": "mvanhorn/last30days-skill",
-          "purpose": "AI-powered research",
-          "status": "idea",
-          "url": "https://github.com/mvanhorn/last30days-skill"
-        },
-        {
-          "name": "SkillSpector",
-          "repo": "NVIDIA/SkillSpector",
-          "purpose": "Agent skills scanner",
-          "status": "idea",
-          "url": "https://github.com/NVIDIA/SkillSpector"
-        },
-        {
-          "name": "Gstack",
-          "repo": "garrytan/gstack",
-          "purpose": "Code QA & development",
-          "status": "idea",
-          "url": "https://github.com/garrytan/gstack"
-        },
-        {
           "name": "Vane",
           "repo": "ItzCrazyKns/Vane",
           "purpose": "AI search engine",
           "status": "idea",
           "url": "https://github.com/ItzCrazyKns/Vane"
+        },
+        {
+          "name": "OpenClaw",
+          "repo": "openclaw/openclaw",
+          "purpose": "Personal AI agent for any OS",
+          "tags": [
+            "agents",
+            "assistant"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/openclaw/openclaw"
+        },
+        {
+          "name": "Hermes Agent",
+          "repo": "NousResearch/hermes-agent",
+          "purpose": "Self-improving personal agent",
+          "tags": [
+            "agents",
+            "assistant"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "No clear license",
+          "url": "https://github.com/NousResearch/hermes-agent"
+        },
+        {
+          "name": "AutoGPT",
+          "repo": "Significant-Gravitas/AutoGPT",
+          "purpose": "Autonomous agent platform for business tasks",
+          "tags": [
+            "agents",
+            "automation"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "No clear license",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT"
+        },
+        {
+          "name": "Dify",
+          "repo": "langgenius/dify",
+          "purpose": "Agentic workflow and RAG platform",
+          "tags": [
+            "agents",
+            "workflows",
+            "rag",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "No clear license (custom Dify license)",
+          "url": "https://github.com/langgenius/dify"
+        },
+        {
+          "name": "Langflow",
+          "repo": "langflow-ai/langflow",
+          "purpose": "Visual builder for agents and workflows",
+          "tags": [
+            "agents",
+            "workflows"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/langflow-ai/langflow"
+        },
+        {
+          "name": "LangChain",
+          "repo": "langchain-ai/langchain",
+          "purpose": "Agent engineering framework",
+          "tags": [
+            "agents",
+            "library"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/langchain-ai/langchain"
+        },
+        {
+          "name": "TradingAgents",
+          "repo": "TauricResearch/TradingAgents",
+          "purpose": "Multi-agent financial research and trading",
+          "tags": [
+            "agents",
+            "finance"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/TauricResearch/TradingAgents"
+        },
+        {
+          "name": "OpenManus",
+          "repo": "FoundationAgents/OpenManus",
+          "replaces": [
+            "Manus AI"
+          ],
+          "purpose": "General-purpose autonomous agent",
+          "tags": [
+            "agents"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/FoundationAgents/OpenManus"
+        },
+        {
+          "name": "DeerFlow",
+          "repo": "bytedance/deer-flow",
+          "purpose": "Long-horizon research and coding super-agent harness",
+          "tags": [
+            "agents",
+            "research"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/bytedance/deer-flow"
+        },
+        {
+          "name": "Ruflo",
+          "repo": "ruvnet/ruflo",
+          "purpose": "Multi-agent swarm orchestration",
+          "tags": [
+            "agents",
+            "orchestration"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/ruvnet/ruflo"
+        },
+        {
+          "name": "CrewAI",
+          "repo": "crewAIInc/crewAI",
+          "purpose": "Role-based multi-agent framework",
+          "tags": [
+            "agents",
+            "library"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/crewAIInc/crewAI"
+        },
+        {
+          "name": "Nanobot",
+          "repo": "HKUDS/nanobot",
+          "purpose": "Lightweight personal agent",
+          "tags": [
+            "agents",
+            "assistant"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/HKUDS/nanobot"
+        },
+        {
+          "name": "AIRI",
+          "repo": "moeru-ai/airi",
+          "purpose": "Self-hosted AI companion with avatar and voice",
+          "tags": [
+            "agents",
+            "companion"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/moeru-ai/airi"
+        },
+        {
+          "name": "DeepTutor",
+          "repo": "HKUDS/DeepTutor",
+          "purpose": "Personalized AI tutoring",
+          "tags": [
+            "agents",
+            "education"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/HKUDS/DeepTutor"
+        },
+        {
+          "name": "MiroFish",
+          "repo": "666ghj/MiroFish",
+          "purpose": "Swarm-intelligence prediction engine",
+          "tags": [
+            "agents",
+            "simulation"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/666ghj/MiroFish"
+        },
+        {
+          "name": "Career-Ops",
+          "repo": "career-ops-hq/career-ops",
+          "purpose": "AI job search agent",
+          "tags": [
+            "agents",
+            "jobs"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/career-ops-hq/career-ops"
+        },
+        {
+          "name": "AI Job Search",
+          "repo": "ai-job-search-dev/ai-job-search",
+          "purpose": "Local AI job application framework",
+          "tags": [
+            "agents",
+            "jobs"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/ai-job-search-dev/ai-job-search"
+        },
+        {
+          "name": "AI Hedge Fund",
+          "repo": "virattt/ai-hedge-fund",
+          "purpose": "Multi-agent investing team",
+          "tags": [
+            "agents",
+            "finance"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/virattt/ai-hedge-fund"
+        },
+        {
+          "name": "Daily Stock Analysis",
+          "repo": "ZhuLinsen/daily_stock_analysis",
+          "purpose": "LLM stock analysis with news and alerts",
+          "tags": [
+            "agents",
+            "finance"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+        },
+        {
+          "name": "Strix",
+          "repo": "usestrix/strix",
+          "purpose": "AI penetration testing",
+          "tags": [
+            "agents",
+            "security"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/usestrix/strix"
+        },
+        {
+          "name": "Shannon",
+          "repo": "KeygraphHQ/shannon",
+          "purpose": "AI pentester for web apps and APIs",
+          "tags": [
+            "agents",
+            "security"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/KeygraphHQ/shannon"
         }
       ]
     },
@@ -140,6 +670,44 @@
           "purpose": "AI digital humans & avatars",
           "status": "idea",
           "url": "https://github.com/duixcom/Duix-Avatar"
+        },
+        {
+          "name": "Deep-Live-Cam",
+          "repo": "hacksider/Deep-Live-Cam",
+          "purpose": "Real-time face swap from one image",
+          "tags": [
+            "face-swap",
+            "deepfake"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/hacksider/Deep-Live-Cam"
+        },
+        {
+          "name": "Faceswap",
+          "repo": "deepfakes/faceswap",
+          "purpose": "Deepfake training and swapping",
+          "tags": [
+            "face-swap",
+            "deepfake"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/deepfakes/faceswap"
+        },
+        {
+          "name": "Manim",
+          "repo": "3b1b/manim",
+          "purpose": "Animation engine for explainer videos",
+          "tags": [
+            "animation"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/3b1b/manim"
         }
       ]
     },
@@ -169,6 +737,74 @@
           "purpose": "Text-to-speech",
           "status": "idea",
           "url": "https://github.com/resemble-ai/chatterbox"
+        },
+        {
+          "name": "Whisper",
+          "repo": "openai/whisper",
+          "purpose": "Speech recognition model",
+          "tags": [
+            "speech-to-text",
+            "model"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/openai/whisper"
+        },
+        {
+          "name": "GPT-SoVITS",
+          "repo": "bilibili/GPT-SoVITS",
+          "purpose": "Few-shot voice cloning TTS",
+          "tags": [
+            "tts",
+            "voice-cloning"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/bilibili/GPT-SoVITS"
+        },
+        {
+          "name": "Voicebox",
+          "repo": "jamiepine/voicebox",
+          "replaces": [
+            "ElevenLabs"
+          ],
+          "purpose": "AI voice studio (clone, dictate, create)",
+          "tags": [
+            "tts",
+            "voice-cloning"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/jamiepine/voicebox"
+        },
+        {
+          "name": "VibeVoice",
+          "repo": "microsoft/VibeVoice",
+          "purpose": "Frontier open voice AI",
+          "tags": [
+            "tts",
+            "speech"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/microsoft/VibeVoice"
+        },
+        {
+          "name": "whisper.cpp",
+          "repo": "ggml-org/whisper.cpp",
+          "purpose": "Whisper speech recognition in C/C++",
+          "tags": [
+            "speech-to-text",
+            "local"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/ggml-org/whisper.cpp"
         }
       ]
     },
@@ -253,6 +889,614 @@
           "purpose": "Email infrastructure",
           "status": "idea",
           "url": "https://github.com/coworkinc/mailflare"
+        },
+        {
+          "name": "Excalidraw",
+          "repo": "excalidraw/excalidraw",
+          "replaces": [
+            "Miro"
+          ],
+          "purpose": "Hand-drawn style whiteboard",
+          "tags": [
+            "whiteboard",
+            "diagrams"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/excalidraw/excalidraw"
+        },
+        {
+          "name": "Awesome Self-Hosted",
+          "repo": "awesome-selfhosted/awesome-selfhosted",
+          "purpose": "Directory of self-hostable software",
+          "tags": [
+            "self-hosted",
+            "list"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "No clear license",
+          "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+        },
+        {
+          "name": "Free for Dev",
+          "repo": "ripienaar/free-for-dev",
+          "purpose": "SaaS/PaaS/IaaS services with free tiers",
+          "tags": [
+            "saas",
+            "cost",
+            "list"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "No clear license",
+          "url": "https://github.com/ripienaar/free-for-dev"
+        },
+        {
+          "name": "AFFiNE",
+          "repo": "toeverything/AFFiNE",
+          "replaces": [
+            "Notion",
+            "Miro"
+          ],
+          "purpose": "Docs, whiteboard and database workspace",
+          "tags": [
+            "notes",
+            "whiteboard"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/toeverything/AFFiNE"
+        },
+        {
+          "name": "Plane",
+          "repo": "makeplane/plane",
+          "replaces": [
+            "Jira",
+            "Linear"
+          ],
+          "purpose": "Project management",
+          "tags": [
+            "project-management",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/makeplane/plane"
+        },
+        {
+          "name": "Twenty",
+          "repo": "twentyhq/twenty",
+          "replaces": [
+            "Salesforce"
+          ],
+          "purpose": "CRM",
+          "tags": [
+            "crm",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/twentyhq/twenty"
+        },
+        {
+          "name": "Odoo",
+          "repo": "odoo/odoo",
+          "replaces": [
+            "SAP",
+            "NetSuite"
+          ],
+          "purpose": "ERP and business apps suite",
+          "tags": [
+            "erp",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/odoo/odoo"
+        },
+        {
+          "name": "NocoDB",
+          "repo": "nocodb/nocodb",
+          "replaces": [
+            "Airtable"
+          ],
+          "purpose": "Spreadsheet database",
+          "tags": [
+            "database",
+            "no-code"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/nocodb/nocodb"
+        },
+        {
+          "name": "Stirling-PDF",
+          "repo": "Stirling-Tools/Stirling-PDF",
+          "replaces": [
+            "Adobe Acrobat"
+          ],
+          "purpose": "PDF editing toolkit",
+          "tags": [
+            "pdf",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/Stirling-Tools/Stirling-PDF"
+        },
+        {
+          "name": "Ghost",
+          "repo": "TryGhost/Ghost",
+          "replaces": [
+            "Substack"
+          ],
+          "purpose": "Publishing, newsletters and memberships",
+          "tags": [
+            "publishing",
+            "newsletter"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/TryGhost/Ghost"
+        },
+        {
+          "name": "Memos",
+          "repo": "usememos/memos",
+          "purpose": "Self-hosted quick notes",
+          "tags": [
+            "notes",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/usememos/memos"
+        },
+        {
+          "name": "Joplin",
+          "repo": "laurent22/joplin",
+          "replaces": [
+            "Evernote"
+          ],
+          "purpose": "Private note-taking with sync",
+          "tags": [
+            "notes"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/laurent22/joplin"
+        },
+        {
+          "name": "draw.io Desktop",
+          "repo": "jgraph/drawio-desktop",
+          "replaces": [
+            "Visio",
+            "Lucidchart"
+          ],
+          "purpose": "Diagram editor",
+          "tags": [
+            "diagrams"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/jgraph/drawio-desktop"
+        },
+        {
+          "name": "Metabase",
+          "repo": "metabase/metabase",
+          "replaces": [
+            "Tableau"
+          ],
+          "purpose": "Business intelligence and embedded analytics",
+          "tags": [
+            "bi",
+            "analytics"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/metabase/metabase"
+        },
+        {
+          "name": "Superset",
+          "repo": "apache/superset",
+          "replaces": [
+            "Tableau",
+            "Looker"
+          ],
+          "purpose": "Data exploration and dashboards",
+          "tags": [
+            "bi",
+            "analytics"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/apache/superset"
+        },
+        {
+          "name": "OpenBB",
+          "repo": "openbq-org/OpenBB",
+          "replaces": [
+            "Bloomberg Terminal"
+          ],
+          "purpose": "Financial data platform for analysts and agents",
+          "tags": [
+            "finance",
+            "data"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/openbq-org/OpenBB"
+        },
+        {
+          "name": "Qlib",
+          "repo": "microsoft/qlib",
+          "purpose": "AI quant investment platform",
+          "tags": [
+            "finance",
+            "quant"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/microsoft/qlib"
+        },
+        {
+          "name": "Freqtrade",
+          "repo": "freqtrade/freqtrade",
+          "purpose": "Crypto trading bot",
+          "tags": [
+            "finance",
+            "crypto",
+            "trading"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/freqtrade/freqtrade"
+        },
+        {
+          "name": "World Monitor",
+          "repo": "koala73/worldmonitor",
+          "purpose": "Real-time global intelligence dashboard and MCP",
+          "tags": [
+            "intelligence",
+            "dashboard",
+            "mcp"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/koala73/worldmonitor"
+        },
+        {
+          "name": "TrendRadar",
+          "repo": "sansan0/TrendRadar",
+          "purpose": "AI trend and public-opinion monitor",
+          "tags": [
+            "monitoring",
+            "marketing"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/sansan0/TrendRadar"
+        }
+      ]
+    },
+    {
+      "id": "coding-agents",
+      "title": "Coding Agents & Agentic Dev Workflow",
+      "projects": [
+        {
+          "name": "OpenCode",
+          "repo": "anomalyco/opencode",
+          "replaces": [
+            "Claude Code"
+          ],
+          "purpose": "Open-source coding agent",
+          "tags": [
+            "agents",
+            "coding"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/anomalyco/opencode"
+        },
+        {
+          "name": "Codex",
+          "repo": "openai/codex",
+          "purpose": "Terminal coding agent",
+          "tags": [
+            "agents",
+            "coding"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/openai/codex"
+        },
+        {
+          "name": "Gemini CLI",
+          "repo": "google-gemini/gemini-cli",
+          "purpose": "Terminal coding agent",
+          "tags": [
+            "agents",
+            "coding"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/google-gemini/gemini-cli"
+        },
+        {
+          "name": "Pi",
+          "repo": "earendil-works/pi",
+          "purpose": "Agent toolkit (LLM API, agent loop, coding CLI)",
+          "tags": [
+            "agents",
+            "coding",
+            "library"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/earendil-works/pi"
+        },
+        {
+          "name": "DeepSeek Harness",
+          "repo": "deepseek-ai/deepseek-harness",
+          "purpose": "Plugin-based agent harness",
+          "tags": [
+            "agents",
+            "harness"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "Developer preview, breaking changes expected",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        },
+        {
+          "name": "ECC",
+          "repo": "affaan-m/ECC",
+          "purpose": "Agent harness tuning (skills, memory, security)",
+          "tags": [
+            "agents",
+            "harness",
+            "skills"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/affaan-m/ECC"
+        },
+        {
+          "name": "Orca",
+          "repo": "stablyai/orca",
+          "purpose": "Run fleets of coding-agent bots from Slack, GitHub, phone",
+          "tags": [
+            "agents",
+            "orchestration"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/stablyai/orca"
+        },
+        {
+          "name": "T3 Code",
+          "repo": "pingdotgg/t3code",
+          "purpose": "Control Claude Code and Codex from any device",
+          "tags": [
+            "agents",
+            "coding"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/pingdotgg/t3code"
+        },
+        {
+          "name": "CC Switch",
+          "repo": "farion1231/cc-switch",
+          "purpose": "Desktop manager for coding-agent configs and providers",
+          "tags": [
+            "agents",
+            "desktop"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/farion1231/cc-switch"
+        },
+        {
+          "name": "Spec Kit",
+          "repo": "github/spec-kit",
+          "purpose": "Spec-driven development toolkit for agents",
+          "tags": [
+            "agents",
+            "coding"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/github/spec-kit"
+        },
+        {
+          "name": "OpenHands",
+          "repo": "OpenHands/OpenHands",
+          "replaces": [
+            "Devin"
+          ],
+          "purpose": "Autonomous software-development agent",
+          "tags": [
+            "agents",
+            "coding"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/OpenHands/OpenHands"
+        },
+        {
+          "name": "Cline",
+          "repo": "cline/cline",
+          "purpose": "Coding agent as IDE extension, CLI or SDK",
+          "tags": [
+            "agents",
+            "coding"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/cline/cline"
+        },
+        {
+          "name": "Goose",
+          "repo": "aaif-goose/goose",
+          "purpose": "Extensible local AI agent",
+          "tags": [
+            "agents",
+            "coding"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/aaif-goose/goose"
+        },
+        {
+          "name": "Open Interpreter",
+          "repo": "openinterpreter/openinterpreter",
+          "purpose": "Coding agent for open models",
+          "tags": [
+            "agents",
+            "coding",
+            "local"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/openinterpreter/openinterpreter"
+        },
+        {
+          "name": "Oh My OpenAgent",
+          "repo": "code-yeongyu/oh-my-openagent",
+          "purpose": "Agent harness add-on for OpenCode",
+          "tags": [
+            "agents",
+            "harness"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/code-yeongyu/oh-my-openagent"
+        },
+        {
+          "name": "Herdr",
+          "repo": "herdrdev/herdr",
+          "purpose": "Runtime for running coding agents",
+          "tags": [
+            "agents",
+            "orchestration"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/herdrdev/herdr"
+        },
+        {
+          "name": "Multica",
+          "repo": "multica-ai/multica",
+          "purpose": "Team workspace for coding agents",
+          "tags": [
+            "agents",
+            "orchestration"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/multica-ai/multica"
+        },
+        {
+          "name": "dsh-Go",
+          "repo": "ccch1mneyyy/dsh-Go",
+          "purpose": "DeepSeek Harness on your phone, with remote control of your PC",
+          "tags": [
+            "agents",
+            "mobile"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go"
+        },
+        {
+          "name": "Open Code Review",
+          "repo": "alibaba/open-code-review",
+          "purpose": "AI code review",
+          "tags": [
+            "agents",
+            "coding",
+            "review"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/alibaba/open-code-review"
+        },
+        {
+          "name": "OpenSpec",
+          "repo": "Fission-AI/OpenSpec",
+          "purpose": "Spec-driven development for coding agents",
+          "tags": [
+            "agents",
+            "coding"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/Fission-AI/OpenSpec"
+        },
+        {
+          "name": "BMAD Method",
+          "repo": "bmad-code-org/BMAD-METHOD",
+          "purpose": "Agile AI-driven development method",
+          "tags": [
+            "agents",
+            "coding"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/bmad-code-org/BMAD-METHOD"
         }
       ]
     },
@@ -312,6 +1556,827 @@
           ],
           "status": "idea",
           "url": "https://github.com/automattic/harper"
+        },
+        {
+          "name": "n8n",
+          "repo": "n8n-io/n8n",
+          "replaces": [
+            "Zapier"
+          ],
+          "purpose": "Workflow automation with AI",
+          "tags": [
+            "automation",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "Fair-code (Sustainable Use License), not OSI",
+          "url": "https://github.com/n8n-io/n8n"
+        },
+        {
+          "name": "Supabase",
+          "repo": "supabase/supabase",
+          "replaces": [
+            "Firebase"
+          ],
+          "purpose": "Postgres development platform",
+          "tags": [
+            "database",
+            "backend",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/supabase/supabase"
+        },
+        {
+          "name": "Firecrawl",
+          "repo": "firecrawl/firecrawl",
+          "purpose": "Web crawling and extraction for agents",
+          "tags": [
+            "scraping",
+            "agents"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/firecrawl/firecrawl"
+        },
+        {
+          "name": "MarkItDown",
+          "repo": "microsoft/markitdown",
+          "purpose": "Convert office docs and files to Markdown",
+          "tags": [
+            "documents",
+            "llm"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/microsoft/markitdown"
+        },
+        {
+          "name": "Playwright",
+          "repo": "microsoft/playwright",
+          "purpose": "Browser testing and automation",
+          "tags": [
+            "browser",
+            "testing"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/microsoft/playwright"
+        },
+        {
+          "name": "frp",
+          "repo": "fatedier/frp",
+          "replaces": [
+            "ngrok"
+          ],
+          "purpose": "Expose local servers behind NAT",
+          "tags": [
+            "networking",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/fatedier/frp"
+        },
+        {
+          "name": "Ghidra",
+          "repo": "NationalSecurityAgency/ghidra",
+          "purpose": "Software reverse engineering framework",
+          "tags": [
+            "reverse-engineering",
+            "security"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/NationalSecurityAgency/ghidra"
+        },
+        {
+          "name": "Public APIs",
+          "repo": "public-apis/public-apis",
+          "purpose": "List of free public APIs",
+          "tags": [
+            "apis",
+            "list"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/public-apis/public-apis"
+        },
+        {
+          "name": "Crawl4AI",
+          "repo": "unclecode/crawl4ai",
+          "purpose": "LLM-friendly web crawler",
+          "tags": [
+            "scraping",
+            "agents"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/unclecode/crawl4ai"
+        },
+        {
+          "name": "Scrapy",
+          "repo": "scrapy/scrapy",
+          "purpose": "Web crawling framework",
+          "tags": [
+            "scraping"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/scrapy/scrapy"
+        },
+        {
+          "name": "MinerU",
+          "repo": "opendatalab/MinerU",
+          "purpose": "PDFs and office docs to LLM-ready Markdown/JSON",
+          "tags": [
+            "documents",
+            "llm"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/opendatalab/MinerU"
+        },
+        {
+          "name": "Docling",
+          "repo": "docling-project/docling",
+          "purpose": "Document parsing for gen AI",
+          "tags": [
+            "documents",
+            "llm"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/docling-project/docling"
+        },
+        {
+          "name": "Tesseract",
+          "repo": "tesseract-ocr/tesseract",
+          "purpose": "OCR engine",
+          "tags": [
+            "ocr"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/tesseract-ocr/tesseract"
+        },
+        {
+          "name": "Screenshot to Code",
+          "repo": "abi/screenshot-to-code",
+          "purpose": "Turn screenshots into frontend code",
+          "tags": [
+            "ai",
+            "frontend"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/abi/screenshot-to-code"
+        },
+        {
+          "name": "Mermaid",
+          "repo": "mermaid-js/mermaid",
+          "purpose": "Diagrams from text",
+          "tags": [
+            "diagrams"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/mermaid-js/mermaid"
+        },
+        {
+          "name": "Hoppscotch",
+          "repo": "hoppscotch/hoppscotch",
+          "replaces": [
+            "Postman"
+          ],
+          "purpose": "API development tool",
+          "tags": [
+            "api"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/hoppscotch/hoppscotch"
+        },
+        {
+          "name": "code-server",
+          "repo": "coder/code-server",
+          "replaces": [
+            "GitHub Codespaces"
+          ],
+          "purpose": "VS Code in the browser",
+          "tags": [
+            "ide",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/coder/code-server"
+        },
+        {
+          "name": "Warp",
+          "repo": "warpdotdev/warp",
+          "purpose": "Agentic terminal",
+          "tags": [
+            "terminal",
+            "agents"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/warpdotdev/warp"
+        },
+        {
+          "name": "Coolify",
+          "repo": "coollabsio/coolify",
+          "replaces": [
+            "Vercel",
+            "Heroku",
+            "Netlify"
+          ],
+          "purpose": "Self-hostable PaaS",
+          "tags": [
+            "paas",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/coollabsio/coolify"
+        },
+        {
+          "name": "Appwrite",
+          "repo": "appwrite/appwrite",
+          "replaces": [
+            "Firebase"
+          ],
+          "purpose": "Backend cloud for apps and agents",
+          "tags": [
+            "backend",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/appwrite/appwrite"
+        },
+        {
+          "name": "Meilisearch",
+          "repo": "meilisearch/meilisearch",
+          "replaces": [
+            "Algolia"
+          ],
+          "purpose": "Hybrid AI search engine",
+          "tags": [
+            "search"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/meilisearch/meilisearch"
+        },
+        {
+          "name": "Gitea",
+          "repo": "go-gitea/gitea",
+          "replaces": [
+            "GitHub"
+          ],
+          "purpose": "Self-hosted Git service",
+          "tags": [
+            "git",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/go-gitea/gitea"
+        },
+        {
+          "name": "DBeaver",
+          "repo": "dbeaver/dbeaver",
+          "replaces": [
+            "DataGrip"
+          ],
+          "purpose": "Universal database client",
+          "tags": [
+            "database"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/dbeaver/dbeaver"
+        },
+        {
+          "name": "Uptime Kuma",
+          "repo": "louislam/uptime-kuma",
+          "replaces": [
+            "UptimeRobot"
+          ],
+          "purpose": "Self-hosted uptime monitoring",
+          "tags": [
+            "monitoring",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/louislam/uptime-kuma"
+        },
+        {
+          "name": "Grafana",
+          "repo": "grafana/grafana",
+          "replaces": [
+            "Datadog"
+          ],
+          "purpose": "Observability and dashboards",
+          "tags": [
+            "monitoring"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/grafana/grafana"
+        },
+        {
+          "name": "Netdata",
+          "repo": "netdata/netdata",
+          "replaces": [
+            "Datadog"
+          ],
+          "purpose": "Full-stack observability",
+          "tags": [
+            "monitoring"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/netdata/netdata"
+        },
+        {
+          "name": "Huginn",
+          "repo": "huginn/huginn",
+          "replaces": [
+            "IFTTT"
+          ],
+          "purpose": "Agents that monitor and act for you",
+          "tags": [
+            "automation",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/huginn/huginn"
+        },
+        {
+          "name": "PayloadsAllTheThings",
+          "repo": "swisskyrepo/PayloadsAllTheThings",
+          "purpose": "Web security payloads and bypasses",
+          "tags": [
+            "security",
+            "pentest",
+            "reference"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/swisskyrepo/PayloadsAllTheThings"
+        },
+        {
+          "name": "SecLists",
+          "repo": "danielmiessler/SecLists",
+          "purpose": "Security testing wordlists",
+          "tags": [
+            "security",
+            "pentest"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/danielmiessler/SecLists"
+        },
+        {
+          "name": "jadx",
+          "repo": "skylot/jadx",
+          "purpose": "Android DEX to Java decompiler",
+          "tags": [
+            "reverse-engineering"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/skylot/jadx"
+        },
+        {
+          "name": "x64dbg",
+          "repo": "x64dbg/x64dbg",
+          "purpose": "Windows debugger for reverse engineering",
+          "tags": [
+            "reverse-engineering"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/x64dbg/x64dbg"
+        },
+        {
+          "name": "ImHex",
+          "repo": "WerWolv/ImHex",
+          "purpose": "Hex editor for reverse engineers",
+          "tags": [
+            "reverse-engineering"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/WerWolv/ImHex"
+        },
+        {
+          "name": "Strapi",
+          "repo": "strapi/strapi",
+          "replaces": [
+            "Contentful"
+          ],
+          "purpose": "Headless CMS",
+          "tags": [
+            "cms",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/strapi/strapi"
+        }
+      ]
+    },
+    {
+      "id": "llm",
+      "title": "LLMs: Local Models, Inference, Gateways & Chat UIs",
+      "projects": [
+        {
+          "name": "Mesh-LLM",
+          "repo": "Mesh-LLM/mesh-llm",
+          "purpose": "Distributed AI/LLM",
+          "status": "idea",
+          "url": "https://github.com/Mesh-LLM/mesh-llm"
+        },
+        {
+          "name": "MiniMind",
+          "repo": "jingyaogong/minimind",
+          "purpose": "LLM training & learning",
+          "status": "idea",
+          "url": "https://github.com/jingyaogong/minimind"
+        },
+        {
+          "name": "Open WebUI",
+          "repo": "open-webui/open-webui",
+          "replaces": [
+            "ChatGPT"
+          ],
+          "purpose": "Self-hosted chat UI for local and API models",
+          "tags": [
+            "llm",
+            "chat",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "No clear license",
+          "url": "https://github.com/open-webui/open-webui"
+        },
+        {
+          "name": "Ollama",
+          "repo": "ollama/ollama",
+          "purpose": "Run open LLMs locally",
+          "tags": [
+            "llm",
+            "local"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/ollama/ollama"
+        },
+        {
+          "name": "llama.cpp",
+          "repo": "ggml-org/llama.cpp",
+          "purpose": "LLM inference in C/C++",
+          "tags": [
+            "llm",
+            "local",
+            "inference"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        },
+        {
+          "name": "LobeHub",
+          "repo": "lobehub/lobehub",
+          "purpose": "Team chat workspace with AI agents",
+          "tags": [
+            "agents",
+            "chat",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/lobehub/lobehub"
+        },
+        {
+          "name": "Cherry Studio",
+          "repo": "CherryHQ/cherry-studio",
+          "purpose": "Desktop AI workspace for models and agents",
+          "tags": [
+            "agents",
+            "chat",
+            "desktop"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/CherryHQ/cherry-studio"
+        },
+        {
+          "name": "AnythingLLM",
+          "repo": "Mintplex-Labs/anything-llm",
+          "replaces": [
+            "ChatGPT"
+          ],
+          "purpose": "Private all-in-one AI app with RAG and agents",
+          "tags": [
+            "agents",
+            "rag",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/Mintplex-Labs/anything-llm"
+        },
+        {
+          "name": "Odysseus",
+          "repo": "odysseus-dev/odysseus",
+          "purpose": "Self-hosted AI workspace for chat, agents, docs, email, calendar",
+          "tags": [
+            "agents",
+            "workspace",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/odysseus-dev/odysseus"
+        },
+        {
+          "name": "PrivateGPT",
+          "repo": "zylon-ai/private-gpt",
+          "purpose": "API layer for private AI on local models",
+          "tags": [
+            "llm",
+            "rag",
+            "local"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/zylon-ai/private-gpt"
+        },
+        {
+          "name": "LiteLLM",
+          "repo": "BerriAI/litellm",
+          "purpose": "AI gateway for 100+ LLM APIs",
+          "tags": [
+            "llm",
+            "gateway"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/BerriAI/litellm"
+        },
+        {
+          "name": "New API",
+          "repo": "QuantumNous/new-api",
+          "purpose": "Self-hosted LLM gateway",
+          "tags": [
+            "llm",
+            "gateway",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/QuantumNous/new-api"
+        },
+        {
+          "name": "OmniRoute",
+          "repo": "cheaper-inference/OmniRoute",
+          "purpose": "Gateway that combines providers' free tiers and your keys",
+          "tags": [
+            "llm",
+            "gateway",
+            "cost"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/cheaper-inference/OmniRoute"
+        },
+        {
+          "name": "FreeLLMAPI",
+          "repo": "tashfeenahmed/freellmapi",
+          "purpose": "Router over providers' free LLM tiers",
+          "tags": [
+            "llm",
+            "gateway",
+            "cost"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "Paid tier for live catalog",
+          "url": "https://github.com/tashfeenahmed/freellmapi"
+        },
+        {
+          "name": "Free Claude Code",
+          "repo": "Alishahryar1/free-claude-code",
+          "purpose": "Route coding harnesses to any model provider",
+          "tags": [
+            "agents",
+            "gateway"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/Alishahryar1/free-claude-code"
+        },
+        {
+          "name": "CLIProxyAPI",
+          "repo": "router-for-me/CLIProxyAPI",
+          "purpose": "Expose your coding-agent subscriptions as an API",
+          "tags": [
+            "agents",
+            "gateway"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "Uses your own subscriptions; may conflict with provider terms",
+          "url": "https://github.com/router-for-me/CLIProxyAPI"
+        },
+        {
+          "name": "Magpie",
+          "repo": "yetone/magpie",
+          "purpose": "Pool your AI plans across agents",
+          "tags": [
+            "agents",
+            "gateway"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "Uses your own subscriptions; may conflict with provider terms",
+          "url": "https://github.com/yetone/magpie"
+        },
+        {
+          "name": "vLLM",
+          "repo": "vllm-project/vllm",
+          "purpose": "High-throughput LLM serving",
+          "tags": [
+            "llm",
+            "inference"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/vllm-project/vllm"
+        },
+        {
+          "name": "LocalAI",
+          "repo": "mudler/LocalAI",
+          "replaces": [
+            "OpenAI API"
+          ],
+          "purpose": "Local engine for LLM, vision, voice and image models",
+          "tags": [
+            "llm",
+            "local",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/mudler/LocalAI"
+        },
+        {
+          "name": "Strata",
+          "repo": "Niko1221/Strata",
+          "purpose": "One-click big models on consumer hardware",
+          "tags": [
+            "llm",
+            "local"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "name": "Colibri",
+          "repo": "JustVugg/colibri",
+          "purpose": "MoE inference with GPU/CPU expert split",
+          "tags": [
+            "llm",
+            "inference"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/JustVugg/colibri"
+        },
+        {
+          "name": "Unsloth",
+          "repo": "unslothai/unsloth",
+          "purpose": "Local LLM fine-tuning and running",
+          "tags": [
+            "llm",
+            "training"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "name": "LlamaFactory",
+          "repo": "hiyouga/LlamaFactory",
+          "purpose": "Fine-tune 100+ LLMs and VLMs",
+          "tags": [
+            "llm",
+            "training"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/hiyouga/LlamaFactory"
+        },
+        {
+          "name": "nanochat",
+          "repo": "karpathy/nanochat",
+          "purpose": "Train a small ChatGPT for about $100",
+          "tags": [
+            "llm",
+            "training"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/karpathy/nanochat"
+        },
+        {
+          "name": "NextChat",
+          "repo": "ChatGPTNextWeb/NextChat",
+          "replaces": [
+            "ChatGPT"
+          ],
+          "purpose": "Lightweight cross-platform AI chat client",
+          "tags": [
+            "llm",
+            "chat"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/ChatGPTNextWeb/NextChat"
         }
       ]
     },
@@ -378,6 +2443,635 @@
           "purpose": "Interactive diagrams",
           "status": "idea",
           "url": "https://github.com/tt-a1i/archify"
+        },
+        {
+          "name": "ComfyUI",
+          "repo": "Comfy-Org/ComfyUI",
+          "purpose": "Node-based diffusion image and video generation",
+          "tags": [
+            "image",
+            "video",
+            "generative-ai"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/Comfy-Org/ComfyUI"
+        },
+        {
+          "name": "Open Design",
+          "repo": "nexu-io/open-design",
+          "purpose": "Local-first AI design agent workspace",
+          "tags": [
+            "design",
+            "agents"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/nexu-io/open-design"
+        },
+        {
+          "name": "MoneyPrinterTurbo",
+          "repo": "harry0703/MoneyPrinterTurbo",
+          "purpose": "Generate short videos from a topic with AI",
+          "tags": [
+            "video",
+            "generative-ai"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+        },
+        {
+          "name": "OpenCut",
+          "repo": "OpenCut-app/OpenCut",
+          "replaces": [
+            "CapCut"
+          ],
+          "purpose": "Video editor",
+          "tags": [
+            "video",
+            "editor"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/OpenCut-app/OpenCut"
+        },
+        {
+          "name": "Immich",
+          "repo": "immich-app/immich",
+          "replaces": [
+            "Google Photos"
+          ],
+          "purpose": "Self-hosted photo and video library",
+          "tags": [
+            "photos",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/immich-app/immich"
+        },
+        {
+          "name": "PhotoCraft",
+          "repo": "storytold/photocraft",
+          "replaces": [
+            "Photoshop"
+          ],
+          "purpose": "Photo editor in Rust",
+          "tags": [
+            "photo",
+            "editor"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/storytold/photocraft"
+        },
+        {
+          "name": "Upscayl",
+          "repo": "upscayl/upscayl",
+          "purpose": "AI image upscaler",
+          "tags": [
+            "image",
+            "ai"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/upscayl/upscayl"
+        },
+        {
+          "name": "OBS Studio",
+          "repo": "obsproject/obs-studio",
+          "purpose": "Live streaming and screen recording",
+          "tags": [
+            "video",
+            "streaming"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/obsproject/obs-studio"
+        },
+        {
+          "name": "Remotion",
+          "repo": "remotion-dev/remotion",
+          "purpose": "Programmatic video with React",
+          "tags": [
+            "video"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/remotion-dev/remotion"
+        },
+        {
+          "name": "Penpot",
+          "repo": "penpot/penpot",
+          "replaces": [
+            "Figma"
+          ],
+          "purpose": "Collaborative design platform",
+          "tags": [
+            "design"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/penpot/penpot"
+        },
+        {
+          "name": "Typst",
+          "repo": "typst/typst",
+          "replaces": [
+            "LaTeX"
+          ],
+          "purpose": "Markup-based typesetting",
+          "tags": [
+            "documents"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/typst/typst"
+        },
+        {
+          "name": "reveal.js",
+          "repo": "hakimel/reveal.js",
+          "replaces": [
+            "PowerPoint"
+          ],
+          "purpose": "HTML presentations",
+          "tags": [
+            "presentations"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/hakimel/reveal.js"
+        },
+        {
+          "name": "Jellyfin",
+          "repo": "jellyfin/jellyfin",
+          "replaces": [
+            "Plex"
+          ],
+          "purpose": "Self-hosted media server",
+          "tags": [
+            "media-server",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/jellyfin/jellyfin"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Agent Skills, Plugins, Prompts & Resources",
+      "projects": [
+        {
+          "name": "Superpowers",
+          "repo": "obra/superpowers",
+          "purpose": "Agent skills",
+          "status": "idea",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "name": "Humanizer",
+          "repo": "blader/humanizer",
+          "purpose": "Agent writing skill",
+          "status": "idea",
+          "url": "https://github.com/blader/humanizer"
+        },
+        {
+          "name": "Last30days-skill",
+          "repo": "mvanhorn/last30days-skill",
+          "purpose": "AI-powered research",
+          "status": "idea",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "name": "SkillSpector",
+          "repo": "NVIDIA/SkillSpector",
+          "purpose": "Agent skills scanner",
+          "status": "idea",
+          "url": "https://github.com/NVIDIA/SkillSpector"
+        },
+        {
+          "name": "Gstack",
+          "repo": "garrytan/gstack",
+          "purpose": "Code QA & development",
+          "status": "idea",
+          "url": "https://github.com/garrytan/gstack"
+        },
+        {
+          "name": "Matt Pocock Skills",
+          "repo": "mattpocock/skills",
+          "purpose": "Engineering skills for coding agents",
+          "tags": [
+            "agents",
+            "skills"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/mattpocock/skills"
+        },
+        {
+          "name": "Anthropic Skills",
+          "repo": "anthropics/skills",
+          "purpose": "Official Agent Skills examples",
+          "tags": [
+            "agents",
+            "skills"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "No clear license",
+          "url": "https://github.com/anthropics/skills"
+        },
+        {
+          "name": "Addy Osmani Agent Skills",
+          "repo": "addyosmani/agent-skills",
+          "purpose": "Production engineering skills for coding agents",
+          "tags": [
+            "agents",
+            "skills"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/addyosmani/agent-skills"
+        },
+        {
+          "name": "Ponytail",
+          "repo": "DietrichGebert/ponytail",
+          "purpose": "Skill that makes agents write less code",
+          "tags": [
+            "agents",
+            "skills"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        },
+        {
+          "name": "Caveman",
+          "repo": "JuliusBrussee/caveman",
+          "purpose": "Skill and proxy to cut agent token use",
+          "tags": [
+            "agents",
+            "skills",
+            "cost"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/JuliusBrussee/caveman"
+        },
+        {
+          "name": "UI UX Pro Max",
+          "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "purpose": "UI/UX design skill for agents",
+          "tags": [
+            "agents",
+            "skills",
+            "design"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        },
+        {
+          "name": "Taste Skill",
+          "repo": "Leonxlnx/taste-skill",
+          "purpose": "Art-direction skills for coding agents",
+          "tags": [
+            "agents",
+            "skills",
+            "design"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/Leonxlnx/taste-skill"
+        },
+        {
+          "name": "Impeccable",
+          "repo": "pbakaus/impeccable",
+          "purpose": "Design vocabulary and review commands for agents",
+          "tags": [
+            "agents",
+            "skills",
+            "design"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "name": "Awesome DESIGN.md",
+          "repo": "VoltAgent/awesome-design-md",
+          "purpose": "DESIGN.md files from brand design systems for agents",
+          "tags": [
+            "agents",
+            "design",
+            "list"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/VoltAgent/awesome-design-md"
+        },
+        {
+          "name": "Awesome LLM Apps",
+          "repo": "Shubhamsaboo/awesome-llm-apps",
+          "purpose": "100+ runnable agent, skill and RAG apps",
+          "tags": [
+            "agents",
+            "list"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
+        },
+        {
+          "name": "prompts.chat",
+          "repo": "f/prompts.chat",
+          "purpose": "Community prompt library",
+          "tags": [
+            "llm",
+            "prompts"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "No clear license",
+          "url": "https://github.com/f/prompts.chat"
+        },
+        {
+          "name": "AI System Prompts",
+          "repo": "x1xhlol/system-prompts-and-models-of-ai-tools",
+          "purpose": "Collected system prompts of commercial AI tools",
+          "tags": [
+            "llm",
+            "prompts",
+            "reference"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools"
+        },
+        {
+          "name": "Security Audit Skill",
+          "repo": "cloudflare/security-audit-skill",
+          "purpose": "Multi-phase security audit skill",
+          "tags": [
+            "agents",
+            "skills",
+            "security"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/cloudflare/security-audit-skill"
+        },
+        {
+          "name": "Hallmark",
+          "repo": "Nutlope/hallmark",
+          "purpose": "Anti-AI-slop design skill",
+          "tags": [
+            "agents",
+            "skills",
+            "design"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/Nutlope/hallmark"
+        },
+        {
+          "name": "Emil Kowalski Skills",
+          "repo": "emilkowalski/skills",
+          "purpose": "Design and engineering skills",
+          "tags": [
+            "agents",
+            "skills",
+            "design"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/emilkowalski/skills"
+        },
+        {
+          "name": "Marketing Skills",
+          "repo": "coreyhaines31/marketingskills",
+          "purpose": "Marketing skills (CRO, copy, SEO, analytics)",
+          "tags": [
+            "agents",
+            "skills",
+            "marketing"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/coreyhaines31/marketingskills"
+        },
+        {
+          "name": "Academic Research Skills",
+          "repo": "Imbad0202/academic-research-skills",
+          "purpose": "Research-to-paper skills",
+          "tags": [
+            "agents",
+            "skills",
+            "research"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/Imbad0202/academic-research-skills"
+        },
+        {
+          "name": "Scientific Agent Skills",
+          "repo": "K-Dense-AI/scientific-agent-skills",
+          "purpose": "Science skills library",
+          "tags": [
+            "agents",
+            "skills",
+            "research"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
+        },
+        {
+          "name": "Nature Skills",
+          "repo": "Yuan1z0825/nature-skills",
+          "purpose": "Academic writing and figure skills",
+          "tags": [
+            "agents",
+            "skills",
+            "research"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/Yuan1z0825/nature-skills"
+        },
+        {
+          "name": "Obsidian Skills",
+          "repo": "obsidianmd/obsidian-skills",
+          "purpose": "Teach agents Obsidian and open formats",
+          "tags": [
+            "agents",
+            "skills",
+            "notes"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/obsidianmd/obsidian-skills"
+        },
+        {
+          "name": "Claude Plugins Official",
+          "repo": "anthropics/claude-plugins-official",
+          "purpose": "Official Claude Code plugin directory",
+          "tags": [
+            "agents",
+            "plugins"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/anthropics/claude-plugins-official"
+        },
+        {
+          "name": "Agentic Awesome Skills",
+          "repo": "sickn33/agentic-awesome-skills",
+          "purpose": "3,800+ agent skills",
+          "tags": [
+            "agents",
+            "skills",
+            "list"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        },
+        {
+          "name": "Awesome Claude Skills",
+          "repo": "ComposioHQ/awesome-claude-skills",
+          "purpose": "Curated Claude skills",
+          "tags": [
+            "agents",
+            "skills",
+            "list"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/ComposioHQ/awesome-claude-skills"
+        },
+        {
+          "name": "Awesome OpenClaw Skills",
+          "repo": "VoltAgent/awesome-openclaw-skills",
+          "purpose": "Categorized OpenClaw skills",
+          "tags": [
+            "agents",
+            "skills",
+            "list"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/VoltAgent/awesome-openclaw-skills"
+        },
+        {
+          "name": "Awesome Claude Code",
+          "repo": "hesreallyhim/awesome-claude-code",
+          "purpose": "Curated Claude Code resources",
+          "tags": [
+            "agents",
+            "list"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/hesreallyhim/awesome-claude-code"
+        },
+        {
+          "name": "Awesome MCP Servers",
+          "repo": "punkpeye/awesome-mcp-servers",
+          "purpose": "Curated MCP servers",
+          "tags": [
+            "agents",
+            "mcp",
+            "list"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/punkpeye/awesome-mcp-servers"
+        },
+        {
+          "name": "Claude Code Best Practice",
+          "repo": "shanraisshan/claude-code-best-practice",
+          "purpose": "Agentic engineering practices for Claude Code",
+          "tags": [
+            "agents",
+            "guide"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice"
+        },
+        {
+          "name": "Claude Cookbooks",
+          "repo": "anthropics/claude-cookbooks",
+          "purpose": "Claude API recipes",
+          "tags": [
+            "llm",
+            "reference"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/anthropics/claude-cookbooks"
+        },
+        {
+          "name": "OpenAI Cookbook",
+          "repo": "openai/openai-cookbook",
+          "purpose": "OpenAI API recipes",
+          "tags": [
+            "llm",
+            "reference"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/openai/openai-cookbook"
         }
       ]
     },
@@ -419,6 +3113,254 @@
           "purpose": "Creative tool",
           "status": "idea",
           "url": "https://github.com/baarai/artex"
+        },
+        {
+          "name": "RustDesk",
+          "repo": "rustdesk/rustdesk",
+          "replaces": [
+            "TeamViewer"
+          ],
+          "purpose": "Self-hostable remote desktop",
+          "tags": [
+            "remote-desktop",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/rustdesk/rustdesk"
+        },
+        {
+          "name": "PowerToys",
+          "repo": "microsoft/PowerToys",
+          "purpose": "Windows productivity utilities",
+          "tags": [
+            "windows",
+            "desktop"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/microsoft/PowerToys"
+        },
+        {
+          "name": "Sherlock",
+          "repo": "sherlock-project/sherlock",
+          "purpose": "Find accounts by username across social networks",
+          "tags": [
+            "osint",
+            "security"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "url": "https://github.com/sherlock-project/sherlock"
+        },
+        {
+          "name": "RuView",
+          "repo": "ruvnet/RuView",
+          "purpose": "WiFi-based presence and vital-sign sensing",
+          "tags": [
+            "sensing",
+            "iot",
+            "home-assistant"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "Needs ESP32 hardware; unsure it fits the catalog",
+          "url": "https://github.com/ruvnet/RuView"
+        },
+        {
+          "name": "Home Assistant",
+          "repo": "home-assistant/core",
+          "purpose": "Local home automation",
+          "tags": [
+            "home-automation",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/home-assistant/core"
+        },
+        {
+          "name": "Syncthing",
+          "repo": "syncthing/syncthing",
+          "replaces": [
+            "Dropbox"
+          ],
+          "purpose": "Continuous file sync",
+          "tags": [
+            "sync",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/syncthing/syncthing"
+        },
+        {
+          "name": "rclone",
+          "repo": "rclone/rclone",
+          "purpose": "Sync files to any cloud storage",
+          "tags": [
+            "sync",
+            "cloud"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/rclone/rclone"
+        },
+        {
+          "name": "AList",
+          "repo": "AlistGo/alist",
+          "purpose": "File list and WebDAV over many storages",
+          "tags": [
+            "storage",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/AlistGo/alist"
+        },
+        {
+          "name": "Vaultwarden",
+          "repo": "dani-garcia/vaultwarden",
+          "replaces": [
+            "1Password",
+            "Bitwarden"
+          ],
+          "purpose": "Bitwarden-compatible password server",
+          "tags": [
+            "passwords",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/dani-garcia/vaultwarden"
+        },
+        {
+          "name": "Pi-hole",
+          "repo": "pi-hole/pi-hole",
+          "purpose": "Network-wide ad blocking",
+          "tags": [
+            "adblock",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/pi-hole/pi-hole"
+        },
+        {
+          "name": "uBlock Origin",
+          "repo": "gorhill/uBlock",
+          "purpose": "Browser content blocker",
+          "tags": [
+            "adblock",
+            "browser"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/gorhill/uBlock"
+        },
+        {
+          "name": "Ventoy",
+          "repo": "ventoy/Ventoy",
+          "purpose": "Multi-ISO bootable USB",
+          "tags": [
+            "boot",
+            "usb"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/ventoy/Ventoy"
+        },
+        {
+          "name": "Windows in Docker",
+          "repo": "dockur/windows",
+          "purpose": "Run Windows in a Docker container",
+          "tags": [
+            "windows",
+            "docker"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/dockur/windows"
+        },
+        {
+          "name": "WinUtil",
+          "repo": "ChrisTitusTech/winutil",
+          "purpose": "Windows installs, tweaks and fixes",
+          "tags": [
+            "windows"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/ChrisTitusTech/winutil"
+        },
+        {
+          "name": "Win11Debloat",
+          "repo": "Raphire/Win11Debloat",
+          "purpose": "Remove Windows bloat",
+          "tags": [
+            "windows"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/Raphire/Win11Debloat"
+        },
+        {
+          "name": "Mole",
+          "repo": "tw93/Mole",
+          "replaces": [
+            "CleanMyMac"
+          ],
+          "purpose": "Mac and PC cleaner",
+          "tags": [
+            "cleanup",
+            "desktop"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/tw93/Mole"
+        },
+        {
+          "name": "Pake",
+          "repo": "tw93/Pake",
+          "purpose": "Turn websites into desktop apps",
+          "tags": [
+            "desktop"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "url": "https://github.com/tw93/Pake"
+        },
+        {
+          "name": "CleanYourTV",
+          "repo": "Gathin23/cleanyourtv",
+          "purpose": "Debloat Android and Google TV",
+          "tags": [
+            "android",
+            "tv"
+          ],
+          "status": "candidate",
+          "found": "2026-12-18",
+          "via": "search: stars:50000..100000",
+          "notes": "No clear license",
+          "url": "https://github.com/Gathin23/cleanyourtv"
         }
       ]
     }

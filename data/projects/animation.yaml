@@ -21,3 +21,24 @@ projects:
   - name: Duix Avatar
     repo: duixcom/Duix-Avatar
     purpose: AI digital humans & avatars
+  - name: Deep-Live-Cam
+    repo: hacksider/Deep-Live-Cam
+    purpose: "Real-time face swap from one image"
+    tags: [face-swap, deepfake]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Faceswap
+    repo: deepfakes/faceswap
+    purpose: "Deepfake training and swapping"
+    tags: [face-swap, deepfake]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Manim
+    repo: 3b1b/manim
+    purpose: "Animation engine for explainer videos"
+    tags: [animation]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"

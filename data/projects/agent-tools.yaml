@@ -1,0 +1,157 @@
+title: "Agent Tooling: Memory, RAG, Context, Browser & MCP"
+projects:
+  - name: Browser Use
+    repo: browser-use/browser-use
+    purpose: Browser automation for AI agents
+    tags: [agents, browser]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Agent-Reach
+    repo: Panniantong/Agent-Reach
+    purpose: Let agents read and search social sites and the web
+    tags: [agents, research]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Claude-Mem
+    repo: thedotmack/claude-mem
+    purpose: Persistent memory across agent sessions
+    tags: [agents, memory]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Graphify
+    repo: Graphify-Labs/graphify
+    purpose: Codebase and docs as a queryable knowledge graph
+    tags: [agents, knowledge-graph]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: REA
+    repo: morluto/rea
+    purpose: Agent tools to reverse engineer apps and binaries
+    tags: [agents, reverse-engineering, skills]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: LlamaIndex
+    repo: run-llama/llama_index
+    purpose: "Document processing and RAG framework for agents"
+    tags: [agents, rag, library]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: RAGFlow
+    repo: infiniflow/ragflow
+    purpose: "RAG engine with deep document understanding"
+    tags: [rag, agents, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Serviette
+    repo: pathwaycom/serviette
+    purpose: "No-code RAG server synced with your documents"
+    tags: [rag, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Craft Anything
+    repo: storytold/craft-anything
+    purpose: "Agent tooling to understand how software works and rebuild it"
+    tags: [agents, reverse-engineering]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: CLI-Anything
+    repo: HKUDS/CLI-Anything
+    purpose: "Make any software agent-usable via generated CLIs"
+    tags: [agents, tools]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Mem0
+    repo: mem0ai/mem0
+    purpose: "Memory layer for AI agents"
+    tags: [agents, memory]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Hindsight
+    repo: hindsightai/hindsight
+    purpose: "Agent memory that learns"
+    tags: [agents, memory]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: MemPalace
+    repo: MemPalace/mempalace
+    purpose: "AI memory system"
+    tags: [agents, memory]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Understand-Anything
+    repo: KnowifyLab/Understand-Anything
+    purpose: "Interactive knowledge graph of any codebase"
+    tags: [agents, knowledge-graph]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: CodeGraph
+    repo: colbymchenry/codegraph
+    purpose: "Pre-indexed code graph for coding agents"
+    tags: [agents, knowledge-graph]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Codebase Memory MCP
+    repo: DeusData/codebase-memory-mcp
+    purpose: "Local code intelligence for agents"
+    tags: [agents, mcp, knowledge-graph]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Context7
+    repo: upstash/context7
+    purpose: "Up-to-date library docs for agents"
+    tags: [agents, mcp, docs]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: MCP Reference Servers
+    repo: modelcontextprotocol/servers
+    purpose: "Reference MCP servers"
+    tags: [agents, mcp]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Chrome DevTools MCP
+    repo: ChromeDevTools/chrome-devtools-mcp
+    purpose: "Chrome DevTools for coding agents"
+    tags: [agents, mcp, browser]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Agent Browser
+    repo: vercel-labs/agent-browser
+    purpose: "Browser automation CLI for agents"
+    tags: [agents, browser]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: RTK
+    repo: rtk-ai/rtk
+    purpose: "CLI proxy that cuts LLM tokens on dev commands"
+    tags: [agents, cost]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Headroom
+    repo: headroomlabs-ai/headroom
+    purpose: "Compress tool output and context before the LLM"
+    tags: [agents, cost]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"

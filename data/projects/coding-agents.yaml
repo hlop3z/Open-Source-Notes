@@ -1,0 +1,155 @@
+title: Coding Agents & Agentic Dev Workflow
+projects:
+  - name: OpenCode
+    repo: anomalyco/opencode
+    replaces: [Claude Code]
+    purpose: Open-source coding agent
+    tags: [agents, coding]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Codex
+    repo: openai/codex
+    purpose: Terminal coding agent
+    tags: [agents, coding]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Gemini CLI
+    repo: google-gemini/gemini-cli
+    purpose: Terminal coding agent
+    tags: [agents, coding]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Pi
+    repo: earendil-works/pi
+    purpose: Agent toolkit (LLM API, agent loop, coding CLI)
+    tags: [agents, coding, library]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: DeepSeek Harness
+    repo: deepseek-ai/deepseek-harness
+    purpose: Plugin-based agent harness
+    tags: [agents, harness]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: Developer preview, breaking changes expected
+  - name: ECC
+    repo: affaan-m/ECC
+    purpose: Agent harness tuning (skills, memory, security)
+    tags: [agents, harness, skills]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Orca
+    repo: stablyai/orca
+    purpose: Run fleets of coding-agent bots from Slack, GitHub, phone
+    tags: [agents, orchestration]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: T3 Code
+    repo: pingdotgg/t3code
+    purpose: Control Claude Code and Codex from any device
+    tags: [agents, coding]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: CC Switch
+    repo: farion1231/cc-switch
+    purpose: Desktop manager for coding-agent configs and providers
+    tags: [agents, desktop]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Spec Kit
+    repo: github/spec-kit
+    purpose: Spec-driven development toolkit for agents
+    tags: [agents, coding]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: OpenHands
+    repo: OpenHands/OpenHands
+    replaces: [Devin]
+    purpose: "Autonomous software-development agent"
+    tags: [agents, coding]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Cline
+    repo: cline/cline
+    purpose: "Coding agent as IDE extension, CLI or SDK"
+    tags: [agents, coding]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Goose
+    repo: aaif-goose/goose
+    purpose: "Extensible local AI agent"
+    tags: [agents, coding]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Open Interpreter
+    repo: openinterpreter/openinterpreter
+    purpose: "Coding agent for open models"
+    tags: [agents, coding, local]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Oh My OpenAgent
+    repo: code-yeongyu/oh-my-openagent
+    purpose: "Agent harness add-on for OpenCode"
+    tags: [agents, harness]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Herdr
+    repo: herdrdev/herdr
+    purpose: "Runtime for running coding agents"
+    tags: [agents, orchestration]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Multica
+    repo: multica-ai/multica
+    purpose: "Team workspace for coding agents"
+    tags: [agents, orchestration]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: dsh-Go
+    repo: ccch1mneyyy/dsh-Go
+    purpose: "DeepSeek Harness on your phone, with remote control of your PC"
+    tags: [agents, mobile]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Open Code Review
+    repo: alibaba/open-code-review
+    purpose: "AI code review"
+    tags: [agents, coding, review]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: OpenSpec
+    repo: Fission-AI/OpenSpec
+    purpose: "Spec-driven development for coding agents"
+    tags: [agents, coding]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: BMAD Method
+    repo: bmad-code-org/BMAD-METHOD
+    purpose: "Agile AI-driven development method"
+    tags: [agents, coding]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license

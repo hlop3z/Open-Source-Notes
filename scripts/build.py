@@ -65,7 +65,7 @@ def main():
     sources = load(DATA / "sources.yaml")
     DIST.mkdir(exist_ok=True)
     catalog = {"categories": cats, "sources": sources["sources"]}
-    (DIST / "catalog.json").write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (DIST / "catalog.json").write_text(json.dumps(catalog, indent=2, ensure_ascii=False, default=str) + "\n", encoding="utf-8")
     (DIST / "CATALOG.md").write_text(to_markdown(cats, sources), encoding="utf-8")
     print(f"{sum(len(c['projects']) for c in cats)} projects in {len(cats)} categories -> dist/")
 

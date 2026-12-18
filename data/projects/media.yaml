@@ -24,3 +24,102 @@ projects:
   - name: Archify
     repo: tt-a1i/archify
     purpose: Interactive diagrams
+  - name: ComfyUI
+    repo: Comfy-Org/ComfyUI
+    purpose: Node-based diffusion image and video generation
+    tags: [image, video, generative-ai]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Open Design
+    repo: nexu-io/open-design
+    purpose: Local-first AI design agent workspace
+    tags: [design, agents]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: MoneyPrinterTurbo
+    repo: harry0703/MoneyPrinterTurbo
+    purpose: Generate short videos from a topic with AI
+    tags: [video, generative-ai]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: OpenCut
+    repo: OpenCut-app/OpenCut
+    replaces: [CapCut]
+    purpose: Video editor
+    tags: [video, editor]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Immich
+    repo: immich-app/immich
+    replaces: [Google Photos]
+    purpose: Self-hosted photo and video library
+    tags: [photos, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: PhotoCraft
+    repo: storytold/photocraft
+    replaces: [Photoshop]
+    purpose: "Photo editor in Rust"
+    tags: [photo, editor]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Upscayl
+    repo: upscayl/upscayl
+    purpose: "AI image upscaler"
+    tags: [image, ai]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: OBS Studio
+    repo: obsproject/obs-studio
+    purpose: "Live streaming and screen recording"
+    tags: [video, streaming]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Remotion
+    repo: remotion-dev/remotion
+    purpose: "Programmatic video with React"
+    tags: [video]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Penpot
+    repo: penpot/penpot
+    replaces: [Figma]
+    purpose: "Collaborative design platform"
+    tags: [design]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Typst
+    repo: typst/typst
+    replaces: [LaTeX]
+    purpose: "Markup-based typesetting"
+    tags: [documents]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: reveal.js
+    repo: hakimel/reveal.js
+    replaces: [PowerPoint]
+    purpose: "HTML presentations"
+    tags: [presentations]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Jellyfin
+    repo: jellyfin/jellyfin
+    replaces: [Plex]
+    purpose: "Self-hosted media server"
+    tags: [media-server, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"

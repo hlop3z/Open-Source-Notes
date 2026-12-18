@@ -9,3 +9,39 @@ projects:
   - name: Chatterbox
     repo: resemble-ai/chatterbox
     purpose: Text-to-speech
+  - name: Whisper
+    repo: openai/whisper
+    purpose: Speech recognition model
+    tags: [speech-to-text, model]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: GPT-SoVITS
+    repo: bilibili/GPT-SoVITS
+    purpose: "Few-shot voice cloning TTS"
+    tags: [tts, voice-cloning]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Voicebox
+    repo: jamiepine/voicebox
+    replaces: [ElevenLabs]
+    purpose: "AI voice studio (clone, dictate, create)"
+    tags: [tts, voice-cloning]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: VibeVoice
+    repo: microsoft/VibeVoice
+    purpose: "Frontier open voice AI"
+    tags: [tts, speech]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: whisper.cpp
+    repo: ggml-org/whisper.cpp
+    purpose: "Whisper speech recognition in C/C++"
+    tags: [speech-to-text, local]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"

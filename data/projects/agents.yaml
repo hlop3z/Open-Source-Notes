@@ -1,4 +1,4 @@
-title: AI, Agents & LLMs
+title: AI Agents & Frameworks
 projects:
   - name: Open Generative AI
     repo: anil-matcha/open-generative-ai
@@ -10,27 +10,157 @@ projects:
     repo: Fosowl/agenticSeek
     replaces: [Manus AI]
     purpose: Local autonomous agent
-  - name: Mesh-LLM
-    repo: Mesh-LLM/mesh-llm
-    purpose: Distributed AI/LLM
-  - name: MiniMind
-    repo: jingyaogong/minimind
-    purpose: LLM training & learning
-  - name: Superpowers
-    repo: obra/superpowers
-    purpose: Agent skills
-  - name: Humanizer
-    repo: blader/humanizer
-    purpose: Agent writing skill
-  - name: Last30days-skill
-    repo: mvanhorn/last30days-skill
-    purpose: AI-powered research
-  - name: SkillSpector
-    repo: NVIDIA/SkillSpector
-    purpose: Agent skills scanner
-  - name: Gstack
-    repo: garrytan/gstack
-    purpose: Code QA & development
   - name: Vane
     repo: ItzCrazyKns/Vane
     purpose: AI search engine
+  - name: OpenClaw
+    repo: openclaw/openclaw
+    purpose: Personal AI agent for any OS
+    tags: [agents, assistant]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Hermes Agent
+    repo: NousResearch/hermes-agent
+    purpose: Self-improving personal agent
+    tags: [agents, assistant]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: No clear license
+  - name: AutoGPT
+    repo: Significant-Gravitas/AutoGPT
+    purpose: Autonomous agent platform for business tasks
+    tags: [agents, automation]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: No clear license
+  - name: Dify
+    repo: langgenius/dify
+    purpose: Agentic workflow and RAG platform
+    tags: [agents, workflows, rag, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: No clear license (custom Dify license)
+  - name: Langflow
+    repo: langflow-ai/langflow
+    purpose: Visual builder for agents and workflows
+    tags: [agents, workflows]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: LangChain
+    repo: langchain-ai/langchain
+    purpose: Agent engineering framework
+    tags: [agents, library]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: TradingAgents
+    repo: TauricResearch/TradingAgents
+    purpose: Multi-agent financial research and trading
+    tags: [agents, finance]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: OpenManus
+    repo: FoundationAgents/OpenManus
+    replaces: [Manus AI]
+    purpose: "General-purpose autonomous agent"
+    tags: [agents]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: DeerFlow
+    repo: bytedance/deer-flow
+    purpose: "Long-horizon research and coding super-agent harness"
+    tags: [agents, research]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Ruflo
+    repo: ruvnet/ruflo
+    purpose: "Multi-agent swarm orchestration"
+    tags: [agents, orchestration]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: CrewAI
+    repo: crewAIInc/crewAI
+    purpose: "Role-based multi-agent framework"
+    tags: [agents, library]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Nanobot
+    repo: HKUDS/nanobot
+    purpose: "Lightweight personal agent"
+    tags: [agents, assistant]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: AIRI
+    repo: moeru-ai/airi
+    purpose: "Self-hosted AI companion with avatar and voice"
+    tags: [agents, companion]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: DeepTutor
+    repo: HKUDS/DeepTutor
+    purpose: "Personalized AI tutoring"
+    tags: [agents, education]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: MiroFish
+    repo: 666ghj/MiroFish
+    purpose: "Swarm-intelligence prediction engine"
+    tags: [agents, simulation]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Career-Ops
+    repo: career-ops-hq/career-ops
+    purpose: "AI job search agent"
+    tags: [agents, jobs]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: AI Job Search
+    repo: ai-job-search-dev/ai-job-search
+    purpose: "Local AI job application framework"
+    tags: [agents, jobs]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: AI Hedge Fund
+    repo: virattt/ai-hedge-fund
+    purpose: "Multi-agent investing team"
+    tags: [agents, finance]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Daily Stock Analysis
+    repo: ZhuLinsen/daily_stock_analysis
+    purpose: "LLM stock analysis with news and alerts"
+    tags: [agents, finance]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Strix
+    repo: usestrix/strix
+    purpose: "AI penetration testing"
+    tags: [agents, security]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Shannon
+    repo: KeygraphHQ/shannon
+    purpose: "AI pentester for web apps and APIs"
+    tags: [agents, security]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"

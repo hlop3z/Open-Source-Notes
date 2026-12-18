@@ -30,3 +30,166 @@ projects:
   - name: Mailflare
     repo: coworkinc/mailflare
     purpose: Email infrastructure
+  - name: Excalidraw
+    repo: excalidraw/excalidraw
+    replaces: [Miro]
+    purpose: Hand-drawn style whiteboard
+    tags: [whiteboard, diagrams]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Awesome Self-Hosted
+    repo: awesome-selfhosted/awesome-selfhosted
+    purpose: Directory of self-hostable software
+    tags: [self-hosted, list]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: No clear license
+  - name: Free for Dev
+    repo: ripienaar/free-for-dev
+    purpose: SaaS/PaaS/IaaS services with free tiers
+    tags: [saas, cost, list]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: No clear license
+  - name: AFFiNE
+    repo: toeverything/AFFiNE
+    replaces: [Notion, Miro]
+    purpose: "Docs, whiteboard and database workspace"
+    tags: [notes, whiteboard]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Plane
+    repo: makeplane/plane
+    replaces: [Jira, Linear]
+    purpose: "Project management"
+    tags: [project-management, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Twenty
+    repo: twentyhq/twenty
+    replaces: [Salesforce]
+    purpose: "CRM"
+    tags: [crm, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Odoo
+    repo: odoo/odoo
+    replaces: [SAP, NetSuite]
+    purpose: "ERP and business apps suite"
+    tags: [erp, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: NocoDB
+    repo: nocodb/nocodb
+    replaces: [Airtable]
+    purpose: "Spreadsheet database"
+    tags: [database, no-code]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Stirling-PDF
+    repo: Stirling-Tools/Stirling-PDF
+    replaces: [Adobe Acrobat]
+    purpose: "PDF editing toolkit"
+    tags: [pdf, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Ghost
+    repo: TryGhost/Ghost
+    replaces: [Substack]
+    purpose: "Publishing, newsletters and memberships"
+    tags: [publishing, newsletter]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Memos
+    repo: usememos/memos
+    purpose: "Self-hosted quick notes"
+    tags: [notes, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Joplin
+    repo: laurent22/joplin
+    replaces: [Evernote]
+    purpose: "Private note-taking with sync"
+    tags: [notes]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: draw.io Desktop
+    repo: jgraph/drawio-desktop
+    replaces: [Visio, Lucidchart]
+    purpose: "Diagram editor"
+    tags: [diagrams]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Metabase
+    repo: metabase/metabase
+    replaces: [Tableau]
+    purpose: "Business intelligence and embedded analytics"
+    tags: [bi, analytics]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Superset
+    repo: apache/superset
+    replaces: [Tableau, Looker]
+    purpose: "Data exploration and dashboards"
+    tags: [bi, analytics]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: OpenBB
+    repo: openbq-org/OpenBB
+    replaces: [Bloomberg Terminal]
+    purpose: "Financial data platform for analysts and agents"
+    tags: [finance, data]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Qlib
+    repo: microsoft/qlib
+    purpose: "AI quant investment platform"
+    tags: [finance, quant]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Freqtrade
+    repo: freqtrade/freqtrade
+    purpose: "Crypto trading bot"
+    tags: [finance, crypto, trading]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: World Monitor
+    repo: koala73/worldmonitor
+    purpose: "Real-time global intelligence dashboard and MCP"
+    tags: [intelligence, dashboard, mcp]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: TrendRadar
+    repo: sansan0/TrendRadar
+    purpose: "AI trend and public-opinion monitor"
+    tags: [monitoring, marketing]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"

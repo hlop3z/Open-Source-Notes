@@ -21,3 +21,254 @@ projects:
   - name: Harper
     repo: automattic/harper
     replaces: [Grammarly]
+  - name: n8n
+    repo: n8n-io/n8n
+    replaces: [Zapier]
+    purpose: Workflow automation with AI
+    tags: [automation, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: Fair-code (Sustainable Use License), not OSI
+  - name: Supabase
+    repo: supabase/supabase
+    replaces: [Firebase]
+    purpose: Postgres development platform
+    tags: [database, backend, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Firecrawl
+    repo: firecrawl/firecrawl
+    purpose: Web crawling and extraction for agents
+    tags: [scraping, agents]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: MarkItDown
+    repo: microsoft/markitdown
+    purpose: Convert office docs and files to Markdown
+    tags: [documents, llm]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Playwright
+    repo: microsoft/playwright
+    purpose: Browser testing and automation
+    tags: [browser, testing]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: frp
+    repo: fatedier/frp
+    replaces: [ngrok]
+    purpose: Expose local servers behind NAT
+    tags: [networking, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Ghidra
+    repo: NationalSecurityAgency/ghidra
+    purpose: Software reverse engineering framework
+    tags: [reverse-engineering, security]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Public APIs
+    repo: public-apis/public-apis
+    purpose: List of free public APIs
+    tags: [apis, list]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Crawl4AI
+    repo: unclecode/crawl4ai
+    purpose: "LLM-friendly web crawler"
+    tags: [scraping, agents]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Scrapy
+    repo: scrapy/scrapy
+    purpose: "Web crawling framework"
+    tags: [scraping]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: MinerU
+    repo: opendatalab/MinerU
+    purpose: "PDFs and office docs to LLM-ready Markdown/JSON"
+    tags: [documents, llm]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Docling
+    repo: docling-project/docling
+    purpose: "Document parsing for gen AI"
+    tags: [documents, llm]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Tesseract
+    repo: tesseract-ocr/tesseract
+    purpose: "OCR engine"
+    tags: [ocr]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Screenshot to Code
+    repo: abi/screenshot-to-code
+    purpose: "Turn screenshots into frontend code"
+    tags: [ai, frontend]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Mermaid
+    repo: mermaid-js/mermaid
+    purpose: "Diagrams from text"
+    tags: [diagrams]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Hoppscotch
+    repo: hoppscotch/hoppscotch
+    replaces: [Postman]
+    purpose: "API development tool"
+    tags: [api]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: code-server
+    repo: coder/code-server
+    replaces: [GitHub Codespaces]
+    purpose: "VS Code in the browser"
+    tags: [ide, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Warp
+    repo: warpdotdev/warp
+    purpose: "Agentic terminal"
+    tags: [terminal, agents]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Coolify
+    repo: coollabsio/coolify
+    replaces: [Vercel, Heroku, Netlify]
+    purpose: "Self-hostable PaaS"
+    tags: [paas, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Appwrite
+    repo: appwrite/appwrite
+    replaces: [Firebase]
+    purpose: "Backend cloud for apps and agents"
+    tags: [backend, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Meilisearch
+    repo: meilisearch/meilisearch
+    replaces: [Algolia]
+    purpose: "Hybrid AI search engine"
+    tags: [search]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Gitea
+    repo: go-gitea/gitea
+    replaces: [GitHub]
+    purpose: "Self-hosted Git service"
+    tags: [git, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: DBeaver
+    repo: dbeaver/dbeaver
+    replaces: [DataGrip]
+    purpose: "Universal database client"
+    tags: [database]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Uptime Kuma
+    repo: louislam/uptime-kuma
+    replaces: [UptimeRobot]
+    purpose: "Self-hosted uptime monitoring"
+    tags: [monitoring, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Grafana
+    repo: grafana/grafana
+    replaces: [Datadog]
+    purpose: "Observability and dashboards"
+    tags: [monitoring]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Netdata
+    repo: netdata/netdata
+    replaces: [Datadog]
+    purpose: "Full-stack observability"
+    tags: [monitoring]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Huginn
+    repo: huginn/huginn
+    replaces: [IFTTT]
+    purpose: "Agents that monitor and act for you"
+    tags: [automation, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: PayloadsAllTheThings
+    repo: swisskyrepo/PayloadsAllTheThings
+    purpose: "Web security payloads and bypasses"
+    tags: [security, pentest, reference]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: SecLists
+    repo: danielmiessler/SecLists
+    purpose: "Security testing wordlists"
+    tags: [security, pentest]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: jadx
+    repo: skylot/jadx
+    purpose: "Android DEX to Java decompiler"
+    tags: [reverse-engineering]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: x64dbg
+    repo: x64dbg/x64dbg
+    purpose: "Windows debugger for reverse engineering"
+    tags: [reverse-engineering]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: ImHex
+    repo: WerWolv/ImHex
+    purpose: "Hex editor for reverse engineers"
+    tags: [reverse-engineering]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Strapi
+    repo: strapi/strapi
+    replaces: [Contentful]
+    purpose: "Headless CMS"
+    tags: [cms, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license

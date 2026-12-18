@@ -1,0 +1,225 @@
+title: Agent Skills, Plugins, Prompts & Resources
+projects:
+  - name: Superpowers
+    repo: obra/superpowers
+    purpose: Agent skills
+  - name: Humanizer
+    repo: blader/humanizer
+    purpose: Agent writing skill
+  - name: Last30days-skill
+    repo: mvanhorn/last30days-skill
+    purpose: AI-powered research
+  - name: SkillSpector
+    repo: NVIDIA/SkillSpector
+    purpose: Agent skills scanner
+  - name: Gstack
+    repo: garrytan/gstack
+    purpose: Code QA & development
+  - name: Matt Pocock Skills
+    repo: mattpocock/skills
+    purpose: Engineering skills for coding agents
+    tags: [agents, skills]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Anthropic Skills
+    repo: anthropics/skills
+    purpose: Official Agent Skills examples
+    tags: [agents, skills]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: No clear license
+  - name: Addy Osmani Agent Skills
+    repo: addyosmani/agent-skills
+    purpose: Production engineering skills for coding agents
+    tags: [agents, skills]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Ponytail
+    repo: DietrichGebert/ponytail
+    purpose: Skill that makes agents write less code
+    tags: [agents, skills]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Caveman
+    repo: JuliusBrussee/caveman
+    purpose: Skill and proxy to cut agent token use
+    tags: [agents, skills, cost]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: UI UX Pro Max
+    repo: nextlevelbuilder/ui-ux-pro-max-skill
+    purpose: UI/UX design skill for agents
+    tags: [agents, skills, design]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Taste Skill
+    repo: Leonxlnx/taste-skill
+    purpose: Art-direction skills for coding agents
+    tags: [agents, skills, design]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Impeccable
+    repo: pbakaus/impeccable
+    purpose: Design vocabulary and review commands for agents
+    tags: [agents, skills, design]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Awesome DESIGN.md
+    repo: VoltAgent/awesome-design-md
+    purpose: DESIGN.md files from brand design systems for agents
+    tags: [agents, design, list]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Awesome LLM Apps
+    repo: Shubhamsaboo/awesome-llm-apps
+    purpose: 100+ runnable agent, skill and RAG apps
+    tags: [agents, list]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: prompts.chat
+    repo: f/prompts.chat
+    purpose: Community prompt library
+    tags: [llm, prompts]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: No clear license
+  - name: AI System Prompts
+    repo: x1xhlol/system-prompts-and-models-of-ai-tools
+    purpose: Collected system prompts of commercial AI tools
+    tags: [llm, prompts, reference]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: Security Audit Skill
+    repo: cloudflare/security-audit-skill
+    purpose: "Multi-phase security audit skill"
+    tags: [agents, skills, security]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Hallmark
+    repo: Nutlope/hallmark
+    purpose: "Anti-AI-slop design skill"
+    tags: [agents, skills, design]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Emil Kowalski Skills
+    repo: emilkowalski/skills
+    purpose: "Design and engineering skills"
+    tags: [agents, skills, design]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Marketing Skills
+    repo: coreyhaines31/marketingskills
+    purpose: "Marketing skills (CRO, copy, SEO, analytics)"
+    tags: [agents, skills, marketing]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Academic Research Skills
+    repo: Imbad0202/academic-research-skills
+    purpose: "Research-to-paper skills"
+    tags: [agents, skills, research]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Scientific Agent Skills
+    repo: K-Dense-AI/scientific-agent-skills
+    purpose: "Science skills library"
+    tags: [agents, skills, research]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Nature Skills
+    repo: Yuan1z0825/nature-skills
+    purpose: "Academic writing and figure skills"
+    tags: [agents, skills, research]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Obsidian Skills
+    repo: obsidianmd/obsidian-skills
+    purpose: "Teach agents Obsidian and open formats"
+    tags: [agents, skills, notes]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Claude Plugins Official
+    repo: anthropics/claude-plugins-official
+    purpose: "Official Claude Code plugin directory"
+    tags: [agents, plugins]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Agentic Awesome Skills
+    repo: sickn33/agentic-awesome-skills
+    purpose: "3,800+ agent skills"
+    tags: [agents, skills, list]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Awesome Claude Skills
+    repo: ComposioHQ/awesome-claude-skills
+    purpose: "Curated Claude skills"
+    tags: [agents, skills, list]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Awesome OpenClaw Skills
+    repo: VoltAgent/awesome-openclaw-skills
+    purpose: "Categorized OpenClaw skills"
+    tags: [agents, skills, list]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Awesome Claude Code
+    repo: hesreallyhim/awesome-claude-code
+    purpose: "Curated Claude Code resources"
+    tags: [agents, list]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Awesome MCP Servers
+    repo: punkpeye/awesome-mcp-servers
+    purpose: "Curated MCP servers"
+    tags: [agents, mcp, list]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Claude Code Best Practice
+    repo: shanraisshan/claude-code-best-practice
+    purpose: "Agentic engineering practices for Claude Code"
+    tags: [agents, guide]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Claude Cookbooks
+    repo: anthropics/claude-cookbooks
+    purpose: "Claude API recipes"
+    tags: [llm, reference]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: OpenAI Cookbook
+    repo: openai/openai-cookbook
+    purpose: "OpenAI API recipes"
+    tags: [llm, reference]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"

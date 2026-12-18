@@ -1,0 +1,180 @@
+title: "LLMs: Local Models, Inference, Gateways & Chat UIs"
+projects:
+  - name: Mesh-LLM
+    repo: Mesh-LLM/mesh-llm
+    purpose: Distributed AI/LLM
+  - name: MiniMind
+    repo: jingyaogong/minimind
+    purpose: LLM training & learning
+  - name: Open WebUI
+    repo: open-webui/open-webui
+    replaces: [ChatGPT]
+    purpose: Self-hosted chat UI for local and API models
+    tags: [llm, chat, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: No clear license
+  - name: Ollama
+    repo: ollama/ollama
+    purpose: Run open LLMs locally
+    tags: [llm, local]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: llama.cpp
+    repo: ggml-org/llama.cpp
+    purpose: LLM inference in C/C++
+    tags: [llm, local, inference]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:>100000 (one-off 100K+ sweep)"
+  - name: LobeHub
+    repo: lobehub/lobehub
+    purpose: "Team chat workspace with AI agents"
+    tags: [agents, chat, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: Cherry Studio
+    repo: CherryHQ/cherry-studio
+    purpose: "Desktop AI workspace for models and agents"
+    tags: [agents, chat, desktop]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: AnythingLLM
+    repo: Mintplex-Labs/anything-llm
+    replaces: [ChatGPT]
+    purpose: "Private all-in-one AI app with RAG and agents"
+    tags: [agents, rag, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Odysseus
+    repo: odysseus-dev/odysseus
+    purpose: "Self-hosted AI workspace for chat, agents, docs, email, calendar"
+    tags: [agents, workspace, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: PrivateGPT
+    repo: zylon-ai/private-gpt
+    purpose: "API layer for private AI on local models"
+    tags: [llm, rag, local]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: LiteLLM
+    repo: BerriAI/litellm
+    purpose: "AI gateway for 100+ LLM APIs"
+    tags: [llm, gateway]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: New API
+    repo: QuantumNous/new-api
+    purpose: "Self-hosted LLM gateway"
+    tags: [llm, gateway, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: OmniRoute
+    repo: cheaper-inference/OmniRoute
+    purpose: "Gateway that combines providers' free tiers and your keys"
+    tags: [llm, gateway, cost]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: FreeLLMAPI
+    repo: tashfeenahmed/freellmapi
+    purpose: "Router over providers' free LLM tiers"
+    tags: [llm, gateway, cost]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: Paid tier for live catalog
+  - name: Free Claude Code
+    repo: Alishahryar1/free-claude-code
+    purpose: "Route coding harnesses to any model provider"
+    tags: [agents, gateway]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: No clear license
+  - name: CLIProxyAPI
+    repo: router-for-me/CLIProxyAPI
+    purpose: "Expose your coding-agent subscriptions as an API"
+    tags: [agents, gateway]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: Uses your own subscriptions; may conflict with provider terms
+  - name: Magpie
+    repo: yetone/magpie
+    purpose: "Pool your AI plans across agents"
+    tags: [agents, gateway]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+    notes: Uses your own subscriptions; may conflict with provider terms
+  - name: vLLM
+    repo: vllm-project/vllm
+    purpose: "High-throughput LLM serving"
+    tags: [llm, inference]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: LocalAI
+    repo: mudler/LocalAI
+    replaces: [OpenAI API]
+    purpose: "Local engine for LLM, vision, voice and image models"
+    tags: [llm, local, self-hosted]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Strata
+    repo: Niko1221/Strata
+    purpose: "One-click big models on consumer hardware"
+    tags: [llm, local]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Colibri
+    repo: JustVugg/colibri
+    purpose: "MoE inference with GPU/CPU expert split"
+    tags: [llm, inference]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: Unsloth
+    repo: unslothai/unsloth
+    purpose: "Local LLM fine-tuning and running"
+    tags: [llm, training]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: LlamaFactory
+    repo: hiyouga/LlamaFactory
+    purpose: "Fine-tune 100+ LLMs and VLMs"
+    tags: [llm, training]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: nanochat
+    repo: karpathy/nanochat
+    purpose: "Train a small ChatGPT for about $100"
+    tags: [llm, training]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
+  - name: NextChat
+    repo: ChatGPTNextWeb/NextChat
+    replaces: [ChatGPT]
+    purpose: "Lightweight cross-platform AI chat client"
+    tags: [llm, chat]
+    status: candidate
+    found: 2026-12-18
+    via: "search: stars:50000..100000"
