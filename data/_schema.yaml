@@ -7,6 +7,7 @@ projects:
     replaces: [Notion]       # products it's an alternative to
     purpose: What it does    # shown when `replaces` is empty
     tags: [self-hosted]
+    capabilities: [workflow-engine]  # roles it can fill in a blueprint; ids from data/capabilities.yaml
     status: idea             # candidate (found by discovery, unreviewed) | idea (default) | evaluating | using | dropped
     found: 2026-12-18        # date discovery added it
     via: GitHub Trending     # where discovery found it

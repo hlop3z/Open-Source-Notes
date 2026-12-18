@@ -8,6 +8,7 @@ Usage: uv run scripts/build.py
 """
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -16,6 +17,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 DATA, DIST = ROOT / "data", ROOT / "dist"
 STATUSES = {"candidate", "idea", "evaluating", "using", "dropped"}
+KEBAB = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 
 def load(path):
@@ -43,6 +45,45 @@ def load_categories():
     return cats, errors
 
 
+def load_capabilities(path):
+    """Return (capabilities, errors). A missing file is an empty vocabulary."""
+    if not path.exists():
+        return [], []
+    caps = (load(path) or {}).get("capabilities") or []
+    errors, seen = [], set()
+    for c in caps:
+        cid = c.get("id")
+        if not cid or not c.get("title"):
+            errors.append(f"capabilities.yaml: {cid or '?'}: missing 'id' or 'title'")
+            continue
+        if not KEBAB.match(str(cid)):
+            errors.append(f"capabilities.yaml: '{cid}' is not a kebab-case id")
+        if cid in seen:
+            errors.append(f"capabilities.yaml: duplicate id '{cid}'")
+        seen.add(cid)
+    return caps, errors
+
+
+def check_project_capabilities(cats, cap_ids):
+    return [
+        f"{c['id']}.yaml: {p.get('name', '?')}: unknown capability '{cap}'"
+        for c in cats
+        for p in c["projects"]
+        for cap in p.get("capabilities", [])
+        if cap not in cap_ids
+    ]
+
+
+def projects_by_repo(cats):
+    """Lowercased repo -> project dict, tagged with its category id."""
+    out = {}
+    for c in cats:
+        for p in c["projects"]:
+            p["category"] = c["id"]
+            out[p.get("repo", "").lower()] = p
+    return out
+
+
 def to_markdown(cats, sources):
     out = ["# Open-Source Projects & Alternatives", "", "_Generated from `data/` — do not edit._", ""]
     for c in cats:
@@ -60,6 +101,8 @@ def to_markdown(cats, sources):
 
 def main():
     cats, errors = load_categories()
+    caps, cap_errors = load_capabilities(DATA / "capabilities.yaml")
+    errors += cap_errors + check_project_capabilities(cats, {c["id"] for c in caps})
     if errors:
         sys.exit("\n".join(errors))
     sources = load(DATA / "sources.yaml")
