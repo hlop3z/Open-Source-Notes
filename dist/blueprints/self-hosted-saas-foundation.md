@@ -26,7 +26,7 @@ You'll build more than one product, or one product with tenants (organizations, 
 | `deploy-platform` | Build and run every service and database from git pushes. | [Coolify](https://github.com/coollabsio/coolify) (unreviewed) | yes |
 | `git-hosting` | Private repos and CI that trigger deploys. | [Gitea](https://github.com/go-gitea/gitea) (unreviewed) | no |
 | `backend-platform` | Postgres, APIs, storage and functions without writing the plumbing. | [Supabase](https://github.com/supabase/supabase) (unreviewed), [Appwrite](https://github.com/appwrite/appwrite) (unreviewed) | yes |
-| `identity` | Organizations, roles, SSO and per-tenant login, beyond basic app auth. | _gap: none in catalog_ | yes |
+| `identity` | Organizations, roles, SSO and per-tenant login, beyond basic app auth. | [Zitadel](https://github.com/zitadel/zitadel), [Keycloak](https://github.com/keycloak/keycloak) | yes |
 | `search-engine` | Fast in-app search over tenant content. | [Meilisearch](https://github.com/meilisearch/meilisearch) (unreviewed) | no |
 | `email-server` | Transactional email (invites, resets, notifications). | [Stalwart](https://github.com/stalwartlabs/stalwart), [Mailflare](https://github.com/coworkinc/mailflare) | no |
 | `workflow-engine` | Background jobs and integrations without custom workers. | [n8n](https://github.com/n8n-io/n8n) (unreviewed) | no |
@@ -37,22 +37,22 @@ You'll build more than one product, or one product with tenants (organizations, 
 
 ```mermaid
 flowchart TD
-    provision["Provision platform"]
-    repos["Set up git and CI"]
-    backend["Deploy backend"]
-    auth["Add tenant-aware auth"]
-    features["Build product features"]
-    search["Add search"]
-    email["Wire email and jobs"]
-    monitor["Monitor"]
-    provision --> repos
-    provision --> backend
-    repos --> features
-    backend --> auth
-    auth --> features
-    features --> search
-    features --> email
-    features --> monitor
+    s1["Provision platform"]
+    s2["Set up git and CI"]
+    s3["Deploy backend"]
+    s4["Add tenant-aware auth"]
+    s5["Build product features"]
+    s6["Add search"]
+    s7["Wire email and jobs"]
+    s8["Monitor"]
+    s1 --> s2
+    s1 --> s3
+    s2 --> s5
+    s3 --> s4
+    s4 --> s5
+    s5 --> s6
+    s5 --> s7
+    s5 --> s8
 ```
 
 ## Steps
@@ -111,5 +111,5 @@ A `saas new <name>` CLI that creates the repo, the deploy app, the backend proje
 
 ## Notes
 
-Gap: no identity provider is in the catalog yet. Zitadel (zitadel/zitadel) is the intended candidate for multi-tenant organizations and SSO; add it to the catalog, then list it here. Supabase Auth covers simple cases (see variant).
+Identity gap filled 2026-12-18: Zitadel and Keycloak are in the catalog and listed as candidates. Supabase Auth covers simple cases (see variant).
 

@@ -35,21 +35,21 @@ Clients with lots of internal documents and a reason not to send them to hosted 
 
 ```mermaid
 flowchart TD
-    intake["Scope with client"]
-    parse["Parse documents"]
-    index["Index"]
-    model["Serve model"]
-    assemble["Assemble assistant"]
-    evaluate["Evaluate"]
-    handover["Deploy and hand over"]
-    intake --> parse
-    intake --> evaluate
-    parse --> index
-    index --> assemble
-    model --> assemble
-    assemble --> evaluate
-    assemble --> handover
-    evaluate --> handover
+    s1["Scope with client"]
+    s2["Parse documents"]
+    s3["Index"]
+    s4["Serve model"]
+    s5["Assemble assistant"]
+    s6["Evaluate"]
+    s7["Deploy and hand over"]
+    s1 --> s2
+    s1 --> s6
+    s2 --> s3
+    s3 --> s5
+    s4 --> s5
+    s5 --> s6
+    s5 --> s7
+    s6 --> s7
 ```
 
 ## Steps

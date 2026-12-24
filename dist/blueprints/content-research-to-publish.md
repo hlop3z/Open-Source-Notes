@@ -36,23 +36,23 @@ Teams or solo creators who publish regularly around a few content pillars and wa
 
 ```mermaid
 flowchart TD
-    pick["Pick topic"]
-    research["Research"]
-    outline["Outline"]
-    draft["Draft"]
-    edit["Edit"]
-    publish["Publish"]
-    repurpose["Repurpose"]
-    distribute["Distribute"]
-    pick --> research
-    pick --> outline
-    research --> outline
-    outline --> draft
-    draft --> edit
-    edit --> publish
-    edit --> repurpose
-    publish --> distribute
-    repurpose --> distribute
+    s1["Pick topic"]
+    s2["Research"]
+    s3["Outline"]
+    s4["Draft"]
+    s5["Edit"]
+    s6["Publish"]
+    s7["Repurpose"]
+    s8["Distribute"]
+    s1 --> s2
+    s1 --> s3
+    s2 --> s3
+    s3 --> s4
+    s4 --> s5
+    s5 --> s6
+    s5 --> s7
+    s6 --> s8
+    s7 --> s8
 ```
 
 ## Steps

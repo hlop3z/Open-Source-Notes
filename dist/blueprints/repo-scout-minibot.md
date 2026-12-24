@@ -33,22 +33,22 @@ Any agent workflow that repeatedly makes the same narrow judgment over many item
 
 ```mermaid
 flowchart TD
-    collect["Collect labels"]
-    augment["Augment with a teacher"]
-    base["Choose base model"]
-    finetune["Fine-tune"]
-    serve["Serve locally"]
-    wrap["Wrap as MCP tool"]
-    use["Use in discovery"]
-    review["Review and retrain"]
-    collect --> augment
-    augment --> finetune
-    base --> finetune
-    finetune --> serve
-    serve --> wrap
-    wrap --> use
-    use --> review
-    review --> collect
+    s1["Collect labels"]
+    s2["Augment with a teacher"]
+    s3["Choose base model"]
+    s4["Fine-tune"]
+    s5["Serve locally"]
+    s6["Wrap as MCP tool"]
+    s7["Use in discovery"]
+    s8["Review and retrain"]
+    s1 --> s2
+    s2 --> s4
+    s3 --> s4
+    s4 --> s5
+    s5 --> s6
+    s6 --> s7
+    s7 --> s8
+    s8 --> s1
 ```
 
 ## Steps

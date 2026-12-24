@@ -67,13 +67,18 @@ def load_capabilities(path):
 
 
 def check_project_capabilities(cats, cap_ids):
-    return [
-        f"{c['id']}.yaml: {p.get('name', '?')}: unknown capability '{cap}'"
-        for c in cats
-        for p in c["projects"]
-        for cap in p.get("capabilities", [])
-        if cap not in cap_ids
-    ]
+    errors = []
+    for c in cats:
+        for p in c["projects"]:
+            where = f"{c['id']}.yaml: {p.get('name', '?')}"
+            caps = p.get("capabilities")
+            if caps is None:
+                continue
+            if not isinstance(caps, list):
+                errors.append(f"{where}: 'capabilities' must be a list")
+                continue
+            errors += [f"{where}: unknown capability '{cap}'" for cap in caps if cap not in cap_ids]
+    return errors
 
 
 def projects_by_repo(cats):
@@ -93,7 +98,7 @@ def to_markdown(cats, sources, used=None):
         out += [f"## {c['title']}", "", "| Project | Alternative to / Purpose | Status | Blueprints |", "| --- | --- | --- | --- |"]
         for p in c["projects"]:
             what = ", ".join(p.get("replaces", [])) or p.get("purpose", "")
-            bps = ", ".join(f"[{t}](blueprints/{i}.md)" for i, t in used.get(p.get("repo", "").lower(), []))
+            bps = ", ".join(f"[{blueprints.cell(t)}](blueprints/{i}.md)" for i, t in used.get(p.get("repo", "").lower(), []))
             out.append(f"| [{p['name']}]({p['url']}) | {what} | {p['status']} | {bps} |")
         out.append("")
     out += [f"## {sources['title']}", ""]

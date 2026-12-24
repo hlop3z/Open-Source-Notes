@@ -38,6 +38,9 @@
         {
           "name": "Claude-Mem",
           "repo": "thedotmack/claude-mem",
+          "capabilities": [
+            "agent-memory"
+          ],
           "purpose": "Persistent memory across agent sessions",
           "tags": [
             "agents",
@@ -52,6 +55,9 @@
         {
           "name": "Graphify",
           "repo": "Graphify-Labs/graphify",
+          "capabilities": [
+            "agent-memory"
+          ],
           "purpose": "Codebase and docs as a queryable knowledge graph",
           "tags": [
             "agents",
@@ -117,6 +123,9 @@
         {
           "name": "Serviette",
           "repo": "pathwaycom/serviette",
+          "capabilities": [
+            "rag-engine"
+          ],
           "purpose": "No-code RAG server synced with your documents",
           "tags": [
             "rag",
@@ -159,6 +168,9 @@
         {
           "name": "Mem0",
           "repo": "mem0ai/mem0",
+          "capabilities": [
+            "agent-memory"
+          ],
           "purpose": "Memory layer for AI agents",
           "tags": [
             "agents",
@@ -173,6 +185,9 @@
         {
           "name": "Hindsight",
           "repo": "hindsightai/hindsight",
+          "capabilities": [
+            "agent-memory"
+          ],
           "purpose": "Agent memory that learns",
           "tags": [
             "agents",
@@ -187,6 +202,9 @@
         {
           "name": "MemPalace",
           "repo": "MemPalace/mempalace",
+          "capabilities": [
+            "agent-memory"
+          ],
           "purpose": "AI memory system",
           "tags": [
             "agents",
@@ -201,6 +219,9 @@
         {
           "name": "Understand-Anything",
           "repo": "KnowifyLab/Understand-Anything",
+          "capabilities": [
+            "agent-memory"
+          ],
           "purpose": "Interactive knowledge graph of any codebase",
           "tags": [
             "agents",
@@ -215,6 +236,9 @@
         {
           "name": "CodeGraph",
           "repo": "colbymchenry/codegraph",
+          "capabilities": [
+            "agent-memory"
+          ],
           "purpose": "Pre-indexed code graph for coding agents",
           "tags": [
             "agents",
@@ -229,6 +253,9 @@
         {
           "name": "Codebase Memory MCP",
           "repo": "DeusData/codebase-memory-mcp",
+          "capabilities": [
+            "agent-memory"
+          ],
           "purpose": "Local code intelligence for agents",
           "tags": [
             "agents",
@@ -1351,6 +1378,9 @@
           "replaces": [
             "Claude Code"
           ],
+          "capabilities": [
+            "coding-agent"
+          ],
           "purpose": "Open-source coding agent",
           "tags": [
             "agents",
@@ -1365,6 +1395,9 @@
         {
           "name": "Codex",
           "repo": "openai/codex",
+          "capabilities": [
+            "coding-agent"
+          ],
           "purpose": "Terminal coding agent",
           "tags": [
             "agents",
@@ -1379,6 +1412,9 @@
         {
           "name": "Gemini CLI",
           "repo": "google-gemini/gemini-cli",
+          "capabilities": [
+            "coding-agent"
+          ],
           "purpose": "Terminal coding agent",
           "tags": [
             "agents",
@@ -1497,6 +1533,9 @@
           "replaces": [
             "Devin"
           ],
+          "capabilities": [
+            "coding-agent"
+          ],
           "purpose": "Autonomous software-development agent",
           "tags": [
             "agents",
@@ -1511,6 +1550,9 @@
         {
           "name": "Cline",
           "repo": "cline/cline",
+          "capabilities": [
+            "coding-agent"
+          ],
           "purpose": "Coding agent as IDE extension, CLI or SDK",
           "tags": [
             "agents",
@@ -1525,6 +1567,9 @@
         {
           "name": "Goose",
           "repo": "aaif-goose/goose",
+          "capabilities": [
+            "coding-agent"
+          ],
           "purpose": "Extensible local AI agent",
           "tags": [
             "agents",
@@ -1539,6 +1584,9 @@
         {
           "name": "Open Interpreter",
           "repo": "openinterpreter/openinterpreter",
+          "capabilities": [
+            "coding-agent"
+          ],
           "purpose": "Coding agent for open models",
           "tags": [
             "agents",
@@ -1612,6 +1660,9 @@
         {
           "name": "Open Code Review",
           "repo": "alibaba/open-code-review",
+          "capabilities": [
+            "coding-agent"
+          ],
           "purpose": "AI code review",
           "tags": [
             "agents",
@@ -1889,6 +1940,9 @@
         {
           "name": "Scrapy",
           "repo": "scrapy/scrapy",
+          "capabilities": [
+            "web-crawler"
+          ],
           "purpose": "Web crawling framework",
           "tags": [
             "scraping"
@@ -2064,6 +2118,51 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/appwrite/appwrite",
+          "category": "dev"
+        },
+        {
+          "name": "Zitadel",
+          "repo": "zitadel/zitadel",
+          "capabilities": [
+            "identity"
+          ],
+          "replaces": [
+            "Auth0"
+          ],
+          "purpose": "Cloud-native identity and access management (OIDC, OAuth2, SAML, FIDO2)",
+          "tags": [
+            "identity",
+            "auth",
+            "self-hosted"
+          ],
+          "status": "idea",
+          "found": "2026-12-18",
+          "via": "manual (fills identity gap)",
+          "notes": "Local repo zitadel-envoy builds an edge identity platform around it",
+          "url": "https://github.com/zitadel/zitadel",
+          "category": "dev"
+        },
+        {
+          "name": "Keycloak",
+          "repo": "keycloak/keycloak",
+          "capabilities": [
+            "identity"
+          ],
+          "replaces": [
+            "Auth0",
+            "Okta"
+          ],
+          "purpose": "Identity and access management: SSO, OIDC, SAML, OAuth2",
+          "tags": [
+            "identity",
+            "auth",
+            "sso",
+            "self-hosted"
+          ],
+          "status": "idea",
+          "found": "2026-12-18",
+          "via": "manual (fills identity gap)",
+          "url": "https://github.com/keycloak/keycloak",
           "category": "dev"
         },
         {
@@ -2375,6 +2474,9 @@
         {
           "name": "LobeHub",
           "repo": "lobehub/lobehub",
+          "capabilities": [
+            "chat-ui"
+          ],
           "purpose": "Team chat workspace with AI agents",
           "tags": [
             "agents",
@@ -2391,6 +2493,9 @@
         {
           "name": "Cherry Studio",
           "repo": "CherryHQ/cherry-studio",
+          "capabilities": [
+            "chat-ui"
+          ],
           "purpose": "Desktop AI workspace for models and agents",
           "tags": [
             "agents",
@@ -2479,6 +2584,9 @@
         {
           "name": "New API",
           "repo": "QuantumNous/new-api",
+          "capabilities": [
+            "llm-gateway"
+          ],
           "purpose": "Self-hosted LLM gateway",
           "tags": [
             "llm",
@@ -2512,6 +2620,9 @@
         {
           "name": "FreeLLMAPI",
           "repo": "tashfeenahmed/freellmapi",
+          "capabilities": [
+            "llm-gateway"
+          ],
           "purpose": "Router over providers' free LLM tiers",
           "tags": [
             "llm",
@@ -2690,6 +2801,9 @@
         {
           "name": "NextChat",
           "repo": "ChatGPTNextWeb/NextChat",
+          "capabilities": [
+            "chat-ui"
+          ],
           "replaces": [
             "ChatGPT"
           ],
@@ -2994,6 +3108,9 @@
         {
           "name": "Superpowers",
           "repo": "obra/superpowers",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Agent skills",
           "status": "idea",
           "url": "https://github.com/obra/superpowers",
@@ -3003,7 +3120,8 @@
           "name": "Humanizer",
           "repo": "blader/humanizer",
           "capabilities": [
-            "writing-assistant"
+            "writing-assistant",
+            "agent-skills"
           ],
           "purpose": "Agent writing skill",
           "status": "idea",
@@ -3014,7 +3132,8 @@
           "name": "Last30days-skill",
           "repo": "mvanhorn/last30days-skill",
           "capabilities": [
-            "social-listening"
+            "social-listening",
+            "agent-skills"
           ],
           "purpose": "AI-powered research",
           "status": "idea",
@@ -3040,6 +3159,9 @@
         {
           "name": "Matt Pocock Skills",
           "repo": "mattpocock/skills",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Engineering skills for coding agents",
           "tags": [
             "agents",
@@ -3054,6 +3176,9 @@
         {
           "name": "Anthropic Skills",
           "repo": "anthropics/skills",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Official Agent Skills examples",
           "tags": [
             "agents",
@@ -3069,6 +3194,9 @@
         {
           "name": "Addy Osmani Agent Skills",
           "repo": "addyosmani/agent-skills",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Production engineering skills for coding agents",
           "tags": [
             "agents",
@@ -3083,6 +3211,9 @@
         {
           "name": "Ponytail",
           "repo": "DietrichGebert/ponytail",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Skill that makes agents write less code",
           "tags": [
             "agents",
@@ -3097,6 +3228,9 @@
         {
           "name": "Caveman",
           "repo": "JuliusBrussee/caveman",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Skill and proxy to cut agent token use",
           "tags": [
             "agents",
@@ -3112,6 +3246,9 @@
         {
           "name": "UI UX Pro Max",
           "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "UI/UX design skill for agents",
           "tags": [
             "agents",
@@ -3127,6 +3264,9 @@
         {
           "name": "Taste Skill",
           "repo": "Leonxlnx/taste-skill",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Art-direction skills for coding agents",
           "tags": [
             "agents",
@@ -3142,6 +3282,9 @@
         {
           "name": "Impeccable",
           "repo": "pbakaus/impeccable",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Design vocabulary and review commands for agents",
           "tags": [
             "agents",
@@ -3216,6 +3359,9 @@
         {
           "name": "Security Audit Skill",
           "repo": "cloudflare/security-audit-skill",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Multi-phase security audit skill",
           "tags": [
             "agents",
@@ -3231,6 +3377,9 @@
         {
           "name": "Hallmark",
           "repo": "Nutlope/hallmark",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Anti-AI-slop design skill",
           "tags": [
             "agents",
@@ -3246,6 +3395,9 @@
         {
           "name": "Emil Kowalski Skills",
           "repo": "emilkowalski/skills",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Design and engineering skills",
           "tags": [
             "agents",
@@ -3279,6 +3431,9 @@
         {
           "name": "Academic Research Skills",
           "repo": "Imbad0202/academic-research-skills",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Research-to-paper skills",
           "tags": [
             "agents",
@@ -3295,6 +3450,9 @@
         {
           "name": "Scientific Agent Skills",
           "repo": "K-Dense-AI/scientific-agent-skills",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Science skills library",
           "tags": [
             "agents",
@@ -3310,6 +3468,9 @@
         {
           "name": "Nature Skills",
           "repo": "Yuan1z0825/nature-skills",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Academic writing and figure skills",
           "tags": [
             "agents",
@@ -3325,6 +3486,9 @@
         {
           "name": "Obsidian Skills",
           "repo": "obsidianmd/obsidian-skills",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Teach agents Obsidian and open formats",
           "tags": [
             "agents",
@@ -3854,6 +4018,16 @@
       "id": "agent-skills",
       "title": "Agent skills",
       "description": "Packaged instructions that give a general agent domain expertise."
+    },
+    {
+      "id": "coding-agent",
+      "title": "Coding agent",
+      "description": "Agent that reads, edits and runs code to complete software tasks."
+    },
+    {
+      "id": "agent-memory",
+      "title": "Agent memory",
+      "description": "Persistent memory that lets agents retain and reuse knowledge across sessions and codebases."
     },
     {
       "id": "mcp-server-kit",
@@ -5126,7 +5300,10 @@
         {
           "role": "identity",
           "why": "Organizations, roles, SSO and per-tenant login, beyond basic app auth.",
-          "candidates": [],
+          "candidates": [
+            "zitadel/zitadel",
+            "keycloak/keycloak"
+          ],
           "required": true
         },
         {
@@ -5312,7 +5489,7 @@
       "related": [
         "private-document-ai-service"
       ],
-      "notes": "Gap: no identity provider is in the catalog yet. Zitadel (zitadel/zitadel) is the intended candidate for multi-tenant organizations and SSO; add it to the catalog, then list it here. Supabase Auth covers simple cases (see variant).\n",
+      "notes": "Identity gap filled 2026-12-18: Zitadel and Keycloak are in the catalog and listed as candidates. Supabase Auth covers simple cases (see variant).\n",
       "id": "self-hosted-saas-foundation"
     }
   ],

@@ -36,20 +36,20 @@ B2B products or services that sell to identifiable companies with a public web p
 
 ```mermaid
 flowchart TD
-    define["Define ICP and rubric"]
-    discover["Discover companies"]
-    enrich["Enrich profiles"]
-    score["Score fit"]
-    load["Load into CRM"]
-    draft["Draft outreach"]
-    send["Review and send"]
-    define --> discover
-    define --> score
-    discover --> enrich
-    enrich --> score
-    score --> load
-    load --> draft
-    draft --> send
+    s1["Define ICP and rubric"]
+    s2["Discover companies"]
+    s3["Enrich profiles"]
+    s4["Score fit"]
+    s5["Load into CRM"]
+    s6["Draft outreach"]
+    s7["Review and send"]
+    s1 --> s2
+    s1 --> s4
+    s2 --> s3
+    s3 --> s4
+    s4 --> s5
+    s5 --> s6
+    s6 --> s7
 ```
 
 ## Steps

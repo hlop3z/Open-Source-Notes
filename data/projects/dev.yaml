@@ -100,6 +100,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Scrapy
     repo: scrapy/scrapy
+    capabilities: [web-crawler]
     purpose: "Web crawling framework"
     tags: [scraping]
     status: candidate
@@ -185,6 +186,25 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
+  - name: Zitadel
+    repo: zitadel/zitadel
+    capabilities: [identity]
+    replaces: [Auth0]
+    purpose: "Cloud-native identity and access management (OIDC, OAuth2, SAML, FIDO2)"
+    tags: [identity, auth, self-hosted]
+    status: idea
+    found: 2026-12-18
+    via: "manual (fills identity gap)"
+    notes: Local repo zitadel-envoy builds an edge identity platform around it
+  - name: Keycloak
+    repo: keycloak/keycloak
+    capabilities: [identity]
+    replaces: [Auth0, Okta]
+    purpose: "Identity and access management: SSO, OIDC, SAML, OAuth2"
+    tags: [identity, auth, sso, self-hosted]
+    status: idea
+    found: 2026-12-18
+    via: "manual (fills identity gap)"
   - name: Meilisearch
     repo: meilisearch/meilisearch
     capabilities: [search-engine]

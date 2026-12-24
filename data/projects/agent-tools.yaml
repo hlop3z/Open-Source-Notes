@@ -17,6 +17,7 @@ projects:
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: Claude-Mem
     repo: thedotmack/claude-mem
+    capabilities: [agent-memory]
     purpose: Persistent memory across agent sessions
     tags: [agents, memory]
     status: candidate
@@ -24,6 +25,7 @@ projects:
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: Graphify
     repo: Graphify-Labs/graphify
+    capabilities: [agent-memory]
     purpose: Codebase and docs as a queryable knowledge graph
     tags: [agents, knowledge-graph]
     status: candidate
@@ -54,6 +56,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Serviette
     repo: pathwaycom/serviette
+    capabilities: [rag-engine]
     purpose: "No-code RAG server synced with your documents"
     tags: [rag, self-hosted]
     status: candidate
@@ -75,6 +78,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Mem0
     repo: mem0ai/mem0
+    capabilities: [agent-memory]
     purpose: "Memory layer for AI agents"
     tags: [agents, memory]
     status: candidate
@@ -82,6 +86,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Hindsight
     repo: hindsightai/hindsight
+    capabilities: [agent-memory]
     purpose: "Agent memory that learns"
     tags: [agents, memory]
     status: candidate
@@ -89,6 +94,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: MemPalace
     repo: MemPalace/mempalace
+    capabilities: [agent-memory]
     purpose: "AI memory system"
     tags: [agents, memory]
     status: candidate
@@ -96,6 +102,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Understand-Anything
     repo: KnowifyLab/Understand-Anything
+    capabilities: [agent-memory]
     purpose: "Interactive knowledge graph of any codebase"
     tags: [agents, knowledge-graph]
     status: candidate
@@ -103,6 +110,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: CodeGraph
     repo: colbymchenry/codegraph
+    capabilities: [agent-memory]
     purpose: "Pre-indexed code graph for coding agents"
     tags: [agents, knowledge-graph]
     status: candidate
@@ -110,6 +118,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Codebase Memory MCP
     repo: DeusData/codebase-memory-mcp
+    capabilities: [agent-memory]
     purpose: "Local code intelligence for agents"
     tags: [agents, mcp, knowledge-graph]
     status: candidate

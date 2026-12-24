@@ -36,22 +36,22 @@ Exploring where to build next, validating a product or service idea before inves
 
 ```mermaid
 flowchart TD
-    frame["Frame the thesis"]
-    trends["Watch trends and talk"]
-    competitors["Watch competitors"]
-    demand["Measure demand"]
-    triage["Triage signals"]
-    research["Deep research"]
-    brief["Go/no-go brief"]
-    frame --> trends
-    frame --> competitors
-    frame --> demand
-    frame --> brief
-    trends --> triage
-    competitors --> triage
-    demand --> research
-    triage --> research
-    research --> brief
+    s1["Frame the thesis"]
+    s2["Watch trends and talk"]
+    s3["Watch competitors"]
+    s4["Measure demand"]
+    s5["Triage signals"]
+    s6["Deep research"]
+    s7["Go/no-go brief"]
+    s1 --> s2
+    s1 --> s3
+    s1 --> s4
+    s1 --> s7
+    s2 --> s5
+    s3 --> s5
+    s4 --> s6
+    s5 --> s6
+    s6 --> s7
 ```
 
 ## Steps

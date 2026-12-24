@@ -47,6 +47,12 @@ capabilities:
   - id: agent-skills
     title: Agent skills
     description: Packaged instructions that give a general agent domain expertise.
+  - id: coding-agent
+    title: Coding agent
+    description: Agent that reads, edits and runs code to complete software tasks.
+  - id: agent-memory
+    title: Agent memory
+    description: Persistent memory that lets agents retain and reuse knowledge across sessions and codebases.
   - id: mcp-server-kit
     title: MCP server kit
     description: Building blocks for exposing a tool or model to agents over MCP.

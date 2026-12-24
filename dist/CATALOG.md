@@ -179,6 +179,8 @@ _Generated from `data/` — do not edit._
 | [Warp](https://github.com/warpdotdev/warp) | Agentic terminal | candidate |  |
 | [Coolify](https://github.com/coollabsio/coolify) | Vercel, Heroku, Netlify | candidate | [Private document AI service](blueprints/private-document-ai-service.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Appwrite](https://github.com/appwrite/appwrite) | Firebase | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Zitadel](https://github.com/zitadel/zitadel) | Auth0 | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Keycloak](https://github.com/keycloak/keycloak) | Auth0, Okta | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Meilisearch](https://github.com/meilisearch/meilisearch) | Algolia | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Gitea](https://github.com/go-gitea/gitea) | GitHub | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [DBeaver](https://github.com/dbeaver/dbeaver) | DataGrip | candidate |  |

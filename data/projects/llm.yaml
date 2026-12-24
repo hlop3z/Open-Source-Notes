@@ -35,6 +35,7 @@ projects:
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: LobeHub
     repo: lobehub/lobehub
+    capabilities: [chat-ui]
     purpose: "Team chat workspace with AI agents"
     tags: [agents, chat, self-hosted]
     status: candidate
@@ -43,6 +44,7 @@ projects:
     notes: No clear license
   - name: Cherry Studio
     repo: CherryHQ/cherry-studio
+    capabilities: [chat-ui]
     purpose: "Desktop AI workspace for models and agents"
     tags: [agents, chat, desktop]
     status: candidate
@@ -83,6 +85,7 @@ projects:
     notes: No clear license
   - name: New API
     repo: QuantumNous/new-api
+    capabilities: [llm-gateway]
     purpose: "Self-hosted LLM gateway"
     tags: [llm, gateway, self-hosted]
     status: candidate
@@ -98,6 +101,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: FreeLLMAPI
     repo: tashfeenahmed/freellmapi
+    capabilities: [llm-gateway]
     purpose: "Router over providers' free LLM tiers"
     tags: [llm, gateway, cost]
     status: candidate
@@ -185,6 +189,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: NextChat
     repo: ChatGPTNextWeb/NextChat
+    capabilities: [chat-ui]
     replaces: [ChatGPT]
     purpose: "Lightweight cross-platform AI chat client"
     tags: [llm, chat]

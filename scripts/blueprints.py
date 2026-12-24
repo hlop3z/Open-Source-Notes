@@ -20,7 +20,11 @@ def load_blueprints(directory: Path):
         return [], []
     bps, errors = [], []
     for path in sorted(directory.glob("*.yaml")):
-        doc = yaml.safe_load(path.read_text(encoding="utf-8"))
+        try:
+            doc = yaml.safe_load(path.read_text(encoding="utf-8"))
+        except yaml.YAMLError as e:
+            errors.append(f"{path.name}: invalid YAML: {e}")
+            continue
         if not isinstance(doc, dict):
             errors.append(f"{path.name}: not a mapping")
             continue
@@ -34,6 +38,27 @@ def _enum(errors, where, field, value, allowed):
         errors.append(f"{where}: bad {field} '{value}' (expected one of: {', '.join(allowed)})")
 
 
+def _list(errors, w, name, value):
+    """The value as a list; anything else (except absent) is an error."""
+    if value is None:
+        return []
+    if not isinstance(value, list):
+        errors.append(f"{w}: '{name}' must be a list")
+        return []
+    return value
+
+
+def _mappings(errors, w, name, value):
+    """Only the mapping items of a list field; each non-mapping is an error."""
+    good = []
+    for i, item in enumerate(_list(errors, w, name, value)):
+        if isinstance(item, dict):
+            good.append(item)
+        else:
+            errors.append(f"{w}: {name}[{i}] must be a mapping")
+    return good
+
+
 def validate(bps, cap_ids, projects):
     """Return (errors, warnings) for all blueprints against roles and catalog."""
     errors, warnings = [], []
@@ -43,13 +68,19 @@ def validate(bps, cap_ids, projects):
         for field in REQUIRED:
             if not b.get(field):
                 errors.append(f"{w}: missing '{field}'")
-        roles = b.get("roles") or []
-        steps = b.get("steps") or []
+        roles = _mappings(errors, w, "roles", b.get("roles"))
+        steps = _mappings(errors, w, "steps", b.get("steps"))
+        _mappings(errors, w, "parameters", b.get("parameters"))
+        _mappings(errors, w, "variants", b.get("variants"))
+        for field in ("inputs", "outputs", "risks"):
+            _list(errors, w, field, b.get(field))
+        if b.get("wrapper") is not None and not isinstance(b["wrapper"], dict):
+            errors.append(f"{w}: 'wrapper' must be a mapping")
         if b.get("domain"):
             _enum(errors, w, "domain", b["domain"], DOMAINS)
         if b.get("status"):
             _enum(errors, w, "status", b["status"], STATUSES)
-        if b.get("wrapper"):
+        if isinstance(b.get("wrapper"), dict):
             _enum(errors, w, "wrapper.fit", b["wrapper"].get("fit"), WRAPPER_FITS)
         if len(steps) < 2:
             errors.append(f"{w}: needs at least 2 steps")
@@ -62,7 +93,7 @@ def validate(bps, cap_ids, projects):
             if role in declared:
                 errors.append(f"{w}: duplicate role '{role}'")
             declared.add(role)
-            for repo in r.get("candidates") or []:
+            for repo in _list(errors, w, f"{role}.candidates", r.get("candidates")):
                 p = projects.get(str(repo).lower())
                 if p is None:
                     errors.append(f"{w}: candidate {repo} for '{role}' is not in catalog")
@@ -80,11 +111,13 @@ def validate(bps, cap_ids, projects):
                 errors.append(f"{w}: duplicate step id '{sid}'")
             step_ids.add(sid)
             _enum(errors, f"{w}: step {sid}", "executor", s.get("executor"), EXECUTORS)
-            for role in s.get("roles") or []:
+            _list(errors, w, f"step {sid}.in", s.get("in"))
+            _list(errors, w, f"step {sid}.out", s.get("out"))
+            for role in _list(errors, w, f"step {sid}.roles", s.get("roles")):
                 if role not in declared:
                     errors.append(f"{w}: step {sid} uses role '{role}' not declared in roles")
 
-        for rel in b.get("related") or []:
+        for rel in _list(errors, w, "related", b.get("related")):
             if rel not in ids:
                 errors.append(f"{w}: related blueprint '{rel}' does not exist")
     return errors, warnings
@@ -94,20 +127,27 @@ def _norm(s):
     return str(s).strip().lower()
 
 
+def cell(text):
+    """Text safe inside a Markdown table cell."""
+    return str(text).replace("|", "\\|")
+
+
 def _label(text):
     return str(text).replace('"', "'")
 
 
 def mermaid(steps):
     """Flowchart with an edge A --> B when an `out` of A matches an `in` of B."""
+    # Node ids are generated (s1, s2, ...) so step ids never collide with
+    # Mermaid keywords like `end` or contain characters Mermaid rejects.
     lines = ["```mermaid", "flowchart TD"]
-    for s in steps:
-        lines.append(f'    {s["id"]}["{_label(s.get("name", s["id"]))}"]')
-    for a in steps:
+    for n, s in enumerate(steps, 1):
+        lines.append(f'    s{n}["{_label(s.get("name", s["id"]))}"]')
+    for i, a in enumerate(steps, 1):
         outs = {_norm(x) for x in a.get("out") or []}
-        for b in steps:
-            if a is not b and outs & {_norm(x) for x in b.get("in") or []}:
-                lines.append(f"    {a['id']} --> {b['id']}")
+        for j, b in enumerate(steps, 1):
+            if i != j and outs & {_norm(x) for x in b.get("in") or []}:
+                lines.append(f"    s{i} --> s{j}")
     lines.append("```")
     return "\n".join(lines)
 
@@ -144,7 +184,7 @@ def render(b, projects):
     for r in b["roles"]:
         cands = ", ".join(_project_link(c, projects) for c in r.get("candidates") or []) or "_gap: none in catalog_"
         req = "yes" if r.get("required") else "no"
-        out.append(f"| `{r['role']}` | {str(r.get('why', '')).strip()} | {cands} | {req} |")
+        out.append(f"| `{r['role']}` | {cell(str(r.get('why', '')).strip())} | {cands} | {req} |")
     out += ["", "## Flow", "", mermaid(b["steps"]), "", "## Steps", ""]
     for n, s in enumerate(b["steps"], 1):
         meta = " · ".join(x for x in [s.get("executor", ""), ", ".join(f"`{r}`" for r in s.get("roles") or [])] if x)
@@ -204,7 +244,7 @@ def index(bps, caps, projects):
             used_in.setdefault(r["role"], []).append(b["id"])
     out += ["## Coverage", "", "| Role | Projects | Used in |", "| --- | --- | --- |"]
     for c in caps:
-        out.append(f"| `{c['id']}` {c['title']} | {', '.join(by_role.get(c['id'], [])) or '—'} "
+        out.append(f"| `{c['id']}` {cell(c['title'])} | {', '.join(by_role.get(c['id'], [])) or '—'} "
                    f"| {', '.join(sorted(set(used_in.get(c['id'], [])))) or '—'} |")
     gaps = [f"- `{c['id']}`: no catalog project has this role" for c in caps if c["id"] not in by_role]
     gaps += [f"- {b['id']}: {r['role']} (required, no candidates)"
