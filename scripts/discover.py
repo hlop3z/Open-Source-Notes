@@ -10,7 +10,8 @@ Requires the `gh` CLI, logged in.
 
 Each candidate carries `flags`: problems worth a closer look (stale, license,
 fork, tiny). They are hints only; nothing is dropped or edited because of them.
---check-catalog runs the same checks over unreviewed projects in data/projects/.
+--check-catalog runs the same checks over every project in data/projects/ except
+dropped ones. License flags are skipped where `notes` already has "License:".
 
 Usage: uv run scripts/discover.py [--limit 40]
        uv run scripts/discover.py --check-catalog
@@ -125,21 +126,21 @@ def flags(m, today):
 
 
 def check_catalog(today):
-    """Return (number checked, flagged entries) for `status: candidate` projects."""
+    """Return (number checked, flagged entries) for all projects not dropped."""
     projects = [
-        {"name": p["name"], "repo": p["repo"], "category": path.stem}
+        ({"name": p["name"], "repo": p["repo"], "category": path.stem}, "License:" in str(p.get("notes")))
         for path in sorted((DATA / "projects").glob("*.yaml"))
         for p in load(path)["projects"]
-        if p.get("status") == "candidate"
+        if p.get("status") != "dropped"
     ]
     with ThreadPoolExecutor(8) as pool:
-        metas = list(pool.map(metadata, [p["repo"] for p in projects]))
+        metas = list(pool.map(metadata, [p["repo"] for p, _ in projects]))
     flagged = []
-    for p, m in zip(projects, metas):
+    for (p, license_noted), m in zip(projects, metas):
         if m is None:
             found = ["lookup failed (deleted, private or API error)"]
         else:
-            found = flags(m, today)
+            found = [f for f in flags(m, today) if not (license_noted and "license" in f)]
             if m["repo"].lower() != p["repo"].lower():
                 found.insert(0, f"moved to {m['repo']}")
         if found:
@@ -150,14 +151,14 @@ def check_catalog(today):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=40, help="max candidates to return")
-    ap.add_argument("--check-catalog", action="store_true", help="flag problems in unreviewed catalog projects")
+    ap.add_argument("--check-catalog", action="store_true", help="flag problems in catalog projects")
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252
 
     if args.check_catalog:
         checked, flagged = check_catalog(date.today())
         print(json.dumps(flagged, indent=2, ensure_ascii=False))
-        print(f"{len(flagged)} of {checked} unreviewed projects flagged", file=sys.stderr)
+        print(f"{len(flagged)} of {checked} projects flagged", file=sys.stderr)
         return
 
     queries = (load(DATA / "sources.yaml") or {}).get("searches") or []

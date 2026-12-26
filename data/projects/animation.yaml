@@ -3,12 +3,18 @@ projects:
   - name: AnimateAnyone
     repo: HumanAIGC/AnimateAnyone
     purpose: AI character animation
+    status: dropped
+    notes: "No runnable code in the repo (README and docs only); last push 2025-09-20 (checked 2026-12-26)"
   - name: OpenPose
     repo: CMU-Perceptual-Computing-Lab/openpose
+    limits: {commercial: "noncommercial research only", internal: "noncommercial research only", personal: "noncommercial research only"}
     purpose: Human pose estimation
+    status: dropped
+    notes: "License: Custom, not OSI. Noncommercial research use only; no redistribution. Last push 2024-08-03 (checked 2026-12-26)"
   - name: MagicAnimate
     repo: magic-research/magic-animate
     purpose: AI video & character animation
+    notes: "Research code; last push 2025-08-29 (checked 2026-12-26)"
   - name: MediaPipe
     repo: google-ai-edge/mediapipe
     purpose: Real-time pose & body tracking
@@ -20,7 +26,9 @@ projects:
     purpose: Motion capture to 3D character rig
   - name: Duix Avatar
     repo: duixcom/Duix-Avatar
+    limits: {commercial: "license needed above 1,000 monthly users; must credit DUIX.COM"}
     purpose: AI digital humans & avatars
+    notes: "License: Custom, not OSI. Commercial use OK up to 1,000 monthly active users; products using it must show 'Built with DUIX.COM' and disclose it in their terms. Last push 2026-04-21 (checked 2026-12-26)"
   - name: Deep-Live-Cam
     repo: hacksider/Deep-Live-Cam
     purpose: "Real-time face swap from one image"

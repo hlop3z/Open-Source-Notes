@@ -63,8 +63,8 @@ _Generated from `data/` — do not edit._
 
 | Project | Alternative to / Purpose | Status | Blueprints |
 | --- | --- | --- | --- |
-| [AnimateAnyone](https://github.com/HumanAIGC/AnimateAnyone) | AI character animation | idea |  |
-| [OpenPose](https://github.com/CMU-Perceptual-Computing-Lab/openpose) | Human pose estimation | idea |  |
+| [AnimateAnyone](https://github.com/HumanAIGC/AnimateAnyone) | AI character animation | dropped |  |
+| [OpenPose](https://github.com/CMU-Perceptual-Computing-Lab/openpose) | Human pose estimation | dropped |  |
 | [MagicAnimate](https://github.com/magic-research/magic-animate) | AI video & character animation | idea |  |
 | [MediaPipe](https://github.com/google-ai-edge/mediapipe) | Real-time pose & body tracking | idea |  |
 | [Awesome Seedance](https://github.com/ZeroLu/awesome-seedance) | Seedance resources & tools | idea |  |

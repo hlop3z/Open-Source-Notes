@@ -9,6 +9,7 @@ projects:
   - name: Chatwoot
     repo: chatwoot/chatwoot
     replaces: [Intercom]
+    notes: "License: MIT, commercial use OK, except enterprise/ (paid license needed in production) (checked 2026-12-26)"
   - name: Paperclip
     repo: paperclipai/paperclip
     purpose: AI agent management

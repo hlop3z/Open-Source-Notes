@@ -30,7 +30,7 @@ def test_archived_fork_and_tiny():
     ]
 
 
-def test_check_catalog_only_unreviewed(tmp_path, monkeypatch):
+def test_check_catalog_covers_all_but_dropped(tmp_path, monkeypatch):
     (tmp_path / "projects").mkdir()
     (tmp_path / "projects" / "dev.yaml").write_text(
         "title: Dev\nprojects:\n"
@@ -38,20 +38,28 @@ def test_check_catalog_only_unreviewed(tmp_path, monkeypatch):
         "  - {name: Old, repo: a/old, status: candidate}\n"
         "  - {name: Moved, repo: a/moved, status: candidate}\n"
         "  - {name: Gone, repo: a/gone, status: candidate}\n"
-        "  - {name: Mine, repo: a/mine}\n",
+        "  - {name: Mine, repo: a/mine}\n"
+        "  - {name: Noted, repo: a/noted, notes: 'License: custom, read by hand'}\n"
+        "  - {name: NotedOld, repo: a/notedold, notes: 'License: custom'}\n"
+        "  - {name: Dropped, repo: a/dropped, status: dropped}\n",
         encoding="utf-8",
     )
     metas = {
         "a/ok": meta(repo="A/OK"),
         "a/old": meta(repo="a/old", archived=True),
         "a/moved": meta(repo="b/moved"),
+        "a/mine": meta(repo="a/mine", license=None),
+        "a/noted": meta(repo="a/noted", license="NOASSERTION"),
+        "a/notedold": meta(repo="a/notedold", license=None, archived=True),
     }
     monkeypatch.setattr(discover, "DATA", tmp_path)
     monkeypatch.setattr(discover, "metadata", metas.get)
     checked, flagged = discover.check_catalog(TODAY)
-    assert checked == 4
+    assert checked == 7
     assert {f["repo"]: f["flags"] for f in flagged} == {
         "a/old": ["archived"],
         "a/moved": ["moved to b/moved"],
+        "a/mine": ["no license detected"],
+        "a/notedold": ["archived"],
         "a/gone": ["lookup failed (deleted, private or API error)"],
     }
