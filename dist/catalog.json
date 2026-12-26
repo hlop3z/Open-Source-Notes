@@ -429,7 +429,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "notes": "No clear license",
+          "notes": "License: MIT, commercial use OK. Forks need their own Google OAuth client (checked 2026-12-26)",
           "url": "https://github.com/NousResearch/hermes-agent",
           "category": "agents"
         },
@@ -444,7 +444,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "notes": "No clear license",
+          "notes": "License: autogpt_platform/ is Polyform Shield, not OSI: internal business use OK, but not for a competing product. Everything else is MIT (checked 2026-12-26)",
           "url": "https://github.com/Significant-Gravitas/AutoGPT",
           "category": "agents"
         },
@@ -461,7 +461,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "notes": "No clear license (custom Dify license)",
+          "notes": "License: Custom (Apache-2.0 plus conditions), not OSI. Commercial use OK, but a multi-tenant service needs written permission and the frontend's logo and copyright must stay (checked 2026-12-26)",
           "url": "https://github.com/langgenius/dify",
           "category": "agents"
         },
@@ -1047,7 +1047,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "notes": "No clear license",
+          "notes": "License: CC-BY-SA-3.0 (a list, not software). Reuse OK with credit and the same license (checked 2026-12-26)",
           "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
           "category": "business"
         },
@@ -1063,7 +1063,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "notes": "No clear license",
+          "notes": "License: None found (a list, not software). Fine to read and link; ask before copying its content (checked 2026-12-26)",
           "url": "https://github.com/ripienaar/free-for-dev",
           "category": "business"
         },
@@ -1082,7 +1082,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: MIT for the Community Edition, commercial use OK. Backend parts outside the Community Edition need a paid Enterprise license in production (checked 2026-12-26)",
           "url": "https://github.com/toeverything/AFFiNE",
           "category": "business"
         },
@@ -1140,7 +1140,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: LGPLv3, commercial use OK. Share source for changes to Odoo itself if you distribute it (checked 2026-12-26)",
           "url": "https://github.com/odoo/odoo",
           "category": "business"
         },
@@ -1158,7 +1158,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: Fair-code (Sustainable Use License), not OSI. Free for your own internal business use; can't sell it or provide it to others commercially (checked 2026-12-26)",
           "url": "https://github.com/nocodb/nocodb",
           "category": "business"
         },
@@ -1176,7 +1176,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: Open core. MIT core, commercial use OK; proprietary, saas, engine and some frontend directories need a paid license in production (checked 2026-12-26)",
           "url": "https://github.com/Stirling-Tools/Stirling-PDF",
           "category": "business"
         },
@@ -1227,7 +1227,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: AGPLv3 for the apps, commercial use OK if you share source for changes. Joplin Server is licensed separately for personal, non-commercial use only (checked 2026-12-26)",
           "url": "https://github.com/laurent22/joplin",
           "category": "business"
         },
@@ -1262,7 +1262,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: AGPLv3 for the open source edition, commercial use OK; if you modify it and let others use it over a network, you must offer them your source. enterprise/ needs a commercial license (checked 2026-12-26)",
           "url": "https://github.com/metabase/metabase",
           "category": "business"
         },
@@ -1298,7 +1298,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-26)",
           "url": "https://github.com/openbq-org/OpenBB",
           "category": "business"
         },
@@ -1610,7 +1610,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: Fair-code (Sustainable Use License), not OSI. Free for your own internal business use; can't sell it or provide it to others commercially (checked 2026-12-26)",
           "url": "https://github.com/code-yeongyu/oh-my-openagent",
           "category": "coding-agents"
         },
@@ -1639,7 +1639,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: Custom (Apache-2.0 plus conditions), not OSI. Internal use OK; hosting it for others (even free) or embedding it in a product you sell needs a commercial license. Branding must stay (checked 2026-12-26)",
           "url": "https://github.com/multica-ai/multica",
           "category": "coding-agents"
         },
@@ -1700,7 +1700,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: MIT, commercial use OK. BMad names are trademarks (checked 2026-12-26)",
           "url": "https://github.com/bmad-code-org/BMAD-METHOD",
           "category": "coding-agents"
         }
@@ -2351,7 +2351,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: GPLv3 with an exception allowing closed-source plugins. Commercial use OK; share source if you distribute it (checked 2026-12-26)",
           "url": "https://github.com/x64dbg/x64dbg",
           "category": "dev"
         },
@@ -2486,7 +2486,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: Custom (Apache-2.0 plus conditions), not OSI. Commercial use OK unmodified; distributing a modified version needs a commercial license (checked 2026-12-26)",
           "url": "https://github.com/lobehub/lobehub",
           "category": "llm"
         },
@@ -2647,7 +2647,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-26)",
           "url": "https://github.com/Alishahryar1/free-claude-code",
           "category": "llm"
         },
@@ -3187,7 +3187,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "notes": "No clear license",
+          "notes": "License: No repo-wide license file. README says many skills are Apache-2.0; check each skill's own license (checked 2026-12-26)",
           "url": "https://github.com/anthropics/skills",
           "category": "skills"
         },
@@ -3337,7 +3337,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "notes": "No clear license",
+          "notes": "License: MIT for code, CC0 (public domain) for prompts; commercial use OK (checked 2026-12-26)",
           "url": "https://github.com/f/prompts.chat",
           "category": "skills"
         },
@@ -3443,7 +3443,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: CC-BY-NC-4.0. No commercial use; credit required (checked 2026-12-26)",
           "url": "https://github.com/Imbad0202/academic-research-skills",
           "category": "skills"
         },
@@ -3542,7 +3542,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: README says Apache-2.0 but there is no license file; individual skills may differ (checked 2026-12-26)",
           "url": "https://github.com/ComposioHQ/awesome-claude-skills",
           "category": "skills"
         },
@@ -3572,7 +3572,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: CC-BY-NC-ND-4.0 (a list, not software). No commercial use or modified copies (checked 2026-12-26)",
           "url": "https://github.com/hesreallyhim/awesome-claude-code",
           "category": "skills"
         },
@@ -3828,7 +3828,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: EUPL-1.2, commercial use OK; share source for changes if you distribute it or offer it as a service (checked 2026-12-26)",
           "url": "https://github.com/pi-hole/pi-hole",
           "category": "utility"
         },
@@ -3941,7 +3941,7 @@
           "status": "candidate",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "No clear license",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-26)",
           "url": "https://github.com/Gathin23/cleanyourtv",
           "category": "utility"
         }

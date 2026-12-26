@@ -115,7 +115,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: Fair-code (Sustainable Use License), not OSI. Free for your own internal business use; can't sell it or provide it to others commercially (checked 2026-12-26)"
   - name: Herdr
     repo: herdrdev/herdr
     purpose: "Runtime for running coding agents"
@@ -130,7 +130,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: Custom (Apache-2.0 plus conditions), not OSI. Internal use OK; hosting it for others (even free) or embedding it in a product you sell needs a commercial license. Branding must stay (checked 2026-12-26)"
   - name: dsh-Go
     repo: ccch1mneyyy/dsh-Go
     purpose: "DeepSeek Harness on your phone, with remote control of your PC"
@@ -160,4 +160,4 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: MIT, commercial use OK. BMad names are trademarks (checked 2026-12-26)"

@@ -296,7 +296,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: GPLv3 with an exception allowing closed-source plugins. Commercial use OK; share source if you distribute it (checked 2026-12-26)"
   - name: ImHex
     repo: WerWolv/ImHex
     purpose: "Hex editor for reverse engineers"

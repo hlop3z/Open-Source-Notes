@@ -48,7 +48,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
-    notes: No clear license
+    notes: "License: CC-BY-SA-3.0 (a list, not software). Reuse OK with credit and the same license (checked 2026-12-26)"
   - name: Free for Dev
     repo: ripienaar/free-for-dev
     purpose: SaaS/PaaS/IaaS services with free tiers
@@ -56,7 +56,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
-    notes: No clear license
+    notes: "License: None found (a list, not software). Fine to read and link; ask before copying its content (checked 2026-12-26)"
   - name: AFFiNE
     repo: toeverything/AFFiNE
     replaces: [Notion, Miro]
@@ -65,7 +65,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: MIT for the Community Edition, commercial use OK. Backend parts outside the Community Edition need a paid Enterprise license in production (checked 2026-12-26)"
   - name: Plane
     repo: makeplane/plane
     replaces: [Jira, Linear]
@@ -92,7 +92,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: LGPLv3, commercial use OK. Share source for changes to Odoo itself if you distribute it (checked 2026-12-26)"
   - name: NocoDB
     repo: nocodb/nocodb
     replaces: [Airtable]
@@ -101,7 +101,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: Fair-code (Sustainable Use License), not OSI. Free for your own internal business use; can't sell it or provide it to others commercially (checked 2026-12-26)"
   - name: Stirling-PDF
     repo: Stirling-Tools/Stirling-PDF
     replaces: [Adobe Acrobat]
@@ -110,7 +110,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: Open core. MIT core, commercial use OK; proprietary, saas, engine and some frontend directories need a paid license in production (checked 2026-12-26)"
   - name: Ghost
     repo: TryGhost/Ghost
     capabilities: [cms]
@@ -135,7 +135,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: AGPLv3 for the apps, commercial use OK if you share source for changes. Joplin Server is licensed separately for personal, non-commercial use only (checked 2026-12-26)"
   - name: draw.io Desktop
     repo: jgraph/drawio-desktop
     replaces: [Visio, Lucidchart]
@@ -152,7 +152,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: AGPLv3 for the open source edition, commercial use OK; if you modify it and let others use it over a network, you must offer them your source. enterprise/ needs a commercial license (checked 2026-12-26)"
   - name: Superset
     repo: apache/superset
     replaces: [Tableau, Looker]
@@ -169,7 +169,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-26)"
   - name: Qlib
     repo: microsoft/qlib
     purpose: "AI quant investment platform"

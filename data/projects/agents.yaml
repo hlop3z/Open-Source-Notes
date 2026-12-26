@@ -28,7 +28,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
-    notes: No clear license
+    notes: "License: MIT, commercial use OK. Forks need their own Google OAuth client (checked 2026-12-26)"
   - name: AutoGPT
     repo: Significant-Gravitas/AutoGPT
     purpose: Autonomous agent platform for business tasks
@@ -36,7 +36,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
-    notes: No clear license
+    notes: "License: autogpt_platform/ is Polyform Shield, not OSI: internal business use OK, but not for a competing product. Everything else is MIT (checked 2026-12-26)"
   - name: Dify
     repo: langgenius/dify
     purpose: Agentic workflow and RAG platform
@@ -44,7 +44,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
-    notes: No clear license (custom Dify license)
+    notes: "License: Custom (Apache-2.0 plus conditions), not OSI. Commercial use OK, but a multi-tenant service needs written permission and the frontend's logo and copyright must stay (checked 2026-12-26)"
   - name: Langflow
     repo: langflow-ai/langflow
     purpose: Visual builder for agents and workflows

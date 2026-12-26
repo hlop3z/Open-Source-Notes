@@ -41,7 +41,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: Custom (Apache-2.0 plus conditions), not OSI. Commercial use OK unmodified; distributing a modified version needs a commercial license (checked 2026-12-26)"
   - name: Cherry Studio
     repo: CherryHQ/cherry-studio
     capabilities: [chat-ui]
@@ -115,7 +115,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-26)"
   - name: CLIProxyAPI
     repo: router-for-me/CLIProxyAPI
     purpose: "Expose your coding-agent subscriptions as an API"

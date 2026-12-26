@@ -89,7 +89,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: EUPL-1.2, commercial use OK; share source for changes if you distribute it or offer it as a service (checked 2026-12-26)"
   - name: uBlock Origin
     repo: gorhill/uBlock
     purpose: "Browser content blocker"
@@ -147,4 +147,4 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: MIT, commercial use OK (checked 2026-12-26)"
