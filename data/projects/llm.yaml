@@ -16,7 +16,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
-    notes: No clear license
+    notes: "License: Custom license, not OSI. Commercial use OK, but Open WebUI branding must stay unless there are 50 or fewer users per 30 days, or you have written permission or an enterprise license (checked 2026-12-26)"
   - name: Ollama
     repo: ollama/ollama
     capabilities: [local-llm-runtime]
@@ -82,7 +82,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: MIT, commercial use OK, except litellm/enterprise/ (separate license) (checked 2026-12-26)"
   - name: New API
     repo: QuantumNous/new-api
     capabilities: [llm-gateway]

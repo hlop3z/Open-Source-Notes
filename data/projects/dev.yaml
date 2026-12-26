@@ -35,7 +35,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
-    notes: Fair-code (Sustainable Use License), not OSI
+    notes: "License: Fair-code (Sustainable Use License), not OSI. Free for your own internal business use; can't sell it or provide it to others commercially. Files marked .ee need an Enterprise license (checked 2026-12-26)"
   - name: Supabase
     repo: supabase/supabase
     capabilities: [backend-platform]
@@ -114,7 +114,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: Apache-2.0 plus extra terms. Commercial use OK; online services must visibly credit MinerU; separate license needed above 100M monthly users or $20M monthly revenue (checked 2026-12-26)"
   - name: Docling
     repo: docling-project/docling
     capabilities: [document-parser]
@@ -214,7 +214,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: MIT, commercial use OK, except Enterprise Edition parts (BUSL-1.1) (checked 2026-12-26)"
   - name: Gitea
     repo: go-gitea/gitea
     capabilities: [git-hosting]
@@ -313,4 +313,4 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: MIT, commercial use OK, except ee/ directories (Enterprise license) (checked 2026-12-26)"

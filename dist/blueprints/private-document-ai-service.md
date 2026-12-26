@@ -97,6 +97,8 @@ An `ingest` CLI (parse + index a folder, print a coverage report) and an `eval` 
 
 - Local model quality below client expectations; set them with the evaluation
 - Document permissions (who may see what) are not handled by default
+- Open WebUI branding must stay above 50 users per 30 days unless you have written permission or an enterprise license
+- Online services built on MinerU must visibly credit it
 
 ## Related
 

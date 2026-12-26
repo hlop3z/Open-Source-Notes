@@ -83,7 +83,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: AGPLv3. Commercial use OK; if you modify it and let others use it over a network, you must offer them your source. Apps built on its APIs are exempt. Files marked @license Enterprise need a commercial license (checked 2026-12-26)"
   - name: Odoo
     repo: odoo/odoo
     replaces: [SAP, NetSuite]

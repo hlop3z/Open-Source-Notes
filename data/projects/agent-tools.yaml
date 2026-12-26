@@ -139,7 +139,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: Apache-2.0 for new code and MIT for older code (relicensing in progress); commercial use OK (checked 2026-12-26)"
   - name: Chrome DevTools MCP
     repo: ChromeDevTools/chrome-devtools-mcp
     purpose: "Chrome DevTools for coding agents"

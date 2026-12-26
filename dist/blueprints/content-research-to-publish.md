@@ -30,7 +30,7 @@ Teams or solo creators who publish regularly around a few content pillars and wa
 | `writing-assistant` | Catch grammar issues and strip AI-sounding prose before publishing. | [Humanizer](https://github.com/blader/humanizer), [Harper](https://github.com/automattic/harper) | yes |
 | `cms` | Publish the article and the newsletter. | [Ghost](https://github.com/TryGhost/Ghost) (unreviewed), [Strapi](https://github.com/strapi/strapi) (unreviewed) | yes |
 | `video-generation` | Turn the article into short vertical videos. | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) (unreviewed), [Remotion](https://github.com/remotion-dev/remotion) (unreviewed) | no |
-| `workflow-engine` | Schedule distribution across channels. | [n8n](https://github.com/n8n-io/n8n) (unreviewed) | no |
+| `workflow-engine` | Schedule distribution across channels. | [n8n](https://github.com/n8n-io/n8n) (unreviewed), [Huginn](https://github.com/huginn/huginn) (unreviewed) | no |
 
 ## Flow
 
@@ -104,6 +104,8 @@ The workflow engine already coordinates this. A wrapper only helps if the resear
 
 - Factual errors from drafting; the edit step must check claims against notes
 - Platform rules on AI-generated media disclosure
+- n8n's license covers internal business use only; use Huginn (MIT) if you sell this as a service to clients
+- Remotion needs a paid license for for-profit companies with more than 3 employees
 
 ## Related
 

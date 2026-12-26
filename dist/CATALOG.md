@@ -187,7 +187,7 @@ _Generated from `data/` — do not edit._
 | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | UptimeRobot | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Grafana](https://github.com/grafana/grafana) | Datadog | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Netdata](https://github.com/netdata/netdata) | Datadog | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
-| [Huginn](https://github.com/huginn/huginn) | IFTTT | candidate | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
+| [Huginn](https://github.com/huginn/huginn) | IFTTT | candidate | [Content research to publish](blueprints/content-research-to-publish.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Web security payloads and bypasses | candidate |  |
 | [SecLists](https://github.com/danielmiessler/SecLists) | Security testing wordlists | candidate |  |
 | [jadx](https://github.com/skylot/jadx) | Android DEX to Java decompiler | candidate |  |

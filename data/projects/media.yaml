@@ -92,7 +92,7 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: No clear license
+    notes: "License: Custom license, not OSI. Free, including commercial use, for individuals, nonprofits and companies of up to 3 employees; larger companies need a paid license. Can't sell a derivative of Remotion itself (checked 2026-12-26)"
   - name: Penpot
     repo: penpot/penpot
     replaces: [Figma]

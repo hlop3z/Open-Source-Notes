@@ -44,7 +44,7 @@ roles:
     candidates: [harry0703/MoneyPrinterTurbo, remotion-dev/remotion]
   - role: workflow-engine
     why: Schedule distribution across channels.
-    candidates: [n8n-io/n8n]
+    candidates: [n8n-io/n8n, huginn/huginn]
 steps:
   - id: pick
     name: Pick topic
@@ -117,4 +117,6 @@ wrapper:
 risks:
   - Factual errors from drafting; the edit step must check claims against notes
   - Platform rules on AI-generated media disclosure
+  - n8n's license covers internal business use only; use Huginn (MIT) if you sell this as a service to clients
+  - Remotion needs a paid license for for-profit companies with more than 3 employees
 related: [opportunity-scan-and-validation, lead-generation-pipeline]

@@ -29,7 +29,7 @@ You'll build more than one product, or one product with tenants (organizations, 
 | `identity` | Organizations, roles, SSO and per-tenant login, beyond basic app auth. | [Zitadel](https://github.com/zitadel/zitadel), [Keycloak](https://github.com/keycloak/keycloak) | yes |
 | `search-engine` | Fast in-app search over tenant content. | [Meilisearch](https://github.com/meilisearch/meilisearch) (unreviewed) | no |
 | `email-server` | Transactional email (invites, resets, notifications). | [Stalwart](https://github.com/stalwartlabs/stalwart), [Mailflare](https://github.com/coworkinc/mailflare) | no |
-| `workflow-engine` | Background jobs and integrations without custom workers. | [n8n](https://github.com/n8n-io/n8n) (unreviewed) | no |
+| `workflow-engine` | Background jobs and integrations without custom workers. | [n8n](https://github.com/n8n-io/n8n) (unreviewed), [Huginn](https://github.com/huginn/huginn) (unreviewed) | no |
 | `uptime-monitoring` | Know when something is down before customers do. | [Uptime Kuma](https://github.com/louislam/uptime-kuma) (unreviewed) | yes |
 | `observability` | Metrics and dashboards for capacity and debugging. | [Grafana](https://github.com/grafana/grafana) (unreviewed), [Netdata](https://github.com/netdata/netdata) (unreviewed) | no |
 
@@ -104,6 +104,7 @@ A `saas new <name>` CLI that creates the repo, the deploy app, the backend proje
 
 - Operating your own servers (patching, backups) is real ongoing work
 - Tenant isolation bugs are the costliest class of bug here; test them first
+- n8n's license covers internal business use only; use Huginn (MIT) if the workflow engine is part of what customers pay for
 
 ## Related
 
