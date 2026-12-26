@@ -43,7 +43,7 @@ def test_mermaid_edges():
     ]
     m = bp.mermaid(steps)
     assert m.startswith("```mermaid\nflowchart TD")
-    assert "a --> b" in m and "b --> c" in m and "a --> c" not in m
+    assert "s1 --> s2" in m and "s2 --> s3" in m and "s1 --> s3" not in m
 
 
 def test_mermaid_external_inputs_and_cycle():
@@ -52,7 +52,7 @@ def test_mermaid_external_inputs_and_cycle():
         {"id": "b", "name": "B", "in": ["x"], "out": ["y"]},
     ]
     m = bp.mermaid(steps)
-    assert "a --> b" in m and "b --> a" in m
+    assert "s1 --> s2" in m and "s2 --> s1" in m
 
 
 def test_mermaid_escapes_quotes_in_names():
@@ -64,7 +64,7 @@ def test_render_marks_unreviewed_and_gap():
     md = bp.render(make_bp(), PROJECTS)
     assert "[Firecrawl](https://github.com/firecrawl/firecrawl) (unreviewed)" in md
     assert "_gap: none in catalog_" in md
-    assert "a --> b" in md
+    assert "s1 --> s2" in md
 
 
 def test_render_omits_absent_sections():
