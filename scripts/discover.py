@@ -8,7 +8,12 @@ Sources: GitHub Trending (daily + weekly), `gh search repos` queries from
 data/sources.yaml, and Trendshift weekly trending if TRENDSHIFT_TOKEN is set.
 Requires the `gh` CLI, logged in.
 
+Each candidate carries `flags`: problems worth a closer look (stale, license,
+fork, tiny). They are hints only; nothing is dropped or edited because of them.
+--check-catalog runs the same checks over unreviewed projects in data/projects/.
+
 Usage: uv run scripts/discover.py [--limit 40]
+       uv run scripts/discover.py --check-catalog
 """
 
 import argparse
@@ -26,6 +31,8 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
+STALE_DAYS = 180
+TINY_KB = 50
 UA = {"User-Agent": "open-source-notes-discover"}
 
 
@@ -95,13 +102,63 @@ def metadata(repo):
         "pushed": r["pushed_at"][:10],
         "archived": r["archived"],
         "fork": r["fork"],
+        "size_kb": r["size"],
     }
+
+
+def flags(m, today):
+    """Problems visible in a repo's metadata, as short phrases."""
+    out = []
+    if m["archived"]:
+        out.append("archived")
+    if m["fork"]:
+        out.append("fork")
+    if (today - date.fromisoformat(m["pushed"])).days > STALE_DAYS:
+        out.append(f"stale: last push {m['pushed']}")
+    if not m["license"]:
+        out.append("no license detected")
+    elif m["license"] == "NOASSERTION":
+        out.append("license not recognized by GitHub")
+    if m["size_kb"] < TINY_KB:
+        out.append(f"tiny: {m['size_kb']} KB")
+    return out
+
+
+def check_catalog(today):
+    """Return (number checked, flagged entries) for `status: candidate` projects."""
+    projects = [
+        {"name": p["name"], "repo": p["repo"], "category": path.stem}
+        for path in sorted((DATA / "projects").glob("*.yaml"))
+        for p in load(path)["projects"]
+        if p.get("status") == "candidate"
+    ]
+    with ThreadPoolExecutor(8) as pool:
+        metas = list(pool.map(metadata, [p["repo"] for p in projects]))
+    flagged = []
+    for p, m in zip(projects, metas):
+        if m is None:
+            found = ["lookup failed (deleted, private or API error)"]
+        else:
+            found = flags(m, today)
+            if m["repo"].lower() != p["repo"].lower():
+                found.insert(0, f"moved to {m['repo']}")
+        if found:
+            flagged.append({**p, "flags": found})
+    return len(projects), flagged
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=40, help="max candidates to return")
+    ap.add_argument("--check-catalog", action="store_true", help="flag problems in unreviewed catalog projects")
     args = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252
+
+    if args.check_catalog:
+        checked, flagged = check_catalog(date.today())
+        print(json.dumps(flagged, indent=2, ensure_ascii=False))
+        print(f"{len(flagged)} of {checked} unreviewed projects flagged", file=sys.stderr)
+        return
 
     queries = (load(DATA / "sources.yaml") or {}).get("searches") or []
     found = {**from_trendshift(), **from_searches(queries), **from_github_trending()}
@@ -111,12 +168,11 @@ def main():
     with ThreadPoolExecutor(8) as pool:
         metas = list(pool.map(metadata, new))
     candidates = [
-        {**m, "via": new[repo]}
+        {**m, "via": new[repo], "flags": flags(m, date.today())}
         for repo, m in zip(new, metas)
         if m and not m["archived"] and not m["fork"] and m["repo"].lower() not in known
     ]
     candidates.sort(key=lambda c: c["stars"], reverse=True)
-    sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252
     print(json.dumps(candidates[: args.limit], indent=2, ensure_ascii=False))
 
 

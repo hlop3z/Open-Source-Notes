@@ -16,7 +16,8 @@ judgment: does it work, does it fit, where does it go, what is it for.
 
 1. **Collect.** Run `uv run scripts/discover.py --limit 60`. It prints a JSON
    list of repos not already in `data/projects/` or `data/seen.yaml`, with
-   stars, license, last push, topics and where each was found.
+   stars, license, last push, topics, where each was found, and `flags`
+   (stale, license, tiny). Flags are hints for step 2, not automatic skips.
 2. **Judge each candidate** with the criteria below. For anything not obvious
    from the description, read the README: `gh repo view OWNER/REPO`.
 3. **Add keepers** to the best-fitting `data/projects/<category>.yaml`
