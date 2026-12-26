@@ -8,6 +8,7 @@ projects:
     purpose: What it does    # shown when `replaces` is empty
     tags: [self-hosted]
     capabilities: [workflow-engine]  # roles it can fill in a blueprint; ids from data/capabilities.yaml
+    limits: {commercial: "internal business use only"}  # known license limits by blueprint use: commercial | internal | personal
     status: idea             # candidate (found by discovery, unreviewed) | idea (default) | evaluating | using | dropped
     found: 2026-12-18        # date discovery added it
     via: GitHub Trending     # where discovery found it

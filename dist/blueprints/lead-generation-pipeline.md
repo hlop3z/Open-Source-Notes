@@ -1,6 +1,6 @@
 # Outbound lead generation pipeline
 
-**Domain:** business · **Status:** draft
+**Domain:** business · **Uses:** commercial, internal · **Status:** draft
 
 Find companies that match an ideal customer profile, enrich them from public sources, score fit with a small local model, load the good ones into a CRM, and draft personalized outreach for a human to review and send.
 
@@ -31,6 +31,10 @@ B2B products or services that sell to identifiable companies with a public web p
 | `crm` | System of record for leads, status and follow-ups. | [Twenty](https://github.com/twentyhq/twenty) (unreviewed), [CRM](https://github.com/trycompai/crm) | yes |
 | `workflow-engine` | Schedule the crawl, move scored leads into the CRM, trigger drafting. | [n8n](https://github.com/n8n-io/n8n) (unreviewed), [Huginn](https://github.com/huginn/huginn) (unreviewed) | yes |
 | `email-server` | Send from your own domain with control over deliverability. | [Stalwart](https://github.com/stalwartlabs/stalwart), [Mailflare](https://github.com/coworkinc/mailflare) | no |
+
+### License limits
+
+- [n8n](https://github.com/n8n-io/n8n) — commercial: internal business use only
 
 ## Flow
 

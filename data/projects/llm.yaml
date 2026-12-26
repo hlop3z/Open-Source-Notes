@@ -9,6 +9,7 @@ projects:
     purpose: LLM training & learning
   - name: Open WebUI
     repo: open-webui/open-webui
+    limits: {commercial: "branding must stay above 50 users per 30 days", internal: "branding must stay above 50 users per 30 days"}
     capabilities: [chat-ui]
     replaces: [ChatGPT]
     purpose: Self-hosted chat UI for local and API models
@@ -35,6 +36,7 @@ projects:
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: LobeHub
     repo: lobehub/lobehub
+    limits: {commercial: "distributing a modified version needs a license"}
     capabilities: [chat-ui]
     purpose: "Team chat workspace with AI agents"
     tags: [agents, chat, self-hosted]

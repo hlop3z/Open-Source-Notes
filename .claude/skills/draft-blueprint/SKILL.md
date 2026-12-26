@@ -17,6 +17,8 @@ Shape reference: `data/_blueprint_schema.yaml`. Good examples: the six seeds in
 1. **Clarify the job.** What gets done, for whom, and which domain:
    `business | content | software | products | research | agents`. Ask at most
    one or two questions; propose answers rather than open-ended asks.
+   Set `uses` to every intended use that fits: `commercial` (sold or provided to
+   clients), `internal` (runs inside your own business), `personal` (just for you).
 2. **Find candidates by role, not category.** Read `data/capabilities.yaml` and
    `dist/catalog.json` (run `uv run scripts/build.py` first if stale). A project in
    `media.yaml` can fill a role in a business blueprint.
@@ -27,6 +29,10 @@ Shape reference: `data/_blueprint_schema.yaml`. Good examples: the six seeds in
    role it's a candidate for by adding `capabilities: [...]` right after its
    `repo:` line in `data/projects/*.yaml`. Don't reformat other lines. Never
    change a project's `status`.
+   For each candidate, check `limits` and `notes` for license limits on those
+   uses. If a limited project is the only option for a role, add an unlimited
+   alternative or say so in `risks`. If you read a license that restricts a use,
+   record it under the project's `limits`. No `limits` means unknown, not cleared.
 5. **Gaps are data.** If no catalog project fills a needed role, leave
    `candidates: []` (or partial) and name the missing project in `notes`. Never
    cite a repo that isn't in the catalog. Suggest `/discover-projects` or a manual

@@ -1,5 +1,6 @@
 title: Self-hosted SaaS foundation
 domain: software
+uses: [commercial, internal]
 status: draft
 summary: >
   The reusable base for a multi-tenant SaaS on your own servers: deploy

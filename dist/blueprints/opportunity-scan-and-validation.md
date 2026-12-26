@@ -1,6 +1,6 @@
 # Opportunity scan and validation
 
-**Domain:** research · **Status:** draft
+**Domain:** research · **Uses:** internal, personal · **Status:** draft
 
 Continuously watch trends, competitors and search demand in a market, let a small model triage the noise into candidate opportunities, deep-research the promising ones, and end with a go/no-go brief against criteria set up front.
 

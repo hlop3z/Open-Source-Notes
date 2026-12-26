@@ -110,6 +110,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Oh My OpenAgent
     repo: code-yeongyu/oh-my-openagent
+    limits: {commercial: "internal business use only"}
     purpose: "Agent harness add-on for OpenCode"
     tags: [agents, harness]
     status: candidate
@@ -125,6 +126,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Multica
     repo: multica-ai/multica
+    limits: {commercial: "hosting or embedding needs a commercial license"}
     purpose: "Team workspace for coding agents"
     tags: [agents, orchestration]
     status: candidate

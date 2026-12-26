@@ -2,6 +2,32 @@
 
 _Generated from `data/blueprints/` — do not edit._
 
+## By use
+
+_Blueprint pages list known license limits. No limit listed means none is known, not that its license was cleared._
+
+**Commercial**
+
+- [Content research to publish](blueprints/content-research-to-publish.md)
+- [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md)
+- [Private document AI service](blueprints/private-document-ai-service.md)
+- [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md)
+
+**Internal**
+
+- [Content research to publish](blueprints/content-research-to-publish.md)
+- [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md)
+- [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md)
+- [Private document AI service](blueprints/private-document-ai-service.md)
+- [Repo scout mini-bot](blueprints/repo-scout-minibot.md)
+- [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md)
+
+**Personal**
+
+- [Content research to publish](blueprints/content-research-to-publish.md)
+- [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md)
+- [Repo scout mini-bot](blueprints/repo-scout-minibot.md)
+
 ## Business
 
 - [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) — draft — Find companies that match an ideal customer profile, enrich them from public sources, score fit with a small local model, load the good ones into a CRM, and draft personalized outreach for a human to review and send.

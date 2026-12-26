@@ -81,6 +81,26 @@ def check_project_capabilities(cats, cap_ids):
     return errors
 
 
+def check_project_limits(cats):
+    """`limits` maps a blueprint use to a short reason the license restricts it."""
+    errors = []
+    for c in cats:
+        for p in c["projects"]:
+            where = f"{c['id']}.yaml: {p.get('name', '?')}"
+            limits = p.get("limits")
+            if limits is None:
+                continue
+            if not isinstance(limits, dict):
+                errors.append(f"{where}: 'limits' must be a mapping")
+                continue
+            for use, why in limits.items():
+                if use not in blueprints.USES:
+                    errors.append(f"{where}: limits has unknown use '{use}'")
+                elif not isinstance(why, str) or not why.strip():
+                    errors.append(f"{where}: limits.{use} needs a short reason")
+    return errors
+
+
 def projects_by_repo(cats):
     """Lowercased repo -> project dict, tagged with its category id."""
     out = {}
@@ -113,7 +133,7 @@ def run(data, dist):
     cats, errors = load_categories(data)
     caps, cap_errors = load_capabilities(data / "capabilities.yaml")
     cap_ids = {c["id"] for c in caps}
-    errors += cap_errors + check_project_capabilities(cats, cap_ids)
+    errors += cap_errors + check_project_capabilities(cats, cap_ids) + check_project_limits(cats)
     projects = projects_by_repo(cats)
     bps, bp_errors = blueprints.load_blueprints(data / "blueprints")
     v_errors, warnings = blueprints.validate(bps, cap_ids, projects)

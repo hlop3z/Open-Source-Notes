@@ -8,10 +8,11 @@ from pathlib import Path
 import yaml
 
 DOMAINS = ("business", "content", "software", "products", "research", "agents")
+USES = ("commercial", "internal", "personal")
 STATUSES = ("draft", "reviewed", "tried")
 EXECUTORS = ("human", "tool", "agent", "small-model")
 WRAPPER_FITS = ("none", "cli", "api", "mcp")
-REQUIRED = ("title", "domain", "status", "summary", "roles", "steps")
+REQUIRED = ("title", "domain", "uses", "status", "summary", "roles", "steps")
 
 
 def load_blueprints(directory: Path):
@@ -59,6 +60,12 @@ def _mappings(errors, w, name, value):
     return good
 
 
+def limits_for(project, uses):
+    """The project's known license limits that affect `uses`, as {use: reason}."""
+    limits = (project or {}).get("limits")
+    return {u: limits[u] for u in USES if u in uses and u in limits} if isinstance(limits, dict) else {}
+
+
 def validate(bps, cap_ids, projects):
     """Return (errors, warnings) for all blueprints against roles and catalog."""
     errors, warnings = [], []
@@ -78,6 +85,11 @@ def validate(bps, cap_ids, projects):
             errors.append(f"{w}: 'wrapper' must be a mapping")
         if b.get("domain"):
             _enum(errors, w, "domain", b["domain"], DOMAINS)
+        uses = _list(errors, w, "uses", b.get("uses"))
+        for i, use in enumerate(uses):
+            _enum(errors, w, "uses", use, USES)
+            if use in uses[:i]:
+                errors.append(f"{w}: duplicate use '{use}'")
         if b.get("status"):
             _enum(errors, w, "status", b["status"], STATUSES)
         if isinstance(b.get("wrapper"), dict):
@@ -93,7 +105,12 @@ def validate(bps, cap_ids, projects):
             if role in declared:
                 errors.append(f"{w}: duplicate role '{role}'")
             declared.add(role)
-            for repo in _list(errors, w, f"{role}.candidates", r.get("candidates")):
+            candidates = _list(errors, w, f"{role}.candidates", r.get("candidates"))
+            for use in USES:
+                if use in uses and candidates and all(
+                        limits_for(projects.get(str(c).lower()), [use]) for c in candidates):
+                    warnings.append(f"{w}: every candidate for '{role}' has a license limit for {use} use")
+            for repo in candidates:
                 p = projects.get(str(repo).lower())
                 if p is None:
                     errors.append(f"{w}: candidate {repo} for '{role}' is not in catalog")
@@ -164,9 +181,28 @@ def _bullets(items):
     return [f"- {i}" for i in items]
 
 
+def _license_limits(b, projects):
+    """One line per candidate and affected use, each candidate once."""
+    repos = dict.fromkeys(str(c).lower() for r in b["roles"] for c in r.get("candidates") or [])
+    return [f"- [{projects[c]['name']}]({projects[c]['url']}) — {use}: {why}"
+            for c in repos for use, why in limits_for(projects.get(c), b["uses"]).items()]
+
+
+def _by_use(bps):
+    out = ["## By use", "",
+           "_Blueprint pages list known license limits. No limit listed means none is known, "
+           "not that its license was cleared._", ""]
+    for use in USES:
+        group = [b for b in bps if use in b["uses"]]
+        if group:
+            out += [f"**{use.capitalize()}**", ""]
+            out += [f"- [{b['title']}](blueprints/{b['id']}.md)" for b in group] + [""]
+    return out
+
+
 def render(b, projects):
     """One blueprint as Markdown; sections whose field is absent are omitted."""
-    out = [f"# {b['title']}", "", f"**Domain:** {b['domain']} · **Status:** {b['status']}", "",
+    out = [f"# {b['title']}", "", f"**Domain:** {b['domain']} · **Uses:** {', '.join(u for u in USES if u in b['uses'])} · **Status:** {b['status']}", "",
            str(b["summary"]).strip(), ""]
     if b.get("when_to_use"):
         out += ["## When to use", "", str(b["when_to_use"]).strip(), ""]
@@ -185,6 +221,9 @@ def render(b, projects):
         cands = ", ".join(_project_link(c, projects) for c in r.get("candidates") or []) or "_gap: none in catalog_"
         req = "yes" if r.get("required") else "no"
         out.append(f"| `{r['role']}` | {cell(str(r.get('why', '')).strip())} | {cands} | {req} |")
+    limits = _license_limits(b, projects)
+    if limits:
+        out += ["", "### License limits", "", *limits]
     out += ["", "## Flow", "", mermaid(b["steps"]), "", "## Steps", ""]
     for n, s in enumerate(b["steps"], 1):
         meta = " · ".join(x for x in [s.get("executor", ""), ", ".join(f"`{r}`" for r in s.get("roles") or [])] if x)
@@ -226,8 +265,10 @@ def _first_sentence(text):
 
 
 def index(bps, caps, projects):
-    """BLUEPRINTS.md: blueprints by domain, role coverage, and gaps."""
+    """BLUEPRINTS.md: blueprints by use and domain, role coverage, and gaps."""
     out = ["# Blueprints", "", "_Generated from `data/blueprints/` — do not edit._", ""]
+    if bps:
+        out += _by_use(bps)
     for d in DOMAINS:
         group = [b for b in bps if b.get("domain") == d]
         if group:

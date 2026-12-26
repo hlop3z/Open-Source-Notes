@@ -1,6 +1,6 @@
 # Private document AI service
 
-**Domain:** products · **Status:** draft
+**Domain:** products · **Uses:** commercial, internal · **Status:** draft
 
 A sellable service: ingest a client's documents, run a private question- answering assistant over them on local models, and hand over a deployed instance with an accuracy report. Data never leaves the client's control.
 
@@ -30,6 +30,12 @@ Clients with lots of internal documents and a reason not to send them to hosted 
 | `local-llm-runtime` | Serve the answer model on the client's hardware. | [Ollama](https://github.com/ollama/ollama) (unreviewed), [LocalAI](https://github.com/mudler/LocalAI) (unreviewed), [vLLM](https://github.com/vllm-project/vllm) (unreviewed) | yes |
 | `chat-ui` | The interface users actually log into. | [Open WebUI](https://github.com/open-webui/open-webui) (unreviewed), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) (unreviewed) | no |
 | `deploy-platform` | Repeatable installs across clients. | [Coolify](https://github.com/coollabsio/coolify) (unreviewed) | no |
+
+### License limits
+
+- [MinerU](https://github.com/opendatalab/MinerU) — commercial: online services must credit it
+- [Open WebUI](https://github.com/open-webui/open-webui) — commercial: branding must stay above 50 users per 30 days
+- [Open WebUI](https://github.com/open-webui/open-webui) — internal: branding must stay above 50 users per 30 days
 
 ## Flow
 

@@ -1,5 +1,6 @@
 title: Private document AI service
 domain: products
+uses: [commercial, internal]
 status: draft
 summary: >
   A sellable service: ingest a client's documents, run a private question-

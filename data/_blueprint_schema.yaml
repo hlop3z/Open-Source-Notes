@@ -1,8 +1,9 @@
 # Reference only (not loaded). One file per blueprint in data/blueprints/;
-# the filename is the blueprint id. Required: title, domain, status, summary,
+# the filename is the blueprint id. Required: title, domain, uses, status, summary,
 # roles (>=1), steps (>=2). Everything else is optional.
 title: Outbound lead generation pipeline
 domain: business            # business | content | software | products | research | agents
+uses: [commercial, internal] # one or more: commercial (sold or provided to clients) | internal (runs inside your business) | personal (just for you)
 status: draft               # draft (written, unverified) | reviewed (user read it) | tried (someone ran it)
 summary: >
   One paragraph: what job this does and the outcome.

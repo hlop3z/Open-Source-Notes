@@ -1,6 +1,6 @@
 # Content research to publish
 
-**Domain:** content · **Status:** draft
+**Domain:** content · **Uses:** commercial, internal, personal · **Status:** draft
 
 Turn a topic into a researched, edited article, publish it, and repurpose it into short videos and social posts, with a human editor in the loop.
 
@@ -31,6 +31,12 @@ Teams or solo creators who publish regularly around a few content pillars and wa
 | `cms` | Publish the article and the newsletter. | [Ghost](https://github.com/TryGhost/Ghost) (unreviewed), [Strapi](https://github.com/strapi/strapi) (unreviewed) | yes |
 | `video-generation` | Turn the article into short vertical videos. | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) (unreviewed), [Remotion](https://github.com/remotion-dev/remotion) (unreviewed) | no |
 | `workflow-engine` | Schedule distribution across channels. | [n8n](https://github.com/n8n-io/n8n) (unreviewed), [Huginn](https://github.com/huginn/huginn) (unreviewed) | no |
+
+### License limits
+
+- [Remotion](https://github.com/remotion-dev/remotion) — commercial: paid license above 3 employees
+- [Remotion](https://github.com/remotion-dev/remotion) — internal: paid license above 3 employees
+- [n8n](https://github.com/n8n-io/n8n) — commercial: internal business use only
 
 ## Flow
 

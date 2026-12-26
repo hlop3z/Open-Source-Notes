@@ -1,5 +1,6 @@
 title: Outbound lead generation pipeline
 domain: business
+uses: [commercial, internal]
 status: draft
 summary: >
   Find companies that match an ideal customer profile, enrich them from public

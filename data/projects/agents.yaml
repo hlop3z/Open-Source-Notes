@@ -31,6 +31,7 @@ projects:
     notes: "License: MIT, commercial use OK. Forks need their own Google OAuth client (checked 2026-12-26)"
   - name: AutoGPT
     repo: Significant-Gravitas/AutoGPT
+    limits: {commercial: "platform can't be used in a competing product"}
     purpose: Autonomous agent platform for business tasks
     tags: [agents, automation]
     status: candidate
@@ -39,6 +40,7 @@ projects:
     notes: "License: autogpt_platform/ is Polyform Shield, not OSI: internal business use OK, but not for a competing product. Everything else is MIT (checked 2026-12-26)"
   - name: Dify
     repo: langgenius/dify
+    limits: {commercial: "multi-tenant service needs permission; logo must stay"}
     purpose: Agentic workflow and RAG platform
     tags: [agents, workflows, rag, self-hosted]
     status: candidate

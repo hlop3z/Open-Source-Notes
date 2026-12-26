@@ -29,6 +29,7 @@ projects:
     repo: stalwartlabs/stalwart
     capabilities: [email-server]
     purpose: Email & collaboration server
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source. Enterprise parts are licensed separately (checked 2026-12-26)"
   - name: Mailflare
     repo: coworkinc/mailflare
     capabilities: [email-server]
@@ -95,6 +96,7 @@ projects:
     notes: "License: LGPLv3, commercial use OK. Share source for changes to Odoo itself if you distribute it (checked 2026-12-26)"
   - name: NocoDB
     repo: nocodb/nocodb
+    limits: {commercial: "internal business use only"}
     replaces: [Airtable]
     purpose: "Spreadsheet database"
     tags: [database, no-code]

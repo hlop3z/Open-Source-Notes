@@ -61,7 +61,7 @@ def test_mermaid_uses_generated_node_ids():
 
 def test_pipe_escaped_in_roles_table():
     b = {
-        "id": "x", "title": "X", "domain": "business", "status": "draft", "summary": "S.",
+        "id": "x", "title": "X", "domain": "business", "uses": ["internal"], "status": "draft", "summary": "S.",
         "roles": [{"role": "crm", "why": "a | b", "candidates": []}],
         "steps": [{"id": "a", "name": "A"}, {"id": "b", "name": "B"}],
     }

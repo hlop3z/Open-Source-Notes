@@ -17,7 +17,7 @@ def valid():
     return {
         "id": "leads",
         "title": "Leads",
-        "domain": "business",
+        "domain": "business", "uses": ["internal"],
         "status": "draft",
         "summary": "Find leads.",
         "roles": [

@@ -146,6 +146,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Academic Research Skills
     repo: Imbad0202/academic-research-skills
+    limits: {commercial: "non-commercial license", internal: "non-commercial license"}
     capabilities: [agent-skills]
     purpose: "Research-to-paper skills"
     tags: [agents, skills, research]
@@ -208,6 +209,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Awesome Claude Code
     repo: hesreallyhim/awesome-claude-code
+    limits: {commercial: "non-commercial license", internal: "non-commercial license"}
     purpose: "Curated Claude Code resources"
     tags: [agents, list]
     status: candidate

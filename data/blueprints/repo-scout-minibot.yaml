@@ -1,5 +1,6 @@
 title: Repo scout mini-bot
 domain: agents
+uses: [internal, personal]
 status: draft
 summary: >
   A small fine-tuned model that triages GitHub repos (does it work, is it

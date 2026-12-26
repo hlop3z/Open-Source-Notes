@@ -19,7 +19,7 @@ def make_bp(**over):
     b = {
         "id": "leads",
         "title": "Leads",
-        "domain": "business",
+        "domain": "business", "uses": ["internal"],
         "status": "draft",
         "summary": "Find leads. More text.",
         "roles": [
@@ -110,7 +110,7 @@ def test_stale_rendered_files_removed(tmp_path):
     )
     (data / "blueprints").mkdir()
     (data / "blueprints" / "one.yaml").write_text(
-        "title: One\ndomain: research\nstatus: draft\nsummary: S.\n"
+        "title: One\ndomain: research\nuses: [personal]\nstatus: draft\nsummary: S.\n"
         "roles: [{role: web-crawler, candidates: [firecrawl/firecrawl]}]\n"
         "steps:\n  - {id: a, name: A, executor: tool, out: [x]}\n  - {id: b, name: B, executor: human, in: [x]}\n",
         encoding="utf-8",

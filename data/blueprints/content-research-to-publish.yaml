@@ -1,5 +1,6 @@
 title: Content research to publish
 domain: content
+uses: [commercial, internal, personal]
 status: draft
 summary: >
   Turn a topic into a researched, edited article, publish it, and repurpose it

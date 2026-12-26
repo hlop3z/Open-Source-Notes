@@ -1,6 +1,6 @@
 # Repo scout mini-bot
 
-**Domain:** agents · **Status:** draft
+**Domain:** agents · **Uses:** internal, personal · **Status:** draft
 
 A small fine-tuned model that triages GitHub repos (does it work, is it useful, which role does it fill) served locally and exposed to Claude over MCP, so discovery can screen hundreds of repos for almost nothing.
 

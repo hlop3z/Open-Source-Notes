@@ -1,6 +1,6 @@
 # Self-hosted SaaS foundation
 
-**Domain:** software · **Status:** draft
+**Domain:** software · **Uses:** commercial, internal · **Status:** draft
 
 The reusable base for a multi-tenant SaaS on your own servers: deploy platform, git and CI, backend, tenant-aware auth, search, transactional email and monitoring, so each new product starts from features instead of plumbing.
 
@@ -32,6 +32,10 @@ You'll build more than one product, or one product with tenants (organizations, 
 | `workflow-engine` | Background jobs and integrations without custom workers. | [n8n](https://github.com/n8n-io/n8n) (unreviewed), [Huginn](https://github.com/huginn/huginn) (unreviewed) | no |
 | `uptime-monitoring` | Know when something is down before customers do. | [Uptime Kuma](https://github.com/louislam/uptime-kuma) (unreviewed) | yes |
 | `observability` | Metrics and dashboards for capacity and debugging. | [Grafana](https://github.com/grafana/grafana) (unreviewed), [Netdata](https://github.com/netdata/netdata) (unreviewed) | no |
+
+### License limits
+
+- [n8n](https://github.com/n8n-io/n8n) — commercial: internal business use only
 
 ## Flow
 

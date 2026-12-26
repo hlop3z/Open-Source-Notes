@@ -38,6 +38,8 @@ The catalog says what tools exist. **Blueprints** say what you can build or auto
 
 A blueprint is a reusable recipe across six domains: business, content, software, products, research and agents. It names the **roles** a solution needs (web crawler, CRM, local LLM runtime, identity...), suggests catalog projects for each role, and lays out the steps with their inputs and outputs. Because blueprints point at roles rather than specific tools, the same project can appear in many blueprints and swapping tools is built in. Roles with no project in the catalog are reported as gaps.
 
+Each blueprint is labeled with its intended uses: **commercial** (sold or provided to clients), **internal** (runs inside your own business) or **personal** (just for you). Known license limits that affect those uses are listed on the blueprint's page; no limit listed means none is known, not that the license was cleared.
+
 - Browse: [`dist/BLUEPRINTS.md`](dist/BLUEPRINTS.md) (index, role coverage, gaps)
 - Source: `data/blueprints/*.yaml`, roles in `data/capabilities.yaml`, shape in `data/_blueprint_schema.yaml`
 - Add one: ask Claude Code with `/draft-blueprint`
