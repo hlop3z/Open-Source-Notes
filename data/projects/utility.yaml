@@ -20,73 +20,81 @@ projects:
     replaces: [TeamViewer]
     purpose: Self-hostable remote desktop
     tags: [remote-desktop, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: PowerToys
     repo: microsoft/PowerToys
     purpose: Windows productivity utilities
     tags: [windows, desktop]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Sherlock
     repo: sherlock-project/sherlock
     purpose: Find accounts by username across social networks
     tags: [osint, security]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Use lawfully; results can be the wrong person"
   - name: RuView
     repo: ruvnet/RuView
     purpose: WiFi-based presence and vital-sign sensing
     tags: [sensing, iot, home-assistant]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
-    notes: Needs ESP32 hardware; unsure it fits the catalog
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Needs ESP32 hardware; unsure it fits the catalog. README says accuracy is still synthetic until tested on real data. Weak fit for this catalog"
   - name: Home Assistant
     repo: home-assistant/core
     purpose: "Local home automation"
     tags: [home-automation, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Syncthing
     repo: syncthing/syncthing
     replaces: [Dropbox]
     purpose: "Continuous file sync"
     tags: [sync, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MPL-2.0, commercial use OK; share changes to its own files if you distribute them (checked 2026-12-27)"
   - name: rclone
     repo: rclone/rclone
     purpose: "Sync files to any cloud storage"
     tags: [sync, cloud]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: AList
     repo: AlistGo/alist
     purpose: "File list and WebDAV over many storages"
     tags: [storage, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: Vaultwarden
     repo: dani-garcia/vaultwarden
     replaces: [1Password, Bitwarden]
     purpose: "Bitwarden-compatible password server"
     tags: [passwords, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Unofficial Bitwarden-compatible server"
   - name: Pi-hole
     repo: pi-hole/pi-hole
     purpose: "Network-wide ad blocking"
     tags: [adblock, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: EUPL-1.2, commercial use OK; share source for changes if you distribute it or offer it as a service (checked 2026-12-26)"
@@ -94,57 +102,64 @@ projects:
     repo: gorhill/uBlock
     purpose: "Browser content blocker"
     tags: [adblock, browser]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)"
   - name: Ventoy
     repo: ventoy/Ventoy
     purpose: "Multi-ISO bootable USB"
     tags: [boot, usb]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)"
   - name: Windows in Docker
     repo: dockur/windows
     purpose: "Run Windows in a Docker container"
     tags: [windows, docker]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Windows itself still needs a license"
   - name: WinUtil
     repo: ChrisTitusTech/winutil
     purpose: "Windows installs, tweaks and fixes"
     tags: [windows]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Changes system settings; review them first"
   - name: Win11Debloat
     repo: Raphire/Win11Debloat
     purpose: "Remove Windows bloat"
     tags: [windows]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Changes system settings; review them first"
   - name: Mole
     repo: tw93/Mole
     replaces: [CleanMyMac]
     purpose: "Mac and PC cleaner"
     tags: [cleanup, desktop]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Deletes files; preview first"
   - name: Pake
     repo: tw93/Pake
     purpose: "Turn websites into desktop apps"
     tags: [desktop]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)"
   - name: CleanYourTV
     repo: Gathin23/cleanyourtv
     purpose: "Debloat Android and Google TV"
     tags: [android, tv]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: MIT, commercial use OK (checked 2026-12-26)"

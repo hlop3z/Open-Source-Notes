@@ -31,22 +31,26 @@ projects:
     notes: "License: Custom, not OSI. Commercial use OK up to 1,000 monthly active users; products using it must show 'Built with DUIX.COM' and disclose it in their terms. Last push 2026-04-21 (checked 2026-12-26)"
   - name: Deep-Live-Cam
     repo: hacksider/Deep-Live-Cam
+    limits: {commercial: "face model is for non-commercial research only", internal: "face model is for non-commercial research only"}
     purpose: "Real-time face swap from one image"
     tags: [face-swap, deepfake]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). README says its face model is for non-commercial research only. Get consent from the people shown"
   - name: Faceswap
     repo: deepfakes/faceswap
     purpose: "Deepfake training and swapping"
     tags: [face-swap, deepfake]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Get consent from the people shown"
   - name: Manim
     repo: 3b1b/manim
     purpose: "Animation engine for explainer videos"
     tags: [animation]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"

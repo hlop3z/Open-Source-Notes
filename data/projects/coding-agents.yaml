@@ -6,114 +6,127 @@ projects:
     capabilities: [coding-agent]
     purpose: Open-source coding agent
     tags: [agents, coding]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Codex
     repo: openai/codex
     capabilities: [coding-agent]
     purpose: Terminal coding agent
     tags: [agents, coding]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Gemini CLI
     repo: google-gemini/gemini-cli
     capabilities: [coding-agent]
     purpose: Terminal coding agent
     tags: [agents, coding]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Free and Google AI Pro/Ultra access moved to Antigravity CLI on 2026-06-18; this now needs Gemini Code Assist Standard/Enterprise or a paid API key"
   - name: Pi
     repo: earendil-works/pi
     purpose: Agent toolkit (LLM API, agent loop, coding CLI)
     tags: [agents, coding, library]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: DeepSeek Harness
     repo: deepseek-ai/deepseek-harness
     purpose: Plugin-based agent harness
     tags: [agents, harness]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
-    notes: Developer preview, breaking changes expected
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Developer preview, breaking changes expected"
   - name: ECC
     repo: affaan-m/ECC
     purpose: Agent harness tuning (skills, memory, security)
     tags: [agents, harness, skills]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Orca
     repo: stablyai/orca
     purpose: Run fleets of coding-agent bots from Slack, GitHub, phone
     tags: [agents, orchestration]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: T3 Code
     repo: pingdotgg/t3code
     purpose: Control Claude Code and Codex from any device
     tags: [agents, coding]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: CC Switch
     repo: farion1231/cc-switch
     purpose: Desktop manager for coding-agent configs and providers
     tags: [agents, desktop]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Spec Kit
     repo: github/spec-kit
     purpose: Spec-driven development toolkit for agents
     tags: [agents, coding]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: OpenHands
     repo: OpenHands/OpenHands
     replaces: [Devin]
     capabilities: [coding-agent]
     purpose: "Autonomous software-development agent"
     tags: [agents, coding]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Cline
     repo: cline/cline
     capabilities: [coding-agent]
     purpose: "Coding agent as IDE extension, CLI or SDK"
     tags: [agents, coding]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Goose
     repo: aaif-goose/goose
     capabilities: [coding-agent]
     purpose: "Extensible local AI agent"
     tags: [agents, coding]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Open Interpreter
     repo: openinterpreter/openinterpreter
     capabilities: [coding-agent]
     purpose: "Coding agent for open models"
     tags: [agents, coding, local]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Oh My OpenAgent
     repo: code-yeongyu/oh-my-openagent
     limits: {commercial: "internal business use only"}
     purpose: "Agent harness add-on for OpenCode"
     tags: [agents, harness]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: Fair-code (Sustainable Use License), not OSI. Free for your own internal business use; can't sell it or provide it to others commercially (checked 2026-12-26)"
@@ -121,15 +134,16 @@ projects:
     repo: herdrdev/herdr
     purpose: "Runtime for running coding agents"
     tags: [agents, orchestration]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Multica
     repo: multica-ai/multica
     limits: {commercial: "hosting or embedding needs a commercial license"}
     purpose: "Team workspace for coding agents"
     tags: [agents, orchestration]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: Custom (Apache-2.0 plus conditions), not OSI. Internal use OK; hosting it for others (even free) or embedding it in a product you sell needs a commercial license. Branding must stay (checked 2026-12-26)"
@@ -137,29 +151,32 @@ projects:
     repo: ccch1mneyyy/dsh-Go
     purpose: "DeepSeek Harness on your phone, with remote control of your PC"
     tags: [agents, mobile]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Unofficial client"
   - name: Open Code Review
     repo: alibaba/open-code-review
     capabilities: [coding-agent]
     purpose: "AI code review"
     tags: [agents, coding, review]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: OpenSpec
     repo: Fission-AI/OpenSpec
     purpose: "Spec-driven development for coding agents"
     tags: [agents, coding]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: BMAD Method
     repo: bmad-code-org/BMAD-METHOD
     purpose: "Agile AI-driven development method"
     tags: [agents, coding]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: MIT, commercial use OK. BMad names are trademarks (checked 2026-12-26)"
@@ -168,15 +185,15 @@ projects:
     replaces: [CodeRabbit, Greptile]
     purpose: "AI code review with your choice of model"
     tags: [coding, code-review]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
-    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). New project (October 2026)"
   - name: Zeroshot
     repo: the-open-engine/zeroshot
     purpose: "Runs coding agents through enforced write, review and repair steps"
     tags: [coding, agents, workflow]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
-    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Works with OpenCode, Claude Code and Codex"

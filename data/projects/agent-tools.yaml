@@ -4,9 +4,10 @@ projects:
     repo: browser-use/browser-use
     purpose: Browser automation for AI agents
     tags: [agents, browser]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Agent-Reach
     repo: Panniantong/Agent-Reach
     capabilities: [social-listening]
@@ -21,24 +22,27 @@ projects:
     capabilities: [agent-memory]
     purpose: Persistent memory across agent sessions
     tags: [agents, memory]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Graphify
     repo: Graphify-Labs/graphify
     capabilities: [agent-memory]
     purpose: Codebase and docs as a queryable knowledge graph
     tags: [agents, knowledge-graph]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: REA
     repo: morluto/rea
     purpose: Agent tools to reverse engineer apps and binaries
     tags: [agents, reverse-engineering, skills]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: LlamaIndex
     repo: run-llama/llama_index
     capabilities: [rag-engine]
@@ -61,78 +65,88 @@ projects:
     capabilities: [rag-engine]
     purpose: "No-code RAG server synced with your documents"
     tags: [rag, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Craft Anything
     repo: storytold/craft-anything
     purpose: "Agent tooling to understand how software works and rebuild it"
     tags: [agents, reverse-engineering]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Early alpha"
   - name: CLI-Anything
     repo: HKUDS/CLI-Anything
     purpose: "Make any software agent-usable via generated CLIs"
     tags: [agents, tools]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Mem0
     repo: mem0ai/mem0
     capabilities: [agent-memory]
     purpose: "Memory layer for AI agents"
     tags: [agents, memory]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Hindsight
     repo: hindsightai/hindsight
     capabilities: [agent-memory]
     purpose: "Agent memory that learns"
     tags: [agents, memory]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: MemPalace
     repo: MemPalace/mempalace
     capabilities: [agent-memory]
     purpose: "AI memory system"
     tags: [agents, memory]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Understand-Anything
     repo: KnowifyLab/Understand-Anything
     capabilities: [agent-memory]
     purpose: "Interactive knowledge graph of any codebase"
     tags: [agents, knowledge-graph]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: CodeGraph
     repo: colbymchenry/codegraph
     capabilities: [agent-memory]
     purpose: "Pre-indexed code graph for coding agents"
     tags: [agents, knowledge-graph]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Codebase Memory MCP
     repo: DeusData/codebase-memory-mcp
     capabilities: [agent-memory]
     purpose: "Local code intelligence for agents"
     tags: [agents, mcp, knowledge-graph]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Context7
     repo: upstash/context7
     purpose: "Up-to-date library docs for agents"
     tags: [agents, mcp, docs]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: MCP Reference Servers
     repo: modelcontextprotocol/servers
     capabilities: [mcp-server-kit]
@@ -146,35 +160,39 @@ projects:
     repo: ChromeDevTools/chrome-devtools-mcp
     purpose: "Chrome DevTools for coding agents"
     tags: [agents, mcp, browser]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: BSD-3-Clause, commercial use OK (checked 2026-12-27)"
   - name: Agent Browser
     repo: vercel-labs/agent-browser
     purpose: "Browser automation CLI for agents"
     tags: [agents, browser]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: RTK
     repo: rtk-ai/rtk
     purpose: "CLI proxy that cuts LLM tokens on dev commands"
     tags: [agents, cost]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Headroom
     repo: headroomlabs-ai/headroom
     purpose: "Compress tool output and context before the LLM"
     tags: [agents, cost]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: garak
     repo: NVIDIA/garak
     purpose: "Tests AI apps for prompt injection, data leaks and other weaknesses"
     tags: [security, testing]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "GitHub Trending (weekly)"
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"

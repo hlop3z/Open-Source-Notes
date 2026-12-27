@@ -34,16 +34,18 @@ projects:
     capabilities: [media-engine, image-generation, video-generation]
     purpose: Node-based diffusion image and video generation
     tags: [image, video, generative-ai]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Models carry their own licenses; custom nodes run code on your PC"
   - name: Open Design
     repo: nexu-io/open-design
     purpose: Local-first AI design agent workspace
     tags: [design, agents]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: MoneyPrinterTurbo
     repo: harry0703/MoneyPrinterTurbo
     capabilities: [video-generation]
@@ -58,42 +60,47 @@ projects:
     replaces: [CapCut]
     purpose: Video editor
     tags: [video, editor]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Immich
     repo: immich-app/immich
     capabilities: [media-library]
     replaces: [Google Photos]
     purpose: Self-hosted photo and video library
     tags: [photos, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: PhotoCraft
     repo: storytold/photocraft
     capabilities: [image-editor]
     replaces: [Photoshop]
     purpose: "Photo editor in Rust"
     tags: [photo, editor]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Early alpha; not yet a full Photoshop replacement"
   - name: Upscayl
     repo: upscayl/upscayl
     capabilities: [media-upscaler]
     purpose: "AI image upscaler"
     tags: [image, ai]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: OBS Studio
     repo: obsproject/obs-studio
     purpose: "Live streaming and screen recording"
     tags: [video, streaming]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: GPL-2.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)"
   - name: Remotion
     repo: remotion-dev/remotion
     limits: {commercial: "paid license above 3 employees", internal: "paid license above 3 employees"}
@@ -109,39 +116,43 @@ projects:
     replaces: [Figma]
     purpose: "Collaborative design platform"
     tags: [design]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MPL-2.0, commercial use OK; share changes to its own files if you distribute them (checked 2026-12-27)"
   - name: Typst
     repo: typst/typst
     replaces: [LaTeX]
     purpose: "Markup-based typesetting"
     tags: [documents]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: reveal.js
     repo: hakimel/reveal.js
     replaces: [PowerPoint]
     purpose: "HTML presentations"
     tags: [presentations]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Jellyfin
     repo: jellyfin/jellyfin
     replaces: [Plex]
     purpose: "Self-hosted media server"
     tags: [media-server, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: GPL-2.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)"
   - name: InvokeAI
     repo: invoke-ai/InvokeAI
     capabilities: [image-generation, image-editor]
     purpose: "Creative studio for local image and video models"
     tags: [image, generative-ai, local]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "manual: local media studio blueprint"
     notes: "License: Apache-2.0 for the app; models carry their own licenses. Has its own engine, so it works without ComfyUI (checked 2026-12-27)"
@@ -150,7 +161,7 @@ projects:
     capabilities: [image-generation, image-editor]
     purpose: "AI generation and inpainting inside Krita"
     tags: [image, editor, comfyui]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "manual: local media studio blueprint"
     notes: "License: GPL-3.0. Uses ComfyUI as its backend and can connect to an existing server; needs 6 GB+ VRAM (checked 2026-12-27)"
@@ -159,7 +170,7 @@ projects:
     capabilities: [model-finetuning]
     purpose: "Fine-tune diffusion models and train LoRAs"
     tags: [training, lora, generative-ai]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "manual: local media studio blueprint"
     notes: "License: MIT; base models carry their own licenses. Runs on Windows and Linux (checked 2026-12-27)"
@@ -168,7 +179,7 @@ projects:
     capabilities: [3d-generation]
     purpose: "Generate 3D models from images"
     tags: [3d, generative-ai]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "manual: local media studio blueprint"
     notes: "License: MIT; some dependencies (nvdiffrast, nvdiffrec) have their own licenses. Needs 24 GB+ VRAM; authors tested only on Linux. No official Docker image; open PR 180 adds one (checked 2026-12-27)"

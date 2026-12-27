@@ -17,48 +17,53 @@ projects:
     capabilities: [speech-to-text]
     purpose: Speech recognition model
     tags: [speech-to-text, model]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: GPT-SoVITS
     repo: bilibili/GPT-SoVITS
     capabilities: [voice-generation]
     purpose: "Few-shot voice cloning TTS"
     tags: [tts, voice-cloning]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Voicebox
     repo: jamiepine/voicebox
     capabilities: [voice-generation]
     replaces: [ElevenLabs]
     purpose: "AI voice studio (clone, dictate, create)"
     tags: [tts, voice-cloning]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Models carry their own licenses; at least one is non-commercial"
   - name: VibeVoice
     repo: microsoft/VibeVoice
     purpose: "Frontier open voice AI"
     tags: [tts, speech]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Described as a research framework; its authors advise against commercial or real-world use"
   - name: whisper.cpp
     repo: ggml-org/whisper.cpp
     capabilities: [speech-to-text]
     purpose: "Whisper speech recognition in C/C++"
     tags: [speech-to-text, local]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: ACE-Step 1.5
     repo: ACE-Music/ACE-Step-1.5
     capabilities: [music-generation]
     replaces: [Suno]
     purpose: "Local music generation model"
     tags: [music, generative-ai, local]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "manual: local media studio blueprint"
     notes: "License: README and repo state MIT; weights license not checked separately. XL models need 12 GB VRAM with offload, 20 GB without (checked 2026-12-27)"

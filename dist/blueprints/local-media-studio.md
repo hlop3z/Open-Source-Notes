@@ -24,19 +24,19 @@ Creators and small teams with an NVIDIA GPU (24 GB of VRAM is comfortable) who w
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
-| `media-engine` | Runs the open image, video and audio models behind one local API that other apps share. | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) (unreviewed), [LocalAI](https://github.com/mudler/LocalAI) | yes |
-| `image-generation` | Ready-made image apps for daily use, with raw ComfyUI graphs when an app isn't enough. | [FreeField](https://github.com/neuregex/freefield), [InvokeAI](https://github.com/invoke-ai/InvokeAI) (unreviewed), [ComfyUI](https://github.com/Comfy-Org/ComfyUI) (unreviewed) | yes |
+| `media-engine` | Runs the open image, video and audio models behind one local API that other apps share. | [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [LocalAI](https://github.com/mudler/LocalAI) | yes |
+| `image-generation` | Ready-made image apps for daily use, with raw ComfyUI graphs when an app isn't enough. | [FreeField](https://github.com/neuregex/freefield), [InvokeAI](https://github.com/invoke-ai/InvokeAI), [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | yes |
 | `video-generation` | Generated clips, character swaps, stock-based shorts and code-rendered motion graphics are different jobs. | [FreeField](https://github.com/neuregex/freefield), [OpenJutsu](https://github.com/D3voz/openjutsu), [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo), [Hyperframes](https://github.com/heygen-com/hyperframes) | no |
-| `3d-generation` | Turn an approved still into a 3D model for renders, games or printing. | [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) (unreviewed) | no |
-| `voice-generation` | Narration, voice cloning and dubbing. | [Voicebox](https://github.com/jamiepine/voicebox) (unreviewed), [VoiceStudio](https://github.com/debpalash/voicestudio), [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) (unreviewed), [Chatterbox](https://github.com/resemble-ai/chatterbox) | no |
-| `music-generation` | Background tracks and songs. ACE-Step is a dedicated tool; the others bundle a music model. | [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) (unreviewed), [FreeField](https://github.com/neuregex/freefield), [VoiceStudio](https://github.com/debpalash/voicestudio) | no |
-| `speech-to-text` | Subtitles and transcripts from the finished narration. | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) (unreviewed), [Whisper](https://github.com/openai/whisper) (unreviewed) | no |
-| `media-upscaler` | Raise resolution only on the takes you keep. | [Upscayl](https://github.com/upscayl/upscayl) (unreviewed), [FreeField](https://github.com/neuregex/freefield) | no |
-| `image-editor` | Manual fixes that prompting can't do reliably. | [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) (unreviewed), [PhotoCraft](https://github.com/storytold/photocraft) (unreviewed) | no |
-| `video-editor` | Assemble clips, voice, music and subtitles. | [OpenCut](https://github.com/OpenCut-app/OpenCut) (unreviewed), [OpenMontage](https://github.com/openmontageinc/openmontage) | yes |
+| `3d-generation` | Turn an approved still into a 3D model for renders, games or printing. | [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | no |
+| `voice-generation` | Narration, voice cloning and dubbing. | [Voicebox](https://github.com/jamiepine/voicebox), [VoiceStudio](https://github.com/debpalash/voicestudio), [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS), [Chatterbox](https://github.com/resemble-ai/chatterbox) | no |
+| `music-generation` | Background tracks and songs. ACE-Step is a dedicated tool; the others bundle a music model. | [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5), [FreeField](https://github.com/neuregex/freefield), [VoiceStudio](https://github.com/debpalash/voicestudio) | no |
+| `speech-to-text` | Subtitles and transcripts from the finished narration. | [whisper.cpp](https://github.com/ggml-org/whisper.cpp), [Whisper](https://github.com/openai/whisper) | no |
+| `media-upscaler` | Raise resolution only on the takes you keep. | [Upscayl](https://github.com/upscayl/upscayl), [FreeField](https://github.com/neuregex/freefield) | no |
+| `image-editor` | Manual fixes that prompting can't do reliably. | [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion), [PhotoCraft](https://github.com/storytold/photocraft) | no |
+| `video-editor` | Assemble clips, voice, music and subtitles. | [OpenCut](https://github.com/OpenCut-app/OpenCut), [OpenMontage](https://github.com/openmontageinc/openmontage) | yes |
 | `local-llm-runtime` | Write scripts and expand prompts without a cloud API. | [Ollama](https://github.com/ollama/ollama), [llama.cpp](https://github.com/ggml-org/llama.cpp) | no |
-| `media-library` | Browse and search what you've made. | [Immich](https://github.com/immich-app/immich) (unreviewed) | no |
-| `model-finetuning` | Train LoRAs so characters, products and styles stay consistent. | [AI Toolkit](https://github.com/ostris/ai-toolkit) (unreviewed) | no |
+| `media-library` | Browse and search what you've made. | [Immich](https://github.com/immich-app/immich) | no |
+| `model-finetuning` | Train LoRAs so characters, products and styles stay consistent. | [AI Toolkit](https://github.com/ostris/ai-toolkit) | no |
 
 ### License limits
 

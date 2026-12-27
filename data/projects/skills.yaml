@@ -23,15 +23,16 @@ projects:
     capabilities: [agent-skills]
     purpose: Engineering skills for coding agents
     tags: [agents, skills]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Anthropic Skills
     repo: anthropics/skills
     capabilities: [agent-skills]
     purpose: Official Agent Skills examples
     tags: [agents, skills]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     notes: "License: No repo-wide license file. README says many skills are Apache-2.0; check each skill's own license (checked 2026-12-26)"
@@ -40,68 +41,76 @@ projects:
     capabilities: [agent-skills]
     purpose: Production engineering skills for coding agents
     tags: [agents, skills]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Ponytail
     repo: DietrichGebert/ponytail
     capabilities: [agent-skills]
     purpose: Skill that makes agents write less code
     tags: [agents, skills]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Caveman
     repo: JuliusBrussee/caveman
     capabilities: [agent-skills]
     purpose: Skill and proxy to cut agent token use
     tags: [agents, skills, cost]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: UI UX Pro Max
     repo: nextlevelbuilder/ui-ux-pro-max-skill
     capabilities: [agent-skills]
     purpose: UI/UX design skill for agents
     tags: [agents, skills, design]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Taste Skill
     repo: Leonxlnx/taste-skill
     capabilities: [agent-skills]
     purpose: Art-direction skills for coding agents
     tags: [agents, skills, design]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Impeccable
     repo: pbakaus/impeccable
     capabilities: [agent-skills]
     purpose: Design vocabulary and review commands for agents
     tags: [agents, skills, design]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Awesome DESIGN.md
     repo: VoltAgent/awesome-design-md
     purpose: DESIGN.md files from brand design systems for agents
     tags: [agents, design, list]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Awesome LLM Apps
     repo: Shubhamsaboo/awesome-llm-apps
     purpose: 100+ runnable agent, skill and RAG apps
     tags: [agents, list]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: prompts.chat
     repo: f/prompts.chat
     purpose: Community prompt library
     tags: [llm, prompts]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     notes: "License: MIT for code, CC0 (public domain) for prompts; commercial use OK (checked 2026-12-26)"
@@ -109,33 +118,37 @@ projects:
     repo: x1xhlol/system-prompts-and-models-of-ai-tools
     purpose: Collected system prompts of commercial AI tools
     tags: [llm, prompts, reference]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). The prompts belong to other companies, so the repo's license may not cover them; read, don't reuse"
   - name: Security Audit Skill
     repo: cloudflare/security-audit-skill
     capabilities: [agent-skills]
     purpose: "Multi-phase security audit skill"
     tags: [agents, skills, security]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Hallmark
     repo: Nutlope/hallmark
     capabilities: [agent-skills]
     purpose: "Anti-AI-slop design skill"
     tags: [agents, skills, design]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Emil Kowalski Skills
     repo: emilkowalski/skills
     capabilities: [agent-skills]
     purpose: "Design and engineering skills"
     tags: [agents, skills, design]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Marketing Skills
     repo: coreyhaines31/marketingskills
     capabilities: [agent-skills]
@@ -150,7 +163,7 @@ projects:
     capabilities: [agent-skills]
     purpose: "Research-to-paper skills"
     tags: [agents, skills, research]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: CC-BY-NC-4.0. No commercial use; credit required (checked 2026-12-26)"
@@ -159,44 +172,49 @@ projects:
     capabilities: [agent-skills]
     purpose: "Science skills library"
     tags: [agents, skills, research]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Nature Skills
     repo: Yuan1z0825/nature-skills
     capabilities: [agent-skills]
     purpose: "Academic writing and figure skills"
     tags: [agents, skills, research]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Obsidian Skills
     repo: obsidianmd/obsidian-skills
     capabilities: [agent-skills]
     purpose: "Teach agents Obsidian and open formats"
     tags: [agents, skills, notes]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Claude Plugins Official
     repo: anthropics/claude-plugins-official
     purpose: "Official Claude Code plugin directory"
     tags: [agents, plugins]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Agentic Awesome Skills
     repo: sickn33/agentic-awesome-skills
     purpose: "3,800+ agent skills"
     tags: [agents, skills, list]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Very large collection; read a skill before installing it"
   - name: Awesome Claude Skills
     repo: ComposioHQ/awesome-claude-skills
     purpose: "Curated Claude skills"
     tags: [agents, skills, list]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: README says Apache-2.0 but there is no license file; individual skills may differ (checked 2026-12-26)"
@@ -204,15 +222,16 @@ projects:
     repo: VoltAgent/awesome-openclaw-skills
     purpose: "Categorized OpenClaw skills"
     tags: [agents, skills, list]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Read a skill before installing it"
   - name: Awesome Claude Code
     repo: hesreallyhim/awesome-claude-code
     limits: {commercial: "non-commercial license", internal: "non-commercial license"}
     purpose: "Curated Claude Code resources"
     tags: [agents, list]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: CC-BY-NC-ND-4.0 (a list, not software). No commercial use or modified copies (checked 2026-12-26)"
@@ -220,35 +239,39 @@ projects:
     repo: punkpeye/awesome-mcp-servers
     purpose: "Curated MCP servers"
     tags: [agents, mcp, list]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Claude Code Best Practice
     repo: shanraisshan/claude-code-best-practice
     purpose: "Agentic engineering practices for Claude Code"
     tags: [agents, guide]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Claude Cookbooks
     repo: anthropics/claude-cookbooks
     purpose: "Claude API recipes"
     tags: [llm, reference]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: OpenAI Cookbook
     repo: openai/openai-cookbook
     purpose: "OpenAI API recipes"
     tags: [llm, reference]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Claude SEO
     repo: AgriciDaniel/claude-seo
     purpose: "SEO audit skills for Claude Code"
     tags: [skills, seo, marketing]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"

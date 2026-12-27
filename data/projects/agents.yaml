@@ -19,14 +19,15 @@ projects:
     repo: openclaw/openclaw
     purpose: Personal AI agent for any OS
     tags: [agents, assistant]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Can act on your accounts and files; limit its access"
   - name: Hermes Agent
     repo: NousResearch/hermes-agent
     purpose: Self-improving personal agent
     tags: [agents, assistant]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     notes: "License: MIT, commercial use OK. Forks need their own Google OAuth client (checked 2026-12-26)"
@@ -35,7 +36,7 @@ projects:
     limits: {commercial: "platform can't be used in a competing product"}
     purpose: Autonomous agent platform for business tasks
     tags: [agents, automation]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     notes: "License: autogpt_platform/ is Polyform Shield, not OSI: internal business use OK, but not for a competing product. Everything else is MIT (checked 2026-12-26)"
@@ -44,7 +45,7 @@ projects:
     limits: {commercial: "multi-tenant service needs permission; logo must stay"}
     purpose: Agentic workflow and RAG platform
     tags: [agents, workflows, rag, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     notes: "License: Custom (Apache-2.0 plus conditions), not OSI. Commercial use OK, but a multi-tenant service needs written permission and the frontend's logo and copyright must stay (checked 2026-12-26)"
@@ -52,31 +53,35 @@ projects:
     repo: langflow-ai/langflow
     purpose: Visual builder for agents and workflows
     tags: [agents, workflows]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: LangChain
     repo: langchain-ai/langchain
     purpose: Agent engineering framework
     tags: [agents, library]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: TradingAgents
     repo: TauricResearch/TradingAgents
     purpose: Multi-agent financial research and trading
     tags: [agents, finance]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Research project; don't rely on it for real trades"
   - name: OpenManus
     repo: FoundationAgents/OpenManus
     replaces: [Manus AI]
     purpose: "General-purpose autonomous agent"
     tags: [agents]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Slower activity: last push 2026-11-02"
   - name: DeerFlow
     repo: bytedance/deer-flow
     capabilities: [research-agent]
@@ -89,93 +94,105 @@ projects:
     repo: ruvnet/ruflo
     purpose: "Multi-agent swarm orchestration"
     tags: [agents, orchestration]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: CrewAI
     repo: crewAIInc/crewAI
     purpose: "Role-based multi-agent framework"
     tags: [agents, library]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Nanobot
     repo: HKUDS/nanobot
     purpose: "Lightweight personal agent"
     tags: [agents, assistant]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: AIRI
     repo: moeru-ai/airi
     purpose: "Self-hosted AI companion with avatar and voice"
     tags: [agents, companion]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Early stage"
   - name: DeepTutor
     repo: HKUDS/DeepTutor
     purpose: "Personalized AI tutoring"
     tags: [agents, education]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: MiroFish
     repo: 666ghj/MiroFish
     purpose: "Swarm-intelligence prediction engine"
     tags: [agents, simulation]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Predictions are simulations, not evidence. Last push 2026-10-16"
   - name: Career-Ops
     repo: career-ops-hq/career-ops
     purpose: "AI job search agent"
     tags: [agents, jobs]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: AI Job Search
     repo: ai-job-search-dev/ai-job-search
     purpose: "Local AI job application framework"
     tags: [agents, jobs]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: AI Hedge Fund
     repo: virattt/ai-hedge-fund
     purpose: "Multi-agent investing team"
     tags: [agents, finance]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). README: educational only, not for real trading"
   - name: Daily Stock Analysis
     repo: ZhuLinsen/daily_stock_analysis
     purpose: "LLM stock analysis with news and alerts"
     tags: [agents, finance]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Strix
     repo: usestrix/strix
     purpose: "AI penetration testing"
     tags: [agents, security]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Needs Docker and a model; supports local models. Test only what you're authorized to"
   - name: Shannon
     repo: KeygraphHQ/shannon
     purpose: "AI pentester for web apps and APIs"
     tags: [agents, security]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Runs real exploits: use only on systems you own or may test in writing, never on production. Needs the source code"
   - name: Kortix CompanyOS
     repo: kortix-ai/CompanyOS
     limits: {commercial: "can't be offered as a hosted or managed service"}
     replaces: [Claude Cowork, ChatGPT Work]
     purpose: "Team workspace that connects data sources and runs scheduled agents"
     tags: [agents, automation, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: topic:open-source-alternative"
     notes: "License: Elastic License 2.0, not OSI. You can't offer it to others as a hosted or managed service (checked 2026-12-27)"

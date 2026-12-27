@@ -12,9 +12,10 @@
             "agents",
             "browser"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/browser-use/browser-use",
           "category": "agent-tools"
         },
@@ -47,9 +48,10 @@
             "agents",
             "memory"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/thedotmack/claude-mem",
           "category": "agent-tools"
         },
@@ -64,9 +66,10 @@
             "agents",
             "knowledge-graph"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/Graphify-Labs/graphify",
           "category": "agent-tools"
         },
@@ -79,9 +82,10 @@
             "reverse-engineering",
             "skills"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/morluto/rea",
           "category": "agent-tools"
         },
@@ -133,9 +137,10 @@
             "rag",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/pathwaycom/serviette",
           "category": "agent-tools"
         },
@@ -147,9 +152,10 @@
             "agents",
             "reverse-engineering"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Early alpha",
           "url": "https://github.com/storytold/craft-anything",
           "category": "agent-tools"
         },
@@ -161,9 +167,10 @@
             "agents",
             "tools"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/HKUDS/CLI-Anything",
           "category": "agent-tools"
         },
@@ -178,9 +185,10 @@
             "agents",
             "memory"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/mem0ai/mem0",
           "category": "agent-tools"
         },
@@ -195,9 +203,10 @@
             "agents",
             "memory"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/hindsightai/hindsight",
           "category": "agent-tools"
         },
@@ -212,9 +221,10 @@
             "agents",
             "memory"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/MemPalace/mempalace",
           "category": "agent-tools"
         },
@@ -229,9 +239,10 @@
             "agents",
             "knowledge-graph"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/KnowifyLab/Understand-Anything",
           "category": "agent-tools"
         },
@@ -246,9 +257,10 @@
             "agents",
             "knowledge-graph"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/colbymchenry/codegraph",
           "category": "agent-tools"
         },
@@ -264,9 +276,10 @@
             "mcp",
             "knowledge-graph"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/DeusData/codebase-memory-mcp",
           "category": "agent-tools"
         },
@@ -279,9 +292,10 @@
             "mcp",
             "docs"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/upstash/context7",
           "category": "agent-tools"
         },
@@ -312,9 +326,10 @@
             "mcp",
             "browser"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: BSD-3-Clause, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
           "category": "agent-tools"
         },
@@ -326,9 +341,10 @@
             "agents",
             "browser"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/vercel-labs/agent-browser",
           "category": "agent-tools"
         },
@@ -340,9 +356,10 @@
             "agents",
             "cost"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/rtk-ai/rtk",
           "category": "agent-tools"
         },
@@ -354,9 +371,10 @@
             "agents",
             "cost"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/headroomlabs-ai/headroom",
           "category": "agent-tools"
         },
@@ -368,7 +386,7 @@
             "security",
             "testing"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "GitHub Trending (weekly)",
           "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
@@ -432,9 +450,10 @@
             "agents",
             "assistant"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Can act on your accounts and files; limit its access",
           "url": "https://github.com/openclaw/openclaw",
           "category": "agents"
         },
@@ -446,7 +465,7 @@
             "agents",
             "assistant"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "License: MIT, commercial use OK. Forks need their own Google OAuth client (checked 2026-12-26)",
@@ -464,7 +483,7 @@
             "agents",
             "automation"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "License: autogpt_platform/ is Polyform Shield, not OSI: internal business use OK, but not for a competing product. Everything else is MIT (checked 2026-12-26)",
@@ -484,7 +503,7 @@
             "rag",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "License: Custom (Apache-2.0 plus conditions), not OSI. Commercial use OK, but a multi-tenant service needs written permission and the frontend's logo and copyright must stay (checked 2026-12-26)",
@@ -499,9 +518,10 @@
             "agents",
             "workflows"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/langflow-ai/langflow",
           "category": "agents"
         },
@@ -513,9 +533,10 @@
             "agents",
             "library"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/langchain-ai/langchain",
           "category": "agents"
         },
@@ -527,9 +548,10 @@
             "agents",
             "finance"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Research project; don't rely on it for real trades",
           "url": "https://github.com/TauricResearch/TradingAgents",
           "category": "agents"
         },
@@ -543,9 +565,10 @@
           "tags": [
             "agents"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Slower activity: last push 2026-11-02",
           "url": "https://github.com/FoundationAgents/OpenManus",
           "category": "agents"
         },
@@ -574,9 +597,10 @@
             "agents",
             "orchestration"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/ruvnet/ruflo",
           "category": "agents"
         },
@@ -588,9 +612,10 @@
             "agents",
             "library"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/crewAIInc/crewAI",
           "category": "agents"
         },
@@ -602,9 +627,10 @@
             "agents",
             "assistant"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/HKUDS/nanobot",
           "category": "agents"
         },
@@ -616,9 +642,10 @@
             "agents",
             "companion"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Early stage",
           "url": "https://github.com/moeru-ai/airi",
           "category": "agents"
         },
@@ -630,9 +657,10 @@
             "agents",
             "education"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/HKUDS/DeepTutor",
           "category": "agents"
         },
@@ -644,9 +672,10 @@
             "agents",
             "simulation"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Predictions are simulations, not evidence. Last push 2026-10-16",
           "url": "https://github.com/666ghj/MiroFish",
           "category": "agents"
         },
@@ -658,9 +687,10 @@
             "agents",
             "jobs"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/career-ops-hq/career-ops",
           "category": "agents"
         },
@@ -672,9 +702,10 @@
             "agents",
             "jobs"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/ai-job-search-dev/ai-job-search",
           "category": "agents"
         },
@@ -686,9 +717,10 @@
             "agents",
             "finance"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). README: educational only, not for real trading",
           "url": "https://github.com/virattt/ai-hedge-fund",
           "category": "agents"
         },
@@ -700,9 +732,10 @@
             "agents",
             "finance"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
           "category": "agents"
         },
@@ -714,9 +747,10 @@
             "agents",
             "security"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Needs Docker and a model; supports local models. Test only what you're authorized to",
           "url": "https://github.com/usestrix/strix",
           "category": "agents"
         },
@@ -728,9 +762,10 @@
             "agents",
             "security"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Runs real exploits: use only on systems you own or may test in writing, never on production. Needs the source code",
           "url": "https://github.com/KeygraphHQ/shannon",
           "category": "agents"
         },
@@ -750,7 +785,7 @@
             "automation",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: topic:open-source-alternative",
           "notes": "License: Elastic License 2.0, not OSI. You can't offer it to others as a hosted or managed service (checked 2026-12-27)",
@@ -834,14 +869,19 @@
         {
           "name": "Deep-Live-Cam",
           "repo": "hacksider/Deep-Live-Cam",
+          "limits": {
+            "commercial": "face model is for non-commercial research only",
+            "internal": "face model is for non-commercial research only"
+          },
           "purpose": "Real-time face swap from one image",
           "tags": [
             "face-swap",
             "deepfake"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). README says its face model is for non-commercial research only. Get consent from the people shown",
           "url": "https://github.com/hacksider/Deep-Live-Cam",
           "category": "animation"
         },
@@ -853,9 +893,10 @@
             "face-swap",
             "deepfake"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Get consent from the people shown",
           "url": "https://github.com/deepfakes/faceswap",
           "category": "animation"
         },
@@ -866,9 +907,10 @@
           "tags": [
             "animation"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/3b1b/manim",
           "category": "animation"
         }
@@ -926,9 +968,10 @@
             "speech-to-text",
             "model"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/openai/whisper",
           "category": "audio"
         },
@@ -943,9 +986,10 @@
             "tts",
             "voice-cloning"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/bilibili/GPT-SoVITS",
           "category": "audio"
         },
@@ -963,9 +1007,10 @@
             "tts",
             "voice-cloning"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Models carry their own licenses; at least one is non-commercial",
           "url": "https://github.com/jamiepine/voicebox",
           "category": "audio"
         },
@@ -977,9 +1022,10 @@
             "tts",
             "speech"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Described as a research framework; its authors advise against commercial or real-world use",
           "url": "https://github.com/microsoft/VibeVoice",
           "category": "audio"
         },
@@ -994,9 +1040,10 @@
             "speech-to-text",
             "local"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/ggml-org/whisper.cpp",
           "category": "audio"
         },
@@ -1015,7 +1062,7 @@
             "generative-ai",
             "local"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "manual: local media studio blueprint",
           "notes": "License: README and repo state MIT; weights license not checked separately. XL models need 12 GB VRAM with offload, 20 GB without (checked 2026-12-27)",
@@ -1138,9 +1185,10 @@
             "whiteboard",
             "diagrams"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/excalidraw/excalidraw",
           "category": "business"
         },
@@ -1152,7 +1200,7 @@
             "self-hosted",
             "list"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "License: CC-BY-SA-3.0 (a list, not software). Reuse OK with credit and the same license (checked 2026-12-26)",
@@ -1168,7 +1216,7 @@
             "cost",
             "list"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "License: None found (a list, not software). Fine to read and link; ask before copying its content (checked 2026-12-26)",
@@ -1187,7 +1235,7 @@
             "notes",
             "whiteboard"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: MIT for the Community Edition, commercial use OK. Backend parts outside the Community Edition need a paid Enterprise license in production (checked 2026-12-26)",
@@ -1206,9 +1254,10 @@
             "project-management",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
           "url": "https://github.com/makeplane/plane",
           "category": "business"
         },
@@ -1245,7 +1294,7 @@
             "erp",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: LGPLv3, commercial use OK. Share source for changes to Odoo itself if you distribute it (checked 2026-12-26)",
@@ -1266,7 +1315,7 @@
             "database",
             "no-code"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: Fair-code (Sustainable Use License), not OSI. Free for your own internal business use; can't sell it or provide it to others commercially (checked 2026-12-26)",
@@ -1284,7 +1333,7 @@
             "pdf",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: Open core. MIT core, commercial use OK; proprietary, saas, engine and some frontend directories need a paid license in production (checked 2026-12-26)",
@@ -1319,9 +1368,10 @@
             "notes",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/usememos/memos",
           "category": "business"
         },
@@ -1335,7 +1385,7 @@
           "tags": [
             "notes"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: AGPLv3 for the apps, commercial use OK if you share source for changes. Joplin Server is licensed separately for personal, non-commercial use only (checked 2026-12-26)",
@@ -1353,9 +1403,10 @@
           "tags": [
             "diagrams"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)",
           "url": "https://github.com/jgraph/drawio-desktop",
           "category": "business"
         },
@@ -1373,7 +1424,7 @@
             "bi",
             "analytics"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: AGPLv3 for the open source edition, commercial use OK; if you modify it and let others use it over a network, you must offer them your source. enterprise/ needs a commercial license (checked 2026-12-26)",
@@ -1395,9 +1446,10 @@
             "bi",
             "analytics"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/apache/superset",
           "category": "business"
         },
@@ -1412,7 +1464,7 @@
             "finance",
             "data"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-26)",
@@ -1427,9 +1479,10 @@
             "finance",
             "quant"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/microsoft/qlib",
           "category": "business"
         },
@@ -1442,9 +1495,10 @@
             "crypto",
             "trading"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). README: educational, don't risk money you can't lose",
           "url": "https://github.com/freqtrade/freqtrade",
           "category": "business"
         },
@@ -1457,9 +1511,10 @@
             "dashboard",
             "mcp"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). The hosted service has paid plans",
           "url": "https://github.com/koala73/worldmonitor",
           "category": "business"
         },
@@ -1493,10 +1548,10 @@
             "support",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
-          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
+          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Has a help center and an AI assistant that hands over to people",
           "url": "https://github.com/abhinavxd/libredesk",
           "category": "business"
         },
@@ -1511,7 +1566,7 @@
             "support",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
@@ -1530,7 +1585,7 @@
             "support",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
@@ -1548,10 +1603,10 @@
             "meetings",
             "local"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "GitHub Trending (weekly)",
-          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Windows and Linux builds are beta; can summarize with a local model. Tell people you're recording",
           "url": "https://github.com/fastrepl/anarlog",
           "category": "business"
         },
@@ -1564,10 +1619,10 @@
             "api",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
-          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Tell people a bot is recording",
           "url": "https://github.com/Vexa-ai/vexa",
           "category": "business"
         },
@@ -1580,10 +1635,10 @@
             "analytics",
             "agents"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
-          "notes": "License: mixed by folder (Apache-2.0, AGPL-3.0, CC-BY-4.0); check the folder you use (checked 2026-12-27)",
+          "notes": "License: mixed by folder (Apache-2.0, AGPL-3.0, CC-BY-4.0); check the folder you use (checked 2026-12-27). The engine is Apache-2.0; hosted and enterprise features are paid",
           "url": "https://github.com/Canner/WrenAI",
           "category": "business"
         },
@@ -1595,7 +1650,7 @@
             "bi",
             "analytics"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
@@ -1613,7 +1668,7 @@
             "documents",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
@@ -1631,7 +1686,7 @@
             "documents",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
@@ -1650,7 +1705,7 @@
             "erp",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)",
@@ -1669,7 +1724,7 @@
             "accounting",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Enterprise features need a separate license",
@@ -1685,7 +1740,7 @@
             "ai",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: MIT, commercial use OK (checked 2026-12-27). README says early development, use at your own risk",
@@ -1704,7 +1759,7 @@
             "time-tracking",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
@@ -1722,7 +1777,7 @@
             "marketing",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: GPL-3.0 or later, commercial use OK (checked 2026-12-27)",
@@ -1742,10 +1797,10 @@
             "social",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
-          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
+          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Self-hosted version has every feature; smaller, newer project",
           "url": "https://github.com/trypostit/trypost",
           "category": "business"
         },
@@ -1760,7 +1815,7 @@
             "analytics",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
@@ -1779,7 +1834,7 @@
             "docs",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Some features are paid",
@@ -1794,7 +1849,7 @@
             "monitoring",
             "news"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "GitHub Trending (daily)",
           "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
@@ -1821,9 +1876,10 @@
             "agents",
             "coding"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/anomalyco/opencode",
           "category": "coding-agents"
         },
@@ -1838,9 +1894,10 @@
             "agents",
             "coding"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/openai/codex",
           "category": "coding-agents"
         },
@@ -1855,9 +1912,10 @@
             "agents",
             "coding"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Free and Google AI Pro/Ultra access moved to Antigravity CLI on 2026-06-18; this now needs Gemini Code Assist Standard/Enterprise or a paid API key",
           "url": "https://github.com/google-gemini/gemini-cli",
           "category": "coding-agents"
         },
@@ -1870,9 +1928,10 @@
             "coding",
             "library"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/earendil-works/pi",
           "category": "coding-agents"
         },
@@ -1884,10 +1943,10 @@
             "agents",
             "harness"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "notes": "Developer preview, breaking changes expected",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Developer preview, breaking changes expected",
           "url": "https://github.com/deepseek-ai/deepseek-harness",
           "category": "coding-agents"
         },
@@ -1900,9 +1959,10 @@
             "harness",
             "skills"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/affaan-m/ECC",
           "category": "coding-agents"
         },
@@ -1914,9 +1974,10 @@
             "agents",
             "orchestration"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/stablyai/orca",
           "category": "coding-agents"
         },
@@ -1928,9 +1989,10 @@
             "agents",
             "coding"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/pingdotgg/t3code",
           "category": "coding-agents"
         },
@@ -1942,9 +2004,10 @@
             "agents",
             "desktop"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/farion1231/cc-switch",
           "category": "coding-agents"
         },
@@ -1956,9 +2019,10 @@
             "agents",
             "coding"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/github/spec-kit",
           "category": "coding-agents"
         },
@@ -1976,9 +2040,10 @@
             "agents",
             "coding"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/OpenHands/OpenHands",
           "category": "coding-agents"
         },
@@ -1993,9 +2058,10 @@
             "agents",
             "coding"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/cline/cline",
           "category": "coding-agents"
         },
@@ -2010,9 +2076,10 @@
             "agents",
             "coding"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/aaif-goose/goose",
           "category": "coding-agents"
         },
@@ -2028,9 +2095,10 @@
             "coding",
             "local"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/openinterpreter/openinterpreter",
           "category": "coding-agents"
         },
@@ -2045,7 +2113,7 @@
             "agents",
             "harness"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: Fair-code (Sustainable Use License), not OSI. Free for your own internal business use; can't sell it or provide it to others commercially (checked 2026-12-26)",
@@ -2060,9 +2128,10 @@
             "agents",
             "orchestration"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/herdrdev/herdr",
           "category": "coding-agents"
         },
@@ -2077,7 +2146,7 @@
             "agents",
             "orchestration"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: Custom (Apache-2.0 plus conditions), not OSI. Internal use OK; hosting it for others (even free) or embedding it in a product you sell needs a commercial license. Branding must stay (checked 2026-12-26)",
@@ -2092,9 +2161,10 @@
             "agents",
             "mobile"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Unofficial client",
           "url": "https://github.com/ccch1mneyyy/dsh-Go",
           "category": "coding-agents"
         },
@@ -2110,9 +2180,10 @@
             "coding",
             "review"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/alibaba/open-code-review",
           "category": "coding-agents"
         },
@@ -2124,9 +2195,10 @@
             "agents",
             "coding"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/Fission-AI/OpenSpec",
           "category": "coding-agents"
         },
@@ -2138,7 +2210,7 @@
             "agents",
             "coding"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: MIT, commercial use OK. BMad names are trademarks (checked 2026-12-26)",
@@ -2157,10 +2229,10 @@
             "coding",
             "code-review"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
-          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). New project (October 2026)",
           "url": "https://github.com/openqodex/openqodex",
           "category": "coding-agents"
         },
@@ -2173,10 +2245,10 @@
             "agents",
             "workflow"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
-          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Works with OpenCode, Claude Code and Codex",
           "url": "https://github.com/the-open-engine/zeroshot",
           "category": "coding-agents"
         }
@@ -2349,9 +2421,10 @@
             "browser",
             "testing"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/microsoft/playwright",
           "category": "dev"
         },
@@ -2366,9 +2439,10 @@
             "networking",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/fatedier/frp",
           "category": "dev"
         },
@@ -2380,9 +2454,10 @@
             "reverse-engineering",
             "security"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/NationalSecurityAgency/ghidra",
           "category": "dev"
         },
@@ -2394,9 +2469,10 @@
             "apis",
             "list"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/public-apis/public-apis",
           "category": "dev"
         },
@@ -2427,9 +2503,10 @@
           "tags": [
             "scraping"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: BSD-3-Clause, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/scrapy/scrapy",
           "category": "dev"
         },
@@ -2495,9 +2572,10 @@
             "ai",
             "frontend"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/abi/screenshot-to-code",
           "category": "dev"
         },
@@ -2508,9 +2586,10 @@
           "tags": [
             "diagrams"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/mermaid-js/mermaid",
           "category": "dev"
         },
@@ -2524,9 +2603,10 @@
           "tags": [
             "api"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Some features need the Enterprise edition",
           "url": "https://github.com/hoppscotch/hoppscotch",
           "category": "dev"
         },
@@ -2541,9 +2621,10 @@
             "ide",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/coder/code-server",
           "category": "dev"
         },
@@ -2555,9 +2636,10 @@
             "terminal",
             "agents"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
           "url": "https://github.com/warpdotdev/warp",
           "category": "dev"
         },
@@ -2698,9 +2780,10 @@
           "tags": [
             "database"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/dbeaver/dbeaver",
           "category": "dev"
         },
@@ -2792,9 +2875,10 @@
             "pentest",
             "reference"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). For authorized testing only",
           "url": "https://github.com/swisskyrepo/PayloadsAllTheThings",
           "category": "dev"
         },
@@ -2806,9 +2890,10 @@
             "security",
             "pentest"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). For authorized testing only",
           "url": "https://github.com/danielmiessler/SecLists",
           "category": "dev"
         },
@@ -2819,9 +2904,10 @@
           "tags": [
             "reverse-engineering"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/skylot/jadx",
           "category": "dev"
         },
@@ -2832,7 +2918,7 @@
           "tags": [
             "reverse-engineering"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: GPLv3 with an exception allowing closed-source plugins. Commercial use OK; share source if you distribute it (checked 2026-12-26)",
@@ -2846,9 +2932,10 @@
           "tags": [
             "reverse-engineering"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: GPL-2.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)",
           "url": "https://github.com/WerWolv/ImHex",
           "category": "dev"
         },
@@ -2955,7 +3042,7 @@
             "data",
             "analytics"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: Apache-2.0 for the main branch, commercial use OK (checked 2026-12-27)",
@@ -3063,7 +3150,7 @@
             "chat",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: Custom (Apache-2.0 plus conditions), not OSI. Commercial use OK unmodified; distributing a modified version needs a commercial license (checked 2026-12-26)",
@@ -3082,9 +3169,10 @@
             "chat",
             "desktop"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). The Enterprise Edition is a separate product",
           "url": "https://github.com/CherryHQ/cherry-studio",
           "category": "llm"
         },
@@ -3119,9 +3207,10 @@
             "workspace",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
           "url": "https://github.com/odysseus-dev/odysseus",
           "category": "llm"
         },
@@ -3173,9 +3262,10 @@
             "gateway",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
           "url": "https://github.com/QuantumNous/new-api",
           "category": "llm"
         },
@@ -3191,9 +3281,10 @@
             "gateway",
             "cost"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Check each provider's terms before pooling free tiers; not for client work",
           "url": "https://github.com/cheaper-inference/OmniRoute",
           "category": "llm"
         },
@@ -3209,10 +3300,10 @@
             "gateway",
             "cost"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "Paid tier for live catalog",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Paid tier for live catalog. Check each provider's terms before pooling free tiers; not for client work",
           "url": "https://github.com/tashfeenahmed/freellmapi",
           "category": "llm"
         },
@@ -3224,10 +3315,10 @@
             "agents",
             "gateway"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-26)",
+          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-26). Check each provider's terms before pooling free tiers",
           "url": "https://github.com/Alishahryar1/free-claude-code",
           "category": "llm"
         },
@@ -3239,10 +3330,10 @@
             "agents",
             "gateway"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "Uses your own subscriptions; may conflict with provider terms",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Uses your own subscriptions; may conflict with provider terms",
           "url": "https://github.com/router-for-me/CLIProxyAPI",
           "category": "llm"
         },
@@ -3254,10 +3345,10 @@
             "agents",
             "gateway"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "Uses your own subscriptions; may conflict with provider terms",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Uses your own subscriptions; may conflict with provider terms",
           "url": "https://github.com/yetone/magpie",
           "category": "llm"
         },
@@ -3308,9 +3399,10 @@
             "llm",
             "local"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/Niko1221/Strata",
           "category": "llm"
         },
@@ -3322,9 +3414,10 @@
             "llm",
             "inference"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Models carry their own licenses",
           "url": "https://github.com/JustVugg/colibri",
           "category": "llm"
         },
@@ -3370,9 +3463,10 @@
             "llm",
             "training"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Learning project",
           "url": "https://github.com/karpathy/nanochat",
           "category": "llm"
         },
@@ -3390,9 +3484,10 @@
             "llm",
             "chat"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/ChatGPTNextWeb/NextChat",
           "category": "llm"
         }
@@ -3503,9 +3598,10 @@
             "video",
             "generative-ai"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Models carry their own licenses; custom nodes run code on your PC",
           "url": "https://github.com/Comfy-Org/ComfyUI",
           "category": "media"
         },
@@ -3517,9 +3613,10 @@
             "design",
             "agents"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/nexu-io/open-design",
           "category": "media"
         },
@@ -3554,9 +3651,10 @@
             "video",
             "editor"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/OpenCut-app/OpenCut",
           "category": "media"
         },
@@ -3574,9 +3672,10 @@
             "photos",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
           "url": "https://github.com/immich-app/immich",
           "category": "media"
         },
@@ -3594,9 +3693,10 @@
             "photo",
             "editor"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Early alpha; not yet a full Photoshop replacement",
           "url": "https://github.com/storytold/photocraft",
           "category": "media"
         },
@@ -3611,9 +3711,10 @@
             "image",
             "ai"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
           "url": "https://github.com/upscayl/upscayl",
           "category": "media"
         },
@@ -3625,9 +3726,10 @@
             "video",
             "streaming"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: GPL-2.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)",
           "url": "https://github.com/obsproject/obs-studio",
           "category": "media"
         },
@@ -3662,9 +3764,10 @@
           "tags": [
             "design"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MPL-2.0, commercial use OK; share changes to its own files if you distribute them (checked 2026-12-27)",
           "url": "https://github.com/penpot/penpot",
           "category": "media"
         },
@@ -3678,9 +3781,10 @@
           "tags": [
             "documents"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/typst/typst",
           "category": "media"
         },
@@ -3694,9 +3798,10 @@
           "tags": [
             "presentations"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/hakimel/reveal.js",
           "category": "media"
         },
@@ -3711,9 +3816,10 @@
             "media-server",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: GPL-2.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)",
           "url": "https://github.com/jellyfin/jellyfin",
           "category": "media"
         },
@@ -3730,7 +3836,7 @@
             "generative-ai",
             "local"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "manual: local media studio blueprint",
           "notes": "License: Apache-2.0 for the app; models carry their own licenses. Has its own engine, so it works without ComfyUI (checked 2026-12-27)",
@@ -3750,7 +3856,7 @@
             "editor",
             "comfyui"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "manual: local media studio blueprint",
           "notes": "License: GPL-3.0. Uses ComfyUI as its backend and can connect to an existing server; needs 6 GB+ VRAM (checked 2026-12-27)",
@@ -3769,7 +3875,7 @@
             "lora",
             "generative-ai"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "manual: local media studio blueprint",
           "notes": "License: MIT; base models carry their own licenses. Runs on Windows and Linux (checked 2026-12-27)",
@@ -3787,7 +3893,7 @@
             "3d",
             "generative-ai"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "manual: local media studio blueprint",
           "notes": "License: MIT; some dependencies (nvdiffrast, nvdiffrec) have their own licenses. Needs 24 GB+ VRAM; authors tested only on Linux. No official Docker image; open PR 180 adds one (checked 2026-12-27)",
@@ -3862,9 +3968,10 @@
             "agents",
             "skills"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/mattpocock/skills",
           "category": "skills"
         },
@@ -3879,7 +3986,7 @@
             "agents",
             "skills"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "License: No repo-wide license file. README says many skills are Apache-2.0; check each skill's own license (checked 2026-12-26)",
@@ -3897,9 +4004,10 @@
             "agents",
             "skills"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/addyosmani/agent-skills",
           "category": "skills"
         },
@@ -3914,9 +4022,10 @@
             "agents",
             "skills"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/DietrichGebert/ponytail",
           "category": "skills"
         },
@@ -3932,9 +4041,10 @@
             "skills",
             "cost"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/JuliusBrussee/caveman",
           "category": "skills"
         },
@@ -3950,9 +4060,10 @@
             "skills",
             "design"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
           "category": "skills"
         },
@@ -3968,9 +4079,10 @@
             "skills",
             "design"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/Leonxlnx/taste-skill",
           "category": "skills"
         },
@@ -3986,9 +4098,10 @@
             "skills",
             "design"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/pbakaus/impeccable",
           "category": "skills"
         },
@@ -4001,9 +4114,10 @@
             "design",
             "list"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/VoltAgent/awesome-design-md",
           "category": "skills"
         },
@@ -4015,9 +4129,10 @@
             "agents",
             "list"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
           "category": "skills"
         },
@@ -4029,7 +4144,7 @@
             "llm",
             "prompts"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "License: MIT for code, CC0 (public domain) for prompts; commercial use OK (checked 2026-12-26)",
@@ -4045,9 +4160,10 @@
             "prompts",
             "reference"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). The prompts belong to other companies, so the repo's license may not cover them; read, don't reuse",
           "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
           "category": "skills"
         },
@@ -4063,9 +4179,10 @@
             "skills",
             "security"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/cloudflare/security-audit-skill",
           "category": "skills"
         },
@@ -4081,9 +4198,10 @@
             "skills",
             "design"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/Nutlope/hallmark",
           "category": "skills"
         },
@@ -4099,9 +4217,10 @@
             "skills",
             "design"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/emilkowalski/skills",
           "category": "skills"
         },
@@ -4139,7 +4258,7 @@
             "skills",
             "research"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: CC-BY-NC-4.0. No commercial use; credit required (checked 2026-12-26)",
@@ -4158,9 +4277,10 @@
             "skills",
             "research"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
           "category": "skills"
         },
@@ -4176,9 +4296,10 @@
             "skills",
             "research"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/Yuan1z0825/nature-skills",
           "category": "skills"
         },
@@ -4194,9 +4315,10 @@
             "skills",
             "notes"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/obsidianmd/obsidian-skills",
           "category": "skills"
         },
@@ -4208,9 +4330,10 @@
             "agents",
             "plugins"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/anthropics/claude-plugins-official",
           "category": "skills"
         },
@@ -4223,9 +4346,10 @@
             "skills",
             "list"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Very large collection; read a skill before installing it",
           "url": "https://github.com/sickn33/agentic-awesome-skills",
           "category": "skills"
         },
@@ -4238,7 +4362,7 @@
             "skills",
             "list"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: README says Apache-2.0 but there is no license file; individual skills may differ (checked 2026-12-26)",
@@ -4254,9 +4378,10 @@
             "skills",
             "list"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Read a skill before installing it",
           "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
           "category": "skills"
         },
@@ -4272,7 +4397,7 @@
             "agents",
             "list"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: CC-BY-NC-ND-4.0 (a list, not software). No commercial use or modified copies (checked 2026-12-26)",
@@ -4288,9 +4413,10 @@
             "mcp",
             "list"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/punkpeye/awesome-mcp-servers",
           "category": "skills"
         },
@@ -4302,9 +4428,10 @@
             "agents",
             "guide"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/shanraisshan/claude-code-best-practice",
           "category": "skills"
         },
@@ -4316,9 +4443,10 @@
             "llm",
             "reference"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/anthropics/claude-cookbooks",
           "category": "skills"
         },
@@ -4330,9 +4458,10 @@
             "llm",
             "reference"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/openai/openai-cookbook",
           "category": "skills"
         },
@@ -4345,7 +4474,7 @@
             "seo",
             "marketing"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
@@ -4409,9 +4538,10 @@
             "remote-desktop",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
           "url": "https://github.com/rustdesk/rustdesk",
           "category": "utility"
         },
@@ -4423,9 +4553,10 @@
             "windows",
             "desktop"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/microsoft/PowerToys",
           "category": "utility"
         },
@@ -4437,9 +4568,10 @@
             "osint",
             "security"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Use lawfully; results can be the wrong person",
           "url": "https://github.com/sherlock-project/sherlock",
           "category": "utility"
         },
@@ -4452,10 +4584,10 @@
             "iot",
             "home-assistant"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
-          "notes": "Needs ESP32 hardware; unsure it fits the catalog",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Needs ESP32 hardware; unsure it fits the catalog. README says accuracy is still synthetic until tested on real data. Weak fit for this catalog",
           "url": "https://github.com/ruvnet/RuView",
           "category": "utility"
         },
@@ -4467,9 +4599,10 @@
             "home-automation",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/home-assistant/core",
           "category": "utility"
         },
@@ -4484,9 +4617,10 @@
             "sync",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MPL-2.0, commercial use OK; share changes to its own files if you distribute them (checked 2026-12-27)",
           "url": "https://github.com/syncthing/syncthing",
           "category": "utility"
         },
@@ -4498,9 +4632,10 @@
             "sync",
             "cloud"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/rclone/rclone",
           "category": "utility"
         },
@@ -4512,9 +4647,10 @@
             "storage",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
           "url": "https://github.com/AlistGo/alist",
           "category": "utility"
         },
@@ -4530,9 +4666,10 @@
             "passwords",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Unofficial Bitwarden-compatible server",
           "url": "https://github.com/dani-garcia/vaultwarden",
           "category": "utility"
         },
@@ -4544,7 +4681,7 @@
             "adblock",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: EUPL-1.2, commercial use OK; share source for changes if you distribute it or offer it as a service (checked 2026-12-26)",
@@ -4559,9 +4696,10 @@
             "adblock",
             "browser"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)",
           "url": "https://github.com/gorhill/uBlock",
           "category": "utility"
         },
@@ -4573,9 +4711,10 @@
             "boot",
             "usb"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)",
           "url": "https://github.com/ventoy/Ventoy",
           "category": "utility"
         },
@@ -4587,9 +4726,10 @@
             "windows",
             "docker"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Windows itself still needs a license",
           "url": "https://github.com/dockur/windows",
           "category": "utility"
         },
@@ -4600,9 +4740,10 @@
           "tags": [
             "windows"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Changes system settings; review them first",
           "url": "https://github.com/ChrisTitusTech/winutil",
           "category": "utility"
         },
@@ -4613,9 +4754,10 @@
           "tags": [
             "windows"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Changes system settings; review them first",
           "url": "https://github.com/Raphire/Win11Debloat",
           "category": "utility"
         },
@@ -4630,9 +4772,10 @@
             "cleanup",
             "desktop"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Deletes files; preview first",
           "url": "https://github.com/tw93/Mole",
           "category": "utility"
         },
@@ -4643,9 +4786,10 @@
           "tags": [
             "desktop"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)",
           "url": "https://github.com/tw93/Pake",
           "category": "utility"
         },
@@ -4657,7 +4801,7 @@
             "android",
             "tv"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: MIT, commercial use OK (checked 2026-12-26)",

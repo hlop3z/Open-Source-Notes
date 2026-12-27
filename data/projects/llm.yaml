@@ -40,7 +40,7 @@ projects:
     capabilities: [chat-ui]
     purpose: "Team chat workspace with AI agents"
     tags: [agents, chat, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: Custom (Apache-2.0 plus conditions), not OSI. Commercial use OK unmodified; distributing a modified version needs a commercial license (checked 2026-12-26)"
@@ -49,9 +49,10 @@ projects:
     capabilities: [chat-ui]
     purpose: "Desktop AI workspace for models and agents"
     tags: [agents, chat, desktop]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). The Enterprise Edition is a separate product"
   - name: AnythingLLM
     repo: Mintplex-Labs/anything-llm
     capabilities: [chat-ui, rag-engine]
@@ -65,9 +66,10 @@ projects:
     repo: odysseus-dev/odysseus
     purpose: "Self-hosted AI workspace for chat, agents, docs, email, calendar"
     tags: [agents, workspace, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: PrivateGPT
     repo: zylon-ai/private-gpt
     capabilities: [rag-engine]
@@ -90,50 +92,52 @@ projects:
     capabilities: [llm-gateway]
     purpose: "Self-hosted LLM gateway"
     tags: [llm, gateway, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: OmniRoute
     repo: cheaper-inference/OmniRoute
     capabilities: [llm-gateway]
     purpose: "Gateway that combines providers' free tiers and your keys"
     tags: [llm, gateway, cost]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Check each provider's terms before pooling free tiers; not for client work"
   - name: FreeLLMAPI
     repo: tashfeenahmed/freellmapi
     capabilities: [llm-gateway]
     purpose: "Router over providers' free LLM tiers"
     tags: [llm, gateway, cost]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: Paid tier for live catalog
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Paid tier for live catalog. Check each provider's terms before pooling free tiers; not for client work"
   - name: Free Claude Code
     repo: Alishahryar1/free-claude-code
     purpose: "Route coding harnesses to any model provider"
     tags: [agents, gateway]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-26)"
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-26). Check each provider's terms before pooling free tiers"
   - name: CLIProxyAPI
     repo: router-for-me/CLIProxyAPI
     purpose: "Expose your coding-agent subscriptions as an API"
     tags: [agents, gateway]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: Uses your own subscriptions; may conflict with provider terms
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Uses your own subscriptions; may conflict with provider terms"
   - name: Magpie
     repo: yetone/magpie
     purpose: "Pool your AI plans across agents"
     tags: [agents, gateway]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: Uses your own subscriptions; may conflict with provider terms
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Uses your own subscriptions; may conflict with provider terms"
   - name: vLLM
     repo: vllm-project/vllm
     capabilities: [local-llm-runtime]
@@ -155,16 +159,18 @@ projects:
     repo: Niko1221/Strata
     purpose: "One-click big models on consumer hardware"
     tags: [llm, local]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Colibri
     repo: JustVugg/colibri
     purpose: "MoE inference with GPU/CPU expert split"
     tags: [llm, inference]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Models carry their own licenses"
   - name: Unsloth
     repo: unslothai/unsloth
     capabilities: [model-finetuning]
@@ -185,15 +191,17 @@ projects:
     repo: karpathy/nanochat
     purpose: "Train a small ChatGPT for about $100"
     tags: [llm, training]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Learning project"
   - name: NextChat
     repo: ChatGPTNextWeb/NextChat
     capabilities: [chat-ui]
     replaces: [ChatGPT]
     purpose: "Lightweight cross-platform AI chat client"
     tags: [llm, chat]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"

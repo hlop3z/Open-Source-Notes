@@ -40,14 +40,15 @@ projects:
     replaces: [Miro]
     purpose: Hand-drawn style whiteboard
     tags: [whiteboard, diagrams]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Awesome Self-Hosted
     repo: awesome-selfhosted/awesome-selfhosted
     purpose: Directory of self-hostable software
     tags: [self-hosted, list]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     notes: "License: CC-BY-SA-3.0 (a list, not software). Reuse OK with credit and the same license (checked 2026-12-26)"
@@ -55,7 +56,7 @@ projects:
     repo: ripienaar/free-for-dev
     purpose: SaaS/PaaS/IaaS services with free tiers
     tags: [saas, cost, list]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     notes: "License: None found (a list, not software). Fine to read and link; ask before copying its content (checked 2026-12-26)"
@@ -64,7 +65,7 @@ projects:
     replaces: [Notion, Miro]
     purpose: "Docs, whiteboard and database workspace"
     tags: [notes, whiteboard]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: MIT for the Community Edition, commercial use OK. Backend parts outside the Community Edition need a paid Enterprise license in production (checked 2026-12-26)"
@@ -73,9 +74,10 @@ projects:
     replaces: [Jira, Linear]
     purpose: "Project management"
     tags: [project-management, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: Twenty
     repo: twentyhq/twenty
     capabilities: [crm]
@@ -91,7 +93,7 @@ projects:
     replaces: [SAP, NetSuite]
     purpose: "ERP and business apps suite"
     tags: [erp, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: LGPLv3, commercial use OK. Share source for changes to Odoo itself if you distribute it (checked 2026-12-26)"
@@ -101,7 +103,7 @@ projects:
     replaces: [Airtable]
     purpose: "Spreadsheet database"
     tags: [database, no-code]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: Fair-code (Sustainable Use License), not OSI. Free for your own internal business use; can't sell it or provide it to others commercially (checked 2026-12-26)"
@@ -110,7 +112,7 @@ projects:
     replaces: [Adobe Acrobat]
     purpose: "PDF editing toolkit"
     tags: [pdf, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: Open core. MIT core, commercial use OK; proprietary, saas, engine and some frontend directories need a paid license in production (checked 2026-12-26)"
@@ -127,15 +129,16 @@ projects:
     repo: usememos/memos
     purpose: "Self-hosted quick notes"
     tags: [notes, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Joplin
     repo: laurent22/joplin
     replaces: [Evernote]
     purpose: "Private note-taking with sync"
     tags: [notes]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: AGPLv3 for the apps, commercial use OK if you share source for changes. Joplin Server is licensed separately for personal, non-commercial use only (checked 2026-12-26)"
@@ -144,16 +147,17 @@ projects:
     replaces: [Visio, Lucidchart]
     purpose: "Diagram editor"
     tags: [diagrams]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)"
   - name: Metabase
     repo: metabase/metabase
     capabilities: [business-intelligence]
     replaces: [Tableau]
     purpose: "Business intelligence and embedded analytics"
     tags: [bi, analytics]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: AGPLv3 for the open source edition, commercial use OK; if you modify it and let others use it over a network, you must offer them your source. enterprise/ needs a commercial license (checked 2026-12-26)"
@@ -163,15 +167,16 @@ projects:
     replaces: [Tableau, Looker]
     purpose: "Data exploration and dashboards"
     tags: [bi, analytics]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: OpenBB
     repo: openbq-org/OpenBB
     replaces: [Bloomberg Terminal]
     purpose: "Financial data platform for analysts and agents"
     tags: [finance, data]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-26)"
@@ -179,23 +184,26 @@ projects:
     repo: microsoft/qlib
     purpose: "AI quant investment platform"
     tags: [finance, quant]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Freqtrade
     repo: freqtrade/freqtrade
     purpose: "Crypto trading bot"
     tags: [finance, crypto, trading]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). README: educational, don't risk money you can't lose"
   - name: World Monitor
     repo: koala73/worldmonitor
     purpose: "Real-time global intelligence dashboard and MCP"
     tags: [intelligence, dashboard, mcp]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). The hosted service has paid plans"
   - name: TrendRadar
     repo: sansan0/TrendRadar
     capabilities: [trend-monitor]
@@ -210,16 +218,16 @@ projects:
     replaces: [Intercom, Zendesk]
     purpose: "Lightweight customer support desk for email, live chat and WhatsApp"
     tags: [support, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
-    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Has a help center and an AI assistant that hands over to people"
   - name: Zammad
     repo: zammad/zammad
     replaces: [Zendesk]
     purpose: "Full helpdesk and ticketing system"
     tags: [support, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
@@ -228,7 +236,7 @@ projects:
     replaces: [Help Scout, Zendesk]
     purpose: "Shared mailbox and help desk"
     tags: [support, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
@@ -237,31 +245,31 @@ projects:
     replaces: [Granola]
     purpose: "Local-first AI notepad for private meetings, no bot"
     tags: [meetings, local]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "GitHub Trending (weekly)"
-    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Windows and Linux builds are beta; can summarize with a local model. Tell people you're recording"
   - name: Vexa
     repo: Vexa-ai/vexa
     purpose: "Meeting bots and live transcripts for Meet, Teams and Zoom through an API"
     tags: [meetings, api, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
-    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Tell people a bot is recording"
   - name: WrenAI
     repo: Canner/WrenAI
     purpose: "Lets agents query business data through agreed metric definitions"
     tags: [bi, analytics, agents]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
-    notes: "License: mixed by folder (Apache-2.0, AGPL-3.0, CC-BY-4.0); check the folder you use (checked 2026-12-27)"
+    notes: "License: mixed by folder (Apache-2.0, AGPL-3.0, CC-BY-4.0); check the folder you use (checked 2026-12-27). The engine is Apache-2.0; hosted and enterprise features are paid"
   - name: Evidence
     repo: evidence-dev/evidence
     purpose: "Business reports written in SQL and Markdown"
     tags: [bi, analytics]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
@@ -270,7 +278,7 @@ projects:
     replaces: [DocuSign]
     purpose: "Fill and sign documents"
     tags: [documents, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
@@ -279,7 +287,7 @@ projects:
     replaces: [DocuSign]
     purpose: "Document signing"
     tags: [documents, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
@@ -288,7 +296,7 @@ projects:
     replaces: [SAP, NetSuite]
     purpose: "Accounting, orders, stock and operations in one system"
     tags: [erp, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)"
@@ -297,7 +305,7 @@ projects:
     replaces: [QuickBooks, Xero]
     purpose: "Accounting and inventory for small businesses"
     tags: [accounting, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Enterprise features need a separate license"
@@ -305,7 +313,7 @@ projects:
     repo: vas3k/TaxHacker
     purpose: "Extracts receipts and invoices into bookkeeping records with AI"
     tags: [accounting, ai, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: MIT, commercial use OK (checked 2026-12-27). README says early development, use at your own risk"
@@ -314,7 +322,7 @@ projects:
     replaces: [Toggl Track, Harvest]
     purpose: "Time tracking with invoicing and exports"
     tags: [time-tracking, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
@@ -323,7 +331,7 @@ projects:
     replaces: [HubSpot]
     purpose: "Marketing automation: email campaigns, segments and lead nurturing"
     tags: [marketing, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: GPL-3.0 or later, commercial use OK (checked 2026-12-27)"
@@ -332,16 +340,16 @@ projects:
     replaces: [Buffer, Hootsuite]
     purpose: "Social media scheduler for people and agents, with approvals"
     tags: [marketing, social, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
-    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Self-hosted version has every feature; smaller, newer project"
   - name: Umami
     repo: umami-software/umami
     replaces: [Google Analytics]
     purpose: "Privacy-first web and product analytics"
     tags: [analytics, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
@@ -350,7 +358,7 @@ projects:
     replaces: [Confluence, Notion]
     purpose: "Team wiki and documentation"
     tags: [docs, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Some features are paid"
@@ -358,7 +366,7 @@ projects:
     repo: Thysrael/Horizon
     purpose: "Collects and filters news into daily AI briefings"
     tags: [monitoring, news]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "GitHub Trending (daily)"
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"

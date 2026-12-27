@@ -26,9 +26,9 @@ Owners and small teams who make strategic decisions without a full leadership te
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
 | `agent-skills` | Ready-made executive roles. In Agency-Agents, use Chief of Staff, Chief Financial Officer, Business Strategist, Operations Manager, Product Manager, Software Architect and Growth Hacker. It has no CEO; that's you. | [Agency-Agents](https://github.com/msitarzewski/agency-agents) | yes |
-| `coding-agent` | Runs each role as a separate agent that can read the fact sheet and save its answer to a file. | [OpenCode](https://github.com/anomalyco/opencode) (unreviewed), [Goose](https://github.com/aaif-goose/goose) (unreviewed) | yes |
+| `coding-agent` | Runs each role as a separate agent that can read the fact sheet and save its answer to a file. | [OpenCode](https://github.com/anomalyco/opencode), [Goose](https://github.com/aaif-goose/goose) | yes |
 | `local-llm-runtime` | Keeps business numbers on your own computer. Any OpenAI-compatible server works, so one is enough. | [llama.cpp](https://github.com/ggml-org/llama.cpp), [Ollama](https://github.com/ollama/ollama), [vLLM](https://github.com/vllm-project/vllm) | yes |
-| `business-intelligence` | Calculates the numbers, so the model explains figures instead of inventing them. | [Metabase](https://github.com/metabase/metabase) (unreviewed), [Superset](https://github.com/apache/superset) (unreviewed) | no |
+| `business-intelligence` | Calculates the numbers, so the model explains figures instead of inventing them. | [Metabase](https://github.com/metabase/metabase), [Superset](https://github.com/apache/superset) | no |
 | `research-agent` | Finds outside evidence when the decision depends on the market or competitors. | [DeerFlow](https://github.com/bytedance/deer-flow), [Vane](https://github.com/ItzCrazyKns/Vane) | no |
 | `llm-gateway` | Sends an approved, cleaned-up memo to a stronger hosted model for a second opinion. | [LiteLLM](https://github.com/BerriAI/litellm) | no |
 | `workflow-engine` | Refreshes the numbers and sends reminders once the manual version has proved useful. | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | no |
