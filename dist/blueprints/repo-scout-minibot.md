@@ -23,11 +23,11 @@ Any agent workflow that repeatedly makes the same narrow judgment over many item
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
-| `llm-gateway` | A strong model labels or explains extra examples to grow the training set. | [LiteLLM](https://github.com/BerriAI/litellm) (unreviewed) | no |
-| `small-llm` | The base model to fine-tune, small enough to train on one GPU. | [MiniMind](https://github.com/jingyaogong/minimind), [nanochat](https://github.com/karpathy/nanochat) (unreviewed) | yes |
-| `model-finetuning` | Fine-tune the base model on the labeled examples. | [Unsloth](https://github.com/unslothai/unsloth) (unreviewed), [LlamaFactory](https://github.com/hiyouga/LlamaFactory) (unreviewed) | yes |
-| `local-llm-runtime` | Serve the fine-tuned model locally. | [Ollama](https://github.com/ollama/ollama) (unreviewed), [llama.cpp](https://github.com/ggml-org/llama.cpp) (unreviewed) | yes |
-| `mcp-server-kit` | Expose the model as one tool Claude can call. | [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) (unreviewed) | yes |
+| `llm-gateway` | A strong model labels or explains extra examples to grow the training set. | [LiteLLM](https://github.com/BerriAI/litellm) | no |
+| `small-llm` | The base model to fine-tune, small enough to train on one GPU. | [MiniMind](https://github.com/jingyaogong/minimind) | yes |
+| `model-finetuning` | Fine-tune the base model on the labeled examples. | [Unsloth](https://github.com/unslothai/unsloth), [LlamaFactory](https://github.com/hiyouga/LlamaFactory) | yes |
+| `local-llm-runtime` | Serve the fine-tuned model locally. | [Ollama](https://github.com/ollama/ollama), [llama.cpp](https://github.com/ggml-org/llama.cpp) | yes |
+| `mcp-server-kit` | Expose the model as one tool Claude can call. | [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) | yes |
 
 ## Flow
 

@@ -23,15 +23,15 @@ You'll build more than one product, or one product with tenants (organizations, 
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
-| `deploy-platform` | Build and run every service and database from git pushes. | [Coolify](https://github.com/coollabsio/coolify) (unreviewed) | yes |
-| `git-hosting` | Private repos and CI that trigger deploys. | [Gitea](https://github.com/go-gitea/gitea) (unreviewed) | no |
-| `backend-platform` | Postgres, APIs, storage and functions without writing the plumbing. | [Supabase](https://github.com/supabase/supabase) (unreviewed), [Appwrite](https://github.com/appwrite/appwrite) (unreviewed) | yes |
+| `deploy-platform` | Build and run every service and database from git pushes. | [Coolify](https://github.com/coollabsio/coolify) | yes |
+| `git-hosting` | Private repos and CI that trigger deploys. | [Gitea](https://github.com/go-gitea/gitea) | no |
+| `backend-platform` | Postgres, APIs, storage and functions without writing the plumbing. | [Supabase](https://github.com/supabase/supabase), [Appwrite](https://github.com/appwrite/appwrite) | yes |
 | `identity` | Organizations, roles, SSO and per-tenant login, beyond basic app auth. | [Zitadel](https://github.com/zitadel/zitadel), [Keycloak](https://github.com/keycloak/keycloak) | yes |
-| `search-engine` | Fast in-app search over tenant content. | [Meilisearch](https://github.com/meilisearch/meilisearch) (unreviewed) | no |
+| `search-engine` | Fast in-app search over tenant content. | [Meilisearch](https://github.com/meilisearch/meilisearch) | no |
 | `email-server` | Transactional email (invites, resets, notifications). | [Stalwart](https://github.com/stalwartlabs/stalwart), [Mailflare](https://github.com/coworkinc/mailflare) | no |
-| `workflow-engine` | Background jobs and integrations without custom workers. | [n8n](https://github.com/n8n-io/n8n) (unreviewed), [Huginn](https://github.com/huginn/huginn) (unreviewed) | no |
-| `uptime-monitoring` | Know when something is down before customers do. | [Uptime Kuma](https://github.com/louislam/uptime-kuma) (unreviewed) | yes |
-| `observability` | Metrics and dashboards for capacity and debugging. | [Grafana](https://github.com/grafana/grafana) (unreviewed), [Netdata](https://github.com/netdata/netdata) (unreviewed) | no |
+| `workflow-engine` | Background jobs and integrations without custom workers. | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | no |
+| `uptime-monitoring` | Know when something is down before customers do. | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | yes |
+| `observability` | Metrics and dashboards for capacity and debugging. | [Grafana](https://github.com/grafana/grafana), [Netdata](https://github.com/netdata/netdata) | no |
 
 ### License limits
 
@@ -108,7 +108,7 @@ A `saas new <name>` CLI that creates the repo, the deploy app, the backend proje
 
 - Operating your own servers (patching, backups) is real ongoing work
 - Tenant isolation bugs are the costliest class of bug here; test them first
-- n8n's license covers internal business use only; use Huginn (MIT) if the workflow engine is part of what customers pay for
+- n8n's license covers internal business use only; Huginn (MIT) can cover schedules and alerts in what customers pay for, but use a proper job queue for the app's own background jobs
 
 ## Related
 

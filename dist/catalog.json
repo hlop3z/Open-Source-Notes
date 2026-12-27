@@ -29,9 +29,10 @@
             "agents",
             "research"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "Free version uses your own logged-in social accounts",
           "url": "https://github.com/Panniantong/Agent-Reach",
           "category": "agent-tools"
         },
@@ -96,9 +97,10 @@
             "rag",
             "library"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "Still available, but the company's main focus has moved to its paid parsing product",
           "url": "https://github.com/run-llama/llama_index",
           "category": "agent-tools"
         },
@@ -114,7 +116,7 @@
             "agents",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/infiniflow/ragflow",
@@ -294,10 +296,10 @@
             "agents",
             "mcp"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "License: Apache-2.0 for new code and MIT for older code (relicensing in progress); commercial use OK (checked 2026-12-26)",
+          "notes": "License: Apache-2.0 for new code and MIT for older code (relicensing in progress); commercial use OK (checked 2026-12-26). Example servers, not for production (per its README)",
           "url": "https://github.com/modelcontextprotocol/servers",
           "category": "agent-tools"
         },
@@ -540,7 +542,7 @@
             "agents",
             "research"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/bytedance/deer-flow",
@@ -1138,7 +1140,7 @@
             "crm",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: AGPLv3. Commercial use OK; if you modify it and let others use it over a network, you must offer them your source. Apps built on its APIs are exempt. Files marked @license Enterprise need a commercial license (checked 2026-12-26)",
@@ -1217,7 +1219,7 @@
             "publishing",
             "newsletter"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/TryGhost/Ghost",
@@ -1357,9 +1359,6 @@
         {
           "name": "World Monitor",
           "repo": "koala73/worldmonitor",
-          "capabilities": [
-            "trend-monitor"
-          ],
           "purpose": "Real-time global intelligence dashboard and MCP",
           "tags": [
             "intelligence",
@@ -1383,9 +1382,10 @@
             "monitoring",
             "marketing"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "README and default sources lean Chinese; add your own RSS feeds and searches",
           "url": "https://github.com/sansan0/TrendRadar",
           "category": "business"
         }
@@ -1831,7 +1831,7 @@
             "automation",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "License: Fair-code (Sustainable Use License), not OSI. Free for your own internal business use; can't sell it or provide it to others commercially. Files marked .ee need an Enterprise license (checked 2026-12-26)",
@@ -1853,7 +1853,7 @@
             "backend",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "url": "https://github.com/supabase/supabase",
@@ -1870,7 +1870,7 @@
             "scraping",
             "agents"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "url": "https://github.com/firecrawl/firecrawl",
@@ -1887,9 +1887,10 @@
             "documents",
             "llm"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "Quick and light; use Docling or MinerU for complex PDFs",
           "url": "https://github.com/microsoft/markitdown",
           "category": "dev"
         },
@@ -1963,7 +1964,7 @@
             "scraping",
             "agents"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/unclecode/crawl4ai",
@@ -1999,7 +2000,7 @@
             "documents",
             "llm"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: Apache-2.0 plus extra terms. Commercial use OK; online services must visibly credit MinerU; separate license needed above 100M monthly users or $20M monthly revenue (checked 2026-12-26)",
@@ -2017,7 +2018,7 @@
             "documents",
             "llm"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/docling-project/docling",
@@ -2033,7 +2034,7 @@
           "tags": [
             "ocr"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/tesseract-ocr/tesseract",
@@ -2129,7 +2130,7 @@
             "paas",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/coollabsio/coolify",
@@ -2149,7 +2150,7 @@
             "backend",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/appwrite/appwrite",
@@ -2213,7 +2214,7 @@
           "tags": [
             "search"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: MIT, commercial use OK, except Enterprise Edition parts (BUSL-1.1) (checked 2026-12-26)",
@@ -2234,7 +2235,7 @@
             "git",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/go-gitea/gitea",
@@ -2270,7 +2271,7 @@
             "monitoring",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/louislam/uptime-kuma",
@@ -2289,7 +2290,7 @@
           "tags": [
             "monitoring"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/grafana/grafana",
@@ -2308,7 +2309,7 @@
           "tags": [
             "monitoring"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/netdata/netdata",
@@ -2328,9 +2329,10 @@
             "automation",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "Good for schedules and alerts; not a job queue for an app's own background jobs",
           "url": "https://github.com/huginn/huginn",
           "category": "dev"
         },
@@ -2417,10 +2419,10 @@
             "cms",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "License: MIT, commercial use OK, except ee/ directories (Enterprise license) (checked 2026-12-26)",
+          "notes": "License: MIT, commercial use OK, except ee/ directories (Enterprise license) (checked 2026-12-26). Headless: you build the website; README mentions no newsletter feature",
           "url": "https://github.com/strapi/strapi",
           "category": "dev"
         }
@@ -2468,7 +2470,7 @@
             "chat",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "License: Custom license, not OSI. Commercial use OK, but Open WebUI branding must stay unless there are 50 or fewer users per 30 days, or you have written permission or an enterprise license (checked 2026-12-26)",
@@ -2486,7 +2488,7 @@
             "llm",
             "local"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "url": "https://github.com/ollama/ollama",
@@ -2504,7 +2506,7 @@
             "local",
             "inference"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "url": "https://github.com/ggml-org/llama.cpp",
@@ -2566,7 +2568,7 @@
             "rag",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/Mintplex-Labs/anything-llm",
@@ -2599,7 +2601,7 @@
             "rag",
             "local"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/zylon-ai/private-gpt",
@@ -2616,7 +2618,7 @@
             "llm",
             "gateway"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: MIT, commercial use OK, except litellm/enterprise/ (separate license) (checked 2026-12-26)",
@@ -2734,7 +2736,7 @@
             "llm",
             "inference"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/vllm-project/vllm",
@@ -2755,7 +2757,7 @@
             "local",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/mudler/LocalAI",
@@ -2800,7 +2802,7 @@
             "llm",
             "training"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/unslothai/unsloth",
@@ -2817,7 +2819,7 @@
             "llm",
             "training"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/hiyouga/LlamaFactory",
@@ -2826,9 +2828,6 @@
         {
           "name": "nanochat",
           "repo": "karpathy/nanochat",
-          "capabilities": [
-            "small-llm"
-          ],
           "purpose": "Train a small ChatGPT for about $100",
           "tags": [
             "llm",
@@ -2974,7 +2973,7 @@
             "video",
             "generative-ai"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "url": "https://github.com/harry0703/MoneyPrinterTurbo",
@@ -3073,7 +3072,7 @@
           "tags": [
             "video"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: Custom license, not OSI. Free, including commercial use, for individuals, nonprofits and companies of up to 3 employees; larger companies need a paid license. Can't sell a derivative of Remotion itself (checked 2026-12-26)",
@@ -3468,7 +3467,7 @@
             "skills",
             "marketing"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/coreyhaines31/marketingskills",
@@ -4471,8 +4470,7 @@
           "role": "llm-gateway",
           "why": "Route outreach drafting to a stronger hosted model and track cost.",
           "candidates": [
-            "BerriAI/litellm",
-            "cheaper-inference/OmniRoute"
+            "BerriAI/litellm"
           ]
         },
         {
@@ -4682,8 +4680,7 @@
           "role": "trend-monitor",
           "why": "Track rising topics and public opinion across news and social platforms.",
           "candidates": [
-            "sansan0/TrendRadar",
-            "koala73/worldmonitor"
+            "sansan0/TrendRadar"
           ],
           "required": true
         },
@@ -5152,8 +5149,7 @@
           "role": "small-llm",
           "why": "The base model to fine-tune, small enough to train on one GPU.",
           "candidates": [
-            "jingyaogong/minimind",
-            "karpathy/nanochat"
+            "jingyaogong/minimind"
           ],
           "required": true
         },
@@ -5570,7 +5566,7 @@
       "risks": [
         "Operating your own servers (patching, backups) is real ongoing work",
         "Tenant isolation bugs are the costliest class of bug here; test them first",
-        "n8n's license covers internal business use only; use Huginn (MIT) if the workflow engine is part of what customers pay for"
+        "n8n's license covers internal business use only; Huginn (MIT) can cover schedules and alerts in what customers pay for, but use a proper job queue for the app's own background jobs"
       ],
       "related": [
         "private-document-ai-service"

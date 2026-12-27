@@ -24,12 +24,12 @@ B2B products or services that sell to identifiable companies with a public web p
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
-| `web-crawler` | Discover companies from directories and search results, then pull detail from their sites. | [Crawl4AI](https://github.com/unclecode/crawl4ai) (unreviewed), [Firecrawl](https://github.com/firecrawl/firecrawl) (unreviewed), [Scrapling](https://github.com/d4vinci/Scrapling) | yes |
-| `local-llm-runtime` | Run the small scoring model cheaply over every lead. | [Ollama](https://github.com/ollama/ollama) (unreviewed), [llama.cpp](https://github.com/ggml-org/llama.cpp) (unreviewed) | no |
-| `llm-gateway` | Route outreach drafting to a stronger hosted model and track cost. | [LiteLLM](https://github.com/BerriAI/litellm) (unreviewed), [OmniRoute](https://github.com/cheaper-inference/OmniRoute) (unreviewed) | no |
-| `agent-skills` | Copywriting and conversion know-how for the drafting agent. | [Marketing Skills](https://github.com/coreyhaines31/marketingskills) (unreviewed) | no |
-| `crm` | System of record for leads, status and follow-ups. | [Twenty](https://github.com/twentyhq/twenty) (unreviewed), [CRM](https://github.com/trycompai/crm) | yes |
-| `workflow-engine` | Schedule the crawl, move scored leads into the CRM, trigger drafting. | [n8n](https://github.com/n8n-io/n8n) (unreviewed), [Huginn](https://github.com/huginn/huginn) (unreviewed) | yes |
+| `web-crawler` | Discover companies from directories and search results, then pull detail from their sites. | [Crawl4AI](https://github.com/unclecode/crawl4ai), [Firecrawl](https://github.com/firecrawl/firecrawl), [Scrapling](https://github.com/d4vinci/Scrapling) | yes |
+| `local-llm-runtime` | Run the small scoring model cheaply over every lead. | [Ollama](https://github.com/ollama/ollama), [llama.cpp](https://github.com/ggml-org/llama.cpp) | no |
+| `llm-gateway` | Route outreach drafting to a stronger hosted model and track cost. | [LiteLLM](https://github.com/BerriAI/litellm) | no |
+| `agent-skills` | Copywriting and conversion know-how for the drafting agent. | [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | no |
+| `crm` | System of record for leads, status and follow-ups. | [Twenty](https://github.com/twentyhq/twenty), [CRM](https://github.com/trycompai/crm) | yes |
+| `workflow-engine` | Schedule the crawl, move scored leads into the CRM, trigger drafting. | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | yes |
 | `email-server` | Send from your own domain with control over deliverability. | [Stalwart](https://github.com/stalwartlabs/stalwart), [Mailflare](https://github.com/coworkinc/mailflare) | no |
 
 ### License limits

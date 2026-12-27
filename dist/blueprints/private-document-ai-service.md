@@ -24,12 +24,12 @@ Clients with lots of internal documents and a reason not to send them to hosted 
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
-| `document-parser` | Turn PDFs and office files into clean, structured text. | [MinerU](https://github.com/opendatalab/MinerU) (unreviewed), [Docling](https://github.com/docling-project/docling) (unreviewed), [MarkItDown](https://github.com/microsoft/markitdown) (unreviewed) | yes |
-| `ocr` | Handle scanned pages. | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR), [Tesseract](https://github.com/tesseract-ocr/tesseract) (unreviewed) | no |
-| `rag-engine` | Chunk, index and retrieve with citations. | [RAGFlow](https://github.com/infiniflow/ragflow) (unreviewed), [LlamaIndex](https://github.com/run-llama/llama_index) (unreviewed), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) (unreviewed), [PrivateGPT](https://github.com/zylon-ai/private-gpt) (unreviewed) | yes |
-| `local-llm-runtime` | Serve the answer model on the client's hardware. | [Ollama](https://github.com/ollama/ollama) (unreviewed), [LocalAI](https://github.com/mudler/LocalAI) (unreviewed), [vLLM](https://github.com/vllm-project/vllm) (unreviewed) | yes |
-| `chat-ui` | The interface users actually log into. | [Open WebUI](https://github.com/open-webui/open-webui) (unreviewed), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) (unreviewed) | no |
-| `deploy-platform` | Repeatable installs across clients. | [Coolify](https://github.com/coollabsio/coolify) (unreviewed) | no |
+| `document-parser` | Turn PDFs and office files into clean, structured text. | [MinerU](https://github.com/opendatalab/MinerU), [Docling](https://github.com/docling-project/docling), [MarkItDown](https://github.com/microsoft/markitdown) | yes |
+| `ocr` | Handle scanned pages. | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR), [Tesseract](https://github.com/tesseract-ocr/tesseract) | no |
+| `rag-engine` | Chunk, index and retrieve with citations. | [RAGFlow](https://github.com/infiniflow/ragflow), [LlamaIndex](https://github.com/run-llama/llama_index), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm), [PrivateGPT](https://github.com/zylon-ai/private-gpt) | yes |
+| `local-llm-runtime` | Serve the answer model on the client's hardware. | [Ollama](https://github.com/ollama/ollama), [LocalAI](https://github.com/mudler/LocalAI), [vLLM](https://github.com/vllm-project/vllm) | yes |
+| `chat-ui` | The interface users actually log into. | [Open WebUI](https://github.com/open-webui/open-webui), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | no |
+| `deploy-platform` | Repeatable installs across clients. | [Coolify](https://github.com/coollabsio/coolify) | no |
 
 ### License limits
 

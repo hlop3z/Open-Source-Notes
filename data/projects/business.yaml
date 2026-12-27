@@ -82,7 +82,7 @@ projects:
     replaces: [Salesforce]
     purpose: "CRM"
     tags: [crm, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: AGPLv3. Commercial use OK; if you modify it and let others use it over a network, you must offer them your source. Apps built on its APIs are exempt. Files marked @license Enterprise need a commercial license (checked 2026-12-26)"
@@ -120,7 +120,7 @@ projects:
     replaces: [Substack]
     purpose: "Publishing, newsletters and memberships"
     tags: [publishing, newsletter]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Memos
@@ -189,7 +189,6 @@ projects:
     via: "search: stars:50000..100000"
   - name: World Monitor
     repo: koala73/worldmonitor
-    capabilities: [trend-monitor]
     purpose: "Real-time global intelligence dashboard and MCP"
     tags: [intelligence, dashboard, mcp]
     status: candidate
@@ -200,6 +199,7 @@ projects:
     capabilities: [trend-monitor]
     purpose: "AI trend and public-opinion monitor"
     tags: [monitoring, marketing]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "README and default sources lean Chinese; add your own RSS feeds and searches"

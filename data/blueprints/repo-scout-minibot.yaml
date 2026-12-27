@@ -25,7 +25,7 @@ roles:
     candidates: [BerriAI/litellm]
   - role: small-llm
     why: The base model to fine-tune, small enough to train on one GPU.
-    candidates: [jingyaogong/minimind, karpathy/nanochat]
+    candidates: [jingyaogong/minimind]
     required: true
   - role: model-finetuning
     why: Fine-tune the base model on the labeled examples.

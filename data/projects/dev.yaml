@@ -33,7 +33,7 @@ projects:
     replaces: [Zapier]
     purpose: Workflow automation with AI
     tags: [automation, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     notes: "License: Fair-code (Sustainable Use License), not OSI. Free for your own internal business use; can't sell it or provide it to others commercially. Files marked .ee need an Enterprise license (checked 2026-12-26)"
@@ -43,7 +43,7 @@ projects:
     replaces: [Firebase]
     purpose: Postgres development platform
     tags: [database, backend, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: Firecrawl
@@ -51,7 +51,7 @@ projects:
     capabilities: [web-crawler]
     purpose: Web crawling and extraction for agents
     tags: [scraping, agents]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: MarkItDown
@@ -59,9 +59,10 @@ projects:
     capabilities: [document-parser]
     purpose: Convert office docs and files to Markdown
     tags: [documents, llm]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "Quick and light; use Docling or MinerU for complex PDFs"
   - name: Playwright
     repo: microsoft/playwright
     purpose: Browser testing and automation
@@ -96,7 +97,7 @@ projects:
     capabilities: [web-crawler]
     purpose: "LLM-friendly web crawler"
     tags: [scraping, agents]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Scrapy
@@ -113,7 +114,7 @@ projects:
     capabilities: [document-parser]
     purpose: "PDFs and office docs to LLM-ready Markdown/JSON"
     tags: [documents, llm]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: Apache-2.0 plus extra terms. Commercial use OK; online services must visibly credit MinerU; separate license needed above 100M monthly users or $20M monthly revenue (checked 2026-12-26)"
@@ -122,7 +123,7 @@ projects:
     capabilities: [document-parser]
     purpose: "Document parsing for gen AI"
     tags: [documents, llm]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Tesseract
@@ -130,7 +131,7 @@ projects:
     capabilities: [ocr]
     purpose: "OCR engine"
     tags: [ocr]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Screenshot to Code
@@ -176,7 +177,7 @@ projects:
     replaces: [Vercel, Heroku, Netlify]
     purpose: "Self-hostable PaaS"
     tags: [paas, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Appwrite
@@ -185,7 +186,7 @@ projects:
     replaces: [Firebase]
     purpose: "Backend cloud for apps and agents"
     tags: [backend, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Zitadel
@@ -213,7 +214,7 @@ projects:
     replaces: [Algolia]
     purpose: "Hybrid AI search engine"
     tags: [search]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: MIT, commercial use OK, except Enterprise Edition parts (BUSL-1.1) (checked 2026-12-26)"
@@ -223,7 +224,7 @@ projects:
     replaces: [GitHub]
     purpose: "Self-hosted Git service"
     tags: [git, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: DBeaver
@@ -240,7 +241,7 @@ projects:
     replaces: [UptimeRobot]
     purpose: "Self-hosted uptime monitoring"
     tags: [monitoring, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Grafana
@@ -249,7 +250,7 @@ projects:
     replaces: [Datadog]
     purpose: "Observability and dashboards"
     tags: [monitoring]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Netdata
@@ -258,7 +259,7 @@ projects:
     replaces: [Datadog]
     purpose: "Full-stack observability"
     tags: [monitoring]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Huginn
@@ -267,9 +268,10 @@ projects:
     replaces: [IFTTT]
     purpose: "Agents that monitor and act for you"
     tags: [automation, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "Good for schedules and alerts; not a job queue for an app's own background jobs"
   - name: PayloadsAllTheThings
     repo: swisskyrepo/PayloadsAllTheThings
     purpose: "Web security payloads and bypasses"
@@ -312,7 +314,7 @@ projects:
     replaces: [Contentful]
     purpose: "Headless CMS"
     tags: [cms, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: "License: MIT, commercial use OK, except ee/ directories (Enterprise license) (checked 2026-12-26)"
+    notes: "License: MIT, commercial use OK, except ee/ directories (Enterprise license) (checked 2026-12-26). Headless: you build the website; README mentions no newsletter feature"

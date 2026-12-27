@@ -23,14 +23,14 @@ Exploring where to build next, validating a product or service idea before inves
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
-| `trend-monitor` | Track rising topics and public opinion across news and social platforms. | [TrendRadar](https://github.com/sansan0/TrendRadar) (unreviewed), [World Monitor](https://github.com/koala73/worldmonitor) (unreviewed) | yes |
-| `social-listening` | Hear the complaints and wishes people post about the space. | [Last30days-skill](https://github.com/mvanhorn/last30days-skill), [Agent-Reach](https://github.com/Panniantong/Agent-Reach) (unreviewed) | no |
+| `trend-monitor` | Track rising topics and public opinion across news and social platforms. | [TrendRadar](https://github.com/sansan0/TrendRadar) | yes |
+| `social-listening` | Hear the complaints and wishes people post about the space. | [Last30days-skill](https://github.com/mvanhorn/last30days-skill), [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | no |
 | `web-change-monitor` | Alert on competitor pricing, feature and positioning changes. | [ChangeDetection](https://github.com/dgtlmoon/changedetection.io) | no |
 | `seo-research` | Measure search demand and who ranks for it. | [Open SEO](https://github.com/every-app/open-seo) | yes |
-| `workflow-engine` | Run the watchers on a schedule and collect signals in one place. | [n8n](https://github.com/n8n-io/n8n) (unreviewed), [Huginn](https://github.com/huginn/huginn) (unreviewed) | no |
-| `llm-gateway` | Cheap model for triage, stronger model for the brief. | [LiteLLM](https://github.com/BerriAI/litellm) (unreviewed) | no |
-| `research-agent` | Multi-step research on each candidate opportunity. | [DeerFlow](https://github.com/bytedance/deer-flow) (unreviewed), [Vane](https://github.com/ItzCrazyKns/Vane) | yes |
-| `web-crawler` | Pull competitor sites and sources the research agent cites. | [Crawl4AI](https://github.com/unclecode/crawl4ai) (unreviewed) | no |
+| `workflow-engine` | Run the watchers on a schedule and collect signals in one place. | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | no |
+| `llm-gateway` | Cheap model for triage, stronger model for the brief. | [LiteLLM](https://github.com/BerriAI/litellm) | no |
+| `research-agent` | Multi-step research on each candidate opportunity. | [DeerFlow](https://github.com/bytedance/deer-flow), [Vane](https://github.com/ItzCrazyKns/Vane) | yes |
+| `web-crawler` | Pull competitor sites and sources the research agent cites. | [Crawl4AI](https://github.com/unclecode/crawl4ai) | no |
 
 ## Flow
 

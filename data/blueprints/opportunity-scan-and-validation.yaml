@@ -22,7 +22,7 @@ outputs: [go/no-go brief, ongoing signal feed]
 roles:
   - role: trend-monitor
     why: Track rising topics and public opinion across news and social platforms.
-    candidates: [sansan0/TrendRadar, koala73/worldmonitor]
+    candidates: [sansan0/TrendRadar]
     required: true
   - role: social-listening
     why: Hear the complaints and wishes people post about the space.

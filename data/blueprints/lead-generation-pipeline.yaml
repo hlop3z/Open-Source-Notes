@@ -31,7 +31,7 @@ roles:
     candidates: [ollama/ollama, ggml-org/llama.cpp]
   - role: llm-gateway
     why: Route outreach drafting to a stronger hosted model and track cost.
-    candidates: [BerriAI/litellm, cheaper-inference/OmniRoute]
+    candidates: [BerriAI/litellm]
   - role: agent-skills
     why: Copywriting and conversion know-how for the drafting agent.
     candidates: [coreyhaines31/marketingskills]

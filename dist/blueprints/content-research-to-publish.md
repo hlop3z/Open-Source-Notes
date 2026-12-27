@@ -24,13 +24,13 @@ Teams or solo creators who publish regularly around a few content pillars and wa
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
-| `social-listening` | Find what people are actually asking and saying about the topic right now. | [Last30days-skill](https://github.com/mvanhorn/last30days-skill), [Agent-Reach](https://github.com/Panniantong/Agent-Reach) (unreviewed) | yes |
-| `web-crawler` | Pull primary sources and competitor articles into clean text. | [Crawl4AI](https://github.com/unclecode/crawl4ai) (unreviewed), [Firecrawl](https://github.com/firecrawl/firecrawl) (unreviewed) | no |
-| `llm-gateway` | Outline and draft with the best model for the job, one API. | [LiteLLM](https://github.com/BerriAI/litellm) (unreviewed) | no |
+| `social-listening` | Find what people are actually asking and saying about the topic right now. | [Last30days-skill](https://github.com/mvanhorn/last30days-skill), [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | yes |
+| `web-crawler` | Pull primary sources and competitor articles into clean text. | [Crawl4AI](https://github.com/unclecode/crawl4ai), [Firecrawl](https://github.com/firecrawl/firecrawl) | no |
+| `llm-gateway` | Outline and draft with the best model for the job, one API. | [LiteLLM](https://github.com/BerriAI/litellm) | no |
 | `writing-assistant` | Catch grammar issues and strip AI-sounding prose before publishing. | [Humanizer](https://github.com/blader/humanizer), [Harper](https://github.com/automattic/harper) | yes |
-| `cms` | Publish the article and the newsletter. | [Ghost](https://github.com/TryGhost/Ghost) (unreviewed), [Strapi](https://github.com/strapi/strapi) (unreviewed) | yes |
-| `video-generation` | Turn the article into short vertical videos. | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) (unreviewed), [Remotion](https://github.com/remotion-dev/remotion) (unreviewed) | no |
-| `workflow-engine` | Schedule distribution across channels. | [n8n](https://github.com/n8n-io/n8n) (unreviewed), [Huginn](https://github.com/huginn/huginn) (unreviewed) | no |
+| `cms` | Publish the article and the newsletter. | [Ghost](https://github.com/TryGhost/Ghost), [Strapi](https://github.com/strapi/strapi) | yes |
+| `video-generation` | Turn the article into short vertical videos. | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo), [Remotion](https://github.com/remotion-dev/remotion) | no |
+| `workflow-engine` | Schedule distribution across channels. | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | no |
 
 ### License limits
 

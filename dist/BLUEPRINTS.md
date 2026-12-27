@@ -60,12 +60,12 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `document-parser` Document parser | [MarkItDown](https://github.com/microsoft/markitdown), [MinerU](https://github.com/opendatalab/MinerU), [Docling](https://github.com/docling-project/docling) | private-document-ai-service |
 | `ocr` OCR | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR), [Tesseract](https://github.com/tesseract-ocr/tesseract) | private-document-ai-service |
 | `social-listening` Social listening | [Agent-Reach](https://github.com/Panniantong/Agent-Reach), [Last30days-skill](https://github.com/mvanhorn/last30days-skill) | content-research-to-publish, opportunity-scan-and-validation |
-| `trend-monitor` Trend monitor | [World Monitor](https://github.com/koala73/worldmonitor), [TrendRadar](https://github.com/sansan0/TrendRadar) | opportunity-scan-and-validation |
+| `trend-monitor` Trend monitor | [TrendRadar](https://github.com/sansan0/TrendRadar) | opportunity-scan-and-validation |
 | `web-change-monitor` Web change monitor | [ChangeDetection](https://github.com/dgtlmoon/changedetection.io) | opportunity-scan-and-validation |
 | `seo-research` SEO research | [Open SEO](https://github.com/every-app/open-seo) | opportunity-scan-and-validation |
 | `llm-gateway` LLM gateway | [LiteLLM](https://github.com/BerriAI/litellm), [New API](https://github.com/QuantumNous/new-api), [OmniRoute](https://github.com/cheaper-inference/OmniRoute), [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) | content-research-to-publish, lead-generation-pipeline, opportunity-scan-and-validation, repo-scout-minibot |
 | `local-llm-runtime` Local LLM runtime | [Ollama](https://github.com/ollama/ollama), [llama.cpp](https://github.com/ggml-org/llama.cpp), [vLLM](https://github.com/vllm-project/vllm), [LocalAI](https://github.com/mudler/LocalAI) | lead-generation-pipeline, private-document-ai-service, repo-scout-minibot |
-| `small-llm` Small LLM | [MiniMind](https://github.com/jingyaogong/minimind), [nanochat](https://github.com/karpathy/nanochat) | repo-scout-minibot |
+| `small-llm` Small LLM | [MiniMind](https://github.com/jingyaogong/minimind) | repo-scout-minibot |
 | `model-finetuning` Model fine-tuning | [Unsloth](https://github.com/unslothai/unsloth), [LlamaFactory](https://github.com/hiyouga/LlamaFactory) | repo-scout-minibot |
 | `rag-engine` RAG engine | [LlamaIndex](https://github.com/run-llama/llama_index), [RAGFlow](https://github.com/infiniflow/ragflow), [Serviette](https://github.com/pathwaycom/serviette), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm), [PrivateGPT](https://github.com/zylon-ai/private-gpt) | private-document-ai-service |
 | `research-agent` Research agent | [Vane](https://github.com/ItzCrazyKns/Vane), [DeerFlow](https://github.com/bytedance/deer-flow) | opportunity-scan-and-validation |

@@ -81,7 +81,7 @@ projects:
     capabilities: [research-agent]
     purpose: "Long-horizon research and coding super-agent harness"
     tags: [agents, research]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Ruflo

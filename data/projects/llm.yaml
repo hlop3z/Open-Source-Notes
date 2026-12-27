@@ -14,7 +14,7 @@ projects:
     replaces: [ChatGPT]
     purpose: Self-hosted chat UI for local and API models
     tags: [llm, chat, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     notes: "License: Custom license, not OSI. Commercial use OK, but Open WebUI branding must stay unless there are 50 or fewer users per 30 days, or you have written permission or an enterprise license (checked 2026-12-26)"
@@ -23,7 +23,7 @@ projects:
     capabilities: [local-llm-runtime]
     purpose: Run open LLMs locally
     tags: [llm, local]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: llama.cpp
@@ -31,7 +31,7 @@ projects:
     capabilities: [local-llm-runtime]
     purpose: LLM inference in C/C++
     tags: [llm, local, inference]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: LobeHub
@@ -58,7 +58,7 @@ projects:
     replaces: [ChatGPT]
     purpose: "Private all-in-one AI app with RAG and agents"
     tags: [agents, rag, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Odysseus
@@ -73,7 +73,7 @@ projects:
     capabilities: [rag-engine]
     purpose: "API layer for private AI on local models"
     tags: [llm, rag, local]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: LiteLLM
@@ -81,7 +81,7 @@ projects:
     capabilities: [llm-gateway]
     purpose: "AI gateway for 100+ LLM APIs"
     tags: [llm, gateway]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: MIT, commercial use OK, except litellm/enterprise/ (separate license) (checked 2026-12-26)"
@@ -139,7 +139,7 @@ projects:
     capabilities: [local-llm-runtime]
     purpose: "High-throughput LLM serving"
     tags: [llm, inference]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: LocalAI
@@ -148,7 +148,7 @@ projects:
     replaces: [OpenAI API]
     purpose: "Local engine for LLM, vision, voice and image models"
     tags: [llm, local, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Strata
@@ -170,7 +170,7 @@ projects:
     capabilities: [model-finetuning]
     purpose: "Local LLM fine-tuning and running"
     tags: [llm, training]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: LlamaFactory
@@ -178,12 +178,11 @@ projects:
     capabilities: [model-finetuning]
     purpose: "Fine-tune 100+ LLMs and VLMs"
     tags: [llm, training]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: nanochat
     repo: karpathy/nanochat
-    capabilities: [small-llm]
     purpose: "Train a small ChatGPT for about $100"
     tags: [llm, training]
     status: candidate

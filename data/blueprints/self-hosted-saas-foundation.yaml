@@ -125,7 +125,7 @@ wrapper:
 risks:
   - Operating your own servers (patching, backups) is real ongoing work
   - Tenant isolation bugs are the costliest class of bug here; test them first
-  - n8n's license covers internal business use only; use Huginn (MIT) if the workflow engine is part of what customers pay for
+  - n8n's license covers internal business use only; Huginn (MIT) can cover schedules and alerts in what customers pay for, but use a proper job queue for the app's own background jobs
 related: [private-document-ai-service]
 notes: >
   Identity gap filled 2026-12-18: Zitadel and Keycloak are in the catalog and

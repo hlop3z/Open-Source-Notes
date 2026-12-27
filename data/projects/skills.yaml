@@ -141,7 +141,7 @@ projects:
     capabilities: [agent-skills]
     purpose: "Marketing skills (CRO, copy, SEO, analytics)"
     tags: [agents, skills, marketing]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Academic Research Skills

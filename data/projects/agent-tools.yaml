@@ -12,9 +12,10 @@ projects:
     capabilities: [social-listening]
     purpose: Let agents read and search social sites and the web
     tags: [agents, research]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "Free version uses your own logged-in social accounts"
   - name: Claude-Mem
     repo: thedotmack/claude-mem
     capabilities: [agent-memory]
@@ -43,15 +44,16 @@ projects:
     capabilities: [rag-engine]
     purpose: "Document processing and RAG framework for agents"
     tags: [agents, rag, library]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "Still available, but the company's main focus has moved to its paid parsing product"
   - name: RAGFlow
     repo: infiniflow/ragflow
     capabilities: [rag-engine]
     purpose: "RAG engine with deep document understanding"
     tags: [rag, agents, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
   - name: Serviette
@@ -136,10 +138,10 @@ projects:
     capabilities: [mcp-server-kit]
     purpose: "Reference MCP servers"
     tags: [agents, mcp]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: "License: Apache-2.0 for new code and MIT for older code (relicensing in progress); commercial use OK (checked 2026-12-26)"
+    notes: "License: Apache-2.0 for new code and MIT for older code (relicensing in progress); commercial use OK (checked 2026-12-26). Example servers, not for production (per its README)"
   - name: Chrome DevTools MCP
     repo: ChromeDevTools/chrome-devtools-mcp
     purpose: "Chrome DevTools for coding agents"

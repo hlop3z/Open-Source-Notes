@@ -43,7 +43,7 @@ projects:
     capabilities: [video-generation]
     purpose: Generate short videos from a topic with AI
     tags: [video, generative-ai]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: OpenCut
@@ -90,7 +90,7 @@ projects:
     capabilities: [video-generation]
     purpose: "Programmatic video with React"
     tags: [video]
-    status: candidate
+    status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: Custom license, not OSI. Free, including commercial use, for individuals, nonprofits and companies of up to 3 employees; larger companies need a paid license. Can't sell a derivative of Remotion itself (checked 2026-12-26)"
