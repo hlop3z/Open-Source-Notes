@@ -7946,8 +7946,8 @@
         "commercial",
         "internal"
       ],
-      "status": "draft",
-      "summary": "A sellable service: ingest a client's documents, run a private question- answering assistant over them on local models, and hand over a deployed instance with an accuracy report. Data never leaves the client's control.\n",
+      "status": "reviewed",
+      "summary": "A sellable service: ingest a client's documents, run a private question- answering assistant over them on local models, and hand over a deployed instance with an accuracy report. Documents stay on hardware the client controls or has agreed to.\n",
       "when_to_use": "Clients with lots of internal documents and a reason not to send them to hosted AI (legal, healthcare, finance, government, or just policy). Not a fit when the client's documents are mostly images or handwriting, or when they need hosted-model quality and are fine with the data policy.\n",
       "parameters": [
         {
@@ -7957,6 +7957,14 @@
         {
           "name": "deployment",
           "description": "On the client's hardware, or a managed box you run for them."
+        },
+        {
+          "name": "access_groups",
+          "description": "Who may see which documents. Each group needs its own separate index."
+        },
+        {
+          "name": "accuracy_bar",
+          "description": "The score it must reach before people use it, agreed before testing."
         },
         {
           "name": "pricing",
@@ -7997,7 +8005,7 @@
         },
         {
           "role": "rag-engine",
-          "why": "Chunk, index and retrieve with citations.",
+          "why": "Chunk, index and retrieve with citations. AnythingLLM and RAGFlow are ready-made apps; LlamaIndex and PrivateGPT are for building your own.\n",
           "candidates": [
             "infiniflow/ragflow",
             "run-llama/llama_index",
@@ -8035,16 +8043,17 @@
       "steps": [
         {
           "id": "intake",
-          "name": "Scope with client",
+          "name": "Agree scope and questions",
           "executor": "human",
-          "does": "Agree the document set, 20-50 real questions with known answers, and success criteria.",
+          "does": "Agree the documents, who may see them, and the accuracy bar. Write 20-50 real questions with known answers and their source page. Add about ten that the documents can't answer.\n",
           "in": [
             "client document set",
             "client questions"
           ],
           "out": [
             "scoped corpus",
-            "evaluation questions"
+            "evaluation questions",
+            "access rules"
           ]
         },
         {
@@ -8055,12 +8064,13 @@
             "document-parser",
             "ocr"
           ],
-          "does": "Convert everything to Markdown with page references; OCR scanned pages.",
+          "does": "Convert everything to Markdown with page references; OCR scanned pages. List files that failed, and compare a sample of tables and scans with the originals.\n",
           "in": [
             "scoped corpus"
           ],
           "out": [
-            "clean markdown"
+            "clean markdown",
+            "parsing report"
           ]
         },
         {
@@ -8070,9 +8080,10 @@
           "roles": [
             "rag-engine"
           ],
-          "does": "Chunk and embed with source links; tune chunking per document type.",
+          "does": "Embed with a local model and keep source links. Make a separate index for each access group, instead of asking the model to keep secrets.\n",
           "in": [
-            "clean markdown"
+            "clean markdown",
+            "access rules"
           ],
           "out": [
             "document index"
@@ -8085,7 +8096,7 @@
           "roles": [
             "local-llm-runtime"
           ],
-          "does": "Pick the largest model the hardware runs at acceptable speed; expose an API.",
+          "does": "Pick a model whose license allows the use and that fits in memory with room for the retrieved text. Turn off the runtime's cloud features.\n",
           "in": [
             "hardware budget"
           ],
@@ -8101,10 +8112,11 @@
             "rag-engine",
             "chat-ui"
           ],
-          "does": "Connect the index and model behind the chat UI with citations on every answer.",
+          "does": "Connect the index and model behind the chat UI, with citations and a login per person. Tell it to say when the documents have no answer. Turn off telemetry, web access and agent tools.\n",
           "in": [
             "document index",
-            "model endpoint"
+            "model endpoint",
+            "access rules"
           ],
           "out": [
             "private assistant"
@@ -8112,15 +8124,29 @@
         },
         {
           "id": "evaluate",
-          "name": "Evaluate",
+          "name": "Test and score",
           "executor": "human",
-          "does": "Run the evaluation questions, score answers, fix retrieval misses, repeat.",
+          "does": "Score three things separately: right answers with the right source, made-up answers to the unanswerable questions, and wrong refusals. Fix problems, then score again with some questions you kept aside.\n",
           "in": [
             "private assistant",
-            "evaluation questions"
+            "evaluation questions",
+            "parsing report"
           ],
           "out": [
             "accuracy report"
+          ]
+        },
+        {
+          "id": "safety",
+          "name": "Test privacy and safety",
+          "executor": "human",
+          "does": "Sign in as each group and ask about documents it may not see. Add a test document with hidden instructions and check they are ignored. Block internet access and check it still works. Delete a document and check its content is gone from answers.\n",
+          "in": [
+            "private assistant",
+            "access rules"
+          ],
+          "out": [
+            "safety report"
           ]
         },
         {
@@ -8130,9 +8156,10 @@
           "roles": [
             "deploy-platform"
           ],
-          "does": "Install on the target, train admins, agree the update and support cadence.",
+          "does": "Install only if both reports pass. Repeat a short test there, set up backups, train admins, and agree who updates it and when to test again.\n",
           "in": [
             "accuracy report",
+            "safety report",
             "private assistant"
           ],
           "out": [
@@ -8143,7 +8170,7 @@
       "variants": [
         {
           "name": "All-in-one",
-          "changes": "Use AnythingLLM as both RAG engine and chat UI for small clients; faster setup, less tuning."
+          "changes": "Use AnythingLLM as both RAG engine and chat UI, with Ollama for the model. Best first try. Use its Docker version, because the desktop app has no user accounts.\n"
         },
         {
           "name": "Internal tool",
@@ -8151,19 +8178,28 @@
         }
       ],
       "wrapper": {
-        "fit": "cli",
-        "sketch": "An `ingest` CLI (parse + index a folder, print a coverage report) and an `eval` CLI (run the question set, output a scored report) are what make this repeatable per client. Both are thin glue over the chosen tools.\n"
+        "fit": "none",
+        "sketch": "AnythingLLM's API already uploads documents and asks questions, and Docling has its own command line. The questions and scores fit in a spreadsheet.\n"
       },
       "risks": [
         "Local model quality below client expectations; set them with the evaluation",
-        "Document permissions (who may see what) are not handled by default",
+        "A citation doesn't prove the answer is right; people should open the source for anything important",
+        "Documents can contain hidden instructions; keep agent tools and web access off, and don't load files from strangers unchecked",
+        "Permissions apply per workspace in AnythingLLM, not per document, and its managers can see every workspace",
+        "New AnythingLLM workspaces start in automatic mode, where the model may use agent tools by itself; switch them to query mode",
+        "AnythingLLM's query mode only refuses when its search finds nothing, so it can still answer from a loosely related passage",
+        "Indexes, chat logs and backups hold the same private content as the documents; protect and delete them the same way",
+        "In AnythingLLM, removing a document from a workspace keeps its text; delete it from My Documents to erase it",
+        "Ollama also offers cloud models; set OLLAMA_NO_CLOUD=1 so documents can't be sent to them",
+        "RAGFlow published several critical security problems in 2025 and 2026, most without naming a fixed version; keep it updated and off the internet",
+        "An open-source app doesn't mean an open model; check the license of the weights you download",
         "Open WebUI branding must stay above 50 users per 30 days unless you have written permission or an enterprise license",
         "Online services built on MinerU must visibly credit it"
       ],
       "related": [
         "self-hosted-saas-foundation"
       ],
-      "notes": "The evaluation step is the product: the accuracy report is what the client pays for confidence in. Keep the question set and reuse it on every update.\n",
+      "notes": "The test is the product: the accuracy report is what the client pays for confidence in. Keep the question set and reuse it after every update. The catalog has no tool made for scoring document assistants, so scoring is by hand here. PrivateGPT's open-source version has no user accounts for organizations. Ollama picks a short context on smaller GPUs, so set it yourself or retrieved text can be cut off. Facts checked 2026-12-27; nothing was installed or run.\n",
       "id": "private-document-ai-service"
     },
     {
