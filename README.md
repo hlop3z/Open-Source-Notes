@@ -43,6 +43,8 @@ Each blueprint is labeled with its intended uses: **commercial** (sold or provid
 - Browse: [`dist/BLUEPRINTS.md`](dist/BLUEPRINTS.md) (index, role coverage, gaps)
 - Source: `data/blueprints/*.yaml`, roles in `data/capabilities.yaml`, shape in `data/_blueprint_schema.yaml`
 - Add one: ask Claude Code with `/draft-blueprint`
+- Run: `stacks/` has Docker setups for some blueprints, each with a README
+- Weekly image scan: GitHub scans the stacks' images every Monday and opens an issue when a new critical problem has a fix. Run it yourself with `uv run scripts/scan_images.py`, which only prints the report
 - Build and validate: `uv run scripts/build.py`; tests: `uv run --with pytest --with pyyaml pytest tests`
 
 ## What Does It Collect?

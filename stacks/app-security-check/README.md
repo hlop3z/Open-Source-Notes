@@ -47,6 +47,8 @@ still in the history, then checks that all three are found. It takes about half 
 
 - **Images are pinned by digest.** Some Trivy releases carried malware for a few hours in March 2026. Before updating,
   read the release notes and security advisories, and check that the digest matches on Docker Hub and GitHub.
+- **The Gitleaks image has known problems too.** On 2026-12-27 its newest version (8.30.1) had 3 critical ones, in OpenSSH
+  and OpenSSL. It runs here with no network access and reads your code read-only, which lowers the risk.
 - **What leaves your computer:** Trivy downloads its lists of known problems; its usage reports are turned off. The
   `secrets` scan has no network access.
 - **Reports hide the secrets they find,** but still show where they are. Keep them private.
