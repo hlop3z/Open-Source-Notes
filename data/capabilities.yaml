@@ -63,6 +63,9 @@ capabilities:
   - id: crm
     title: CRM
     description: Contacts, companies, deals and pipeline.
+  - id: business-intelligence
+    title: Business intelligence
+    description: Queries business data and shows it as metrics, charts and dashboards.
   - id: email-server
     title: Email server
     description: Sends and receives email you control (transactional, outreach, inboxes).

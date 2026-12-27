@@ -149,6 +149,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Metabase
     repo: metabase/metabase
+    capabilities: [business-intelligence]
     replaces: [Tableau]
     purpose: "Business intelligence and embedded analytics"
     tags: [bi, analytics]
@@ -158,6 +159,7 @@ projects:
     notes: "License: AGPLv3 for the open source edition, commercial use OK; if you modify it and let others use it over a network, you must offer them your source. enterprise/ needs a commercial license (checked 2026-12-26)"
   - name: Superset
     repo: apache/superset
+    capabilities: [business-intelligence]
     replaces: [Tableau, Looker]
     purpose: "Data exploration and dashboards"
     tags: [bi, analytics]

@@ -5,6 +5,7 @@ projects:
     replaces: [Midjourney]
   - name: Agency-Agents
     repo: msitarzewski/agency-agents
+    capabilities: [agent-skills]
     purpose: AI agency
   - name: AgenticSeek
     repo: Fosowl/agenticSeek
