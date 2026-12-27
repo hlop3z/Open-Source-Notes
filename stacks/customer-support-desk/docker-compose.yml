@@ -1,0 +1,49 @@
+# One inbox, routing, reply targets and a help center (LibreDesk): the "No AI"
+# start of the customer-support-desk blueprint. See README.md.
+name: customer-support-desk
+
+services:
+  # http://localhost:8220
+  libredesk:
+    image: libredesk/libredesk:v2.10.0
+    restart: unless-stopped
+    ports: ["127.0.0.1:8220:9000"]
+    command: ["sh", "-c", "./libredesk --install --idempotent-install --yes && ./libredesk --upgrade --yes && exec ./libredesk"]
+    environment:
+      LIBREDESK_SYSTEM_USER_PASSWORD: ${SYSTEM_PASSWORD:?set SYSTEM_PASSWORD in .env}
+      LIBREDESK_APP__ENV: prod
+      LIBREDESK_APP__LOG_LEVEL: info
+      LIBREDESK_APP__ENCRYPTION_KEY: ${ENCRYPTION_KEY:?set ENCRYPTION_KEY in .env}
+      LIBREDESK_DB__HOST: db
+      LIBREDESK_DB__USER: libredesk
+      LIBREDESK_DB__PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
+      LIBREDESK_DB__DATABASE: libredesk
+      LIBREDESK_REDIS__ADDRESS: redis:6379
+    volumes: ["uploads:/libredesk/uploads"]
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_started }
+
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: libredesk
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: libredesk
+    volumes: ["db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U libredesk"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    volumes: ["redis:/data"]
+
+volumes:
+  uploads:
+  db:
+  redis:

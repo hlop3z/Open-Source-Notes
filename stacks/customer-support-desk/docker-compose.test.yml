@@ -1,0 +1,15 @@
+# For try.py only: a throwaway mail server, and reply targets checked more often.
+#   docker compose -f docker-compose.yml -f docker-compose.test.yml up -d
+services:
+  libredesk:
+    environment:
+      LIBREDESK_SLA__EVALUATION_INTERVAL: 10s
+
+  # Accepts any mail and any password, and forgets everything when it stops.
+  mail:
+    image: greenmail/standalone:2.1.9
+    ports:
+      - "127.0.0.1:8221:3025"   # sending
+      - "127.0.0.1:8222:3143"   # reading
+    environment:
+      GREENMAIL_OPTS: "-Dgreenmail.setup.test.smtp -Dgreenmail.setup.test.imap -Dgreenmail.hostname=0.0.0.0 -Dgreenmail.auth.disabled"

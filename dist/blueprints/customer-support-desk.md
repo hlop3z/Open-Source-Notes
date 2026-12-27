@@ -1,6 +1,6 @@
 # Customer support desk
 
-**Domain:** business · **Uses:** commercial, internal · **Status:** reviewed
+**Domain:** business · **Uses:** commercial, internal · **Status:** tried
 
 Bring customer messages into one inbox, answer them from an approved help center, watch reply times, and turn repeated questions into better docs. Works without AI; AI drafts for people to approve are an add-on.
 
@@ -71,7 +71,7 @@ flowchart TD
    _customer messages → routine requests, escalated requests_
 
 3. **Watch reply times** · tool · `helpdesk`
-   Alert the owner before a reply target is missed, and someone else if it is.
+   Alert the assigned person and one named person before a reply target is missed, and again if it is.
    _routine requests, escalated requests → reply time alerts_
 
 4. **Test the AI (add-on)** · human · `rag-engine`, `local-llm-runtime`
@@ -105,6 +105,8 @@ The helpdesk already has an API and holds the record of each conversation.
 
 ## Risks
 
+- An alert sent only to the assigned person can reach nobody if the request is unclaimed; always add a named person
+- Reply targets count support hours, so check that the hours, days and time zone match yours
 - Customer messages can contain instructions aimed at the AI; the drafting step must not be able to refund, delete or change accounts
 - A confident wrong answer costs more than a slow one
 - Messages hold personal data; set how long to keep them
@@ -118,5 +120,5 @@ The helpdesk already has an API and holds the record of each conversation.
 
 ## Notes
 
-Pick one helpdesk. LibreDesk is light, Zammad suits formal ticketing, FreeScout suits a shared mailbox and Chatwoot suits live chat. LibreDesk and Zammad include both a help center and reply time targets; FreeScout's README lists neither, so check its modules. The AI limits are suggested starting points, not standards. Facts checked 2026-12-27; nothing was installed or run.
+Pick one helpdesk. LibreDesk is light, Zammad suits formal ticketing, FreeScout suits a shared mailbox and Chatwoot suits live chat. LibreDesk and Zammad include both a help center and reply time targets; FreeScout's README lists neither, so check its modules. The AI limits are suggested starting points, not standards. The No AI version with LibreDesk is in stacks/customer-support-desk. On 2026-12-27 it was run with made-up emails: routing, escalation, a reply and follow-up, reply alerts and the help center. AI drafting, live chat, WhatsApp and a real mail provider have not been run.
 
