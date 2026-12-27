@@ -20,6 +20,9 @@ parameters:
 inputs: [business questions, source data]
 outputs: [trusted dashboard, weekly report]
 roles:
+  - role: data-integration
+    why: Copies data out of the business apps into one database.
+    candidates: [dlt-hub/dlt, meltano/meltano, airbytehq/airbyte]
   - role: data-transformation
     why: Builds and tests clean tables from raw data.
     candidates: [dbt-labs/dbt]
@@ -49,7 +52,7 @@ steps:
   - id: load
     name: Collect the data
     executor: tool
-    roles: [workflow-engine, web-analytics]
+    roles: [data-integration, workflow-engine, web-analytics]
     does: Copy source data to a reporting database through read-only access. Record when each source was updated.
     in: [source data]
     out: [raw tables]
@@ -97,6 +100,6 @@ risks:
   - Metabase and WrenAI have paid parts with separate licenses
 related: [ai-leadership-team, quote-to-cash]
 notes: >
-  No tool for copying data out of many business apps is in the catalog yet, so
-  that step relies on the workflow engine or exports. Facts checked 2026-12-27;
+  Start with exports or one direct database connection; add a data integration
+  tool once several apps feed the report. Facts checked 2026-12-27;
   nothing was installed or run.

@@ -1,0 +1,173 @@
+# Signing (DocuSeal) and accounting (Bigcapital): the first part of the
+# quote-to-cash blueprint. See README.md.
+name: quote-to-cash
+
+services:
+  # --- Signing: http://localhost:8201 ---
+  docuseal:
+    image: docuseal/docuseal:3.4.4
+    restart: unless-stopped
+    ports: ["127.0.0.1:8201:3000"]
+    environment:
+      DATABASE_URL: postgresql://docuseal:${DOCUSEAL_DB_PASSWORD:?set DOCUSEAL_DB_PASSWORD in .env}@docuseal-db:5432/docuseal
+      SECRET_KEY_BASE: ${DOCUSEAL_SECRET_KEY_BASE:?set DOCUSEAL_SECRET_KEY_BASE in .env}
+    volumes: ["docuseal:/data/docuseal"]
+    depends_on:
+      docuseal-db: { condition: service_healthy }
+
+  docuseal-db:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: docuseal
+      POSTGRES_PASSWORD: ${DOCUSEAL_DB_PASSWORD}
+      POSTGRES_DB: docuseal
+    volumes: ["docuseal-db:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U docuseal"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  # --- Accounting: http://localhost:8200 ---
+  bigcapital:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports: ["127.0.0.1:8200:80"]
+    configs:
+      - source: caddyfile
+        target: /etc/caddy/Caddyfile
+    depends_on: [bigcapital-web, bigcapital-server]
+
+  bigcapital-web:
+    image: bigcapitalhq/webapp:v0.25.60
+    restart: unless-stopped
+
+  bigcapital-server:
+    image: bigcapitalhq/server:v0.25.60
+    restart: unless-stopped
+    environment: &bigcapital-env
+      BASE_URL: http://localhost:8200
+      APP_JWT_SECRET: ${APP_JWT_SECRET:?set APP_JWT_SECRET in .env}
+      DB_HOST: bigcapital-db
+      DB_USER: bigcapital
+      DB_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
+      DB_CHARSET: utf8
+      SYSTEM_DB_NAME: bigcapital_system
+      TENANT_DB_NAME_PERFIX: bigcapital_tenant_   # spelled this way upstream
+      REDIS_HOST: redis
+      REDIS_PORT: "6379"
+      QUEUE_HOST: redis
+      QUEUE_PORT: "6379"
+      GOTENBERG_URL: http://gotenberg:3000
+      GOTENBERG_DOCS_URL: http://bigcapital-server:3000/public/
+      # Download links use this address, so it must work here and in the browser.
+      S3_ENDPOINT: http://garage.localhost:8202
+      S3_REGION: garage
+      S3_BUCKET: bigcapital
+      S3_FORCE_PATH_STYLE: "true"
+      S3_ACCESS_KEY_ID: ${S3_ACCESS_KEY_ID:?set S3_ACCESS_KEY_ID in .env}
+      S3_SECRET_ACCESS_KEY: ${S3_SECRET_ACCESS_KEY:?set S3_SECRET_ACCESS_KEY in .env}
+      SIGNUP_DISABLED: ${SIGNUP_DISABLED:-false}
+      MAIL_HOST: ${MAIL_HOST:-}
+      MAIL_PORT: ${MAIL_PORT:-}
+      MAIL_USERNAME: ${MAIL_USERNAME:-}
+      MAIL_PASSWORD: ${MAIL_PASSWORD:-}
+      MAIL_SECURE: ${MAIL_SECURE:-}
+      MAIL_FROM_NAME: ${MAIL_FROM_NAME:-}
+      MAIL_FROM_ADDRESS: ${MAIL_FROM_ADDRESS:-}
+    depends_on:
+      bigcapital-migrate: { condition: service_completed_successfully }
+      redis: { condition: service_started }
+      garage: { condition: service_started }
+
+  # Creates and updates the database tables, then exits.
+  bigcapital-migrate:
+    image: bigcapitalhq/server:v0.25.60
+    working_dir: /app/packages/server
+    command: sh -c "node dist/cli.js system:migrate:latest && node dist/cli.js tenants:migrate:latest"
+    environment: *bigcapital-env
+    depends_on:
+      bigcapital-db: { condition: service_healthy }
+      redis: { condition: service_started }
+
+  bigcapital-db:
+    image: mariadb:10.11
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: bigcapital_system
+      MARIADB_USER: bigcapital
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?set DB_ROOT_PASSWORD in .env}
+    configs:
+      - source: db-grants
+        target: /docker-entrypoint-initdb.d/grants.sql
+    volumes: ["bigcapital-db:/var/lib/mysql"]
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+
+  redis:
+    image: redis:6.2-alpine
+    restart: unless-stopped
+    volumes: ["redis:/data"]
+
+  # Stores attachments. Bigcapital won't start without it.
+  garage:
+    image: dxflrs/garage:v2.3.0
+    restart: unless-stopped
+    command: ["/garage", "server", "--single-node", "--default-bucket"]
+    ports: ["127.0.0.1:8202:8202"]
+    networks:
+      default:
+        aliases: [garage.localhost]
+    environment:
+      GARAGE_RPC_SECRET: ${GARAGE_RPC_SECRET:?set GARAGE_RPC_SECRET in .env}
+      GARAGE_DEFAULT_ACCESS_KEY: ${S3_ACCESS_KEY_ID}
+      GARAGE_DEFAULT_SECRET_KEY: ${S3_SECRET_ACCESS_KEY}
+      GARAGE_DEFAULT_BUCKET: bigcapital
+    configs:
+      - source: garage
+        target: /etc/garage.toml
+    volumes: ["garage:/var/lib/garage"]
+
+  # Turns invoices into PDFs.
+  gotenberg:
+    image: gotenberg/gotenberg:7
+    restart: unless-stopped
+    command: ["gotenberg", "--chromium-disable-javascript"]
+
+configs:
+  caddyfile:
+    content: |
+      :80 {
+        handle /api/* {
+          reverse_proxy bigcapital-server:3000
+        }
+        handle {
+          reverse_proxy bigcapital-web:80
+        }
+      }
+  garage:
+    content: |
+      metadata_dir = "/var/lib/garage/meta"
+      data_dir = "/var/lib/garage/data"
+      db_engine = "sqlite"
+      replication_factor = 1
+      rpc_bind_addr = "[::]:3901"
+      [s3_api]
+      s3_region = "garage"
+      api_bind_addr = "[::]:8202"
+  # Bigcapital makes one database per organization, so its user needs all of them.
+  db-grants:
+    content: |
+      GRANT ALL PRIVILEGES ON `bigcapital\_%`.* TO 'bigcapital'@'%';
+
+volumes:
+  garage:
+  docuseal:
+  docuseal-db:
+  bigcapital-db:
+  redis:

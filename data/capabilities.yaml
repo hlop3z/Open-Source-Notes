@@ -153,6 +153,9 @@ capabilities:
   - id: accounting
     title: Accounting
     description: Invoices, payments, expenses and books.
+  - id: payment-processing
+    title: Payment processing
+    description: Takes card and other online payments through a payment provider.
   - id: time-tracking
     title: Time tracking
     description: Records hours for billing and planning.
@@ -168,6 +171,9 @@ capabilities:
   - id: web-analytics
     title: Web analytics
     description: Measures visits, sources and conversions on a website or product.
+  - id: data-integration
+    title: Data integration
+    description: Copies data from apps, APIs and databases into one place.
   - id: data-transformation
     title: Data transformation
     description: Turns raw data into clean, tested tables.

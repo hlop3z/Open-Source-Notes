@@ -395,3 +395,53 @@ projects:
     found: 2026-12-27
     via: "GitHub Trending (daily)"
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
+  - name: Hyperswitch
+    repo: juspay/hyperswitch
+    capabilities: [payment-processing]
+    purpose: "Payments layer that connects one checkout to many payment providers"
+    tags: [payments, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). You still need an account with a payment provider"
+  - name: Kill Bill
+    repo: killbill/killbill
+    capabilities: [payment-processing]
+    replaces: [Chargebee, Recurly]
+    purpose: "Subscription billing and payments through gateway plugins"
+    tags: [payments, billing, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). You still need a payment gateway; enterprise extras are paid"
+  - name: dlt
+    repo: dlt-hub/dlt
+    capabilities: [data-integration]
+    purpose: "Python library that loads data from APIs and databases"
+    tags: [data, python]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Needs some Python"
+  - name: Meltano
+    repo: meltano/meltano
+    capabilities: [data-integration]
+    replaces: [Fivetran]
+    purpose: "Moves data from 600+ APIs and databases, set up in text files"
+    tags: [data, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Check the license of each connector"
+  - name: Airbyte
+    repo: airbytehq/airbyte
+    capabilities: [data-integration]
+    replaces: [Fivetran]
+    purpose: "Copies data from apps and databases into one store"
+    tags: [data, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    limits:
+      commercial: Cannot be offered to others as a hosted or managed service (Elastic License 2.0)
+    notes: "License: Elastic License 2.0, commercial use OK except hosting it for others (checked 2026-12-27)"

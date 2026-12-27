@@ -1949,6 +1949,110 @@
           "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/Thysrael/Horizon",
           "category": "business"
+        },
+        {
+          "name": "Hyperswitch",
+          "repo": "juspay/hyperswitch",
+          "capabilities": [
+            "payment-processing"
+          ],
+          "purpose": "Payments layer that connects one checkout to many payment providers",
+          "tags": [
+            "payments",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). You still need an account with a payment provider",
+          "url": "https://github.com/juspay/hyperswitch",
+          "category": "business"
+        },
+        {
+          "name": "Kill Bill",
+          "repo": "killbill/killbill",
+          "capabilities": [
+            "payment-processing"
+          ],
+          "replaces": [
+            "Chargebee",
+            "Recurly"
+          ],
+          "purpose": "Subscription billing and payments through gateway plugins",
+          "tags": [
+            "payments",
+            "billing",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). You still need a payment gateway; enterprise extras are paid",
+          "url": "https://github.com/killbill/killbill",
+          "category": "business"
+        },
+        {
+          "name": "dlt",
+          "repo": "dlt-hub/dlt",
+          "capabilities": [
+            "data-integration"
+          ],
+          "purpose": "Python library that loads data from APIs and databases",
+          "tags": [
+            "data",
+            "python"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Needs some Python",
+          "url": "https://github.com/dlt-hub/dlt",
+          "category": "business"
+        },
+        {
+          "name": "Meltano",
+          "repo": "meltano/meltano",
+          "capabilities": [
+            "data-integration"
+          ],
+          "replaces": [
+            "Fivetran"
+          ],
+          "purpose": "Moves data from 600+ APIs and databases, set up in text files",
+          "tags": [
+            "data",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Check the license of each connector",
+          "url": "https://github.com/meltano/meltano",
+          "category": "business"
+        },
+        {
+          "name": "Airbyte",
+          "repo": "airbytehq/airbyte",
+          "capabilities": [
+            "data-integration"
+          ],
+          "replaces": [
+            "Fivetran"
+          ],
+          "purpose": "Copies data from apps and databases into one store",
+          "tags": [
+            "data",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "limits": {
+            "commercial": "Cannot be offered to others as a hosted or managed service (Elastic License 2.0)"
+          },
+          "notes": "License: Elastic License 2.0, commercial use OK except hosting it for others (checked 2026-12-27)",
+          "url": "https://github.com/airbytehq/airbyte",
+          "category": "business"
         }
       ]
     },
@@ -5196,6 +5300,11 @@
       "description": "Invoices, payments, expenses and books."
     },
     {
+      "id": "payment-processing",
+      "title": "Payment processing",
+      "description": "Takes card and other online payments through a payment provider."
+    },
+    {
       "id": "time-tracking",
       "title": "Time tracking",
       "description": "Records hours for billing and planning."
@@ -5219,6 +5328,11 @@
       "id": "web-analytics",
       "title": "Web analytics",
       "description": "Measures visits, sources and conversions on a website or product."
+    },
+    {
+      "id": "data-integration",
+      "title": "Data integration",
+      "description": "Copies data from apps, APIs and databases into one place."
     },
     {
       "id": "data-transformation",
@@ -5800,6 +5914,15 @@
       ],
       "roles": [
         {
+          "role": "data-integration",
+          "why": "Copies data out of the business apps into one database.",
+          "candidates": [
+            "dlt-hub/dlt",
+            "meltano/meltano",
+            "airbytehq/airbyte"
+          ]
+        },
+        {
           "role": "data-transformation",
           "why": "Builds and tests clean tables from raw data.",
           "candidates": [
@@ -5865,6 +5988,7 @@
           "name": "Collect the data",
           "executor": "tool",
           "roles": [
+            "data-integration",
             "workflow-engine",
             "web-analytics"
           ],
@@ -5967,7 +6091,7 @@
         "ai-leadership-team",
         "quote-to-cash"
       ],
-      "notes": "No tool for copying data out of many business apps is in the catalog yet, so that step relies on the workflow engine or exports. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "notes": "Start with exports or one direct database connection; add a data integration tool once several apps feed the report. Facts checked 2026-12-27; nothing was installed or run.\n",
       "id": "business-reporting"
     },
     {
@@ -8061,7 +8185,7 @@
         "commercial",
         "internal"
       ],
-      "status": "draft",
+      "status": "tried",
       "summary": "Take a won conversation all the way to money in the bank: write the quote, get it signed, track the work, send the invoice, chase payment and keep the books, without retyping the same details at each step.\n",
       "when_to_use": "Service businesses and small teams that quote, deliver and invoice. Not for shops with instant checkout, payroll, or filing taxes.\n",
       "parameters": [
@@ -8128,6 +8252,14 @@
           "required": true
         },
         {
+          "role": "payment-processing",
+          "why": "Takes card payments. Bigcapital can also connect to Stripe itself, so try that first.",
+          "candidates": [
+            "juspay/hyperswitch",
+            "killbill/killbill"
+          ]
+        },
+        {
           "role": "document-parser",
           "why": "Turns receipts and supplier bills into records to check.",
           "candidates": [
@@ -8167,7 +8299,7 @@
           "roles": [
             "e-signature"
           ],
-          "does": "Fill the contract template from the quote, send it and store the signed copy.",
+          "does": "Fill the named fields of a ready-made contract template from the quote, send it and store the signed copy. Use the agreement number as its external id.",
           "in": [
             "approved quote",
             "contract template"
@@ -8199,7 +8331,7 @@
             "accounting",
             "workflow-engine"
           ],
-          "does": "Create a draft from the agreement and billable work. Flag anything outside the signed scope.",
+          "does": "Create a draft from the approved quote and billable work, with the agreement number as its reference. Flag anything outside the signed scope.",
           "in": [
             "signed agreement",
             "billable work"
@@ -8229,6 +8361,7 @@
           "executor": "tool",
           "roles": [
             "accounting",
+            "payment-processing",
             "workflow-engine"
           ],
           "does": "Match payments to invoices and send polite reminders. Pass disputes to a person.",
@@ -8279,13 +8412,14 @@
         "AI reads receipts wrong sometimes, so a person must check them before they reach the books",
         "Retries can create duplicate invoices; use the agreement number as a unique key",
         "n8n is for internal use only; use Huginn or built-in automations in a service sold to clients",
+        "DocuSeal's free API sends existing templates but can't create them; make each template once by hand",
         "TaxHacker describes itself as early in development"
       ],
       "related": [
         "lead-generation-pipeline",
         "business-reporting"
       ],
-      "notes": "Start with signing and accounting, then connect the rest. No online payment tool is in the catalog, so collecting card payments is a gap. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "notes": "Start with signing and accounting, then connect the rest. A ready-made Docker setup for those two is in stacks/quote-to-cash. On 2026-12-27 it was run with made-up data: quote, signed agreement, invoice, PDF and a payment recorded by hand. The CRM, time tracking, receipts, card payments, email and automatic links between the tools have not been run.\n",
       "id": "quote-to-cash"
     },
     {

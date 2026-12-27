@@ -59,7 +59,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 - [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) — draft — Find companies that match an ideal customer profile, enrich them from public sources, score fit with a small local model, load the good ones into a CRM, and draft personalized outreach for a human to review and send.
 - [Meetings to actions](blueprints/meetings-to-actions.md) — draft — Record a meeting with consent, turn it into decisions and tasks with owners and dates, have a person confirm them, and follow up until they're done.
 - [Private office](blueprints/private-office.md) — draft — Replace common office subscriptions with tools you host: passwords, files, documents, notes, projects, photos and remote help, with backups that have been tested.
-- [Quote to cash](blueprints/quote-to-cash.md) — draft — Take a won conversation all the way to money in the bank: write the quote, get it signed, track the work, send the invoice, chase payment and keep the books, without retyping the same details at each step.
+- [Quote to cash](blueprints/quote-to-cash.md) — tried — Take a won conversation all the way to money in the bank: write the quote, get it signed, track the work, send the invoice, chase payment and keep the books, without retyping the same details at each step.
 
 ## Content
 
@@ -137,11 +137,13 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `team-wiki` Team wiki | [Open Notebook](https://github.com/lfnovo/open-notebook), [AFFiNE](https://github.com/toeverything/AFFiNE), [Memos](https://github.com/usememos/memos), [Docmost](https://github.com/docmost/docmost) | customer-support-desk, meetings-to-actions, private-office |
 | `meeting-recorder` Meeting recorder | [Meetily](https://github.com/Zackriya-Solutions/meetily), [anarlog](https://github.com/fastrepl/anarlog), [Vexa](https://github.com/Vexa-ai/vexa) | meetings-to-actions |
 | `accounting` Accounting | [Odoo](https://github.com/odoo/odoo), [ERPNext](https://github.com/frappe/erpnext), [Bigcapital](https://github.com/bigcapitalhq/bigcapital) | quote-to-cash |
+| `payment-processing` Payment processing | [Hyperswitch](https://github.com/juspay/hyperswitch), [Kill Bill](https://github.com/killbill/killbill) | quote-to-cash |
 | `time-tracking` Time tracking | [Kimai](https://github.com/kimai/kimai) | quote-to-cash |
 | `e-signature` E-signature | [DocuSeal](https://github.com/docusealco/docuseal), [Documenso](https://github.com/documenso/documenso) | quote-to-cash |
 | `marketing-automation` Marketing automation | [Mautic](https://github.com/mautic/mautic) | marketing-engine |
 | `social-publishing` Social publishing | [TryPost](https://github.com/trypostit/trypost) | marketing-engine |
 | `web-analytics` Web analytics | [Umami](https://github.com/umami-software/umami) | business-reporting, marketing-engine |
+| `data-integration` Data integration | [dlt](https://github.com/dlt-hub/dlt), [Meltano](https://github.com/meltano/meltano), [Airbyte](https://github.com/airbytehq/airbyte) | business-reporting |
 | `data-transformation` Data transformation | [dbt](https://github.com/dbt-labs/dbt) | business-reporting |
 | `metrics-layer` Metrics layer | [WrenAI](https://github.com/Canner/WrenAI) | business-reporting |
 | `spec-planning` Spec planning | [Spec Kit](https://github.com/github/spec-kit), [OpenSpec](https://github.com/Fission-AI/OpenSpec), [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | software-delivery-with-agents |

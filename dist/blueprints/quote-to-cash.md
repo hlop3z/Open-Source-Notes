@@ -1,6 +1,6 @@
 # Quote to cash
 
-**Domain:** business · **Uses:** commercial, internal · **Status:** draft
+**Domain:** business · **Uses:** commercial, internal · **Status:** tried
 
 Take a won conversation all the way to money in the bank: write the quote, get it signed, track the work, send the invoice, chase payment and keep the books, without retyping the same details at each step.
 
@@ -28,6 +28,7 @@ Service businesses and small teams that quote, deliver and invoice. Not for shop
 | `e-signature` | Sends the agreement and keeps the signed copy. | [DocuSeal](https://github.com/docusealco/docuseal), [Documenso](https://github.com/documenso/documenso) | yes |
 | `time-tracking` | Records billable hours for work that isn't a fixed price. | [Kimai](https://github.com/kimai/kimai) | no |
 | `accounting` | Creates invoices, records payments and keeps the books. | [Bigcapital](https://github.com/bigcapitalhq/bigcapital), [ERPNext](https://github.com/frappe/erpnext), [Odoo](https://github.com/odoo/odoo) | yes |
+| `payment-processing` | Takes card payments. Bigcapital can also connect to Stripe itself, so try that first. | [Hyperswitch](https://github.com/juspay/hyperswitch) (unreviewed), [Kill Bill](https://github.com/killbill/killbill) (unreviewed) | no |
 | `document-parser` | Turns receipts and supplier bills into records to check. | [TaxHacker](https://github.com/vas3k/TaxHacker) | no |
 | `workflow-engine` | Passes details between tools and sends reminders. | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | no |
 
@@ -62,7 +63,7 @@ flowchart TD
    _client request, price list → approved quote_
 
 2. **Get it signed** · tool · `e-signature`
-   Fill the contract template from the quote, send it and store the signed copy.
+   Fill the named fields of a ready-made contract template from the quote, send it and store the signed copy. Use the agreement number as its external id.
    _approved quote, contract template → signed agreement_
 
 3. **Deliver and track** · human · `time-tracking`
@@ -70,14 +71,14 @@ flowchart TD
    _signed agreement → billable work_
 
 4. **Draft the invoice** · tool · `accounting`, `workflow-engine`
-   Create a draft from the agreement and billable work. Flag anything outside the signed scope.
+   Create a draft from the approved quote and billable work, with the agreement number as its reference. Flag anything outside the signed scope.
    _signed agreement, billable work → draft invoice_
 
 5. **Check and send** · human · `accounting`
    Check the amount, tax and client details, then send.
    _draft invoice → sent invoice_
 
-6. **Collect payment** · tool · `accounting`, `workflow-engine`
+6. **Collect payment** · tool · `accounting`, `payment-processing`, `workflow-engine`
    Match payments to invoices and send polite reminders. Pass disputes to a person.
    _sent invoice → paid invoice_
 
@@ -103,6 +104,7 @@ The workflow engine already moves data between the tools; accounting stays the r
 - AI reads receipts wrong sometimes, so a person must check them before they reach the books
 - Retries can create duplicate invoices; use the agreement number as a unique key
 - n8n is for internal use only; use Huginn or built-in automations in a service sold to clients
+- DocuSeal's free API sends existing templates but can't create them; make each template once by hand
 - TaxHacker describes itself as early in development
 
 ## Related
@@ -112,5 +114,5 @@ The workflow engine already moves data between the tools; accounting stays the r
 
 ## Notes
 
-Start with signing and accounting, then connect the rest. No online payment tool is in the catalog, so collecting card payments is a gap. Facts checked 2026-12-27; nothing was installed or run.
+Start with signing and accounting, then connect the rest. A ready-made Docker setup for those two is in stacks/quote-to-cash. On 2026-12-27 it was run with made-up data: quote, signed agreement, invoice, PDF and a payment recorded by hand. The CRM, time tracking, receipts, card payments, email and automatic links between the tools have not been run.
 

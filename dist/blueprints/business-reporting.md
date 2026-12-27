@@ -24,6 +24,7 @@ Teams whose numbers live in several tools and never match. Not for live machine 
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
+| `data-integration` | Copies data out of the business apps into one database. | [dlt](https://github.com/dlt-hub/dlt) (unreviewed), [Meltano](https://github.com/meltano/meltano) (unreviewed), [Airbyte](https://github.com/airbytehq/airbyte) (unreviewed) | no |
 | `data-transformation` | Builds and tests clean tables from raw data. | [dbt](https://github.com/dbt-labs/dbt) | no |
 | `business-intelligence` | Shows the numbers and lets people explore them. | [Metabase](https://github.com/metabase/metabase), [Superset](https://github.com/apache/superset), [Evidence](https://github.com/evidence-dev/evidence) | yes |
 | `metrics-layer` | Makes an AI agent use the agreed definitions when it writes a query. | [WrenAI](https://github.com/Canner/WrenAI) | no |
@@ -33,6 +34,7 @@ Teams whose numbers live in several tools and never match. Not for live machine 
 
 ### License limits
 
+- [Airbyte](https://github.com/airbytehq/airbyte) — commercial: Cannot be offered to others as a hosted or managed service (Elastic License 2.0)
 - [n8n](https://github.com/n8n-io/n8n) — commercial: internal business use only
 
 ## Flow
@@ -61,7 +63,7 @@ flowchart TD
    Choose up to ten metrics and write each formula, source and owner.
    _business questions → metric definitions_
 
-2. **Collect the data** · tool · `workflow-engine`, `web-analytics`
+2. **Collect the data** · tool · `data-integration`, `workflow-engine`, `web-analytics`
    Copy source data to a reporting database through read-only access. Record when each source was updated.
    _source data → raw tables_
 
@@ -107,5 +109,5 @@ WrenAI already gives agents access through MCP, and the BI tool serves people.
 
 ## Notes
 
-No tool for copying data out of many business apps is in the catalog yet, so that step relies on the workflow engine or exports. Facts checked 2026-12-27; nothing was installed or run.
+Start with exports or one direct database connection; add a data integration tool once several apps feed the report. Facts checked 2026-12-27; nothing was installed or run.
 

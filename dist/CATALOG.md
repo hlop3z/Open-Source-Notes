@@ -142,6 +142,11 @@ _Generated from `data/` — do not edit._
 | [Umami](https://github.com/umami-software/umami) | Google Analytics | idea | [Business reporting](blueprints/business-reporting.md), [Marketing engine](blueprints/marketing-engine.md) |
 | [Docmost](https://github.com/docmost/docmost) | Confluence, Notion | idea | [Customer support desk](blueprints/customer-support-desk.md), [Meetings to actions](blueprints/meetings-to-actions.md), [Private office](blueprints/private-office.md) |
 | [Horizon](https://github.com/Thysrael/Horizon) | Collects and filters news into daily AI briefings | idea |  |
+| [Hyperswitch](https://github.com/juspay/hyperswitch) | Payments layer that connects one checkout to many payment providers | candidate | [Quote to cash](blueprints/quote-to-cash.md) |
+| [Kill Bill](https://github.com/killbill/killbill) | Chargebee, Recurly | candidate | [Quote to cash](blueprints/quote-to-cash.md) |
+| [dlt](https://github.com/dlt-hub/dlt) | Python library that loads data from APIs and databases | candidate | [Business reporting](blueprints/business-reporting.md) |
+| [Meltano](https://github.com/meltano/meltano) | Fivetran | candidate | [Business reporting](blueprints/business-reporting.md) |
+| [Airbyte](https://github.com/airbytehq/airbyte) | Fivetran | candidate | [Business reporting](blueprints/business-reporting.md) |
 
 ## Coding Agents & Agentic Dev Workflow
 
