@@ -12,7 +12,7 @@ _Generated from `data/` — do not edit._
 | [Graphify](https://github.com/Graphify-Labs/graphify) | Codebase and docs as a queryable knowledge graph | idea |  |
 | [REA](https://github.com/morluto/rea) | Agent tools to reverse engineer apps and binaries | idea |  |
 | [LlamaIndex](https://github.com/run-llama/llama_index) | Document processing and RAG framework for agents | idea | [Private document AI service](blueprints/private-document-ai-service.md) |
-| [RAGFlow](https://github.com/infiniflow/ragflow) | RAG engine with deep document understanding | idea | [Private document AI service](blueprints/private-document-ai-service.md) |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | RAG engine with deep document understanding | idea | [Customer support desk](blueprints/customer-support-desk.md), [Private document AI service](blueprints/private-document-ai-service.md) |
 | [Serviette](https://github.com/pathwaycom/serviette) | No-code RAG server synced with your documents | idea |  |
 | [Craft Anything](https://github.com/storytold/craft-anything) | Agent tooling to understand how software works and rebuild it | idea |  |
 | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Make any software agent-usable via generated CLIs | idea |  |
@@ -20,15 +20,15 @@ _Generated from `data/` — do not edit._
 | [Hindsight](https://github.com/hindsightai/hindsight) | Agent memory that learns | idea |  |
 | [MemPalace](https://github.com/MemPalace/mempalace) | AI memory system | idea |  |
 | [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | Interactive knowledge graph of any codebase | idea |  |
-| [CodeGraph](https://github.com/colbymchenry/codegraph) | Pre-indexed code graph for coding agents | idea |  |
-| [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) | Local code intelligence for agents | idea |  |
+| [CodeGraph](https://github.com/colbymchenry/codegraph) | Pre-indexed code graph for coding agents | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [Codebase Memory MCP](https://github.com/DeusData/codebase-memory-mcp) | Local code intelligence for agents | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [Context7](https://github.com/upstash/context7) | Up-to-date library docs for agents | idea |  |
 | [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) | Reference MCP servers | idea | [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents | idea |  |
-| [Agent Browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for agents | idea |  |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [Agent Browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for agents | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [RTK](https://github.com/rtk-ai/rtk) | CLI proxy that cuts LLM tokens on dev commands | idea |  |
 | [Headroom](https://github.com/headroomlabs-ai/headroom) | Compress tool output and context before the LLM | idea |  |
-| [garak](https://github.com/NVIDIA/garak) | Tests AI apps for prompt injection, data leaks and other weaknesses | idea |  |
+| [garak](https://github.com/NVIDIA/garak) | Tests AI apps for prompt injection, data leaks and other weaknesses | idea | [App security check](blueprints/app-security-check.md) |
 
 ## AI Agents & Frameworks
 
@@ -57,8 +57,8 @@ _Generated from `data/` — do not edit._
 | [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search) | Local AI job application framework | idea |  |
 | [AI Hedge Fund](https://github.com/virattt/ai-hedge-fund) | Multi-agent investing team | idea |  |
 | [Daily Stock Analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | LLM stock analysis with news and alerts | idea |  |
-| [Strix](https://github.com/usestrix/strix) | AI penetration testing | idea |  |
-| [Shannon](https://github.com/KeygraphHQ/shannon) | AI pentester for web apps and APIs | idea |  |
+| [Strix](https://github.com/usestrix/strix) | AI penetration testing | idea | [App security check](blueprints/app-security-check.md) |
+| [Shannon](https://github.com/KeygraphHQ/shannon) | AI pentester for web apps and APIs | idea | [App security check](blueprints/app-security-check.md) |
 | [Kortix CompanyOS](https://github.com/kortix-ai/CompanyOS) | Claude Cowork, ChatGPT Work | idea |  |
 
 ## AI Animation, Motion Capture & Digital Humans
@@ -96,80 +96,80 @@ _Generated from `data/` — do not edit._
 | --- | --- | --- | --- |
 | [AppFlowy](https://github.com/appflowy-io/appflowy) | Notion | idea |  |
 | [Cal.com](https://github.com/calcom/cal.diy) | Calendly | idea |  |
-| [Chatwoot](https://github.com/chatwoot/chatwoot) | Intercom | idea |  |
+| [Chatwoot](https://github.com/chatwoot/chatwoot) | Intercom | idea | [Customer support desk](blueprints/customer-support-desk.md) |
 | [Paperclip](https://github.com/paperclipai/paperclip) | AI agent management | idea |  |
 | [CRM](https://github.com/trycompai/crm) | CRM | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
 | [LocalSend](https://github.com/localsend/localsend) | Local file sharing | idea |  |
-| [Open Notebook](https://github.com/lfnovo/open-notebook) | AI knowledge management | idea |  |
-| [Meetily](https://github.com/Zackriya-Solutions/meetily) | Otter.ai | idea |  |
+| [Open Notebook](https://github.com/lfnovo/open-notebook) | AI knowledge management | idea | [Meetings to actions](blueprints/meetings-to-actions.md) |
+| [Meetily](https://github.com/Zackriya-Solutions/meetily) | Otter.ai | idea | [Meetings to actions](blueprints/meetings-to-actions.md) |
 | [Stalwart](https://github.com/stalwartlabs/stalwart) | Email & collaboration server | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Mailflare](https://github.com/coworkinc/mailflare) | Email infrastructure | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | Miro | idea |  |
 | [Awesome Self-Hosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Directory of self-hostable software | idea |  |
 | [Free for Dev](https://github.com/ripienaar/free-for-dev) | SaaS/PaaS/IaaS services with free tiers | idea |  |
-| [AFFiNE](https://github.com/toeverything/AFFiNE) | Notion, Miro | idea |  |
-| [Plane](https://github.com/makeplane/plane) | Jira, Linear | idea |  |
-| [Twenty](https://github.com/twentyhq/twenty) | Salesforce | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
-| [Odoo](https://github.com/odoo/odoo) | SAP, NetSuite | idea |  |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | Notion, Miro | idea | [Customer support desk](blueprints/customer-support-desk.md), [Meetings to actions](blueprints/meetings-to-actions.md), [Private office](blueprints/private-office.md) |
+| [Plane](https://github.com/makeplane/plane) | Jira, Linear | idea | [Meetings to actions](blueprints/meetings-to-actions.md), [Private office](blueprints/private-office.md) |
+| [Twenty](https://github.com/twentyhq/twenty) | Salesforce | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Quote to cash](blueprints/quote-to-cash.md) |
+| [Odoo](https://github.com/odoo/odoo) | SAP, NetSuite | idea | [Quote to cash](blueprints/quote-to-cash.md) |
 | [NocoDB](https://github.com/nocodb/nocodb) | Airtable | idea |  |
 | [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | Adobe Acrobat | idea |  |
-| [Ghost](https://github.com/TryGhost/Ghost) | Substack | idea | [Content research to publish](blueprints/content-research-to-publish.md) |
-| [Memos](https://github.com/usememos/memos) | Self-hosted quick notes | idea |  |
+| [Ghost](https://github.com/TryGhost/Ghost) | Substack | idea | [Content research to publish](blueprints/content-research-to-publish.md), [Marketing engine](blueprints/marketing-engine.md) |
+| [Memos](https://github.com/usememos/memos) | Self-hosted quick notes | idea | [Private office](blueprints/private-office.md) |
 | [Joplin](https://github.com/laurent22/joplin) | Evernote | idea |  |
 | [draw.io Desktop](https://github.com/jgraph/drawio-desktop) | Visio, Lucidchart | idea |  |
-| [Metabase](https://github.com/metabase/metabase) | Tableau | idea | [AI leadership team](blueprints/ai-leadership-team.md) |
-| [Superset](https://github.com/apache/superset) | Tableau, Looker | idea | [AI leadership team](blueprints/ai-leadership-team.md) |
+| [Metabase](https://github.com/metabase/metabase) | Tableau | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Business reporting](blueprints/business-reporting.md) |
+| [Superset](https://github.com/apache/superset) | Tableau, Looker | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Business reporting](blueprints/business-reporting.md) |
 | [OpenBB](https://github.com/openbq-org/OpenBB) | Bloomberg Terminal | idea |  |
 | [Qlib](https://github.com/microsoft/qlib) | AI quant investment platform | idea |  |
 | [Freqtrade](https://github.com/freqtrade/freqtrade) | Crypto trading bot | idea |  |
 | [World Monitor](https://github.com/koala73/worldmonitor) | Real-time global intelligence dashboard and MCP | idea |  |
 | [TrendRadar](https://github.com/sansan0/TrendRadar) | AI trend and public-opinion monitor | idea | [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
-| [Libredesk](https://github.com/abhinavxd/libredesk) | Intercom, Zendesk | idea |  |
-| [Zammad](https://github.com/zammad/zammad) | Zendesk | idea |  |
-| [FreeScout](https://github.com/freescout-help-desk/freescout) | Help Scout, Zendesk | idea |  |
-| [anarlog](https://github.com/fastrepl/anarlog) | Granola | idea |  |
-| [Vexa](https://github.com/Vexa-ai/vexa) | Meeting bots and live transcripts for Meet, Teams and Zoom through an API | idea |  |
-| [WrenAI](https://github.com/Canner/WrenAI) | Lets agents query business data through agreed metric definitions | idea |  |
-| [Evidence](https://github.com/evidence-dev/evidence) | Business reports written in SQL and Markdown | idea |  |
-| [DocuSeal](https://github.com/docusealco/docuseal) | DocuSign | idea |  |
-| [Documenso](https://github.com/documenso/documenso) | DocuSign | idea |  |
-| [ERPNext](https://github.com/frappe/erpnext) | SAP, NetSuite | idea |  |
-| [Bigcapital](https://github.com/bigcapitalhq/bigcapital) | QuickBooks, Xero | idea |  |
-| [TaxHacker](https://github.com/vas3k/TaxHacker) | Extracts receipts and invoices into bookkeeping records with AI | idea |  |
-| [Kimai](https://github.com/kimai/kimai) | Toggl Track, Harvest | idea |  |
-| [Mautic](https://github.com/mautic/mautic) | HubSpot | idea |  |
-| [TryPost](https://github.com/trypostit/trypost) | Buffer, Hootsuite | idea |  |
-| [Umami](https://github.com/umami-software/umami) | Google Analytics | idea |  |
-| [Docmost](https://github.com/docmost/docmost) | Confluence, Notion | idea |  |
+| [Libredesk](https://github.com/abhinavxd/libredesk) | Intercom, Zendesk | idea | [Customer support desk](blueprints/customer-support-desk.md) |
+| [Zammad](https://github.com/zammad/zammad) | Zendesk | idea | [Customer support desk](blueprints/customer-support-desk.md) |
+| [FreeScout](https://github.com/freescout-help-desk/freescout) | Help Scout, Zendesk | idea | [Customer support desk](blueprints/customer-support-desk.md) |
+| [anarlog](https://github.com/fastrepl/anarlog) | Granola | idea | [Meetings to actions](blueprints/meetings-to-actions.md) |
+| [Vexa](https://github.com/Vexa-ai/vexa) | Meeting bots and live transcripts for Meet, Teams and Zoom through an API | idea | [Meetings to actions](blueprints/meetings-to-actions.md) |
+| [WrenAI](https://github.com/Canner/WrenAI) | Lets agents query business data through agreed metric definitions | idea | [Business reporting](blueprints/business-reporting.md) |
+| [Evidence](https://github.com/evidence-dev/evidence) | Business reports written in SQL and Markdown | idea | [Business reporting](blueprints/business-reporting.md) |
+| [DocuSeal](https://github.com/docusealco/docuseal) | DocuSign | idea | [Quote to cash](blueprints/quote-to-cash.md) |
+| [Documenso](https://github.com/documenso/documenso) | DocuSign | idea | [Quote to cash](blueprints/quote-to-cash.md) |
+| [ERPNext](https://github.com/frappe/erpnext) | SAP, NetSuite | idea | [Quote to cash](blueprints/quote-to-cash.md) |
+| [Bigcapital](https://github.com/bigcapitalhq/bigcapital) | QuickBooks, Xero | idea | [Quote to cash](blueprints/quote-to-cash.md) |
+| [TaxHacker](https://github.com/vas3k/TaxHacker) | Extracts receipts and invoices into bookkeeping records with AI | idea | [Quote to cash](blueprints/quote-to-cash.md) |
+| [Kimai](https://github.com/kimai/kimai) | Toggl Track, Harvest | idea | [Quote to cash](blueprints/quote-to-cash.md) |
+| [Mautic](https://github.com/mautic/mautic) | HubSpot | idea | [Marketing engine](blueprints/marketing-engine.md) |
+| [TryPost](https://github.com/trypostit/trypost) | Buffer, Hootsuite | idea | [Marketing engine](blueprints/marketing-engine.md) |
+| [Umami](https://github.com/umami-software/umami) | Google Analytics | idea | [Business reporting](blueprints/business-reporting.md), [Marketing engine](blueprints/marketing-engine.md) |
+| [Docmost](https://github.com/docmost/docmost) | Confluence, Notion | idea | [Customer support desk](blueprints/customer-support-desk.md), [Meetings to actions](blueprints/meetings-to-actions.md), [Private office](blueprints/private-office.md) |
 | [Horizon](https://github.com/Thysrael/Horizon) | Collects and filters news into daily AI briefings | idea |  |
 
 ## Coding Agents & Agentic Dev Workflow
 
 | Project | Alternative to / Purpose | Status | Blueprints |
 | --- | --- | --- | --- |
-| [OpenCode](https://github.com/anomalyco/opencode) | Claude Code | idea | [AI leadership team](blueprints/ai-leadership-team.md) |
-| [Codex](https://github.com/openai/codex) | Terminal coding agent | idea |  |
+| [OpenCode](https://github.com/anomalyco/opencode) | Claude Code | idea | [AI leadership team](blueprints/ai-leadership-team.md), [App security check](blueprints/app-security-check.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [Codex](https://github.com/openai/codex) | Terminal coding agent | idea | [App security check](blueprints/app-security-check.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [Gemini CLI](https://github.com/google-gemini/gemini-cli) | Terminal coding agent | idea |  |
 | [Pi](https://github.com/earendil-works/pi) | Agent toolkit (LLM API, agent loop, coding CLI) | idea |  |
 | [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Plugin-based agent harness | idea |  |
 | [ECC](https://github.com/affaan-m/ECC) | Agent harness tuning (skills, memory, security) | idea |  |
-| [Orca](https://github.com/stablyai/orca) | Run fleets of coding-agent bots from Slack, GitHub, phone | idea |  |
+| [Orca](https://github.com/stablyai/orca) | Run fleets of coding-agent bots from Slack, GitHub, phone | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [T3 Code](https://github.com/pingdotgg/t3code) | Control Claude Code and Codex from any device | idea |  |
 | [CC Switch](https://github.com/farion1231/cc-switch) | Desktop manager for coding-agent configs and providers | idea |  |
-| [Spec Kit](https://github.com/github/spec-kit) | Spec-driven development toolkit for agents | idea |  |
-| [OpenHands](https://github.com/OpenHands/OpenHands) | Devin | idea |  |
-| [Cline](https://github.com/cline/cline) | Coding agent as IDE extension, CLI or SDK | idea |  |
-| [Goose](https://github.com/aaif-goose/goose) | Extensible local AI agent | idea | [AI leadership team](blueprints/ai-leadership-team.md) |
+| [Spec Kit](https://github.com/github/spec-kit) | Spec-driven development toolkit for agents | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | Devin | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [Cline](https://github.com/cline/cline) | Coding agent as IDE extension, CLI or SDK | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [Goose](https://github.com/aaif-goose/goose) | Extensible local AI agent | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [Open Interpreter](https://github.com/openinterpreter/openinterpreter) | Coding agent for open models | idea |  |
 | [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) | Agent harness add-on for OpenCode | idea |  |
 | [Herdr](https://github.com/herdrdev/herdr) | Runtime for running coding agents | idea |  |
-| [Multica](https://github.com/multica-ai/multica) | Team workspace for coding agents | idea |  |
+| [Multica](https://github.com/multica-ai/multica) | Team workspace for coding agents | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | DeepSeek Harness on your phone, with remote control of your PC | idea |  |
-| [Open Code Review](https://github.com/alibaba/open-code-review) | AI code review | idea |  |
-| [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Spec-driven development for coding agents | idea |  |
-| [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | Agile AI-driven development method | idea |  |
-| [OpenQodex](https://github.com/openqodex/openqodex) | CodeRabbit, Greptile | idea |  |
-| [Zeroshot](https://github.com/the-open-engine/zeroshot) | Runs coding agents through enforced write, review and repair steps | idea |  |
+| [Open Code Review](https://github.com/alibaba/open-code-review) | AI code review | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Spec-driven development for coding agents | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | Agile AI-driven development method | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [OpenQodex](https://github.com/openqodex/openqodex) | CodeRabbit, Greptile | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [Zeroshot](https://github.com/the-open-engine/zeroshot) | Runs coding agents through enforced write, review and repair steps | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 
 ## Development, Data & Automation
 
@@ -180,13 +180,13 @@ _Generated from `data/` — do not edit._
 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | OCR | idea | [Private document AI service](blueprints/private-document-ai-service.md) |
 | [ChangeDetection](https://github.com/dgtlmoon/changedetection.io) | Website monitoring | idea | [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
 | [Web Cloner](https://github.com/JCodesMore/ai-website-cloner-template) | AI website cloning | idea |  |
-| [Open SEO](https://github.com/every-app/open-seo) | Semrush | idea | [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
-| [Harper](https://github.com/automattic/harper) | Grammarly | idea | [Content research to publish](blueprints/content-research-to-publish.md) |
-| [n8n](https://github.com/n8n-io/n8n) | Zapier | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Content research to publish](blueprints/content-research-to-publish.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Open SEO](https://github.com/every-app/open-seo) | Semrush | idea | [Marketing engine](blueprints/marketing-engine.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
+| [Harper](https://github.com/automattic/harper) | Grammarly | idea | [Content research to publish](blueprints/content-research-to-publish.md), [Marketing engine](blueprints/marketing-engine.md) |
+| [n8n](https://github.com/n8n-io/n8n) | Zapier | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Business reporting](blueprints/business-reporting.md), [Content research to publish](blueprints/content-research-to-publish.md), [Customer support desk](blueprints/customer-support-desk.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Meetings to actions](blueprints/meetings-to-actions.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md), [Quote to cash](blueprints/quote-to-cash.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Supabase](https://github.com/supabase/supabase) | Firebase | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Firecrawl](https://github.com/firecrawl/firecrawl) | Web crawling and extraction for agents | idea | [Content research to publish](blueprints/content-research-to-publish.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
 | [MarkItDown](https://github.com/microsoft/markitdown) | Convert office docs and files to Markdown | idea | [Private document AI service](blueprints/private-document-ai-service.md) |
-| [Playwright](https://github.com/microsoft/playwright) | Browser testing and automation | idea |  |
+| [Playwright](https://github.com/microsoft/playwright) | Browser testing and automation | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [frp](https://github.com/fatedier/frp) | ngrok | idea |  |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Software reverse engineering framework | idea |  |
 | [Public APIs](https://github.com/public-apis/public-apis) | List of free public APIs | idea |  |
@@ -200,28 +200,28 @@ _Generated from `data/` — do not edit._
 | [Hoppscotch](https://github.com/hoppscotch/hoppscotch) | Postman | idea |  |
 | [code-server](https://github.com/coder/code-server) | GitHub Codespaces | idea |  |
 | [Warp](https://github.com/warpdotdev/warp) | Agentic terminal | idea |  |
-| [Coolify](https://github.com/coollabsio/coolify) | Vercel, Heroku, Netlify | idea | [Private document AI service](blueprints/private-document-ai-service.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Coolify](https://github.com/coollabsio/coolify) | Vercel, Heroku, Netlify | idea | [Private document AI service](blueprints/private-document-ai-service.md), [Private office](blueprints/private-office.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [Appwrite](https://github.com/appwrite/appwrite) | Firebase | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Zitadel](https://github.com/zitadel/zitadel) | Auth0 | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Keycloak](https://github.com/keycloak/keycloak) | Auth0, Okta | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Meilisearch](https://github.com/meilisearch/meilisearch) | Algolia | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
-| [Gitea](https://github.com/go-gitea/gitea) | GitHub | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Gitea](https://github.com/go-gitea/gitea) | GitHub | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [DBeaver](https://github.com/dbeaver/dbeaver) | DataGrip | idea |  |
-| [Uptime Kuma](https://github.com/louislam/uptime-kuma) | UptimeRobot | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Uptime Kuma](https://github.com/louislam/uptime-kuma) | UptimeRobot | idea | [Private office](blueprints/private-office.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Grafana](https://github.com/grafana/grafana) | Datadog | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Netdata](https://github.com/netdata/netdata) | Datadog | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
-| [Huginn](https://github.com/huginn/huginn) | IFTTT | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Content research to publish](blueprints/content-research-to-publish.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
-| [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Web security payloads and bypasses | idea |  |
-| [SecLists](https://github.com/danielmiessler/SecLists) | Security testing wordlists | idea |  |
+| [Huginn](https://github.com/huginn/huginn) | IFTTT | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Business reporting](blueprints/business-reporting.md), [Content research to publish](blueprints/content-research-to-publish.md), [Customer support desk](blueprints/customer-support-desk.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Meetings to actions](blueprints/meetings-to-actions.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md), [Quote to cash](blueprints/quote-to-cash.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Web security payloads and bypasses | idea | [App security check](blueprints/app-security-check.md) |
+| [SecLists](https://github.com/danielmiessler/SecLists) | Security testing wordlists | idea | [App security check](blueprints/app-security-check.md) |
 | [jadx](https://github.com/skylot/jadx) | Android DEX to Java decompiler | idea |  |
 | [x64dbg](https://github.com/x64dbg/x64dbg) | Windows debugger for reverse engineering | idea |  |
 | [ImHex](https://github.com/WerWolv/ImHex) | Hex editor for reverse engineers | idea |  |
-| [Strapi](https://github.com/strapi/strapi) | Contentful | idea | [Content research to publish](blueprints/content-research-to-publish.md) |
+| [Strapi](https://github.com/strapi/strapi) | Contentful | idea | [Content research to publish](blueprints/content-research-to-publish.md), [Marketing engine](blueprints/marketing-engine.md) |
 | [pg-boss](https://github.com/timgit/pg-boss) | Job queue for Node.js on Postgres | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Hatchet](https://github.com/hatchet-dev/hatchet) | Background tasks and durable workflows for Python, TypeScript, Go and Ruby | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [BullMQ](https://github.com/taskforcesh/bullmq) | Redis-based job queue for Node.js, Python and more | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Temporal](https://github.com/temporalio/temporal) | Durable execution for long-running, multi-step workflows written in code | idea |  |
-| [dbt](https://github.com/dbt-labs/dbt) | Turns raw data into tested, documented tables for reporting | idea |  |
+| [dbt](https://github.com/dbt-labs/dbt) | Turns raw data into tested, documented tables for reporting | idea | [Business reporting](blueprints/business-reporting.md) |
 
 ## LLMs: Local Models, Inference, Gateways & Chat UIs
 
@@ -230,11 +230,11 @@ _Generated from `data/` — do not edit._
 | [Mesh-LLM](https://github.com/Mesh-LLM/mesh-llm) | Distributed AI/LLM | idea |  |
 | [MiniMind](https://github.com/jingyaogong/minimind) | LLM training & learning | idea | [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
 | [Open WebUI](https://github.com/open-webui/open-webui) | ChatGPT | idea | [Private document AI service](blueprints/private-document-ai-service.md) |
-| [Ollama](https://github.com/ollama/ollama) | Run open LLMs locally | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Local media generation studio](blueprints/local-media-studio.md), [Private document AI service](blueprints/private-document-ai-service.md), [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Local media generation studio](blueprints/local-media-studio.md), [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
+| [Ollama](https://github.com/ollama/ollama) | Run open LLMs locally | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Business reporting](blueprints/business-reporting.md), [Customer support desk](blueprints/customer-support-desk.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Local media generation studio](blueprints/local-media-studio.md), [Meetings to actions](blueprints/meetings-to-actions.md), [Private document AI service](blueprints/private-document-ai-service.md), [Repo scout mini-bot](blueprints/repo-scout-minibot.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Business reporting](blueprints/business-reporting.md), [Customer support desk](blueprints/customer-support-desk.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Local media generation studio](blueprints/local-media-studio.md), [Meetings to actions](blueprints/meetings-to-actions.md), [Repo scout mini-bot](blueprints/repo-scout-minibot.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [LobeHub](https://github.com/lobehub/lobehub) | Team chat workspace with AI agents | idea |  |
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | Desktop AI workspace for models and agents | idea |  |
-| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | ChatGPT | idea | [Private document AI service](blueprints/private-document-ai-service.md) |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | ChatGPT | idea | [Customer support desk](blueprints/customer-support-desk.md), [Private document AI service](blueprints/private-document-ai-service.md) |
 | [Odysseus](https://github.com/odysseus-dev/odysseus) | Self-hosted AI workspace for chat, agents, docs, email, calendar | idea |  |
 | [PrivateGPT](https://github.com/zylon-ai/private-gpt) | API layer for private AI on local models | idea | [Private document AI service](blueprints/private-document-ai-service.md) |
 | [LiteLLM](https://github.com/BerriAI/litellm) | AI gateway for 100+ LLM APIs | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Content research to publish](blueprints/content-research-to-publish.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md), [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
@@ -244,7 +244,7 @@ _Generated from `data/` — do not edit._
 | [Free Claude Code](https://github.com/Alishahryar1/free-claude-code) | Route coding harnesses to any model provider | idea |  |
 | [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | Expose your coding-agent subscriptions as an API | idea |  |
 | [Magpie](https://github.com/yetone/magpie) | Pool your AI plans across agents | idea |  |
-| [vLLM](https://github.com/vllm-project/vllm) | High-throughput LLM serving | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Private document AI service](blueprints/private-document-ai-service.md) |
+| [vLLM](https://github.com/vllm-project/vllm) | High-throughput LLM serving | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Private document AI service](blueprints/private-document-ai-service.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [LocalAI](https://github.com/mudler/LocalAI) | OpenAI API | idea | [Local media generation studio](blueprints/local-media-studio.md), [Private document AI service](blueprints/private-document-ai-service.md) |
 | [Strata](https://github.com/Niko1221/Strata) | One-click big models on consumer hardware | idea |  |
 | [Colibri](https://github.com/JustVugg/colibri) | MoE inference with GPU/CPU expert split | idea |  |
@@ -269,7 +269,7 @@ _Generated from `data/` — do not edit._
 | [Open Design](https://github.com/nexu-io/open-design) | Local-first AI design agent workspace | idea |  |
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generate short videos from a topic with AI | idea | [Content research to publish](blueprints/content-research-to-publish.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | CapCut | idea | [Local media generation studio](blueprints/local-media-studio.md) |
-| [Immich](https://github.com/immich-app/immich) | Google Photos | idea | [Local media generation studio](blueprints/local-media-studio.md) |
+| [Immich](https://github.com/immich-app/immich) | Google Photos | idea | [Local media generation studio](blueprints/local-media-studio.md), [Private office](blueprints/private-office.md) |
 | [PhotoCraft](https://github.com/storytold/photocraft) | Photoshop | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Upscayl](https://github.com/upscayl/upscayl) | AI image upscaler | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [OBS Studio](https://github.com/obsproject/obs-studio) | Live streaming and screen recording | idea |  |
@@ -288,7 +288,7 @@ _Generated from `data/` — do not edit._
 | Project | Alternative to / Purpose | Status | Blueprints |
 | --- | --- | --- | --- |
 | [Superpowers](https://github.com/obra/superpowers) | Agent skills | idea |  |
-| [Humanizer](https://github.com/blader/humanizer) | Agent writing skill | idea | [Content research to publish](blueprints/content-research-to-publish.md) |
+| [Humanizer](https://github.com/blader/humanizer) | Agent writing skill | idea | [Content research to publish](blueprints/content-research-to-publish.md), [Marketing engine](blueprints/marketing-engine.md) |
 | [Last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI-powered research | idea | [Content research to publish](blueprints/content-research-to-publish.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
 | [SkillSpector](https://github.com/NVIDIA/SkillSpector) | Agent skills scanner | idea |  |
 | [Gstack](https://github.com/garrytan/gstack) | Code QA & development | idea |  |
@@ -304,10 +304,10 @@ _Generated from `data/` — do not edit._
 | [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 100+ runnable agent, skill and RAG apps | idea |  |
 | [prompts.chat](https://github.com/f/prompts.chat) | Community prompt library | idea |  |
 | [AI System Prompts](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | Collected system prompts of commercial AI tools | idea |  |
-| [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | Multi-phase security audit skill | idea |  |
+| [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | Multi-phase security audit skill | idea | [App security check](blueprints/app-security-check.md) |
 | [Hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill | idea |  |
 | [Emil Kowalski Skills](https://github.com/emilkowalski/skills) | Design and engineering skills | idea |  |
-| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | Marketing skills (CRO, copy, SEO, analytics) | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
+| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | Marketing skills (CRO, copy, SEO, analytics) | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Marketing engine](blueprints/marketing-engine.md) |
 | [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) | Research-to-paper skills | idea |  |
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Science skills library | idea |  |
 | [Nature Skills](https://github.com/Yuan1z0825/nature-skills) | Academic writing and figure skills | idea |  |
@@ -321,7 +321,7 @@ _Generated from `data/` — do not edit._
 | [Claude Code Best Practice](https://github.com/shanraisshan/claude-code-best-practice) | Agentic engineering practices for Claude Code | idea |  |
 | [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) | Claude API recipes | idea |  |
 | [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | OpenAI API recipes | idea |  |
-| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | SEO audit skills for Claude Code | idea |  |
+| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | SEO audit skills for Claude Code | idea | [Marketing engine](blueprints/marketing-engine.md) |
 
 ## Utilities & Desktop Tools
 
@@ -332,15 +332,15 @@ _Generated from `data/` — do not edit._
 | [Arcane](https://github.com/getarcaneapp/arcane) | Container management | idea |  |
 | [I Have ADHD](https://github.com/ayghri/i-have-adhd) | Productivity tool | idea |  |
 | [Artex](https://github.com/baarai/artex) | Creative tool | idea |  |
-| [RustDesk](https://github.com/rustdesk/rustdesk) | TeamViewer | idea |  |
+| [RustDesk](https://github.com/rustdesk/rustdesk) | TeamViewer | idea | [Private office](blueprints/private-office.md) |
 | [PowerToys](https://github.com/microsoft/PowerToys) | Windows productivity utilities | idea |  |
 | [Sherlock](https://github.com/sherlock-project/sherlock) | Find accounts by username across social networks | idea |  |
 | [RuView](https://github.com/ruvnet/RuView) | WiFi-based presence and vital-sign sensing | idea |  |
 | [Home Assistant](https://github.com/home-assistant/core) | Local home automation | idea |  |
-| [Syncthing](https://github.com/syncthing/syncthing) | Dropbox | idea |  |
-| [rclone](https://github.com/rclone/rclone) | Sync files to any cloud storage | idea |  |
+| [Syncthing](https://github.com/syncthing/syncthing) | Dropbox | idea | [Private office](blueprints/private-office.md) |
+| [rclone](https://github.com/rclone/rclone) | Sync files to any cloud storage | idea | [Private office](blueprints/private-office.md) |
 | [AList](https://github.com/AlistGo/alist) | File list and WebDAV over many storages | idea |  |
-| [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | 1Password, Bitwarden | idea |  |
+| [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | 1Password, Bitwarden | idea | [Private office](blueprints/private-office.md) |
 | [Pi-hole](https://github.com/pi-hole/pi-hole) | Network-wide ad blocking | idea |  |
 | [uBlock Origin](https://github.com/gorhill/uBlock) | Browser content blocker | idea |  |
 | [Ventoy](https://github.com/ventoy/Ventoy) | Multi-ISO bootable USB | idea |  |

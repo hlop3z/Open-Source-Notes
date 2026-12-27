@@ -269,6 +269,7 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Claude SEO
     repo: AgriciDaniel/claude-seo
+    capabilities: [seo-research]
     purpose: "SEO audit skills for Claude Code"
     tags: [skills, seo, marketing]
     status: idea

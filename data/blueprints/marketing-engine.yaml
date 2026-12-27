@@ -1,0 +1,112 @@
+title: Marketing engine
+domain: content
+uses: [commercial, internal]
+status: draft
+summary: >
+  Run steady marketing from one plan: find search demand, prepare pages, emails
+  and social posts, get approval, publish, and use real results to choose what
+  to do next.
+when_to_use: >
+  Small teams with a clear offer that need regular marketing. Not for a product
+  nobody has bought yet; talk to customers first.
+parameters:
+  - name: offer
+    description: What you sell, to whom, and proof that it works.
+  - name: channels
+    description: Two or three to start, such as search, email and one social network.
+  - name: conversion_goal
+    description: The one action that counts, such as a purchase, form or call.
+  - name: brand_rules
+    description: Tone, claims you can prove and words to avoid.
+inputs: [offer, brand rules]
+outputs: [published campaign, results review]
+roles:
+  - role: seo-research
+    why: Finds what people search for and what is wrong with the site.
+    candidates: [every-app/open-seo, AgriciDaniel/claude-seo]
+    required: true
+  - role: agent-skills
+    why: Adds marketing know-how to the drafting agent.
+    candidates: [coreyhaines31/marketingskills]
+  - role: writing-assistant
+    why: Cleans up drafts before review.
+    candidates: [blader/humanizer, automattic/harper]
+  - role: cms
+    why: Publishes pages and articles.
+    candidates: [TryGhost/Ghost, strapi/strapi]
+  - role: marketing-automation
+    why: Sends email sequences to people who agreed to receive them.
+    candidates: [mautic/mautic]
+  - role: social-publishing
+    why: Schedules posts and holds them for approval.
+    candidates: [trypostit/trypost]
+  - role: web-analytics
+    why: Shows which channel led to the goal.
+    candidates: [umami-software/umami]
+    required: true
+steps:
+  - id: measure
+    name: Set up measurement
+    executor: human
+    roles: [web-analytics]
+    does: Track the one goal and label links by channel before publishing anything.
+    in: [offer]
+    out: [baseline results]
+  - id: research
+    name: Find demand
+    executor: tool
+    roles: [seo-research]
+    does: List searches that show buying intent and the site problems that hold pages back.
+    in: [offer, baseline results]
+    out: [topic list]
+  - id: plan
+    name: Choose the campaign
+    executor: human
+    does: Pick one topic, one audience and one goal for the month.
+    in: [topic list]
+    out: [campaign brief]
+  - id: draft
+    name: Draft everything
+    executor: agent
+    roles: [agent-skills, writing-assistant]
+    does: Draft the page, emails and posts from the same brief. Mark every claim that needs proof.
+    in: [campaign brief, brand rules]
+    out: [campaign drafts]
+  - id: approve
+    name: Approve
+    executor: human
+    does: Check facts, claims, tone and links. Remove anything you can't prove.
+    in: [campaign drafts]
+    out: [approved campaign]
+  - id: publish
+    name: Publish
+    executor: tool
+    roles: [cms, marketing-automation, social-publishing]
+    does: Publish the page and schedule emails and posts with labelled links.
+    in: [approved campaign]
+    out: [published campaign]
+  - id: learn
+    name: Review results
+    executor: human
+    roles: [web-analytics]
+    does: Compare with the baseline after two to four weeks. Repeat, change or stop.
+    in: [published campaign, baseline results]
+    out: [results review]
+variants:
+  - name: Search only
+    changes: Use SEO research, a CMS and analytics. Slowest to work, least to maintain.
+  - name: Agency
+    changes: Keep each client's accounts and data separate, and require client approval in the scheduler.
+wrapper:
+  fit: none
+  sketch: TryPost already offers MCP and an API; the campaign brief ties the rest together.
+risks:
+  - Bulk AI content can hurt search ranking and trust; publish less and check more
+  - Marketing email needs consent and an unsubscribe link in many countries
+  - Social networks can restrict automated accounts
+  - Claude SEO is made for Claude Code
+related: [content-research-to-publish, lead-generation-pipeline, business-reporting]
+notes: >
+  content-research-to-publish covers making one good article; this covers
+  running and measuring campaigns. TryPost is small and new. Facts checked
+  2026-12-27; nothing was installed or run.

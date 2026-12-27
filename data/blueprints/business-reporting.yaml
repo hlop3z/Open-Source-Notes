@@ -1,0 +1,102 @@
+title: Business reporting
+domain: business
+uses: [commercial, internal]
+status: draft
+summary: >
+  Agree what each number means, calculate it the same way every time, show it on
+  one page and send a short weekly explanation that a person has checked.
+when_to_use: >
+  Teams whose numbers live in several tools and never match. Not for live
+  machine monitoring, or when one spreadsheet already answers the question.
+parameters:
+  - name: questions
+    description: The five decisions the report should help with.
+  - name: metric_definitions
+    description: Name, formula, source and owner of each number.
+  - name: data_sources
+    description: Databases, exports and apps, with read-only access.
+  - name: schedule
+    description: When data refreshes and who receives the report.
+inputs: [business questions, source data]
+outputs: [trusted dashboard, weekly report]
+roles:
+  - role: data-transformation
+    why: Builds and tests clean tables from raw data.
+    candidates: [dbt-labs/dbt]
+  - role: business-intelligence
+    why: Shows the numbers and lets people explore them.
+    candidates: [metabase/metabase, apache/superset, evidence-dev/evidence]
+    required: true
+  - role: metrics-layer
+    why: Makes an AI agent use the agreed definitions when it writes a query.
+    candidates: [Canner/WrenAI]
+  - role: web-analytics
+    why: Adds website visits and conversions.
+    candidates: [umami-software/umami]
+  - role: local-llm-runtime
+    why: Writes the explanation without sharing private numbers.
+    candidates: [ggml-org/llama.cpp, ollama/ollama]
+  - role: workflow-engine
+    why: Refreshes data on schedule and sends the approved report.
+    candidates: [n8n-io/n8n, huginn/huginn]
+steps:
+  - id: define
+    name: Define the numbers
+    executor: human
+    does: Choose up to ten metrics and write each formula, source and owner.
+    in: [business questions]
+    out: [metric definitions]
+  - id: load
+    name: Collect the data
+    executor: tool
+    roles: [workflow-engine, web-analytics]
+    does: Copy source data to a reporting database through read-only access. Record when each source was updated.
+    in: [source data]
+    out: [raw tables]
+  - id: model
+    name: Clean and test
+    executor: tool
+    roles: [data-transformation]
+    does: Build one table per topic and test for missing, duplicate and impossible values. Stop if a test fails.
+    in: [raw tables, metric definitions]
+    out: [tested tables]
+  - id: show
+    name: Build the dashboard
+    executor: human
+    roles: [business-intelligence]
+    does: Put the metrics on one page with targets, trends and the date of the data.
+    in: [tested tables, metric definitions]
+    out: [trusted dashboard]
+  - id: explain
+    name: Draft the explanation
+    executor: agent
+    roles: [metrics-layer, local-llm-runtime]
+    does: Describe the largest changes using queried numbers only. Separate facts from possible causes.
+    in: [tested tables, metric definitions]
+    out: [draft explanation]
+  - id: send
+    name: Check and send
+    executor: human
+    does: Compare each number with the dashboard, add context and send.
+    in: [draft explanation, trusted dashboard]
+    out: [weekly report]
+variants:
+  - name: Small start
+    changes: Connect Metabase to one database and skip data cleaning, the metrics layer and AI.
+  - name: Reports as code
+    changes: Use Evidence, so each report is a text file with history and review.
+  - name: Client reports
+    changes: Keep each client's data separate and use Huginn instead of n8n.
+wrapper:
+  fit: none
+  sketch: WrenAI already gives agents access through MCP, and the BI tool serves people.
+risks:
+  - AI can write a query that runs but answers the wrong question; keep definitions in one place
+  - Give reporting tools read-only access, never write access to live systems
+  - Dashboards can expose salaries or customer data; set access by role
+  - Metabase and WrenAI have paid parts with separate licenses
+related: [ai-leadership-team, quote-to-cash]
+notes: >
+  No tool for copying data out of many business apps is in the catalog yet, so
+  that step relies on the workflow engine or exports. Facts checked 2026-12-27;
+  nothing was installed or run.

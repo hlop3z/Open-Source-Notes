@@ -137,3 +137,72 @@ capabilities:
   - id: observability
     title: Observability
     description: Metrics, logs and dashboards for running systems.
+  # Office and operations
+  - id: helpdesk
+    title: Helpdesk
+    description: Shared inbox and ticketing for customer requests.
+  - id: project-management
+    title: Project management
+    description: Tasks, boards, owners and deadlines.
+  - id: team-wiki
+    title: Team wiki
+    description: Shared documents, notes and decisions.
+  - id: meeting-recorder
+    title: Meeting recorder
+    description: Records and transcribes meetings.
+  - id: accounting
+    title: Accounting
+    description: Invoices, payments, expenses and books.
+  - id: time-tracking
+    title: Time tracking
+    description: Records hours for billing and planning.
+  - id: e-signature
+    title: E-signature
+    description: Sends documents for signature and keeps the signed copy.
+  - id: marketing-automation
+    title: Marketing automation
+    description: Email sequences, segments and lead nurturing.
+  - id: social-publishing
+    title: Social publishing
+    description: Schedules and publishes posts to social networks.
+  - id: web-analytics
+    title: Web analytics
+    description: Measures visits, sources and conversions on a website or product.
+  - id: data-transformation
+    title: Data transformation
+    description: Turns raw data into clean, tested tables.
+  - id: metrics-layer
+    title: Metrics layer
+    description: Shared metric definitions that people and agents query.
+  # Software delivery and security
+  - id: spec-planning
+    title: Spec planning
+    description: Turns a request into a spec and tasks for coding agents.
+  - id: agent-orchestration
+    title: Agent orchestration
+    description: Coordinates several agents or enforces the order of their steps.
+  - id: code-review
+    title: Code review
+    description: Automated review of code changes.
+  - id: browser-automation
+    title: Browser automation
+    description: Drives a browser for testing or for agents.
+  - id: security-testing
+    title: Security testing
+    description: Finds and proves weaknesses in apps you may test.
+  - id: ai-red-teaming
+    title: AI red teaming
+    description: Tests AI apps for prompt injection, leaks and unsafe output.
+  - id: security-reference
+    title: Security reference
+    description: Payloads and wordlists for authorized security tests.
+  # Personal and team infrastructure
+  - id: password-manager
+    title: Password manager
+    description: Stores and shares passwords.
+  - id: file-sync
+    title: File sync
+    description: Syncs or copies files between devices and storage.
+  - id: remote-access
+    title: Remote access
+    description: Views and controls another computer.

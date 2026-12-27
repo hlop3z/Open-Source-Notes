@@ -7,6 +7,9 @@
         {
           "name": "Browser Use",
           "repo": "browser-use/browser-use",
+          "capabilities": [
+            "browser-automation"
+          ],
           "purpose": "Browser automation for AI agents",
           "tags": [
             "agents",
@@ -320,6 +323,9 @@
         {
           "name": "Chrome DevTools MCP",
           "repo": "ChromeDevTools/chrome-devtools-mcp",
+          "capabilities": [
+            "browser-automation"
+          ],
           "purpose": "Chrome DevTools for coding agents",
           "tags": [
             "agents",
@@ -336,6 +342,9 @@
         {
           "name": "Agent Browser",
           "repo": "vercel-labs/agent-browser",
+          "capabilities": [
+            "browser-automation"
+          ],
           "purpose": "Browser automation CLI for agents",
           "tags": [
             "agents",
@@ -381,6 +390,9 @@
         {
           "name": "garak",
           "repo": "NVIDIA/garak",
+          "capabilities": [
+            "ai-red-teaming"
+          ],
           "purpose": "Tests AI apps for prompt injection, data leaks and other weaknesses",
           "tags": [
             "security",
@@ -742,6 +754,9 @@
         {
           "name": "Strix",
           "repo": "usestrix/strix",
+          "capabilities": [
+            "security-testing"
+          ],
           "purpose": "AI penetration testing",
           "tags": [
             "agents",
@@ -757,6 +772,9 @@
         {
           "name": "Shannon",
           "repo": "KeygraphHQ/shannon",
+          "capabilities": [
+            "security-testing"
+          ],
           "purpose": "AI pentester for web apps and APIs",
           "tags": [
             "agents",
@@ -1098,6 +1116,9 @@
         {
           "name": "Chatwoot",
           "repo": "chatwoot/chatwoot",
+          "capabilities": [
+            "helpdesk"
+          ],
           "replaces": [
             "Intercom"
           ],
@@ -1109,6 +1130,9 @@
         {
           "name": "Paperclip",
           "repo": "paperclipai/paperclip",
+          "capabilities": [
+            "agent-orchestration"
+          ],
           "purpose": "AI agent management",
           "status": "idea",
           "url": "https://github.com/paperclipai/paperclip",
@@ -1136,6 +1160,9 @@
         {
           "name": "Open Notebook",
           "repo": "lfnovo/open-notebook",
+          "capabilities": [
+            "team-wiki"
+          ],
           "purpose": "AI knowledge management",
           "status": "idea",
           "url": "https://github.com/lfnovo/open-notebook",
@@ -1144,6 +1171,9 @@
         {
           "name": "Meetily",
           "repo": "Zackriya-Solutions/meetily",
+          "capabilities": [
+            "meeting-recorder"
+          ],
           "replaces": [
             "Otter.ai"
           ],
@@ -1226,6 +1256,9 @@
         {
           "name": "AFFiNE",
           "repo": "toeverything/AFFiNE",
+          "capabilities": [
+            "team-wiki"
+          ],
           "replaces": [
             "Notion",
             "Miro"
@@ -1245,6 +1278,9 @@
         {
           "name": "Plane",
           "repo": "makeplane/plane",
+          "capabilities": [
+            "project-management"
+          ],
           "replaces": [
             "Jira",
             "Linear"
@@ -1285,6 +1321,10 @@
         {
           "name": "Odoo",
           "repo": "odoo/odoo",
+          "capabilities": [
+            "crm",
+            "accounting"
+          ],
           "replaces": [
             "SAP",
             "NetSuite"
@@ -1363,6 +1403,9 @@
         {
           "name": "Memos",
           "repo": "usememos/memos",
+          "capabilities": [
+            "team-wiki"
+          ],
           "purpose": "Self-hosted quick notes",
           "tags": [
             "notes",
@@ -1539,6 +1582,9 @@
         {
           "name": "Libredesk",
           "repo": "abhinavxd/libredesk",
+          "capabilities": [
+            "helpdesk"
+          ],
           "replaces": [
             "Intercom",
             "Zendesk"
@@ -1558,6 +1604,9 @@
         {
           "name": "Zammad",
           "repo": "zammad/zammad",
+          "capabilities": [
+            "helpdesk"
+          ],
           "replaces": [
             "Zendesk"
           ],
@@ -1576,6 +1625,9 @@
         {
           "name": "FreeScout",
           "repo": "freescout-help-desk/freescout",
+          "capabilities": [
+            "helpdesk"
+          ],
           "replaces": [
             "Help Scout",
             "Zendesk"
@@ -1595,6 +1647,9 @@
         {
           "name": "anarlog",
           "repo": "fastrepl/anarlog",
+          "capabilities": [
+            "meeting-recorder"
+          ],
           "replaces": [
             "Granola"
           ],
@@ -1613,6 +1668,9 @@
         {
           "name": "Vexa",
           "repo": "Vexa-ai/vexa",
+          "capabilities": [
+            "meeting-recorder"
+          ],
           "purpose": "Meeting bots and live transcripts for Meet, Teams and Zoom through an API",
           "tags": [
             "meetings",
@@ -1629,6 +1687,9 @@
         {
           "name": "WrenAI",
           "repo": "Canner/WrenAI",
+          "capabilities": [
+            "metrics-layer"
+          ],
           "purpose": "Lets agents query business data through agreed metric definitions",
           "tags": [
             "bi",
@@ -1645,6 +1706,9 @@
         {
           "name": "Evidence",
           "repo": "evidence-dev/evidence",
+          "capabilities": [
+            "business-intelligence"
+          ],
           "purpose": "Business reports written in SQL and Markdown",
           "tags": [
             "bi",
@@ -1660,6 +1724,9 @@
         {
           "name": "DocuSeal",
           "repo": "docusealco/docuseal",
+          "capabilities": [
+            "e-signature"
+          ],
           "replaces": [
             "DocuSign"
           ],
@@ -1678,6 +1745,9 @@
         {
           "name": "Documenso",
           "repo": "documenso/documenso",
+          "capabilities": [
+            "e-signature"
+          ],
           "replaces": [
             "DocuSign"
           ],
@@ -1696,6 +1766,9 @@
         {
           "name": "ERPNext",
           "repo": "frappe/erpnext",
+          "capabilities": [
+            "accounting"
+          ],
           "replaces": [
             "SAP",
             "NetSuite"
@@ -1715,6 +1788,9 @@
         {
           "name": "Bigcapital",
           "repo": "bigcapitalhq/bigcapital",
+          "capabilities": [
+            "accounting"
+          ],
           "replaces": [
             "QuickBooks",
             "Xero"
@@ -1734,6 +1810,9 @@
         {
           "name": "TaxHacker",
           "repo": "vas3k/TaxHacker",
+          "capabilities": [
+            "document-parser"
+          ],
           "purpose": "Extracts receipts and invoices into bookkeeping records with AI",
           "tags": [
             "accounting",
@@ -1750,6 +1829,9 @@
         {
           "name": "Kimai",
           "repo": "kimai/kimai",
+          "capabilities": [
+            "time-tracking"
+          ],
           "replaces": [
             "Toggl Track",
             "Harvest"
@@ -1769,6 +1851,9 @@
         {
           "name": "Mautic",
           "repo": "mautic/mautic",
+          "capabilities": [
+            "marketing-automation"
+          ],
           "replaces": [
             "HubSpot"
           ],
@@ -1787,6 +1872,9 @@
         {
           "name": "TryPost",
           "repo": "trypostit/trypost",
+          "capabilities": [
+            "social-publishing"
+          ],
           "replaces": [
             "Buffer",
             "Hootsuite"
@@ -1807,6 +1895,9 @@
         {
           "name": "Umami",
           "repo": "umami-software/umami",
+          "capabilities": [
+            "web-analytics"
+          ],
           "replaces": [
             "Google Analytics"
           ],
@@ -1825,6 +1916,9 @@
         {
           "name": "Docmost",
           "repo": "docmost/docmost",
+          "capabilities": [
+            "team-wiki"
+          ],
           "replaces": [
             "Confluence",
             "Notion"
@@ -1969,6 +2063,9 @@
         {
           "name": "Orca",
           "repo": "stablyai/orca",
+          "capabilities": [
+            "agent-orchestration"
+          ],
           "purpose": "Run fleets of coding-agent bots from Slack, GitHub, phone",
           "tags": [
             "agents",
@@ -2014,6 +2111,9 @@
         {
           "name": "Spec Kit",
           "repo": "github/spec-kit",
+          "capabilities": [
+            "spec-planning"
+          ],
           "purpose": "Spec-driven development toolkit for agents",
           "tags": [
             "agents",
@@ -2138,6 +2238,9 @@
         {
           "name": "Multica",
           "repo": "multica-ai/multica",
+          "capabilities": [
+            "agent-orchestration"
+          ],
           "limits": {
             "commercial": "hosting or embedding needs a commercial license"
           },
@@ -2172,7 +2275,8 @@
           "name": "Open Code Review",
           "repo": "alibaba/open-code-review",
           "capabilities": [
-            "coding-agent"
+            "coding-agent",
+            "code-review"
           ],
           "purpose": "AI code review",
           "tags": [
@@ -2190,6 +2294,9 @@
         {
           "name": "OpenSpec",
           "repo": "Fission-AI/OpenSpec",
+          "capabilities": [
+            "spec-planning"
+          ],
           "purpose": "Spec-driven development for coding agents",
           "tags": [
             "agents",
@@ -2205,6 +2312,9 @@
         {
           "name": "BMAD Method",
           "repo": "bmad-code-org/BMAD-METHOD",
+          "capabilities": [
+            "spec-planning"
+          ],
           "purpose": "Agile AI-driven development method",
           "tags": [
             "agents",
@@ -2220,6 +2330,9 @@
         {
           "name": "OpenQodex",
           "repo": "openqodex/openqodex",
+          "capabilities": [
+            "code-review"
+          ],
           "replaces": [
             "CodeRabbit",
             "Greptile"
@@ -2239,6 +2352,9 @@
         {
           "name": "Zeroshot",
           "repo": "the-open-engine/zeroshot",
+          "capabilities": [
+            "agent-orchestration"
+          ],
           "purpose": "Runs coding agents through enforced write, review and repair steps",
           "tags": [
             "coding",
@@ -2416,6 +2532,9 @@
         {
           "name": "Playwright",
           "repo": "microsoft/playwright",
+          "capabilities": [
+            "browser-automation"
+          ],
           "purpose": "Browser testing and automation",
           "tags": [
             "browser",
@@ -2869,6 +2988,9 @@
         {
           "name": "PayloadsAllTheThings",
           "repo": "swisskyrepo/PayloadsAllTheThings",
+          "capabilities": [
+            "security-reference"
+          ],
           "purpose": "Web security payloads and bypasses",
           "tags": [
             "security",
@@ -2885,6 +3007,9 @@
         {
           "name": "SecLists",
           "repo": "danielmiessler/SecLists",
+          "capabilities": [
+            "security-reference"
+          ],
           "purpose": "Security testing wordlists",
           "tags": [
             "security",
@@ -3037,6 +3162,9 @@
         {
           "name": "dbt",
           "repo": "dbt-labs/dbt",
+          "capabilities": [
+            "data-transformation"
+          ],
           "purpose": "Turns raw data into tested, documented tables for reporting",
           "tags": [
             "data",
@@ -4468,6 +4596,9 @@
         {
           "name": "Claude SEO",
           "repo": "AgriciDaniel/claude-seo",
+          "capabilities": [
+            "seo-research"
+          ],
           "purpose": "SEO audit skills for Claude Code",
           "tags": [
             "skills",
@@ -4530,6 +4661,9 @@
         {
           "name": "RustDesk",
           "repo": "rustdesk/rustdesk",
+          "capabilities": [
+            "remote-access"
+          ],
           "replaces": [
             "TeamViewer"
           ],
@@ -4609,6 +4743,9 @@
         {
           "name": "Syncthing",
           "repo": "syncthing/syncthing",
+          "capabilities": [
+            "file-sync"
+          ],
           "replaces": [
             "Dropbox"
           ],
@@ -4627,6 +4764,9 @@
         {
           "name": "rclone",
           "repo": "rclone/rclone",
+          "capabilities": [
+            "file-sync"
+          ],
           "purpose": "Sync files to any cloud storage",
           "tags": [
             "sync",
@@ -4657,6 +4797,9 @@
         {
           "name": "Vaultwarden",
           "repo": "dani-garcia/vaultwarden",
+          "capabilities": [
+            "password-manager"
+          ],
           "replaces": [
             "1Password",
             "Bitwarden"
@@ -5026,6 +5169,116 @@
       "id": "observability",
       "title": "Observability",
       "description": "Metrics, logs and dashboards for running systems."
+    },
+    {
+      "id": "helpdesk",
+      "title": "Helpdesk",
+      "description": "Shared inbox and ticketing for customer requests."
+    },
+    {
+      "id": "project-management",
+      "title": "Project management",
+      "description": "Tasks, boards, owners and deadlines."
+    },
+    {
+      "id": "team-wiki",
+      "title": "Team wiki",
+      "description": "Shared documents, notes and decisions."
+    },
+    {
+      "id": "meeting-recorder",
+      "title": "Meeting recorder",
+      "description": "Records and transcribes meetings."
+    },
+    {
+      "id": "accounting",
+      "title": "Accounting",
+      "description": "Invoices, payments, expenses and books."
+    },
+    {
+      "id": "time-tracking",
+      "title": "Time tracking",
+      "description": "Records hours for billing and planning."
+    },
+    {
+      "id": "e-signature",
+      "title": "E-signature",
+      "description": "Sends documents for signature and keeps the signed copy."
+    },
+    {
+      "id": "marketing-automation",
+      "title": "Marketing automation",
+      "description": "Email sequences, segments and lead nurturing."
+    },
+    {
+      "id": "social-publishing",
+      "title": "Social publishing",
+      "description": "Schedules and publishes posts to social networks."
+    },
+    {
+      "id": "web-analytics",
+      "title": "Web analytics",
+      "description": "Measures visits, sources and conversions on a website or product."
+    },
+    {
+      "id": "data-transformation",
+      "title": "Data transformation",
+      "description": "Turns raw data into clean, tested tables."
+    },
+    {
+      "id": "metrics-layer",
+      "title": "Metrics layer",
+      "description": "Shared metric definitions that people and agents query."
+    },
+    {
+      "id": "spec-planning",
+      "title": "Spec planning",
+      "description": "Turns a request into a spec and tasks for coding agents."
+    },
+    {
+      "id": "agent-orchestration",
+      "title": "Agent orchestration",
+      "description": "Coordinates several agents or enforces the order of their steps."
+    },
+    {
+      "id": "code-review",
+      "title": "Code review",
+      "description": "Automated review of code changes."
+    },
+    {
+      "id": "browser-automation",
+      "title": "Browser automation",
+      "description": "Drives a browser for testing or for agents."
+    },
+    {
+      "id": "security-testing",
+      "title": "Security testing",
+      "description": "Finds and proves weaknesses in apps you may test."
+    },
+    {
+      "id": "ai-red-teaming",
+      "title": "AI red teaming",
+      "description": "Tests AI apps for prompt injection, leaks and unsafe output."
+    },
+    {
+      "id": "security-reference",
+      "title": "Security reference",
+      "description": "Payloads and wordlists for authorized security tests."
+    },
+    {
+      "id": "password-manager",
+      "title": "Password manager",
+      "description": "Stores and shares passwords."
+    },
+    {
+      "id": "file-sync",
+      "title": "File sync",
+      "description": "Syncs or copies files between devices and storage."
+    },
+    {
+      "id": "remote-access",
+      "title": "Remote access",
+      "description": "Views and controls another computer."
     }
   ],
   "blueprints": [
@@ -5297,6 +5550,427 @@
       "id": "ai-leadership-team"
     },
     {
+      "title": "App security check",
+      "domain": "software",
+      "uses": [
+        "commercial",
+        "internal"
+      ],
+      "status": "draft",
+      "summary": "Check an app you own, or have written permission to test, before launch: review the code, test a staging copy, test any AI features, confirm each problem by hand and verify the fixes.\n",
+      "when_to_use": "Before a launch or after a large change. Not a certified penetration test, and never for systems you don't have permission to test.\n",
+      "parameters": [
+        {
+          "name": "scope",
+          "description": "Exact apps, addresses and accounts that may be tested, and dates."
+        },
+        {
+          "name": "authorization",
+          "description": "Written permission from the owner and an emergency contact."
+        },
+        {
+          "name": "severity_rules",
+          "description": "What must be fixed before launch."
+        }
+      ],
+      "inputs": [
+        "written authorization",
+        "source code",
+        "staging app"
+      ],
+      "outputs": [
+        "verified fixes",
+        "security report"
+      ],
+      "roles": [
+        {
+          "role": "security-testing",
+          "why": "Finds and proves weaknesses in the running app.",
+          "candidates": [
+            "usestrix/strix",
+            "KeygraphHQ/shannon"
+          ],
+          "required": true
+        },
+        {
+          "role": "agent-skills",
+          "why": "Gives a coding agent a structured way to audit the code.",
+          "candidates": [
+            "cloudflare/security-audit-skill"
+          ]
+        },
+        {
+          "role": "ai-red-teaming",
+          "why": "Tests chat and AI features for prompt injection and data leaks.",
+          "candidates": [
+            "NVIDIA/garak"
+          ]
+        },
+        {
+          "role": "security-reference",
+          "why": "Test cases for the manual check.",
+          "candidates": [
+            "swisskyrepo/PayloadsAllTheThings",
+            "danielmiessler/SecLists"
+          ]
+        },
+        {
+          "role": "coding-agent",
+          "why": "Runs the audit and suggests fixes.",
+          "candidates": [
+            "anomalyco/opencode",
+            "openai/codex"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "authorize",
+          "name": "Agree the scope",
+          "executor": "human",
+          "does": "Confirm permission, targets, dates and contacts in writing. Prepare staging with fake data.",
+          "in": [
+            "written authorization",
+            "staging app"
+          ],
+          "out": [
+            "approved scope"
+          ]
+        },
+        {
+          "id": "audit",
+          "name": "Review the code",
+          "executor": "agent",
+          "roles": [
+            "agent-skills",
+            "coding-agent"
+          ],
+          "does": "Check login, permissions, input handling, secrets and separation between customers.",
+          "in": [
+            "approved scope",
+            "source code"
+          ],
+          "out": [
+            "code findings"
+          ]
+        },
+        {
+          "id": "attack",
+          "name": "Test staging",
+          "executor": "agent",
+          "roles": [
+            "security-testing"
+          ],
+          "does": "Run the tester against staging only, with network limits that block other targets.",
+          "in": [
+            "approved scope",
+            "source code"
+          ],
+          "out": [
+            "app findings"
+          ]
+        },
+        {
+          "id": "ai",
+          "name": "Test AI features",
+          "executor": "tool",
+          "roles": [
+            "ai-red-teaming"
+          ],
+          "does": "Probe AI endpoints for prompt injection, leaks and unsafe output. Skip if the app has none.",
+          "in": [
+            "approved scope"
+          ],
+          "out": [
+            "AI findings"
+          ]
+        },
+        {
+          "id": "confirm",
+          "name": "Confirm by hand",
+          "executor": "human",
+          "roles": [
+            "security-reference"
+          ],
+          "does": "Reproduce each finding, remove false alarms and set its severity.",
+          "in": [
+            "code findings",
+            "app findings",
+            "AI findings"
+          ],
+          "out": [
+            "confirmed findings"
+          ]
+        },
+        {
+          "id": "fix",
+          "name": "Fix",
+          "executor": "human",
+          "roles": [
+            "coding-agent"
+          ],
+          "does": "Fix the cause, add a test for it and review the change.",
+          "in": [
+            "confirmed findings"
+          ],
+          "out": [
+            "proposed fixes"
+          ]
+        },
+        {
+          "id": "verify",
+          "name": "Test again and report",
+          "executor": "human",
+          "roles": [
+            "security-testing"
+          ],
+          "does": "Repeat the failed tests, then record what was tested, fixed and left open.",
+          "in": [
+            "proposed fixes",
+            "confirmed findings"
+          ],
+          "out": [
+            "verified fixes",
+            "security report"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "Code only",
+          "changes": "Skip the live tests. Safer and quicker, but misses setup mistakes."
+        },
+        {
+          "name": "AI app",
+          "changes": "Focus on garak, plus manual checks of what the AI is allowed to do."
+        }
+      ],
+      "wrapper": {
+        "fit": "none",
+        "sketch": "Combining attack tools behind one command would make it easier to hit the wrong target."
+      },
+      "risks": [
+        "Testing without permission is illegal, even with good intentions",
+        "Shannon and Strix run real attacks; use staging and never production",
+        "A clean result doesn't prove the app is secure",
+        "Findings and source code are sensitive; choose carefully which model sees them"
+      ],
+      "related": [
+        "software-delivery-with-agents",
+        "self-hosted-saas-foundation"
+      ],
+      "notes": "Shannon needs the source code. Strix needs Docker and can use a local model. High-risk apps still need a professional test. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "id": "app-security-check"
+    },
+    {
+      "title": "Business reporting",
+      "domain": "business",
+      "uses": [
+        "commercial",
+        "internal"
+      ],
+      "status": "draft",
+      "summary": "Agree what each number means, calculate it the same way every time, show it on one page and send a short weekly explanation that a person has checked.\n",
+      "when_to_use": "Teams whose numbers live in several tools and never match. Not for live machine monitoring, or when one spreadsheet already answers the question.\n",
+      "parameters": [
+        {
+          "name": "questions",
+          "description": "The five decisions the report should help with."
+        },
+        {
+          "name": "metric_definitions",
+          "description": "Name, formula, source and owner of each number."
+        },
+        {
+          "name": "data_sources",
+          "description": "Databases, exports and apps, with read-only access."
+        },
+        {
+          "name": "schedule",
+          "description": "When data refreshes and who receives the report."
+        }
+      ],
+      "inputs": [
+        "business questions",
+        "source data"
+      ],
+      "outputs": [
+        "trusted dashboard",
+        "weekly report"
+      ],
+      "roles": [
+        {
+          "role": "data-transformation",
+          "why": "Builds and tests clean tables from raw data.",
+          "candidates": [
+            "dbt-labs/dbt"
+          ]
+        },
+        {
+          "role": "business-intelligence",
+          "why": "Shows the numbers and lets people explore them.",
+          "candidates": [
+            "metabase/metabase",
+            "apache/superset",
+            "evidence-dev/evidence"
+          ],
+          "required": true
+        },
+        {
+          "role": "metrics-layer",
+          "why": "Makes an AI agent use the agreed definitions when it writes a query.",
+          "candidates": [
+            "Canner/WrenAI"
+          ]
+        },
+        {
+          "role": "web-analytics",
+          "why": "Adds website visits and conversions.",
+          "candidates": [
+            "umami-software/umami"
+          ]
+        },
+        {
+          "role": "local-llm-runtime",
+          "why": "Writes the explanation without sharing private numbers.",
+          "candidates": [
+            "ggml-org/llama.cpp",
+            "ollama/ollama"
+          ]
+        },
+        {
+          "role": "workflow-engine",
+          "why": "Refreshes data on schedule and sends the approved report.",
+          "candidates": [
+            "n8n-io/n8n",
+            "huginn/huginn"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "define",
+          "name": "Define the numbers",
+          "executor": "human",
+          "does": "Choose up to ten metrics and write each formula, source and owner.",
+          "in": [
+            "business questions"
+          ],
+          "out": [
+            "metric definitions"
+          ]
+        },
+        {
+          "id": "load",
+          "name": "Collect the data",
+          "executor": "tool",
+          "roles": [
+            "workflow-engine",
+            "web-analytics"
+          ],
+          "does": "Copy source data to a reporting database through read-only access. Record when each source was updated.",
+          "in": [
+            "source data"
+          ],
+          "out": [
+            "raw tables"
+          ]
+        },
+        {
+          "id": "model",
+          "name": "Clean and test",
+          "executor": "tool",
+          "roles": [
+            "data-transformation"
+          ],
+          "does": "Build one table per topic and test for missing, duplicate and impossible values. Stop if a test fails.",
+          "in": [
+            "raw tables",
+            "metric definitions"
+          ],
+          "out": [
+            "tested tables"
+          ]
+        },
+        {
+          "id": "show",
+          "name": "Build the dashboard",
+          "executor": "human",
+          "roles": [
+            "business-intelligence"
+          ],
+          "does": "Put the metrics on one page with targets, trends and the date of the data.",
+          "in": [
+            "tested tables",
+            "metric definitions"
+          ],
+          "out": [
+            "trusted dashboard"
+          ]
+        },
+        {
+          "id": "explain",
+          "name": "Draft the explanation",
+          "executor": "agent",
+          "roles": [
+            "metrics-layer",
+            "local-llm-runtime"
+          ],
+          "does": "Describe the largest changes using queried numbers only. Separate facts from possible causes.",
+          "in": [
+            "tested tables",
+            "metric definitions"
+          ],
+          "out": [
+            "draft explanation"
+          ]
+        },
+        {
+          "id": "send",
+          "name": "Check and send",
+          "executor": "human",
+          "does": "Compare each number with the dashboard, add context and send.",
+          "in": [
+            "draft explanation",
+            "trusted dashboard"
+          ],
+          "out": [
+            "weekly report"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "Small start",
+          "changes": "Connect Metabase to one database and skip data cleaning, the metrics layer and AI."
+        },
+        {
+          "name": "Reports as code",
+          "changes": "Use Evidence, so each report is a text file with history and review."
+        },
+        {
+          "name": "Client reports",
+          "changes": "Keep each client's data separate and use Huginn instead of n8n."
+        }
+      ],
+      "wrapper": {
+        "fit": "none",
+        "sketch": "WrenAI already gives agents access through MCP, and the BI tool serves people."
+      },
+      "risks": [
+        "AI can write a query that runs but answers the wrong question; keep definitions in one place",
+        "Give reporting tools read-only access, never write access to live systems",
+        "Dashboards can expose salaries or customer data; set access by role",
+        "Metabase and WrenAI have paid parts with separate licenses"
+      ],
+      "related": [
+        "ai-leadership-team",
+        "quote-to-cash"
+      ],
+      "notes": "No tool for copying data out of many business apps is in the catalog yet, so that step relies on the workflow engine or exports. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "id": "business-reporting"
+    },
+    {
       "title": "Content research to publish",
       "domain": "content",
       "uses": [
@@ -5545,6 +6219,200 @@
         "lead-generation-pipeline"
       ],
       "id": "content-research-to-publish"
+    },
+    {
+      "title": "Customer support desk",
+      "domain": "business",
+      "uses": [
+        "commercial",
+        "internal"
+      ],
+      "status": "draft",
+      "summary": "Bring customer messages into one inbox, draft answers from an approved help center, let people approve them, and turn repeated questions into better docs.\n",
+      "when_to_use": "Teams answering the same questions by email or chat. Not for emergencies, or for medical, legal or financial advice without a qualified person.\n",
+      "parameters": [
+        {
+          "name": "channels",
+          "description": "Email, website chat, WhatsApp or others."
+        },
+        {
+          "name": "service_targets",
+          "description": "Reply times by urgency, and support hours."
+        },
+        {
+          "name": "escalation_rules",
+          "description": "Topics that always go to a person, such as refunds, complaints and security."
+        },
+        {
+          "name": "tone_guide",
+          "description": "How replies should sound, with good examples."
+        }
+      ],
+      "inputs": [
+        "customer messages",
+        "existing help content"
+      ],
+      "outputs": [
+        "answered requests",
+        "improved help center"
+      ],
+      "roles": [
+        {
+          "role": "helpdesk",
+          "why": "One inbox with owners, history and reply times.",
+          "candidates": [
+            "chatwoot/chatwoot",
+            "abhinavxd/libredesk",
+            "zammad/zammad",
+            "freescout-help-desk/freescout"
+          ],
+          "required": true
+        },
+        {
+          "role": "team-wiki",
+          "why": "Internal notes and drafts for the approved answers.",
+          "candidates": [
+            "docmost/docmost",
+            "toeverything/AFFiNE"
+          ]
+        },
+        {
+          "role": "rag-engine",
+          "why": "Finds the right help content for each draft, with its source.",
+          "candidates": [
+            "infiniflow/ragflow",
+            "Mintplex-Labs/anything-llm"
+          ]
+        },
+        {
+          "role": "local-llm-runtime",
+          "why": "Drafts replies without sending customer data to a hosted model.",
+          "candidates": [
+            "ggml-org/llama.cpp",
+            "ollama/ollama"
+          ]
+        },
+        {
+          "role": "workflow-engine",
+          "why": "Connects the inbox to drafting and creates the weekly summary.",
+          "candidates": [
+            "n8n-io/n8n",
+            "huginn/huginn"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "prepare",
+          "name": "Write the first answers",
+          "executor": "human",
+          "roles": [
+            "team-wiki"
+          ],
+          "does": "Answer the 20 most common questions and remove outdated content.",
+          "in": [
+            "existing help content"
+          ],
+          "out": [
+            "approved answers"
+          ]
+        },
+        {
+          "id": "collect",
+          "name": "Collect and route",
+          "executor": "tool",
+          "roles": [
+            "helpdesk"
+          ],
+          "does": "Bring messages into one inbox and use rules to tag, assign and escalate them.",
+          "in": [
+            "customer messages"
+          ],
+          "out": [
+            "routed requests"
+          ]
+        },
+        {
+          "id": "draft",
+          "name": "Draft a reply",
+          "executor": "agent",
+          "roles": [
+            "rag-engine",
+            "local-llm-runtime",
+            "workflow-engine"
+          ],
+          "does": "Draft from approved answers only and link the source. If there is no answer, say so and pass it on.",
+          "in": [
+            "routed requests",
+            "approved answers"
+          ],
+          "out": [
+            "draft replies"
+          ]
+        },
+        {
+          "id": "reply",
+          "name": "Check and send",
+          "executor": "human",
+          "roles": [
+            "helpdesk"
+          ],
+          "does": "Fix or approve the draft, then send it. People handle every escalated topic.",
+          "in": [
+            "draft replies"
+          ],
+          "out": [
+            "answered requests"
+          ]
+        },
+        {
+          "id": "improve",
+          "name": "Improve the answers",
+          "executor": "human",
+          "roles": [
+            "team-wiki"
+          ],
+          "does": "Each week, review repeated questions and rejected drafts, then update the help center.",
+          "in": [
+            "answered requests",
+            "draft replies"
+          ],
+          "out": [
+            "improved help center"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "No AI",
+          "changes": "Use the inbox, saved replies and help center only. Often enough for a small team."
+        },
+        {
+          "name": "Built-in AI",
+          "changes": "Use LibreDesk's own help center and AI assistant instead of separate drafting tools."
+        },
+        {
+          "name": "Automatic answers",
+          "changes": "Send without approval only for low-risk topics whose drafts were rarely changed for a month."
+        }
+      ],
+      "wrapper": {
+        "fit": "none",
+        "sketch": "The helpdesk already has an API and holds the record of each conversation."
+      },
+      "risks": [
+        "Customer messages can contain instructions aimed at the AI; the drafting step must not be able to refund, delete or change accounts",
+        "A confident wrong answer costs more than a slow one",
+        "Messages hold personal data; set how long to keep them",
+        "Chatwoot's enterprise folder needs a paid license",
+        "n8n is for internal use only; use Huginn if you run this for clients"
+      ],
+      "related": [
+        "private-document-ai-service",
+        "meetings-to-actions"
+      ],
+      "notes": "Pick one helpdesk. LibreDesk is light, Zammad suits formal ticketing, FreeScout suits a shared mailbox and Chatwoot suits live chat. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "id": "customer-support-desk"
     },
     {
       "title": "Outbound lead generation pipeline",
@@ -6113,6 +6981,418 @@
       "id": "local-media-studio"
     },
     {
+      "title": "Marketing engine",
+      "domain": "content",
+      "uses": [
+        "commercial",
+        "internal"
+      ],
+      "status": "draft",
+      "summary": "Run steady marketing from one plan: find search demand, prepare pages, emails and social posts, get approval, publish, and use real results to choose what to do next.\n",
+      "when_to_use": "Small teams with a clear offer that need regular marketing. Not for a product nobody has bought yet; talk to customers first.\n",
+      "parameters": [
+        {
+          "name": "offer",
+          "description": "What you sell, to whom, and proof that it works."
+        },
+        {
+          "name": "channels",
+          "description": "Two or three to start, such as search, email and one social network."
+        },
+        {
+          "name": "conversion_goal",
+          "description": "The one action that counts, such as a purchase, form or call."
+        },
+        {
+          "name": "brand_rules",
+          "description": "Tone, claims you can prove and words to avoid."
+        }
+      ],
+      "inputs": [
+        "offer",
+        "brand rules"
+      ],
+      "outputs": [
+        "published campaign",
+        "results review"
+      ],
+      "roles": [
+        {
+          "role": "seo-research",
+          "why": "Finds what people search for and what is wrong with the site.",
+          "candidates": [
+            "every-app/open-seo",
+            "AgriciDaniel/claude-seo"
+          ],
+          "required": true
+        },
+        {
+          "role": "agent-skills",
+          "why": "Adds marketing know-how to the drafting agent.",
+          "candidates": [
+            "coreyhaines31/marketingskills"
+          ]
+        },
+        {
+          "role": "writing-assistant",
+          "why": "Cleans up drafts before review.",
+          "candidates": [
+            "blader/humanizer",
+            "automattic/harper"
+          ]
+        },
+        {
+          "role": "cms",
+          "why": "Publishes pages and articles.",
+          "candidates": [
+            "TryGhost/Ghost",
+            "strapi/strapi"
+          ]
+        },
+        {
+          "role": "marketing-automation",
+          "why": "Sends email sequences to people who agreed to receive them.",
+          "candidates": [
+            "mautic/mautic"
+          ]
+        },
+        {
+          "role": "social-publishing",
+          "why": "Schedules posts and holds them for approval.",
+          "candidates": [
+            "trypostit/trypost"
+          ]
+        },
+        {
+          "role": "web-analytics",
+          "why": "Shows which channel led to the goal.",
+          "candidates": [
+            "umami-software/umami"
+          ],
+          "required": true
+        }
+      ],
+      "steps": [
+        {
+          "id": "measure",
+          "name": "Set up measurement",
+          "executor": "human",
+          "roles": [
+            "web-analytics"
+          ],
+          "does": "Track the one goal and label links by channel before publishing anything.",
+          "in": [
+            "offer"
+          ],
+          "out": [
+            "baseline results"
+          ]
+        },
+        {
+          "id": "research",
+          "name": "Find demand",
+          "executor": "tool",
+          "roles": [
+            "seo-research"
+          ],
+          "does": "List searches that show buying intent and the site problems that hold pages back.",
+          "in": [
+            "offer",
+            "baseline results"
+          ],
+          "out": [
+            "topic list"
+          ]
+        },
+        {
+          "id": "plan",
+          "name": "Choose the campaign",
+          "executor": "human",
+          "does": "Pick one topic, one audience and one goal for the month.",
+          "in": [
+            "topic list"
+          ],
+          "out": [
+            "campaign brief"
+          ]
+        },
+        {
+          "id": "draft",
+          "name": "Draft everything",
+          "executor": "agent",
+          "roles": [
+            "agent-skills",
+            "writing-assistant"
+          ],
+          "does": "Draft the page, emails and posts from the same brief. Mark every claim that needs proof.",
+          "in": [
+            "campaign brief",
+            "brand rules"
+          ],
+          "out": [
+            "campaign drafts"
+          ]
+        },
+        {
+          "id": "approve",
+          "name": "Approve",
+          "executor": "human",
+          "does": "Check facts, claims, tone and links. Remove anything you can't prove.",
+          "in": [
+            "campaign drafts"
+          ],
+          "out": [
+            "approved campaign"
+          ]
+        },
+        {
+          "id": "publish",
+          "name": "Publish",
+          "executor": "tool",
+          "roles": [
+            "cms",
+            "marketing-automation",
+            "social-publishing"
+          ],
+          "does": "Publish the page and schedule emails and posts with labelled links.",
+          "in": [
+            "approved campaign"
+          ],
+          "out": [
+            "published campaign"
+          ]
+        },
+        {
+          "id": "learn",
+          "name": "Review results",
+          "executor": "human",
+          "roles": [
+            "web-analytics"
+          ],
+          "does": "Compare with the baseline after two to four weeks. Repeat, change or stop.",
+          "in": [
+            "published campaign",
+            "baseline results"
+          ],
+          "out": [
+            "results review"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "Search only",
+          "changes": "Use SEO research, a CMS and analytics. Slowest to work, least to maintain."
+        },
+        {
+          "name": "Agency",
+          "changes": "Keep each client's accounts and data separate, and require client approval in the scheduler."
+        }
+      ],
+      "wrapper": {
+        "fit": "none",
+        "sketch": "TryPost already offers MCP and an API; the campaign brief ties the rest together."
+      },
+      "risks": [
+        "Bulk AI content can hurt search ranking and trust; publish less and check more",
+        "Marketing email needs consent and an unsubscribe link in many countries",
+        "Social networks can restrict automated accounts",
+        "Claude SEO is made for Claude Code"
+      ],
+      "related": [
+        "content-research-to-publish",
+        "lead-generation-pipeline",
+        "business-reporting"
+      ],
+      "notes": "content-research-to-publish covers making one good article; this covers running and measuring campaigns. TryPost is small and new. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "id": "marketing-engine"
+    },
+    {
+      "title": "Meetings to actions",
+      "domain": "business",
+      "uses": [
+        "commercial",
+        "internal",
+        "personal"
+      ],
+      "status": "draft",
+      "summary": "Record a meeting with consent, turn it into decisions and tasks with owners and dates, have a person confirm them, and follow up until they're done.\n",
+      "when_to_use": "Teams that leave meetings unsure who does what. Not for meetings where recording is banned or where notes could cause legal problems.\n",
+      "parameters": [
+        {
+          "name": "consent_rule",
+          "description": "How people are told about recording and how they can refuse."
+        },
+        {
+          "name": "retention",
+          "description": "How long to keep audio, transcripts and notes."
+        },
+        {
+          "name": "note_template",
+          "description": "The sections you want, such as decisions, tasks, risks and open questions."
+        }
+      ],
+      "inputs": [
+        "agenda",
+        "meeting audio"
+      ],
+      "outputs": [
+        "tracked tasks",
+        "decision notes"
+      ],
+      "roles": [
+        {
+          "role": "meeting-recorder",
+          "why": "Captures and transcribes the call, either on your computer or with a bot.",
+          "candidates": [
+            "Zackriya-Solutions/meetily",
+            "fastrepl/anarlog",
+            "Vexa-ai/vexa"
+          ],
+          "required": true
+        },
+        {
+          "role": "local-llm-runtime",
+          "why": "Summarizes private meetings without a hosted model.",
+          "candidates": [
+            "ggml-org/llama.cpp",
+            "ollama/ollama"
+          ]
+        },
+        {
+          "role": "project-management",
+          "why": "Gives each task an owner, a date and a status.",
+          "candidates": [
+            "makeplane/plane"
+          ],
+          "required": true
+        },
+        {
+          "role": "team-wiki",
+          "why": "Keeps decisions where people can find them.",
+          "candidates": [
+            "docmost/docmost",
+            "toeverything/AFFiNE",
+            "lfnovo/open-notebook"
+          ]
+        },
+        {
+          "role": "workflow-engine",
+          "why": "Creates tasks after approval and sends reminders.",
+          "candidates": [
+            "n8n-io/n8n",
+            "huginn/huginn"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "prepare",
+          "name": "Set the agenda",
+          "executor": "human",
+          "does": "Write the decisions needed and tell everyone if the meeting will be recorded.",
+          "in": [
+            "agenda"
+          ],
+          "out": [
+            "agreed agenda"
+          ]
+        },
+        {
+          "id": "record",
+          "name": "Record and transcribe",
+          "executor": "tool",
+          "roles": [
+            "meeting-recorder"
+          ],
+          "does": "Transcribe the call with speaker names where possible. Stop if anyone refuses.",
+          "in": [
+            "meeting audio",
+            "agreed agenda"
+          ],
+          "out": [
+            "transcript"
+          ]
+        },
+        {
+          "id": "extract",
+          "name": "Find decisions and tasks",
+          "executor": "agent",
+          "roles": [
+            "local-llm-runtime"
+          ],
+          "does": "List decisions, tasks, owners and dates, each with the quote it came from. Mark missing owners as unknown.",
+          "in": [
+            "transcript",
+            "agreed agenda"
+          ],
+          "out": [
+            "draft notes"
+          ]
+        },
+        {
+          "id": "confirm",
+          "name": "Confirm",
+          "executor": "human",
+          "does": "Correct names, dates and anything private, then approve the notes.",
+          "in": [
+            "draft notes"
+          ],
+          "out": [
+            "approved notes"
+          ]
+        },
+        {
+          "id": "publish",
+          "name": "Create tasks",
+          "executor": "tool",
+          "roles": [
+            "project-management",
+            "team-wiki",
+            "workflow-engine"
+          ],
+          "does": "Add tasks to the board and save the decisions, both linked to the notes.",
+          "in": [
+            "approved notes"
+          ],
+          "out": [
+            "tracked tasks",
+            "decision notes"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "No bot in the call",
+          "changes": "Use Meetily or anarlog on your own computer. Best for private meetings."
+        },
+        {
+          "name": "Whole team",
+          "changes": "Use a self-hosted Vexa so transcripts for Meet, Teams and Zoom arrive in one place."
+        },
+        {
+          "name": "Voice memos",
+          "changes": "Skip the recorder and transcribe a memo with whisper.cpp."
+        }
+      ],
+      "wrapper": {
+        "fit": "none",
+        "sketch": "The recorder and the task board already have what's needed; the approved notes are the handover."
+      },
+      "risks": [
+        "Recording without consent is illegal in many places",
+        "Transcripts mix up names, numbers and speakers, so tasks need a person's approval",
+        "A leaked transcript is worse than a lost one; delete audio on schedule",
+        "n8n is for internal use only"
+      ],
+      "related": [
+        "customer-support-desk",
+        "ai-leadership-team"
+      ],
+      "notes": "Start with one weekly meeting and create the tasks by hand. anarlog's Windows and Linux builds are beta. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "id": "meetings-to-actions"
+    },
+    {
       "title": "Opportunity scan and validation",
       "domain": "research",
       "uses": [
@@ -6570,6 +7850,443 @@
       ],
       "notes": "The evaluation step is the product: the accuracy report is what the client pays for confidence in. Keep the question set and reuse it on every update.\n",
       "id": "private-document-ai-service"
+    },
+    {
+      "title": "Private office",
+      "domain": "business",
+      "uses": [
+        "commercial",
+        "internal",
+        "personal"
+      ],
+      "status": "draft",
+      "summary": "Replace common office subscriptions with tools you host: passwords, files, documents, notes, projects, photos and remote help, with backups that have been tested.\n",
+      "when_to_use": "Small teams or homes that want control of their data and have someone to look after a server. Not for teams with nobody to handle updates and backups.\n",
+      "parameters": [
+        {
+          "name": "people",
+          "description": "How many users and what each may access."
+        },
+        {
+          "name": "services",
+          "description": "Which subscriptions to replace first."
+        },
+        {
+          "name": "recovery_target",
+          "description": "How much data you can lose and how long you can be offline."
+        }
+      ],
+      "inputs": [
+        "current subscriptions",
+        "server"
+      ],
+      "outputs": [
+        "running office tools",
+        "tested backup"
+      ],
+      "roles": [
+        {
+          "role": "deploy-platform",
+          "why": "Installs and updates the services in one place.",
+          "candidates": [
+            "coollabsio/coolify"
+          ]
+        },
+        {
+          "role": "password-manager",
+          "why": "Shared and private passwords.",
+          "candidates": [
+            "dani-garcia/vaultwarden"
+          ],
+          "required": true
+        },
+        {
+          "role": "file-sync",
+          "why": "Keeps files the same across devices and copies backups elsewhere.",
+          "candidates": [
+            "syncthing/syncthing",
+            "rclone/rclone"
+          ],
+          "required": true
+        },
+        {
+          "role": "team-wiki",
+          "why": "Shared documents and notes.",
+          "candidates": [
+            "docmost/docmost",
+            "toeverything/AFFiNE",
+            "usememos/memos"
+          ]
+        },
+        {
+          "role": "project-management",
+          "why": "Shared tasks.",
+          "candidates": [
+            "makeplane/plane"
+          ]
+        },
+        {
+          "role": "media-library",
+          "why": "Photos and videos.",
+          "candidates": [
+            "immich-app/immich"
+          ]
+        },
+        {
+          "role": "remote-access",
+          "why": "Helps people with their computers from anywhere.",
+          "candidates": [
+            "rustdesk/rustdesk"
+          ]
+        },
+        {
+          "role": "uptime-monitoring",
+          "why": "Warns you when a service stops.",
+          "candidates": [
+            "louislam/uptime-kuma"
+          ],
+          "required": true
+        }
+      ],
+      "steps": [
+        {
+          "id": "choose",
+          "name": "Choose what to move",
+          "executor": "human",
+          "does": "List each subscription, its cost, its data and how to export it. Start with two.",
+          "in": [
+            "current subscriptions"
+          ],
+          "out": [
+            "move plan"
+          ]
+        },
+        {
+          "id": "base",
+          "name": "Prepare the server",
+          "executor": "human",
+          "roles": [
+            "deploy-platform"
+          ],
+          "does": "Set up updates, HTTPS, a private network and separate admin accounts.",
+          "in": [
+            "server",
+            "move plan"
+          ],
+          "out": [
+            "prepared server"
+          ]
+        },
+        {
+          "id": "install",
+          "name": "Install the tools",
+          "executor": "tool",
+          "roles": [
+            "password-manager",
+            "team-wiki",
+            "project-management",
+            "media-library",
+            "remote-access"
+          ],
+          "does": "Install only the chosen services at fixed versions and turn off open sign-up.",
+          "in": [
+            "prepared server",
+            "move plan"
+          ],
+          "out": [
+            "installed tools"
+          ]
+        },
+        {
+          "id": "backup",
+          "name": "Back up and restore",
+          "executor": "human",
+          "roles": [
+            "file-sync",
+            "uptime-monitoring"
+          ],
+          "does": "Keep an encrypted copy elsewhere, restore it on another machine and turn on alerts.",
+          "in": [
+            "installed tools"
+          ],
+          "out": [
+            "tested backup"
+          ]
+        },
+        {
+          "id": "move",
+          "name": "Move people",
+          "executor": "human",
+          "does": "Import the data, run both systems for two weeks, then cancel the subscription.",
+          "in": [
+            "installed tools",
+            "tested backup"
+          ],
+          "out": [
+            "running office tools"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "Personal",
+          "changes": "Passwords, file sync and photos only."
+        },
+        {
+          "name": "Managed for clients",
+          "changes": "One separate server per client, with updates and restore tests in the contract."
+        }
+      ],
+      "wrapper": {
+        "fit": "none",
+        "sketch": "Coolify already manages the services."
+      },
+      "risks": [
+        "File sync is not a backup; a deletion is copied everywhere",
+        "Losing the password server's backup can lock everyone out",
+        "You become responsible for updates and outages",
+        "Remote access tools are a target for attackers; limit who can connect",
+        "Docmost and AFFiNE have paid parts with separate licenses"
+      ],
+      "related": [
+        "self-hosted-saas-foundation"
+      ],
+      "notes": "Email is left out on purpose because running a mail server is much harder. Vaultwarden is unofficial but works with Bitwarden apps. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "id": "private-office"
+    },
+    {
+      "title": "Quote to cash",
+      "domain": "business",
+      "uses": [
+        "commercial",
+        "internal"
+      ],
+      "status": "draft",
+      "summary": "Take a won conversation all the way to money in the bank: write the quote, get it signed, track the work, send the invoice, chase payment and keep the books, without retyping the same details at each step.\n",
+      "when_to_use": "Service businesses and small teams that quote, deliver and invoice. Not for shops with instant checkout, payroll, or filing taxes.\n",
+      "parameters": [
+        {
+          "name": "price_list",
+          "description": "Offers, prices, hourly rates and what each includes."
+        },
+        {
+          "name": "contract_template",
+          "description": "Terms checked by a professional, with fields for the client and scope."
+        },
+        {
+          "name": "billing_rules",
+          "description": "Deposit, milestones, payment terms, taxes and late reminders."
+        },
+        {
+          "name": "approval_limit",
+          "description": "The amount or discount above which someone must approve."
+        }
+      ],
+      "inputs": [
+        "client request",
+        "price list",
+        "contract template"
+      ],
+      "outputs": [
+        "paid invoice",
+        "clean books"
+      ],
+      "roles": [
+        {
+          "role": "crm",
+          "why": "Holds the client, the deal and its stage.",
+          "candidates": [
+            "twentyhq/twenty",
+            "odoo/odoo"
+          ],
+          "required": true
+        },
+        {
+          "role": "e-signature",
+          "why": "Sends the agreement and keeps the signed copy.",
+          "candidates": [
+            "docusealco/docuseal",
+            "documenso/documenso"
+          ],
+          "required": true
+        },
+        {
+          "role": "time-tracking",
+          "why": "Records billable hours for work that isn't a fixed price.",
+          "candidates": [
+            "kimai/kimai"
+          ]
+        },
+        {
+          "role": "accounting",
+          "why": "Creates invoices, records payments and keeps the books.",
+          "candidates": [
+            "bigcapitalhq/bigcapital",
+            "frappe/erpnext",
+            "odoo/odoo"
+          ],
+          "required": true
+        },
+        {
+          "role": "document-parser",
+          "why": "Turns receipts and supplier bills into records to check.",
+          "candidates": [
+            "vas3k/TaxHacker"
+          ]
+        },
+        {
+          "role": "workflow-engine",
+          "why": "Passes details between tools and sends reminders.",
+          "candidates": [
+            "n8n-io/n8n",
+            "huginn/huginn"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "quote",
+          "name": "Write the quote",
+          "executor": "human",
+          "roles": [
+            "crm"
+          ],
+          "does": "Turn the request into scope, price and dates using the price list. Get approval above the limit.",
+          "in": [
+            "client request",
+            "price list"
+          ],
+          "out": [
+            "approved quote"
+          ]
+        },
+        {
+          "id": "sign",
+          "name": "Get it signed",
+          "executor": "tool",
+          "roles": [
+            "e-signature"
+          ],
+          "does": "Fill the contract template from the quote, send it and store the signed copy.",
+          "in": [
+            "approved quote",
+            "contract template"
+          ],
+          "out": [
+            "signed agreement"
+          ]
+        },
+        {
+          "id": "deliver",
+          "name": "Deliver and track",
+          "executor": "human",
+          "roles": [
+            "time-tracking"
+          ],
+          "does": "Do the work and record hours or finished milestones against the agreement.",
+          "in": [
+            "signed agreement"
+          ],
+          "out": [
+            "billable work"
+          ]
+        },
+        {
+          "id": "invoice",
+          "name": "Draft the invoice",
+          "executor": "tool",
+          "roles": [
+            "accounting",
+            "workflow-engine"
+          ],
+          "does": "Create a draft from the agreement and billable work. Flag anything outside the signed scope.",
+          "in": [
+            "signed agreement",
+            "billable work"
+          ],
+          "out": [
+            "draft invoice"
+          ]
+        },
+        {
+          "id": "send",
+          "name": "Check and send",
+          "executor": "human",
+          "roles": [
+            "accounting"
+          ],
+          "does": "Check the amount, tax and client details, then send.",
+          "in": [
+            "draft invoice"
+          ],
+          "out": [
+            "sent invoice"
+          ]
+        },
+        {
+          "id": "collect",
+          "name": "Collect payment",
+          "executor": "tool",
+          "roles": [
+            "accounting",
+            "workflow-engine"
+          ],
+          "does": "Match payments to invoices and send polite reminders. Pass disputes to a person.",
+          "in": [
+            "sent invoice"
+          ],
+          "out": [
+            "paid invoice"
+          ]
+        },
+        {
+          "id": "close",
+          "name": "Close the month",
+          "executor": "human",
+          "roles": [
+            "accounting",
+            "document-parser"
+          ],
+          "does": "Check captured receipts, match the bank statement and review unpaid invoices.",
+          "in": [
+            "paid invoice"
+          ],
+          "out": [
+            "clean books"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "One system",
+          "changes": "Use ERPNext or Odoo for clients, invoices and books. Fewer connections, but more to set up."
+        },
+        {
+          "name": "Fixed price only",
+          "changes": "Drop time tracking and invoice by milestone."
+        },
+        {
+          "name": "Receipts only",
+          "changes": "Use TaxHacker and accounting to clean up bookkeeping, and skip the sales steps."
+        }
+      ],
+      "wrapper": {
+        "fit": "none",
+        "sketch": "The workflow engine already moves data between the tools; accounting stays the record of truth."
+      },
+      "risks": [
+        "Tax, invoice and e-signature rules differ by country; check them with a professional",
+        "AI reads receipts wrong sometimes, so a person must check them before they reach the books",
+        "Retries can create duplicate invoices; use the agreement number as a unique key",
+        "n8n is for internal use only; use Huginn or built-in automations in a service sold to clients",
+        "TaxHacker describes itself as early in development"
+      ],
+      "related": [
+        "lead-generation-pipeline",
+        "business-reporting"
+      ],
+      "notes": "Start with signing and accounting, then connect the rest. No online payment tool is in the catalog, so collecting card payments is a gap. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "id": "quote-to-cash"
     },
     {
       "title": "Repo scout mini-bot",
@@ -7050,6 +8767,259 @@
       ],
       "notes": "Identity gap filled 2026-12-18: Zitadel and Keycloak are in the catalog and listed as candidates. Supabase Auth covers simple cases (see variant).\n",
       "id": "self-hosted-saas-foundation"
+    },
+    {
+      "title": "Software delivery with coding agents",
+      "domain": "software",
+      "uses": [
+        "commercial",
+        "internal",
+        "personal"
+      ],
+      "status": "draft",
+      "summary": "Move a change from idea to release with coding agents: agree a short spec, build in an isolated copy, test it, have a separate agent review it, and let a person approve the merge and release.\n",
+      "when_to_use": "Teams with a repository, tests and someone able to review code. Not for people who can't judge the result, or for untested critical systems.\n",
+      "parameters": [
+        {
+          "name": "repository_rules",
+          "description": "Commands to build and test, code style and files agents must not touch."
+        },
+        {
+          "name": "risk_levels",
+          "description": "What counts as low, medium or high risk, and who approves each."
+        },
+        {
+          "name": "model_policy",
+          "description": "Which code may go to a hosted model and which must stay local."
+        },
+        {
+          "name": "budget",
+          "description": "Limits on time, tokens and repair attempts per task."
+        }
+      ],
+      "inputs": [
+        "change request",
+        "repository"
+      ],
+      "outputs": [
+        "released change",
+        "change record"
+      ],
+      "roles": [
+        {
+          "role": "spec-planning",
+          "why": "Turns a request into a spec and tasks both people and agents can follow.",
+          "candidates": [
+            "Fission-AI/OpenSpec",
+            "github/spec-kit",
+            "bmad-code-org/BMAD-METHOD"
+          ],
+          "required": true
+        },
+        {
+          "role": "coding-agent",
+          "why": "Writes the change and its tests.",
+          "candidates": [
+            "anomalyco/opencode",
+            "openai/codex",
+            "aaif-goose/goose",
+            "cline/cline",
+            "OpenHands/OpenHands"
+          ],
+          "required": true
+        },
+        {
+          "role": "agent-orchestration",
+          "why": "Runs write, review and repair steps in a fixed order, or several tasks at once.",
+          "candidates": [
+            "the-open-engine/zeroshot",
+            "stablyai/orca",
+            "multica-ai/multica"
+          ]
+        },
+        {
+          "role": "code-review",
+          "why": "Checks the change with fresh eyes before a person does.",
+          "candidates": [
+            "openqodex/openqodex",
+            "alibaba/open-code-review"
+          ],
+          "required": true
+        },
+        {
+          "role": "browser-automation",
+          "why": "Tests real user journeys in a browser.",
+          "candidates": [
+            "microsoft/playwright",
+            "ChromeDevTools/chrome-devtools-mcp",
+            "vercel-labs/agent-browser"
+          ]
+        },
+        {
+          "role": "agent-memory",
+          "why": "Helps agents find their way in a large codebase.",
+          "candidates": [
+            "colbymchenry/codegraph",
+            "DeusData/codebase-memory-mcp"
+          ]
+        },
+        {
+          "role": "local-llm-runtime",
+          "why": "Keeps private code on your own hardware.",
+          "candidates": [
+            "ggml-org/llama.cpp",
+            "vllm-project/vllm",
+            "ollama/ollama"
+          ]
+        },
+        {
+          "role": "git-hosting",
+          "why": "Holds branches, pull requests and automated checks.",
+          "candidates": [
+            "go-gitea/gitea"
+          ]
+        },
+        {
+          "role": "deploy-platform",
+          "why": "Releases the change and makes going back easy.",
+          "candidates": [
+            "coollabsio/coolify"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "spec",
+          "name": "Agree the spec",
+          "executor": "human",
+          "roles": [
+            "spec-planning"
+          ],
+          "does": "Write the goal, limits and acceptance tests. Split anything too large to review in one sitting.",
+          "in": [
+            "change request",
+            "repository"
+          ],
+          "out": [
+            "approved spec"
+          ]
+        },
+        {
+          "id": "build",
+          "name": "Build in isolation",
+          "executor": "agent",
+          "roles": [
+            "coding-agent",
+            "agent-orchestration",
+            "agent-memory",
+            "local-llm-runtime"
+          ],
+          "does": "Work on a separate branch or worktree without production secrets. Stop at the budget and report.",
+          "in": [
+            "approved spec",
+            "repository"
+          ],
+          "out": [
+            "proposed change"
+          ]
+        },
+        {
+          "id": "test",
+          "name": "Run the checks",
+          "executor": "tool",
+          "roles": [
+            "browser-automation",
+            "git-hosting"
+          ],
+          "does": "Run the build, tests and main user journeys outside the agent, so it can't mark its own work as passed.",
+          "in": [
+            "proposed change"
+          ],
+          "out": [
+            "test results"
+          ]
+        },
+        {
+          "id": "review",
+          "name": "Independent review",
+          "executor": "agent",
+          "roles": [
+            "code-review"
+          ],
+          "does": "A different session, ideally a different model, compares the change with the spec and reports evidence.",
+          "in": [
+            "proposed change",
+            "approved spec",
+            "test results"
+          ],
+          "out": [
+            "review findings"
+          ]
+        },
+        {
+          "id": "approve",
+          "name": "Approve",
+          "executor": "human",
+          "roles": [
+            "git-hosting"
+          ],
+          "does": "Read the change, tests and findings. Send it back or merge it. Watch for tests that were weakened.",
+          "in": [
+            "proposed change",
+            "test results",
+            "review findings"
+          ],
+          "out": [
+            "merged change"
+          ]
+        },
+        {
+          "id": "release",
+          "name": "Release and record",
+          "executor": "human",
+          "roles": [
+            "deploy-platform"
+          ],
+          "does": "Release, check it works, and note what the agents missed so the rules improve.",
+          "in": [
+            "merged change"
+          ],
+          "out": [
+            "released change",
+            "change record"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "Solo developer",
+          "changes": "One spec, one agent and one reviewer. Skip orchestration."
+        },
+        {
+          "name": "Private code",
+          "changes": "Use a local model for every step, with smaller tasks and closer review."
+        },
+        {
+          "name": "Several agents",
+          "changes": "Give each task its own worktree. Only run tasks together when they touch different files."
+        }
+      ],
+      "wrapper": {
+        "fit": "none",
+        "sketch": "Zeroshot already covers the fixed write, review and repair loop."
+      },
+      "risks": [
+        "Agents often claim success when bugs remain, so tests must run outside the agent",
+        "Instructions hidden in issues, web pages or packages can mislead an agent",
+        "Agents can change tests to make them pass",
+        "Multica needs a commercial license if you host it for others or embed it in a product"
+      ],
+      "related": [
+        "app-security-check",
+        "self-hosted-saas-foundation"
+      ],
+      "notes": "OpenSpec calls itself lighter than Spec Kit; start with one, not both. Good tests matter more than more agents. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "id": "software-delivery-with-agents"
     }
   ],
   "sources": [

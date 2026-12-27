@@ -8,10 +8,12 @@ projects:
     replaces: [Calendly]
   - name: Chatwoot
     repo: chatwoot/chatwoot
+    capabilities: [helpdesk]
     replaces: [Intercom]
     notes: "License: MIT, commercial use OK, except enterprise/ (paid license needed in production) (checked 2026-12-26)"
   - name: Paperclip
     repo: paperclipai/paperclip
+    capabilities: [agent-orchestration]
     purpose: AI agent management
   - name: CRM
     repo: trycompai/crm
@@ -22,9 +24,11 @@ projects:
     purpose: Local file sharing
   - name: Open Notebook
     repo: lfnovo/open-notebook
+    capabilities: [team-wiki]
     purpose: AI knowledge management
   - name: Meetily
     repo: Zackriya-Solutions/meetily
+    capabilities: [meeting-recorder]
     replaces: [Otter.ai]
   - name: Stalwart
     repo: stalwartlabs/stalwart
@@ -62,6 +66,7 @@ projects:
     notes: "License: None found (a list, not software). Fine to read and link; ask before copying its content (checked 2026-12-26)"
   - name: AFFiNE
     repo: toeverything/AFFiNE
+    capabilities: [team-wiki]
     replaces: [Notion, Miro]
     purpose: "Docs, whiteboard and database workspace"
     tags: [notes, whiteboard]
@@ -71,6 +76,7 @@ projects:
     notes: "License: MIT for the Community Edition, commercial use OK. Backend parts outside the Community Edition need a paid Enterprise license in production (checked 2026-12-26)"
   - name: Plane
     repo: makeplane/plane
+    capabilities: [project-management]
     replaces: [Jira, Linear]
     purpose: "Project management"
     tags: [project-management, self-hosted]
@@ -90,6 +96,7 @@ projects:
     notes: "License: AGPLv3. Commercial use OK; if you modify it and let others use it over a network, you must offer them your source. Apps built on its APIs are exempt. Files marked @license Enterprise need a commercial license (checked 2026-12-26)"
   - name: Odoo
     repo: odoo/odoo
+    capabilities: [crm, accounting]
     replaces: [SAP, NetSuite]
     purpose: "ERP and business apps suite"
     tags: [erp, self-hosted]
@@ -127,6 +134,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Memos
     repo: usememos/memos
+    capabilities: [team-wiki]
     purpose: "Self-hosted quick notes"
     tags: [notes, self-hosted]
     status: idea
@@ -215,6 +223,7 @@ projects:
     notes: "README and default sources lean Chinese; add your own RSS feeds and searches"
   - name: Libredesk
     repo: abhinavxd/libredesk
+    capabilities: [helpdesk]
     replaces: [Intercom, Zendesk]
     purpose: "Lightweight customer support desk for email, live chat and WhatsApp"
     tags: [support, self-hosted]
@@ -224,6 +233,7 @@ projects:
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Has a help center and an AI assistant that hands over to people"
   - name: Zammad
     repo: zammad/zammad
+    capabilities: [helpdesk]
     replaces: [Zendesk]
     purpose: "Full helpdesk and ticketing system"
     tags: [support, self-hosted]
@@ -233,6 +243,7 @@ projects:
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: FreeScout
     repo: freescout-help-desk/freescout
+    capabilities: [helpdesk]
     replaces: [Help Scout, Zendesk]
     purpose: "Shared mailbox and help desk"
     tags: [support, self-hosted]
@@ -242,6 +253,7 @@ projects:
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: anarlog
     repo: fastrepl/anarlog
+    capabilities: [meeting-recorder]
     replaces: [Granola]
     purpose: "Local-first AI notepad for private meetings, no bot"
     tags: [meetings, local]
@@ -251,6 +263,7 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-27). Windows and Linux builds are beta; can summarize with a local model. Tell people you're recording"
   - name: Vexa
     repo: Vexa-ai/vexa
+    capabilities: [meeting-recorder]
     purpose: "Meeting bots and live transcripts for Meet, Teams and Zoom through an API"
     tags: [meetings, api, self-hosted]
     status: idea
@@ -259,6 +272,7 @@ projects:
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Tell people a bot is recording"
   - name: WrenAI
     repo: Canner/WrenAI
+    capabilities: [metrics-layer]
     purpose: "Lets agents query business data through agreed metric definitions"
     tags: [bi, analytics, agents]
     status: idea
@@ -267,6 +281,7 @@ projects:
     notes: "License: mixed by folder (Apache-2.0, AGPL-3.0, CC-BY-4.0); check the folder you use (checked 2026-12-27). The engine is Apache-2.0; hosted and enterprise features are paid"
   - name: Evidence
     repo: evidence-dev/evidence
+    capabilities: [business-intelligence]
     purpose: "Business reports written in SQL and Markdown"
     tags: [bi, analytics]
     status: idea
@@ -275,6 +290,7 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: DocuSeal
     repo: docusealco/docuseal
+    capabilities: [e-signature]
     replaces: [DocuSign]
     purpose: "Fill and sign documents"
     tags: [documents, self-hosted]
@@ -284,6 +300,7 @@ projects:
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: Documenso
     repo: documenso/documenso
+    capabilities: [e-signature]
     replaces: [DocuSign]
     purpose: "Document signing"
     tags: [documents, self-hosted]
@@ -293,6 +310,7 @@ projects:
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: ERPNext
     repo: frappe/erpnext
+    capabilities: [accounting]
     replaces: [SAP, NetSuite]
     purpose: "Accounting, orders, stock and operations in one system"
     tags: [erp, self-hosted]
@@ -302,6 +320,7 @@ projects:
     notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)"
   - name: Bigcapital
     repo: bigcapitalhq/bigcapital
+    capabilities: [accounting]
     replaces: [QuickBooks, Xero]
     purpose: "Accounting and inventory for small businesses"
     tags: [accounting, self-hosted]
@@ -311,6 +330,7 @@ projects:
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Enterprise features need a separate license"
   - name: TaxHacker
     repo: vas3k/TaxHacker
+    capabilities: [document-parser]
     purpose: "Extracts receipts and invoices into bookkeeping records with AI"
     tags: [accounting, ai, self-hosted]
     status: idea
@@ -319,6 +339,7 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-27). README says early development, use at your own risk"
   - name: Kimai
     repo: kimai/kimai
+    capabilities: [time-tracking]
     replaces: [Toggl Track, Harvest]
     purpose: "Time tracking with invoicing and exports"
     tags: [time-tracking, self-hosted]
@@ -328,6 +349,7 @@ projects:
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: Mautic
     repo: mautic/mautic
+    capabilities: [marketing-automation]
     replaces: [HubSpot]
     purpose: "Marketing automation: email campaigns, segments and lead nurturing"
     tags: [marketing, self-hosted]
@@ -337,6 +359,7 @@ projects:
     notes: "License: GPL-3.0 or later, commercial use OK (checked 2026-12-27)"
   - name: TryPost
     repo: trypostit/trypost
+    capabilities: [social-publishing]
     replaces: [Buffer, Hootsuite]
     purpose: "Social media scheduler for people and agents, with approvals"
     tags: [marketing, social, self-hosted]
@@ -346,6 +369,7 @@ projects:
     notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Self-hosted version has every feature; smaller, newer project"
   - name: Umami
     repo: umami-software/umami
+    capabilities: [web-analytics]
     replaces: [Google Analytics]
     purpose: "Privacy-first web and product analytics"
     tags: [analytics, self-hosted]
@@ -355,6 +379,7 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Docmost
     repo: docmost/docmost
+    capabilities: [team-wiki]
     replaces: [Confluence, Notion]
     purpose: "Team wiki and documentation"
     tags: [docs, self-hosted]

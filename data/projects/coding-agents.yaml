@@ -54,6 +54,7 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Orca
     repo: stablyai/orca
+    capabilities: [agent-orchestration]
     purpose: Run fleets of coding-agent bots from Slack, GitHub, phone
     tags: [agents, orchestration]
     status: idea
@@ -78,6 +79,7 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Spec Kit
     repo: github/spec-kit
+    capabilities: [spec-planning]
     purpose: Spec-driven development toolkit for agents
     tags: [agents, coding]
     status: idea
@@ -140,6 +142,7 @@ projects:
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Multica
     repo: multica-ai/multica
+    capabilities: [agent-orchestration]
     limits: {commercial: "hosting or embedding needs a commercial license"}
     purpose: "Team workspace for coding agents"
     tags: [agents, orchestration]
@@ -157,7 +160,7 @@ projects:
     notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Unofficial client"
   - name: Open Code Review
     repo: alibaba/open-code-review
-    capabilities: [coding-agent]
+    capabilities: [coding-agent, code-review]
     purpose: "AI code review"
     tags: [agents, coding, review]
     status: idea
@@ -166,6 +169,7 @@ projects:
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: OpenSpec
     repo: Fission-AI/OpenSpec
+    capabilities: [spec-planning]
     purpose: "Spec-driven development for coding agents"
     tags: [agents, coding]
     status: idea
@@ -174,6 +178,7 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: BMAD Method
     repo: bmad-code-org/BMAD-METHOD
+    capabilities: [spec-planning]
     purpose: "Agile AI-driven development method"
     tags: [agents, coding]
     status: idea
@@ -182,6 +187,7 @@ projects:
     notes: "License: MIT, commercial use OK. BMad names are trademarks (checked 2026-12-26)"
   - name: OpenQodex
     repo: openqodex/openqodex
+    capabilities: [code-review]
     replaces: [CodeRabbit, Greptile]
     purpose: "AI code review with your choice of model"
     tags: [coding, code-review]
@@ -191,6 +197,7 @@ projects:
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). New project (October 2026)"
   - name: Zeroshot
     repo: the-open-engine/zeroshot
+    capabilities: [agent-orchestration]
     purpose: "Runs coding agents through enforced write, review and repair steps"
     tags: [coding, agents, workflow]
     status: idea

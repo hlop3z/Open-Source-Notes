@@ -1,0 +1,95 @@
+title: Customer support desk
+domain: business
+uses: [commercial, internal]
+status: draft
+summary: >
+  Bring customer messages into one inbox, draft answers from an approved help
+  center, let people approve them, and turn repeated questions into better docs.
+when_to_use: >
+  Teams answering the same questions by email or chat. Not for emergencies, or
+  for medical, legal or financial advice without a qualified person.
+parameters:
+  - name: channels
+    description: Email, website chat, WhatsApp or others.
+  - name: service_targets
+    description: Reply times by urgency, and support hours.
+  - name: escalation_rules
+    description: Topics that always go to a person, such as refunds, complaints and security.
+  - name: tone_guide
+    description: How replies should sound, with good examples.
+inputs: [customer messages, existing help content]
+outputs: [answered requests, improved help center]
+roles:
+  - role: helpdesk
+    why: One inbox with owners, history and reply times.
+    candidates: [chatwoot/chatwoot, abhinavxd/libredesk, zammad/zammad, freescout-help-desk/freescout]
+    required: true
+  - role: team-wiki
+    why: Internal notes and drafts for the approved answers.
+    candidates: [docmost/docmost, toeverything/AFFiNE]
+  - role: rag-engine
+    why: Finds the right help content for each draft, with its source.
+    candidates: [infiniflow/ragflow, Mintplex-Labs/anything-llm]
+  - role: local-llm-runtime
+    why: Drafts replies without sending customer data to a hosted model.
+    candidates: [ggml-org/llama.cpp, ollama/ollama]
+  - role: workflow-engine
+    why: Connects the inbox to drafting and creates the weekly summary.
+    candidates: [n8n-io/n8n, huginn/huginn]
+steps:
+  - id: prepare
+    name: Write the first answers
+    executor: human
+    roles: [team-wiki]
+    does: Answer the 20 most common questions and remove outdated content.
+    in: [existing help content]
+    out: [approved answers]
+  - id: collect
+    name: Collect and route
+    executor: tool
+    roles: [helpdesk]
+    does: Bring messages into one inbox and use rules to tag, assign and escalate them.
+    in: [customer messages]
+    out: [routed requests]
+  - id: draft
+    name: Draft a reply
+    executor: agent
+    roles: [rag-engine, local-llm-runtime, workflow-engine]
+    does: Draft from approved answers only and link the source. If there is no answer, say so and pass it on.
+    in: [routed requests, approved answers]
+    out: [draft replies]
+  - id: reply
+    name: Check and send
+    executor: human
+    roles: [helpdesk]
+    does: Fix or approve the draft, then send it. People handle every escalated topic.
+    in: [draft replies]
+    out: [answered requests]
+  - id: improve
+    name: Improve the answers
+    executor: human
+    roles: [team-wiki]
+    does: Each week, review repeated questions and rejected drafts, then update the help center.
+    in: [answered requests, draft replies]
+    out: [improved help center]
+variants:
+  - name: No AI
+    changes: Use the inbox, saved replies and help center only. Often enough for a small team.
+  - name: Built-in AI
+    changes: Use LibreDesk's own help center and AI assistant instead of separate drafting tools.
+  - name: Automatic answers
+    changes: Send without approval only for low-risk topics whose drafts were rarely changed for a month.
+wrapper:
+  fit: none
+  sketch: The helpdesk already has an API and holds the record of each conversation.
+risks:
+  - Customer messages can contain instructions aimed at the AI; the drafting step must not be able to refund, delete or change accounts
+  - A confident wrong answer costs more than a slow one
+  - Messages hold personal data; set how long to keep them
+  - Chatwoot's enterprise folder needs a paid license
+  - n8n is for internal use only; use Huginn if you run this for clients
+related: [private-document-ai-service, meetings-to-actions]
+notes: >
+  Pick one helpdesk. LibreDesk is light, Zammad suits formal ticketing,
+  FreeScout suits a shared mailbox and Chatwoot suits live chat. Facts checked
+  2026-12-27; nothing was installed or run.

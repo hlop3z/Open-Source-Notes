@@ -1,0 +1,101 @@
+title: Private office
+domain: business
+uses: [commercial, internal, personal]
+status: draft
+summary: >
+  Replace common office subscriptions with tools you host: passwords, files,
+  documents, notes, projects, photos and remote help, with backups that have
+  been tested.
+when_to_use: >
+  Small teams or homes that want control of their data and have someone to look
+  after a server. Not for teams with nobody to handle updates and backups.
+parameters:
+  - name: people
+    description: How many users and what each may access.
+  - name: services
+    description: Which subscriptions to replace first.
+  - name: recovery_target
+    description: How much data you can lose and how long you can be offline.
+inputs: [current subscriptions, server]
+outputs: [running office tools, tested backup]
+roles:
+  - role: deploy-platform
+    why: Installs and updates the services in one place.
+    candidates: [coollabsio/coolify]
+  - role: password-manager
+    why: Shared and private passwords.
+    candidates: [dani-garcia/vaultwarden]
+    required: true
+  - role: file-sync
+    why: Keeps files the same across devices and copies backups elsewhere.
+    candidates: [syncthing/syncthing, rclone/rclone]
+    required: true
+  - role: team-wiki
+    why: Shared documents and notes.
+    candidates: [docmost/docmost, toeverything/AFFiNE, usememos/memos]
+  - role: project-management
+    why: Shared tasks.
+    candidates: [makeplane/plane]
+  - role: media-library
+    why: Photos and videos.
+    candidates: [immich-app/immich]
+  - role: remote-access
+    why: Helps people with their computers from anywhere.
+    candidates: [rustdesk/rustdesk]
+  - role: uptime-monitoring
+    why: Warns you when a service stops.
+    candidates: [louislam/uptime-kuma]
+    required: true
+steps:
+  - id: choose
+    name: Choose what to move
+    executor: human
+    does: List each subscription, its cost, its data and how to export it. Start with two.
+    in: [current subscriptions]
+    out: [move plan]
+  - id: base
+    name: Prepare the server
+    executor: human
+    roles: [deploy-platform]
+    does: Set up updates, HTTPS, a private network and separate admin accounts.
+    in: [server, move plan]
+    out: [prepared server]
+  - id: install
+    name: Install the tools
+    executor: tool
+    roles: [password-manager, team-wiki, project-management, media-library, remote-access]
+    does: Install only the chosen services at fixed versions and turn off open sign-up.
+    in: [prepared server, move plan]
+    out: [installed tools]
+  - id: backup
+    name: Back up and restore
+    executor: human
+    roles: [file-sync, uptime-monitoring]
+    does: Keep an encrypted copy elsewhere, restore it on another machine and turn on alerts.
+    in: [installed tools]
+    out: [tested backup]
+  - id: move
+    name: Move people
+    executor: human
+    does: Import the data, run both systems for two weeks, then cancel the subscription.
+    in: [installed tools, tested backup]
+    out: [running office tools]
+variants:
+  - name: Personal
+    changes: Passwords, file sync and photos only.
+  - name: Managed for clients
+    changes: One separate server per client, with updates and restore tests in the contract.
+wrapper:
+  fit: none
+  sketch: Coolify already manages the services.
+risks:
+  - File sync is not a backup; a deletion is copied everywhere
+  - Losing the password server's backup can lock everyone out
+  - You become responsible for updates and outages
+  - Remote access tools are a target for attackers; limit who can connect
+  - Docmost and AFFiNE have paid parts with separate licenses
+related: [self-hosted-saas-foundation]
+notes: >
+  Email is left out on purpose because running a mail server is much harder.
+  Vaultwarden is unofficial but works with Bitwarden apps. Facts checked
+  2026-12-27; nothing was installed or run.

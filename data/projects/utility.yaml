@@ -17,6 +17,7 @@ projects:
     purpose: Creative tool
   - name: RustDesk
     repo: rustdesk/rustdesk
+    capabilities: [remote-access]
     replaces: [TeamViewer]
     purpose: Self-hostable remote desktop
     tags: [remote-desktop, self-hosted]
@@ -58,6 +59,7 @@ projects:
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Syncthing
     repo: syncthing/syncthing
+    capabilities: [file-sync]
     replaces: [Dropbox]
     purpose: "Continuous file sync"
     tags: [sync, self-hosted]
@@ -67,6 +69,7 @@ projects:
     notes: "License: MPL-2.0, commercial use OK; share changes to its own files if you distribute them (checked 2026-12-27)"
   - name: rclone
     repo: rclone/rclone
+    capabilities: [file-sync]
     purpose: "Sync files to any cloud storage"
     tags: [sync, cloud]
     status: idea
@@ -83,6 +86,7 @@ projects:
     notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: Vaultwarden
     repo: dani-garcia/vaultwarden
+    capabilities: [password-manager]
     replaces: [1Password, Bitwarden]
     purpose: "Bitwarden-compatible password server"
     tags: [passwords, self-hosted]

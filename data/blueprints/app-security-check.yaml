@@ -1,0 +1,104 @@
+title: App security check
+domain: software
+uses: [commercial, internal]
+status: draft
+summary: >
+  Check an app you own, or have written permission to test, before launch:
+  review the code, test a staging copy, test any AI features, confirm each
+  problem by hand and verify the fixes.
+when_to_use: >
+  Before a launch or after a large change. Not a certified penetration test,
+  and never for systems you don't have permission to test.
+parameters:
+  - name: scope
+    description: Exact apps, addresses and accounts that may be tested, and dates.
+  - name: authorization
+    description: Written permission from the owner and an emergency contact.
+  - name: severity_rules
+    description: What must be fixed before launch.
+inputs: [written authorization, source code, staging app]
+outputs: [verified fixes, security report]
+roles:
+  - role: security-testing
+    why: Finds and proves weaknesses in the running app.
+    candidates: [usestrix/strix, KeygraphHQ/shannon]
+    required: true
+  - role: agent-skills
+    why: Gives a coding agent a structured way to audit the code.
+    candidates: [cloudflare/security-audit-skill]
+  - role: ai-red-teaming
+    why: Tests chat and AI features for prompt injection and data leaks.
+    candidates: [NVIDIA/garak]
+  - role: security-reference
+    why: Test cases for the manual check.
+    candidates: [swisskyrepo/PayloadsAllTheThings, danielmiessler/SecLists]
+  - role: coding-agent
+    why: Runs the audit and suggests fixes.
+    candidates: [anomalyco/opencode, openai/codex]
+steps:
+  - id: authorize
+    name: Agree the scope
+    executor: human
+    does: Confirm permission, targets, dates and contacts in writing. Prepare staging with fake data.
+    in: [written authorization, staging app]
+    out: [approved scope]
+  - id: audit
+    name: Review the code
+    executor: agent
+    roles: [agent-skills, coding-agent]
+    does: Check login, permissions, input handling, secrets and separation between customers.
+    in: [approved scope, source code]
+    out: [code findings]
+  - id: attack
+    name: Test staging
+    executor: agent
+    roles: [security-testing]
+    does: Run the tester against staging only, with network limits that block other targets.
+    in: [approved scope, source code]
+    out: [app findings]
+  - id: ai
+    name: Test AI features
+    executor: tool
+    roles: [ai-red-teaming]
+    does: Probe AI endpoints for prompt injection, leaks and unsafe output. Skip if the app has none.
+    in: [approved scope]
+    out: [AI findings]
+  - id: confirm
+    name: Confirm by hand
+    executor: human
+    roles: [security-reference]
+    does: Reproduce each finding, remove false alarms and set its severity.
+    in: [code findings, app findings, AI findings]
+    out: [confirmed findings]
+  - id: fix
+    name: Fix
+    executor: human
+    roles: [coding-agent]
+    does: Fix the cause, add a test for it and review the change.
+    in: [confirmed findings]
+    out: [proposed fixes]
+  - id: verify
+    name: Test again and report
+    executor: human
+    roles: [security-testing]
+    does: Repeat the failed tests, then record what was tested, fixed and left open.
+    in: [proposed fixes, confirmed findings]
+    out: [verified fixes, security report]
+variants:
+  - name: Code only
+    changes: Skip the live tests. Safer and quicker, but misses setup mistakes.
+  - name: AI app
+    changes: Focus on garak, plus manual checks of what the AI is allowed to do.
+wrapper:
+  fit: none
+  sketch: Combining attack tools behind one command would make it easier to hit the wrong target.
+risks:
+  - Testing without permission is illegal, even with good intentions
+  - Shannon and Strix run real attacks; use staging and never production
+  - A clean result doesn't prove the app is secure
+  - Findings and source code are sensitive; choose carefully which model sees them
+related: [software-delivery-with-agents, self-hosted-saas-foundation]
+notes: >
+  Shannon needs the source code. Strix needs Docker and can use a local model.
+  High-risk apps still need a professional test. Facts checked 2026-12-27;
+  nothing was installed or run.

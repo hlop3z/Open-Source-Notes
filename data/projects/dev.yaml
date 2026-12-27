@@ -65,6 +65,7 @@ projects:
     notes: "Quick and light; use Docling or MinerU for complex PDFs"
   - name: Playwright
     repo: microsoft/playwright
+    capabilities: [browser-automation]
     purpose: Browser testing and automation
     tags: [browser, testing]
     status: idea
@@ -285,6 +286,7 @@ projects:
     notes: "Good for schedules and alerts; not a job queue for an app's own background jobs"
   - name: PayloadsAllTheThings
     repo: swisskyrepo/PayloadsAllTheThings
+    capabilities: [security-reference]
     purpose: "Web security payloads and bypasses"
     tags: [security, pentest, reference]
     status: idea
@@ -293,6 +295,7 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-27). For authorized testing only"
   - name: SecLists
     repo: danielmiessler/SecLists
+    capabilities: [security-reference]
     purpose: "Security testing wordlists"
     tags: [security, pentest]
     status: idea
@@ -371,6 +374,7 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-26). Own server plus a database; docs describe a small setup with one process and one PostgreSQL. More than simple app jobs need"
   - name: dbt
     repo: dbt-labs/dbt
+    capabilities: [data-transformation]
     purpose: "Turns raw data into tested, documented tables for reporting"
     tags: [data, analytics]
     status: idea

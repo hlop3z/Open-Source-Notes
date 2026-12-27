@@ -2,6 +2,7 @@ title: "Agent Tooling: Memory, RAG, Context, Browser & MCP"
 projects:
   - name: Browser Use
     repo: browser-use/browser-use
+    capabilities: [browser-automation]
     purpose: Browser automation for AI agents
     tags: [agents, browser]
     status: idea
@@ -158,6 +159,7 @@ projects:
     notes: "License: Apache-2.0 for new code and MIT for older code (relicensing in progress); commercial use OK (checked 2026-12-26). Example servers, not for production (per its README)"
   - name: Chrome DevTools MCP
     repo: ChromeDevTools/chrome-devtools-mcp
+    capabilities: [browser-automation]
     purpose: "Chrome DevTools for coding agents"
     tags: [agents, mcp, browser]
     status: idea
@@ -166,6 +168,7 @@ projects:
     notes: "License: BSD-3-Clause, commercial use OK (checked 2026-12-27)"
   - name: Agent Browser
     repo: vercel-labs/agent-browser
+    capabilities: [browser-automation]
     purpose: "Browser automation CLI for agents"
     tags: [agents, browser]
     status: idea
@@ -190,6 +193,7 @@ projects:
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: garak
     repo: NVIDIA/garak
+    capabilities: [ai-red-teaming]
     purpose: "Tests AI apps for prompt injection, data leaks and other weaknesses"
     tags: [security, testing]
     status: idea

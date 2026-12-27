@@ -172,6 +172,7 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Strix
     repo: usestrix/strix
+    capabilities: [security-testing]
     purpose: "AI penetration testing"
     tags: [agents, security]
     status: idea
@@ -180,6 +181,7 @@ projects:
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Needs Docker and a model; supports local models. Test only what you're authorized to"
   - name: Shannon
     repo: KeygraphHQ/shannon
+    capabilities: [security-testing]
     purpose: "AI pentester for web apps and APIs"
     tags: [agents, security]
     status: idea

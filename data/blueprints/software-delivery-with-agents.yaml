@@ -1,0 +1,116 @@
+title: Software delivery with coding agents
+domain: software
+uses: [commercial, internal, personal]
+status: draft
+summary: >
+  Move a change from idea to release with coding agents: agree a short spec,
+  build in an isolated copy, test it, have a separate agent review it, and let
+  a person approve the merge and release.
+when_to_use: >
+  Teams with a repository, tests and someone able to review code. Not for
+  people who can't judge the result, or for untested critical systems.
+parameters:
+  - name: repository_rules
+    description: Commands to build and test, code style and files agents must not touch.
+  - name: risk_levels
+    description: What counts as low, medium or high risk, and who approves each.
+  - name: model_policy
+    description: Which code may go to a hosted model and which must stay local.
+  - name: budget
+    description: Limits on time, tokens and repair attempts per task.
+inputs: [change request, repository]
+outputs: [released change, change record]
+roles:
+  - role: spec-planning
+    why: Turns a request into a spec and tasks both people and agents can follow.
+    candidates: [Fission-AI/OpenSpec, github/spec-kit, bmad-code-org/BMAD-METHOD]
+    required: true
+  - role: coding-agent
+    why: Writes the change and its tests.
+    candidates: [anomalyco/opencode, openai/codex, aaif-goose/goose, cline/cline, OpenHands/OpenHands]
+    required: true
+  - role: agent-orchestration
+    why: Runs write, review and repair steps in a fixed order, or several tasks at once.
+    candidates: [the-open-engine/zeroshot, stablyai/orca, multica-ai/multica]
+  - role: code-review
+    why: Checks the change with fresh eyes before a person does.
+    candidates: [openqodex/openqodex, alibaba/open-code-review]
+    required: true
+  - role: browser-automation
+    why: Tests real user journeys in a browser.
+    candidates: [microsoft/playwright, ChromeDevTools/chrome-devtools-mcp, vercel-labs/agent-browser]
+  - role: agent-memory
+    why: Helps agents find their way in a large codebase.
+    candidates: [colbymchenry/codegraph, DeusData/codebase-memory-mcp]
+  - role: local-llm-runtime
+    why: Keeps private code on your own hardware.
+    candidates: [ggml-org/llama.cpp, vllm-project/vllm, ollama/ollama]
+  - role: git-hosting
+    why: Holds branches, pull requests and automated checks.
+    candidates: [go-gitea/gitea]
+  - role: deploy-platform
+    why: Releases the change and makes going back easy.
+    candidates: [coollabsio/coolify]
+steps:
+  - id: spec
+    name: Agree the spec
+    executor: human
+    roles: [spec-planning]
+    does: Write the goal, limits and acceptance tests. Split anything too large to review in one sitting.
+    in: [change request, repository]
+    out: [approved spec]
+  - id: build
+    name: Build in isolation
+    executor: agent
+    roles: [coding-agent, agent-orchestration, agent-memory, local-llm-runtime]
+    does: Work on a separate branch or worktree without production secrets. Stop at the budget and report.
+    in: [approved spec, repository]
+    out: [proposed change]
+  - id: test
+    name: Run the checks
+    executor: tool
+    roles: [browser-automation, git-hosting]
+    does: Run the build, tests and main user journeys outside the agent, so it can't mark its own work as passed.
+    in: [proposed change]
+    out: [test results]
+  - id: review
+    name: Independent review
+    executor: agent
+    roles: [code-review]
+    does: A different session, ideally a different model, compares the change with the spec and reports evidence.
+    in: [proposed change, approved spec, test results]
+    out: [review findings]
+  - id: approve
+    name: Approve
+    executor: human
+    roles: [git-hosting]
+    does: Read the change, tests and findings. Send it back or merge it. Watch for tests that were weakened.
+    in: [proposed change, test results, review findings]
+    out: [merged change]
+  - id: release
+    name: Release and record
+    executor: human
+    roles: [deploy-platform]
+    does: Release, check it works, and note what the agents missed so the rules improve.
+    in: [merged change]
+    out: [released change, change record]
+variants:
+  - name: Solo developer
+    changes: One spec, one agent and one reviewer. Skip orchestration.
+  - name: Private code
+    changes: Use a local model for every step, with smaller tasks and closer review.
+  - name: Several agents
+    changes: Give each task its own worktree. Only run tasks together when they touch different files.
+wrapper:
+  fit: none
+  sketch: Zeroshot already covers the fixed write, review and repair loop.
+risks:
+  - Agents often claim success when bugs remain, so tests must run outside the agent
+  - Instructions hidden in issues, web pages or packages can mislead an agent
+  - Agents can change tests to make them pass
+  - Multica needs a commercial license if you host it for others or embed it in a product
+related: [app-security-check, self-hosted-saas-foundation]
+notes: >
+  OpenSpec calls itself lighter than Spec Kit; start with one, not both. Good
+  tests matter more than more agents. Facts checked 2026-12-27; nothing was
+  installed or run.
