@@ -193,6 +193,9 @@ capabilities:
   - id: browser-automation
     title: Browser automation
     description: Drives a browser for testing or for agents.
+  - id: security-scanning
+    title: Security scanning
+    description: Repeatable checks for known weaknesses, setup mistakes and leaked secrets, without attacking anything.
   - id: security-testing
     title: Security testing
     description: Finds and proves weaknesses in apps you may test.

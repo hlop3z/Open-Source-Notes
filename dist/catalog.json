@@ -3280,6 +3280,60 @@
           "notes": "License: Apache-2.0 for the main branch, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/dbt-labs/dbt",
           "category": "dev"
+        },
+        {
+          "name": "Trivy",
+          "repo": "aquasecurity/trivy",
+          "capabilities": [
+            "security-scanning"
+          ],
+          "replaces": [
+            "Snyk"
+          ],
+          "purpose": "Scans packages, containers and setup files for known weaknesses and secrets",
+          "tags": [
+            "security"
+          ],
+          "status": "idea",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Some releases were replaced with malware for a few hours in March 2026 (GHSA-69fq-xp46-6x23) and since removed; avoid 0.69.4 to 0.69.6, and pin a version by digest",
+          "url": "https://github.com/aquasecurity/trivy",
+          "category": "dev"
+        },
+        {
+          "name": "Gitleaks",
+          "repo": "gitleaks/gitleaks",
+          "capabilities": [
+            "security-scanning"
+          ],
+          "purpose": "Finds passwords and keys in code and its git history",
+          "tags": [
+            "security"
+          ],
+          "status": "idea",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Feature complete: security patches only, as the author now works on Betterleaks",
+          "url": "https://github.com/gitleaks/gitleaks",
+          "category": "dev"
+        },
+        {
+          "name": "Betterleaks",
+          "repo": "betterleaks/betterleaks",
+          "capabilities": [
+            "security-scanning"
+          ],
+          "purpose": "Finds leaked secrets; from the author of Gitleaks",
+          "tags": [
+            "security"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Newer project; can also test and revoke some keys, so read the options before using it on client keys",
+          "url": "https://github.com/betterleaks/betterleaks",
+          "category": "dev"
         }
       ]
     },
@@ -5365,6 +5419,11 @@
       "description": "Drives a browser for testing or for agents."
     },
     {
+      "id": "security-scanning",
+      "title": "Security scanning",
+      "description": "Repeatable checks for known weaknesses, setup mistakes and leaked secrets, without attacking anything."
+    },
+    {
       "id": "security-testing",
       "title": "Security testing",
       "description": "Finds and proves weaknesses in apps you may test."
@@ -5670,8 +5729,8 @@
         "commercial",
         "internal"
       ],
-      "status": "draft",
-      "summary": "Check an app you own, or have written permission to test, before launch: review the code, test a staging copy, test any AI features, confirm each problem by hand and verify the fixes.\n",
+      "status": "reviewed",
+      "summary": "Check an app you own, or have written permission to test, before launch: scan and review the code, confirm each problem by hand and verify the fixes. Attacking a staging copy and testing AI features are a second stage.\n",
       "when_to_use": "Before a launch or after a large change. Not a certified penetration test, and never for systems you don't have permission to test.\n",
       "parameters": [
         {
@@ -5680,11 +5739,11 @@
         },
         {
           "name": "authorization",
-          "description": "Written permission from the owner and an emergency contact."
+          "description": "Written permission from the owner, an emergency contact and who may stop the test."
         },
         {
           "name": "severity_rules",
-          "description": "What must be fixed before launch."
+          "description": "What blocks the launch. Suggested start is every critical and high problem; anything else left open needs an owner and a date."
         }
       ],
       "inputs": [
@@ -5698,13 +5757,22 @@
       ],
       "roles": [
         {
+          "role": "security-scanning",
+          "why": "Quick, repeatable checks for vulnerable packages, setup mistakes and leaked secrets.",
+          "candidates": [
+            "aquasecurity/trivy",
+            "gitleaks/gitleaks",
+            "betterleaks/betterleaks"
+          ],
+          "required": true
+        },
+        {
           "role": "security-testing",
-          "why": "Finds and proves weaknesses in the running app.",
+          "why": "Second stage. Finds and proves weaknesses in the running app.",
           "candidates": [
             "usestrix/strix",
             "KeygraphHQ/shannon"
-          ],
-          "required": true
+          ]
         },
         {
           "role": "agent-skills",
@@ -5742,13 +5810,41 @@
           "id": "authorize",
           "name": "Agree the scope",
           "executor": "human",
-          "does": "Confirm permission, targets, dates and contacts in writing. Prepare staging with fake data.",
+          "does": "Confirm permission, targets, dates, contacts and what blocks the launch, in writing.",
           "in": [
-            "written authorization",
-            "staging app"
+            "written authorization"
           ],
           "out": [
             "approved scope"
+          ]
+        },
+        {
+          "id": "scan",
+          "name": "Scan the code",
+          "executor": "tool",
+          "roles": [
+            "security-scanning"
+          ],
+          "does": "Check packages, setup files and the full git history for known weaknesses and leaked secrets.",
+          "in": [
+            "approved scope",
+            "source code"
+          ],
+          "out": [
+            "scan findings",
+            "leaked secrets"
+          ]
+        },
+        {
+          "id": "replace-secrets",
+          "name": "Replace leaked secrets",
+          "executor": "human",
+          "does": "Replace each real secret right away and check whether it was used. Deleting it from the code is not enough, because it stays in the history.",
+          "in": [
+            "leaked secrets"
+          ],
+          "out": [
+            "replaced secrets"
           ]
         },
         {
@@ -5759,26 +5855,41 @@
             "agent-skills",
             "coding-agent"
           ],
-          "does": "Check login, permissions, input handling, secrets and separation between customers.",
+          "does": "Check login, permissions, input handling and separation between customers, which scanners miss.",
           "in": [
             "approved scope",
-            "source code"
+            "source code",
+            "scan findings"
           ],
           "out": [
             "code findings"
           ]
         },
         {
+          "id": "prepare",
+          "name": "Prepare staging (second stage)",
+          "executor": "human",
+          "does": "Fill staging with fake data, take a backup, block network access to everything else, and test how to stop the run.",
+          "in": [
+            "approved scope",
+            "staging app"
+          ],
+          "out": [
+            "ready staging app"
+          ]
+        },
+        {
           "id": "attack",
-          "name": "Test staging",
+          "name": "Attack staging (second stage)",
           "executor": "agent",
           "roles": [
             "security-testing"
           ],
-          "does": "Run the tester against staging only, with network limits that block other targets.",
+          "does": "Run the tester against staging only. A person watches and stops it if it leaves the scope or breaks something.",
           "in": [
             "approved scope",
-            "source code"
+            "source code",
+            "ready staging app"
           ],
           "out": [
             "app findings"
@@ -5786,14 +5897,15 @@
         },
         {
           "id": "ai",
-          "name": "Test AI features",
+          "name": "Test AI features (second stage)",
           "executor": "tool",
           "roles": [
             "ai-red-teaming"
           ],
-          "does": "Probe AI endpoints for prompt injection, leaks and unsafe output. Skip if the app has none.",
+          "does": "Probe AI endpoints on staging for prompt injection, leaks and unsafe output. Skip if the app has none.",
           "in": [
-            "approved scope"
+            "approved scope",
+            "ready staging app"
           ],
           "out": [
             "AI findings"
@@ -5808,6 +5920,7 @@
           ],
           "does": "Reproduce each finding, remove false alarms and set its severity.",
           "in": [
+            "scan findings",
             "code findings",
             "app findings",
             "AI findings"
@@ -5823,7 +5936,7 @@
           "roles": [
             "coding-agent"
           ],
-          "does": "Fix the cause, add a test for it and review the change.",
+          "does": "Fix the cause, add a test for it and review the change. Give anything left open an owner and a date.",
           "in": [
             "confirmed findings"
           ],
@@ -5836,23 +5949,46 @@
           "name": "Test again and report",
           "executor": "human",
           "roles": [
+            "security-scanning",
             "security-testing"
           ],
-          "does": "Repeat the failed tests, then record what was tested, fixed and left open.",
+          "does": "Repeat the checks that failed, then record what was tested, fixed and left open. Decide on the launch using the severity rules.",
           "in": [
             "proposed fixes",
-            "confirmed findings"
+            "confirmed findings",
+            "replaced secrets"
           ],
           "out": [
             "verified fixes",
             "security report"
           ]
+        },
+        {
+          "id": "clean-up",
+          "name": "Clean up",
+          "executor": "human",
+          "does": "Remove test accounts, test data and temporary access. Store the report safely and delete other copies of the findings.",
+          "in": [
+            "security report",
+            "ready staging app"
+          ],
+          "out": [
+            "clean staging app"
+          ]
         }
       ],
       "variants": [
         {
-          "name": "Code only",
-          "changes": "Skip the live tests. Safer and quicker, but misses setup mistakes."
+          "name": "Code only (start here)",
+          "changes": "Skip the second-stage steps. Safer, quicker and needs no staging copy, but misses problems that only show in the running app."
+        },
+        {
+          "name": "Full check",
+          "changes": "Add the second stage before a launch or after a large change."
+        },
+        {
+          "name": "Every change",
+          "changes": "Run only the scan step automatically on each code change."
         },
         {
           "name": "AI app",
@@ -5865,6 +6001,8 @@
       },
       "risks": [
         "Testing without permission is illegal, even with good intentions",
+        "For client work, check your insurance and contract terms before testing",
+        "Security tools get attacked too; Trivy releases carried malware for a few hours in March 2026, so pin versions",
         "Shannon and Strix run real attacks; use staging and never production",
         "A clean result doesn't prove the app is secure",
         "Findings and source code are sensitive; choose carefully which model sees them"
@@ -5873,7 +6011,7 @@
         "software-delivery-with-agents",
         "self-hosted-saas-foundation"
       ],
-      "notes": "Shannon needs the source code. Strix needs Docker and can use a local model. High-risk apps still need a professional test. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "notes": "Shannon needs the source code. Strix needs Docker and can use a local model. The severity rules are a suggested start, not a standard. High-risk apps still need a professional test. Facts checked 2026-12-27; nothing was installed or run.\n",
       "id": "app-security-check"
     },
     {

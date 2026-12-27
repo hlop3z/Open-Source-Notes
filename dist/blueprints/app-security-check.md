@@ -1,8 +1,8 @@
 # App security check
 
-**Domain:** software · **Uses:** commercial, internal · **Status:** draft
+**Domain:** software · **Uses:** commercial, internal · **Status:** reviewed
 
-Check an app you own, or have written permission to test, before launch: review the code, test a staging copy, test any AI features, confirm each problem by hand and verify the fixes.
+Check an app you own, or have written permission to test, before launch: scan and review the code, confirm each problem by hand and verify the fixes. Attacking a staging copy and testing AI features are a second stage.
 
 ## When to use
 
@@ -11,8 +11,8 @@ Before a launch or after a large change. Not a certified penetration test, and n
 ## Parameters
 
 - `scope`: Exact apps, addresses and accounts that may be tested, and dates.
-- `authorization`: Written permission from the owner and an emergency contact.
-- `severity_rules`: What must be fixed before launch.
+- `authorization`: Written permission from the owner, an emergency contact and who may stop the test.
+- `severity_rules`: What blocks the launch. Suggested start is every critical and high problem; anything else left open needs an owner and a date.
 
 ## Inputs and outputs
 
@@ -23,7 +23,8 @@ Before a launch or after a large change. Not a certified penetration test, and n
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
-| `security-testing` | Finds and proves weaknesses in the running app. | [Strix](https://github.com/usestrix/strix), [Shannon](https://github.com/KeygraphHQ/shannon) | yes |
+| `security-scanning` | Quick, repeatable checks for vulnerable packages, setup mistakes and leaked secrets. | [Trivy](https://github.com/aquasecurity/trivy), [Gitleaks](https://github.com/gitleaks/gitleaks), [Betterleaks](https://github.com/betterleaks/betterleaks) (unreviewed) | yes |
+| `security-testing` | Second stage. Finds and proves weaknesses in the running app. | [Strix](https://github.com/usestrix/strix), [Shannon](https://github.com/KeygraphHQ/shannon) | no |
 | `agent-skills` | Gives a coding agent a structured way to audit the code. | [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | no |
 | `ai-red-teaming` | Tests chat and AI features for prompt injection and data leaks. | [garak](https://github.com/NVIDIA/garak) | no |
 | `security-reference` | Test cases for the manual check. | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings), [SecLists](https://github.com/danielmiessler/SecLists) | no |
@@ -34,56 +35,88 @@ Before a launch or after a large change. Not a certified penetration test, and n
 ```mermaid
 flowchart TD
     s1["Agree the scope"]
-    s2["Review the code"]
-    s3["Test staging"]
-    s4["Test AI features"]
-    s5["Confirm by hand"]
-    s6["Fix"]
-    s7["Test again and report"]
+    s2["Scan the code"]
+    s3["Replace leaked secrets"]
+    s4["Review the code"]
+    s5["Prepare staging (second stage)"]
+    s6["Attack staging (second stage)"]
+    s7["Test AI features (second stage)"]
+    s8["Confirm by hand"]
+    s9["Fix"]
+    s10["Test again and report"]
+    s11["Clean up"]
     s1 --> s2
-    s1 --> s3
     s1 --> s4
-    s2 --> s5
-    s3 --> s5
-    s4 --> s5
+    s1 --> s5
+    s1 --> s6
+    s1 --> s7
+    s2 --> s3
+    s2 --> s4
+    s2 --> s8
+    s3 --> s10
+    s4 --> s8
     s5 --> s6
     s5 --> s7
-    s6 --> s7
+    s5 --> s11
+    s6 --> s8
+    s7 --> s8
+    s8 --> s9
+    s8 --> s10
+    s9 --> s10
+    s10 --> s11
 ```
 
 ## Steps
 
 1. **Agree the scope** · human
-   Confirm permission, targets, dates and contacts in writing. Prepare staging with fake data.
-   _written authorization, staging app → approved scope_
+   Confirm permission, targets, dates, contacts and what blocks the launch, in writing.
+   _written authorization → approved scope_
 
-2. **Review the code** · agent · `agent-skills`, `coding-agent`
-   Check login, permissions, input handling, secrets and separation between customers.
-   _approved scope, source code → code findings_
+2. **Scan the code** · tool · `security-scanning`
+   Check packages, setup files and the full git history for known weaknesses and leaked secrets.
+   _approved scope, source code → scan findings, leaked secrets_
 
-3. **Test staging** · agent · `security-testing`
-   Run the tester against staging only, with network limits that block other targets.
-   _approved scope, source code → app findings_
+3. **Replace leaked secrets** · human
+   Replace each real secret right away and check whether it was used. Deleting it from the code is not enough, because it stays in the history.
+   _leaked secrets → replaced secrets_
 
-4. **Test AI features** · tool · `ai-red-teaming`
-   Probe AI endpoints for prompt injection, leaks and unsafe output. Skip if the app has none.
-   _approved scope → AI findings_
+4. **Review the code** · agent · `agent-skills`, `coding-agent`
+   Check login, permissions, input handling and separation between customers, which scanners miss.
+   _approved scope, source code, scan findings → code findings_
 
-5. **Confirm by hand** · human · `security-reference`
+5. **Prepare staging (second stage)** · human
+   Fill staging with fake data, take a backup, block network access to everything else, and test how to stop the run.
+   _approved scope, staging app → ready staging app_
+
+6. **Attack staging (second stage)** · agent · `security-testing`
+   Run the tester against staging only. A person watches and stops it if it leaves the scope or breaks something.
+   _approved scope, source code, ready staging app → app findings_
+
+7. **Test AI features (second stage)** · tool · `ai-red-teaming`
+   Probe AI endpoints on staging for prompt injection, leaks and unsafe output. Skip if the app has none.
+   _approved scope, ready staging app → AI findings_
+
+8. **Confirm by hand** · human · `security-reference`
    Reproduce each finding, remove false alarms and set its severity.
-   _code findings, app findings, AI findings → confirmed findings_
+   _scan findings, code findings, app findings, AI findings → confirmed findings_
 
-6. **Fix** · human · `coding-agent`
-   Fix the cause, add a test for it and review the change.
+9. **Fix** · human · `coding-agent`
+   Fix the cause, add a test for it and review the change. Give anything left open an owner and a date.
    _confirmed findings → proposed fixes_
 
-7. **Test again and report** · human · `security-testing`
-   Repeat the failed tests, then record what was tested, fixed and left open.
-   _proposed fixes, confirmed findings → verified fixes, security report_
+10. **Test again and report** · human · `security-scanning`, `security-testing`
+   Repeat the checks that failed, then record what was tested, fixed and left open. Decide on the launch using the severity rules.
+   _proposed fixes, confirmed findings, replaced secrets → verified fixes, security report_
+
+11. **Clean up** · human
+   Remove test accounts, test data and temporary access. Store the report safely and delete other copies of the findings.
+   _security report, ready staging app → clean staging app_
 
 ## Variants
 
-- **Code only:** Skip the live tests. Safer and quicker, but misses setup mistakes.
+- **Code only (start here):** Skip the second-stage steps. Safer, quicker and needs no staging copy, but misses problems that only show in the running app.
+- **Full check:** Add the second stage before a launch or after a large change.
+- **Every change:** Run only the scan step automatically on each code change.
 - **AI app:** Focus on garak, plus manual checks of what the AI is allowed to do.
 
 ## Wrapper
@@ -95,6 +128,8 @@ Combining attack tools behind one command would make it easier to hit the wrong 
 ## Risks
 
 - Testing without permission is illegal, even with good intentions
+- For client work, check your insurance and contract terms before testing
+- Security tools get attacked too; Trivy releases carried malware for a few hours in March 2026, so pin versions
 - Shannon and Strix run real attacks; use staging and never production
 - A clean result doesn't prove the app is secure
 - Findings and source code are sensitive; choose carefully which model sees them
@@ -106,5 +141,5 @@ Combining attack tools behind one command would make it easier to hit the wrong 
 
 ## Notes
 
-Shannon needs the source code. Strix needs Docker and can use a local model. High-risk apps still need a professional test. Facts checked 2026-12-27; nothing was installed or run.
+Shannon needs the source code. Strix needs Docker and can use a local model. The severity rules are a suggested start, not a standard. High-risk apps still need a professional test. Facts checked 2026-12-27; nothing was installed or run.
 
