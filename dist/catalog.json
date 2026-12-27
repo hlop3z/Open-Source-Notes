@@ -2425,6 +2425,80 @@
           "notes": "License: MIT, commercial use OK, except ee/ directories (Enterprise license) (checked 2026-12-26). Headless: you build the website; README mentions no newsletter feature",
           "url": "https://github.com/strapi/strapi",
           "category": "dev"
+        },
+        {
+          "name": "pg-boss",
+          "repo": "timgit/pg-boss",
+          "capabilities": [
+            "job-queue"
+          ],
+          "purpose": "Job queue for Node.js on Postgres",
+          "tags": [
+            "jobs",
+            "postgres"
+          ],
+          "status": "candidate",
+          "found": "2026-12-26",
+          "via": "manual search: job queues",
+          "notes": "License: MIT, commercial use OK; the separate Pro console is paid (checked 2026-12-26). Needs only Postgres; single maintainer",
+          "url": "https://github.com/timgit/pg-boss",
+          "category": "dev"
+        },
+        {
+          "name": "Hatchet",
+          "repo": "hatchet-dev/hatchet",
+          "capabilities": [
+            "job-queue",
+            "workflow-engine"
+          ],
+          "purpose": "Background tasks and durable workflows for Python, TypeScript, Go and Ruby",
+          "tags": [
+            "jobs",
+            "workflows",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-26",
+          "via": "manual search: job queues",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-26). Runs as its own server plus Postgres; still 0.x",
+          "url": "https://github.com/hatchet-dev/hatchet",
+          "category": "dev"
+        },
+        {
+          "name": "BullMQ",
+          "repo": "taskforcesh/bullmq",
+          "capabilities": [
+            "job-queue"
+          ],
+          "purpose": "Redis-based job queue for Node.js, Python and more",
+          "tags": [
+            "jobs",
+            "redis"
+          ],
+          "status": "candidate",
+          "found": "2026-12-26",
+          "via": "manual search: job queues",
+          "notes": "License: MIT, commercial use OK; some features are only in the paid Pro version (checked 2026-12-26). Needs Redis; Postgres support is listed but its maturity was not checked",
+          "url": "https://github.com/taskforcesh/bullmq",
+          "category": "dev"
+        },
+        {
+          "name": "Temporal",
+          "repo": "temporalio/temporal",
+          "capabilities": [
+            "workflow-engine"
+          ],
+          "purpose": "Durable execution for long-running, multi-step workflows written in code",
+          "tags": [
+            "workflows",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-26",
+          "via": "manual search: job queues",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-26). Own server plus a database; docs describe a small setup with one process and one PostgreSQL. More than simple app jobs need",
+          "url": "https://github.com/temporalio/temporal",
+          "category": "dev"
         }
       ]
     },
@@ -4123,6 +4197,11 @@
       "description": "Runs multi-step automations triggered by events or schedules."
     },
     {
+      "id": "job-queue",
+      "title": "Job queue",
+      "description": "Runs an app's own background jobs with retries, delays and schedules."
+    },
+    {
       "id": "backend-platform",
       "title": "Backend platform",
       "description": "Database, APIs, storage and functions for an app."
@@ -5402,8 +5481,17 @@
           ]
         },
         {
+          "role": "job-queue",
+          "why": "The app's own background jobs (invites, resets, notifications) with retries.",
+          "candidates": [
+            "timgit/pg-boss",
+            "hatchet-dev/hatchet",
+            "taskforcesh/bullmq"
+          ]
+        },
+        {
           "role": "workflow-engine",
-          "why": "Background jobs and integrations without custom workers.",
+          "why": "Optional integrations with outside services, not the app's own jobs.",
           "candidates": [
             "n8n-io/n8n",
             "huginn/huginn"
@@ -5522,9 +5610,9 @@
           "executor": "tool",
           "roles": [
             "email-server",
-            "workflow-engine"
+            "job-queue"
           ],
-          "does": "Invites, password resets and notifications via jobs.",
+          "does": "Send invites, password resets and notifications as queued jobs with retries.",
           "in": [
             "deployed app"
           ],
@@ -5566,7 +5654,7 @@
       "risks": [
         "Operating your own servers (patching, backups) is real ongoing work",
         "Tenant isolation bugs are the costliest class of bug here; test them first",
-        "n8n's license covers internal business use only; Huginn (MIT) can cover schedules and alerts in what customers pay for, but use a proper job queue for the app's own background jobs"
+        "n8n's license covers internal business use only; Huginn (MIT) can cover schedules and alerts in what customers pay for. Run the app's own background jobs on the job queue, not on either of these"
       ],
       "related": [
         "private-document-ai-service"

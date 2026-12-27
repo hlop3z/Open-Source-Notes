@@ -29,7 +29,8 @@ You'll build more than one product, or one product with tenants (organizations, 
 | `identity` | Organizations, roles, SSO and per-tenant login, beyond basic app auth. | [Zitadel](https://github.com/zitadel/zitadel), [Keycloak](https://github.com/keycloak/keycloak) | yes |
 | `search-engine` | Fast in-app search over tenant content. | [Meilisearch](https://github.com/meilisearch/meilisearch) | no |
 | `email-server` | Transactional email (invites, resets, notifications). | [Stalwart](https://github.com/stalwartlabs/stalwart), [Mailflare](https://github.com/coworkinc/mailflare) | no |
-| `workflow-engine` | Background jobs and integrations without custom workers. | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | no |
+| `job-queue` | The app's own background jobs (invites, resets, notifications) with retries. | [pg-boss](https://github.com/timgit/pg-boss) (unreviewed), [Hatchet](https://github.com/hatchet-dev/hatchet) (unreviewed), [BullMQ](https://github.com/taskforcesh/bullmq) (unreviewed) | no |
+| `workflow-engine` | Optional integrations with outside services, not the app's own jobs. | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | no |
 | `uptime-monitoring` | Know when something is down before customers do. | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | yes |
 | `observability` | Metrics and dashboards for capacity and debugging. | [Grafana](https://github.com/grafana/grafana), [Netdata](https://github.com/netdata/netdata) | no |
 
@@ -85,8 +86,8 @@ flowchart TD
    Index tenant content with the tenant id as a filter.
    _deployed app → search index_
 
-7. **Wire email and jobs** · tool · `email-server`, `workflow-engine`
-   Invites, password resets and notifications via jobs.
+7. **Wire email and jobs** · tool · `email-server`, `job-queue`
+   Send invites, password resets and notifications as queued jobs with retries.
    _deployed app → transactional email_
 
 8. **Monitor** · tool · `uptime-monitoring`, `observability`
@@ -108,7 +109,7 @@ A `saas new <name>` CLI that creates the repo, the deploy app, the backend proje
 
 - Operating your own servers (patching, backups) is real ongoing work
 - Tenant isolation bugs are the costliest class of bug here; test them first
-- n8n's license covers internal business use only; Huginn (MIT) can cover schedules and alerts in what customers pay for, but use a proper job queue for the app's own background jobs
+- n8n's license covers internal business use only; Huginn (MIT) can cover schedules and alerts in what customers pay for. Run the app's own background jobs on the job queue, not on either of these
 
 ## Related
 

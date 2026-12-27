@@ -79,7 +79,8 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `cms` CMS / publishing | [Ghost](https://github.com/TryGhost/Ghost), [Strapi](https://github.com/strapi/strapi) | content-research-to-publish |
 | `writing-assistant` Writing assistant | [Harper](https://github.com/automattic/harper), [Humanizer](https://github.com/blader/humanizer) | content-research-to-publish |
 | `video-generation` Video generation | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo), [Remotion](https://github.com/remotion-dev/remotion) | content-research-to-publish |
-| `workflow-engine` Workflow engine | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | content-research-to-publish, lead-generation-pipeline, opportunity-scan-and-validation, self-hosted-saas-foundation |
+| `workflow-engine` Workflow engine | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn), [Hatchet](https://github.com/hatchet-dev/hatchet), [Temporal](https://github.com/temporalio/temporal) | content-research-to-publish, lead-generation-pipeline, opportunity-scan-and-validation, self-hosted-saas-foundation |
+| `job-queue` Job queue | [pg-boss](https://github.com/timgit/pg-boss), [Hatchet](https://github.com/hatchet-dev/hatchet), [BullMQ](https://github.com/taskforcesh/bullmq) | self-hosted-saas-foundation |
 | `backend-platform` Backend platform | [Supabase](https://github.com/supabase/supabase), [Appwrite](https://github.com/appwrite/appwrite) | self-hosted-saas-foundation |
 | `identity` Identity & auth | [Zitadel](https://github.com/zitadel/zitadel), [Keycloak](https://github.com/keycloak/keycloak) | self-hosted-saas-foundation |
 | `deploy-platform` Deploy platform | [Coolify](https://github.com/coollabsio/coolify) | private-document-ai-service, self-hosted-saas-foundation |

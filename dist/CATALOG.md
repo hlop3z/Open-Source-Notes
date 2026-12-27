@@ -194,6 +194,10 @@ _Generated from `data/` — do not edit._
 | [x64dbg](https://github.com/x64dbg/x64dbg) | Windows debugger for reverse engineering | candidate |  |
 | [ImHex](https://github.com/WerWolv/ImHex) | Hex editor for reverse engineers | candidate |  |
 | [Strapi](https://github.com/strapi/strapi) | Contentful | idea | [Content research to publish](blueprints/content-research-to-publish.md) |
+| [pg-boss](https://github.com/timgit/pg-boss) | Job queue for Node.js on Postgres | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Hatchet](https://github.com/hatchet-dev/hatchet) | Background tasks and durable workflows for Python, TypeScript, Go and Ruby | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [BullMQ](https://github.com/taskforcesh/bullmq) | Redis-based job queue for Node.js, Python and more | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Temporal](https://github.com/temporalio/temporal) | Durable execution for long-running, multi-step workflows written in code | candidate |  |
 
 ## LLMs: Local Models, Inference, Gateways & Chat UIs
 

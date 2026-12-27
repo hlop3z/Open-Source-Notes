@@ -79,6 +79,9 @@ capabilities:
   - id: workflow-engine
     title: Workflow engine
     description: Runs multi-step automations triggered by events or schedules.
+  - id: job-queue
+    title: Job queue
+    description: Runs an app's own background jobs with retries, delays and schedules.
   - id: backend-platform
     title: Backend platform
     description: Database, APIs, storage and functions for an app.
