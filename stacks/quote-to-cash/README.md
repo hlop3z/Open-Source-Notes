@@ -53,4 +53,22 @@ The two apps are not connected to each other yet. The agreement number is what l
 - **Attachments** open in Chrome, Edge and Firefox through `garage.localhost`. Other browsers may not find that address.
 - **Back up the Docker volumes and `.env`.** `docker compose down` keeps the data; `down -v` deletes it all.
 - **Versions are pinned.** Read the release notes and back up before raising them.
-- **Different from upstream:** a newer MariaDB, Garage set up automatically, and no automatic updater.
+- **Different from upstream:** a newer MariaDB, Gotenberg and Garage, Garage set up automatically, and no automatic updater.
+- **Invoice PDFs use a different font** (Liberation Sans instead of Open Sans). Gotenberg would fetch that font from
+  Google, and this stack gives it no internet access. Company logos work.
+
+## Known security issues
+
+The images were scanned with Trivy on 2026-12-27; see the [app-security-check stack](../app-security-check/README.md).
+
+- **Bigcapital's server** (0.25.60, the newest version that day) includes libraries with 13 known critical problems.
+  Most can only be fixed by Bigcapital. Whether they can be used against the app wasn't checked, so keep this stack on
+  your own computer or a private network, and turn off sign-ups.
+- **Gotenberg** (8.40.0) has a browser with 3 known critical problems, already fixed in later browser versions, and one
+  in an XML library with no fix yet. It has no internet access and runs no JavaScript here. Update it when a new version comes out.
+- **The database images** have one critical finding in a small start-up helper, which doesn't use the affected feature.
+  The Postgres image also has one in an XML library, with no fix yet.
+- **Garage** can't be checked by the scanner. It was updated to 2.6.0 for its security fixes. Don't go back to an older
+  version after updating.
+
+Update often, and scan again when you do.

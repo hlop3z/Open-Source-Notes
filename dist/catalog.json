@@ -6002,6 +6002,7 @@
       "risks": [
         "Testing without permission is illegal, even with good intentions",
         "For client work, check your insurance and contract terms before testing",
+        "Fewer findings can mean the scanner saw less, not that the app is safer; check how old each part is too",
         "Security tools get attacked too; Trivy releases carried malware for a few hours in March 2026, so pin versions",
         "Shannon and Strix run real attacks; use staging and never production",
         "A clean result doesn't prove the app is secure; scanners miss flaws such as a missing login check, and packages without exact versions may be skipped",

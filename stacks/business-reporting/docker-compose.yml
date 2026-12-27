@@ -5,7 +5,7 @@ name: business-reporting
 services:
   # http://localhost:8210
   metabase:
-    image: metabase/metabase:v0.66.3
+    image: metabase/metabase:v0.66.3.4
     restart: unless-stopped
     ports: ["127.0.0.1:8210:3000"]
     environment:

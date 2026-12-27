@@ -46,6 +46,7 @@ services:
   bigcapital-server:
     image: bigcapitalhq/server:v0.25.60
     restart: unless-stopped
+    networks: [default, pdf]
     environment: &bigcapital-env
       BASE_URL: http://localhost:8200
       APP_JWT_SECRET: ${APP_JWT_SECRET:?set APP_JWT_SECRET in .env}
@@ -116,13 +117,14 @@ services:
 
   # Stores attachments. Bigcapital won't start without it.
   garage:
-    image: dxflrs/garage:v2.3.0
+    image: dxflrs/garage:v2.6.0
     restart: unless-stopped
     command: ["/garage", "server", "--single-node", "--default-bucket"]
     ports: ["127.0.0.1:8202:8202"]
     networks:
       default:
         aliases: [garage.localhost]
+      pdf:
     environment:
       GARAGE_RPC_SECRET: ${GARAGE_RPC_SECRET:?set GARAGE_RPC_SECRET in .env}
       GARAGE_DEFAULT_ACCESS_KEY: ${S3_ACCESS_KEY_ID}
@@ -133,11 +135,16 @@ services:
         target: /etc/garage.toml
     volumes: ["garage:/var/lib/garage"]
 
-  # Turns invoices into PDFs.
+  # Turns invoices into PDFs. It opens web pages, so it gets no internet access.
   gotenberg:
-    image: gotenberg/gotenberg:7
+    image: gotenberg/gotenberg:8.40.0-chromium
+    networks: [pdf]
     restart: unless-stopped
-    command: ["gotenberg", "--chromium-disable-javascript"]
+    command:
+      - gotenberg
+      - --chromium-disable-javascript
+      # Its browser treats *.localhost as itself, which would lose the company logo.
+      - --chromium-host-resolver-rules=MAP garage.localhost garage
 
 configs:
   caddyfile:
@@ -164,6 +171,10 @@ configs:
   db-grants:
     content: |
       GRANT ALL PRIVILEGES ON `bigcapital\_%`.* TO 'bigcapital'@'%';
+
+networks:
+  pdf:
+    internal: true
 
 volumes:
   garage:

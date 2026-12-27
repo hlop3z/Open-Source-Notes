@@ -40,6 +40,12 @@ password. It builds a "Money owed" dashboard and checks its totals: invoiced 240
 3. **Connect Metabase** with that user, then build the dashboard.
 4. **Compare every total with the source app** before anyone relies on it.
 
+## Known security issues
+
+The images were scanned with Trivy on 2026-12-27. Metabase 0.66.3.4 had no known high or critical problems. Its Postgres
+image had two critical findings: one in a small start-up helper that doesn't use the affected feature, and one in an XML
+library with no fix yet. Metabase had several critical security updates in 2026, so keep it current.
+
 ## Good to know
 
 - **Live systems:** each dashboard view queries your real database. If that slows it down, report from a copy.

@@ -49,6 +49,12 @@ be missed. To start fresh for real use, run
 6. **Inbox:** connect your support mailbox. Use a test address first, as LibreDesk sends replies from it.
 7. **Help center:** publish your 20 most common answers. Drafts stay hidden.
 
+## Known security issues
+
+The images were scanned with Trivy on 2026-12-27. LibreDesk 2.10.0, the newest version that day, had no critical and 12
+high findings, all in parts it is built with. Its Postgres image had one critical finding, in a small start-up helper that
+doesn't use the affected feature. Update before you put this on the internet, and scan again.
+
 ## Good to know
 
 - **Late alerts:** missed targets are checked every 5 minutes, so that alert can come a few minutes late. The trial

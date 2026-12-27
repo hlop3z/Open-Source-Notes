@@ -29,6 +29,8 @@ Each scan ends with exit code 0 if it found nothing and 1 if it found something.
   history, and so can anyone else.
 - **Scans can't judge your app's logic.** The sample app lets anyone read anyone's invoice, and no scan notices. That
   is what the review and manual steps of the blueprint are for.
+- **A lower count isn't always safer.** An old Gotenberg image showed fewer problems than the new one, because the
+  scanner couldn't see its three-year-old browser. Check the age of what you run too.
 - **Only high and critical problems are shown.** Change `--severity` in `docker-compose.yml` to see the rest.
 - **Compose files and running containers aren't checked** by these scans.
 
