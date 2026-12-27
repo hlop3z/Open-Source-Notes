@@ -1,0 +1,37 @@
+# Scans code for vulnerable packages, setup mistakes and leaked secrets: the
+# "Code only" start of the app-security-check blueprint. See README.md.
+# Nothing here attacks a running app. The code is mounted read-only.
+# Images are pinned by digest, so a replaced release can't slip in.
+name: app-security-check
+
+x-code: &code
+  type: bind
+  source: ${TARGET:?set TARGET to the full path of the project to scan}
+  target: /code
+  read_only: true
+
+services:
+  # Known weaknesses in the packages the app uses.
+  packages:
+    image: aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36
+    profiles: [scan]
+    command: ["fs", "--scanners", "vuln", "--severity", "HIGH,CRITICAL", "--exit-code", "1", "--disable-telemetry", "--skip-version-check", "/code"]
+    volumes: [*code, "trivy-cache:/root/.cache/trivy"]
+
+  # Mistakes in Dockerfiles, Terraform, Kubernetes and similar files.
+  setup:
+    image: aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36
+    profiles: [scan]
+    command: ["fs", "--scanners", "misconfig", "--severity", "HIGH,CRITICAL", "--exit-code", "1", "--disable-telemetry", "--skip-version-check", "/code"]
+    volumes: [*code, "trivy-cache:/root/.cache/trivy"]
+
+  # Passwords and keys, in every commit and not only the latest files.
+  secrets:
+    image: ghcr.io/gitleaks/gitleaks:v8.30.1@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f
+    profiles: [scan]
+    network_mode: none
+    command: ["git", "--no-banner", "--redact", "--verbose", "/code"]
+    volumes: [*code]
+
+volumes:
+  trivy-cache:

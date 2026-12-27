@@ -1,6 +1,6 @@
 # App security check
 
-**Domain:** software · **Uses:** commercial, internal · **Status:** reviewed
+**Domain:** software · **Uses:** commercial, internal · **Status:** tried
 
 Check an app you own, or have written permission to test, before launch: scan and review the code, confirm each problem by hand and verify the fixes. Attacking a staging copy and testing AI features are a second stage.
 
@@ -73,7 +73,7 @@ flowchart TD
    _written authorization → approved scope_
 
 2. **Scan the code** · tool · `security-scanning`
-   Check packages, setup files and the full git history for known weaknesses and leaked secrets.
+   Check packages, setup files and the full git history for known weaknesses and leaked secrets. Confirm that each scan found files to check; an empty scan also passes.
    _approved scope, source code → scan findings, leaked secrets_
 
 3. **Replace leaked secrets** · human
@@ -131,7 +131,7 @@ Combining attack tools behind one command would make it easier to hit the wrong 
 - For client work, check your insurance and contract terms before testing
 - Security tools get attacked too; Trivy releases carried malware for a few hours in March 2026, so pin versions
 - Shannon and Strix run real attacks; use staging and never production
-- A clean result doesn't prove the app is secure
+- A clean result doesn't prove the app is secure; scanners miss flaws such as a missing login check, and packages without exact versions may be skipped
 - Findings and source code are sensitive; choose carefully which model sees them
 
 ## Related
@@ -141,5 +141,5 @@ Combining attack tools behind one command would make it easier to hit the wrong 
 
 ## Notes
 
-Shannon needs the source code. Strix needs Docker and can use a local model. The severity rules are a suggested start, not a standard. High-risk apps still need a professional test. Facts checked 2026-12-27; nothing was installed or run.
+Shannon needs the source code. Strix needs Docker and can use a local model. The severity rules are a suggested start, not a standard. High-risk apps still need a professional test. Facts checked 2026-12-27, when the scan step was run with Trivy and Gitleaks on a small app with planted problems, using stacks/app-security-check. The AI code review, live attacks, AI feature tests and Betterleaks have not been run.
 
