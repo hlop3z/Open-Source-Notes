@@ -28,7 +28,8 @@ docker compose up -d
 Create your account in each app. Then set `SIGNUP_DISABLED=true` in `.env` and run `docker compose up -d` again.
 
 To check a test install, run `uv run try.py`. It creates a sample organization in Bigcapital, then a quote,
-an invoice, its PDF and a payment. It takes about a minute.
+an invoice, its PDF and a payment, plus an overdue invoice and a draft. It takes about a minute.
+To see those numbers on a dashboard, add the [business-reporting stack](../business-reporting/README.md).
 
 ## From quote to paid
 

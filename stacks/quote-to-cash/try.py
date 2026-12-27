@@ -111,4 +111,19 @@ call("POST", "/payments-received", {
 due = float(pick(call("GET", f"/sale-invoices/{invoice}"), "due_amount", "dueAmount"))
 check("paid in full, still due", due == 0, f"{due:.2f}")
 
+# Two more, so a report has something to get wrong: one overdue with a discount,
+# and one draft that must not count as income yet.
+late = call("POST", "/sale-invoices", {
+    "customerId": customer, "invoiceDate": str(today - timedelta(days=45)),
+    "dueDate": str(today - timedelta(days=15)), "invoiceNo": f"INV-{stamp}-LATE",
+    "delivered": True, "discountType": "percentage", "discount": 10,
+    "entries": [lines[0] | {"quantity": 2}]})["id"]
+due = float(pick(call("GET", f"/sale-invoices/{late}"), "due_amount", "dueAmount"))
+check("overdue invoice, 10% off 1000", due == 900, f"{due:.2f}")
+call("POST", "/sale-invoices", {
+    "customerId": customer, "invoiceDate": str(today),
+    "dueDate": str(today + timedelta(days=14)), "invoiceNo": f"INV-{stamp}-DRAFT",
+    "delivered": False, "entries": [lines[0] | {"quantity": 1}]})
+check("draft invoice", True)
+
 print(f"\nSign in at http://localhost:8200 as {user['email']} / {user['password']}")

@@ -1,0 +1,10 @@
+# Add this file to let Metabase reach the database of the quote-to-cash stack:
+#   docker compose -f docker-compose.yml -f docker-compose.quote-to-cash.yml up -d
+services:
+  metabase:
+    networks: [default, quote-to-cash]
+
+networks:
+  quote-to-cash:
+    name: quote-to-cash_default
+    external: true

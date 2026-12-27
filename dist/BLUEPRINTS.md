@@ -54,7 +54,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 ## Business
 
 - [AI leadership team](blueprints/ai-leadership-team.md) — draft — Get a decision memo each week from a small team of AI executives.
-- [Business reporting](blueprints/business-reporting.md) — draft — Agree what each number means, calculate it the same way every time, show it on one page and send a short weekly explanation that a person has checked.
+- [Business reporting](blueprints/business-reporting.md) — tried — Agree what each number means, calculate it the same way every time, show it on one page and send a short weekly explanation that a person has checked.
 - [Customer support desk](blueprints/customer-support-desk.md) — draft — Bring customer messages into one inbox, draft answers from an approved help center, let people approve them, and turn repeated questions into better docs.
 - [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) — draft — Find companies that match an ideal customer profile, enrich them from public sources, score fit with a small local model, load the good ones into a CRM, and draft personalized outreach for a human to review and send.
 - [Meetings to actions](blueprints/meetings-to-actions.md) — draft — Record a meeting with consent, turn it into decisions and tasks with owners and dates, have a person confirm them, and follow up until they're done.

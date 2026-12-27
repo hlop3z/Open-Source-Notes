@@ -1,6 +1,6 @@
 # Business reporting
 
-**Domain:** business · **Uses:** commercial, internal · **Status:** draft
+**Domain:** business · **Uses:** commercial, internal · **Status:** tried
 
 Agree what each number means, calculate it the same way every time, show it on one page and send a short weekly explanation that a person has checked.
 
@@ -60,7 +60,7 @@ flowchart TD
 ## Steps
 
 1. **Define the numbers** · human
-   Choose up to ten metrics and write each formula, source and owner.
+   Choose up to ten metrics and write each formula, source and owner. Check what each source column really means; names can mislead.
    _business questions → metric definitions_
 
 2. **Collect the data** · tool · `data-integration`, `workflow-engine`, `web-analytics`
@@ -85,7 +85,7 @@ flowchart TD
 
 ## Variants
 
-- **Small start:** Connect Metabase to one database and skip data cleaning, the metrics layer and AI.
+- **Small start:** Connect Metabase to one database through a read-only view that defines each number. Skip data copying, the metrics layer and AI.
 - **Reports as code:** Use Evidence, so each report is a text file with history and review.
 - **Client reports:** Keep each client's data separate and use Huginn instead of n8n.
 
@@ -99,6 +99,7 @@ WrenAI already gives agents access through MCP, and the BI tool serves people.
 
 - AI can write a query that runs but answers the wrong question; keep definitions in one place
 - Give reporting tools read-only access, never write access to live systems
+- A column name can mislead; in Bigcapital, BALANCE is the subtotal before discounts, not the amount owed
 - Dashboards can expose salaries or customer data; set access by role
 - Metabase and WrenAI have paid parts with separate licenses
 
@@ -109,5 +110,5 @@ WrenAI already gives agents access through MCP, and the BI tool serves people.
 
 ## Notes
 
-Start with exports or one direct database connection; add a data integration tool once several apps feed the report. Facts checked 2026-12-27; nothing was installed or run.
+Start with exports or one direct database connection; add a data integration tool once several apps feed the report. The small start is in stacks/business-reporting. On 2026-12-27 it was run with made-up invoices from stacks/quote-to-cash, and its totals matched. Data copying, dbt, the metrics layer, web analytics, AI explanations and scheduled reports have not been run.
 
