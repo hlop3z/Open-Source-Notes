@@ -1,10 +1,11 @@
 title: Customer support desk
 domain: business
 uses: [commercial, internal]
-status: draft
+status: reviewed
 summary: >
-  Bring customer messages into one inbox, draft answers from an approved help
-  center, let people approve them, and turn repeated questions into better docs.
+  Bring customer messages into one inbox, answer them from an approved help
+  center, watch reply times, and turn repeated questions into better docs. Works
+  without AI; AI drafts for people to approve are an add-on.
 when_to_use: >
   Teams answering the same questions by email or chat. Not for emergencies, or
   for medical, legal or financial advice without a qualified person.
@@ -15,70 +16,88 @@ parameters:
     description: Reply times by urgency, and support hours.
   - name: escalation_rules
     description: Topics that always go to a person, such as refunds, complaints and security.
+  - name: ai_limits
+    description: If you add AI, how many test drafts must pass before it starts. Suggested start is 24 of 30.
   - name: tone_guide
     description: How replies should sound, with good examples.
 inputs: [customer messages, existing help content]
 outputs: [answered requests, improved help center]
 roles:
   - role: helpdesk
-    why: One inbox with owners, history and reply times.
+    why: One inbox with owners, history, reply times and a public help center.
     candidates: [chatwoot/chatwoot, abhinavxd/libredesk, zammad/zammad, freescout-help-desk/freescout]
     required: true
   - role: team-wiki
-    why: Internal notes and drafts for the approved answers.
+    why: Internal notes that customers should not see.
     candidates: [docmost/docmost, toeverything/AFFiNE]
   - role: rag-engine
-    why: Finds the right help content for each draft, with its source.
+    why: AI add-on. Finds the right help content for each draft, with its source.
     candidates: [infiniflow/ragflow, Mintplex-Labs/anything-llm]
   - role: local-llm-runtime
-    why: Drafts replies without sending customer data to a hosted model.
+    why: AI add-on. Drafts replies without sending customer data to a hosted model.
     candidates: [ggml-org/llama.cpp, ollama/ollama]
   - role: workflow-engine
-    why: Connects the inbox to drafting and creates the weekly summary.
+    why: AI add-on. Connects the inbox to drafting.
     candidates: [n8n-io/n8n, huginn/huginn]
 steps:
   - id: prepare
     name: Write the first answers
     executor: human
-    roles: [team-wiki]
-    does: Answer the 20 most common questions and remove outdated content.
+    roles: [helpdesk, team-wiki]
+    does: Answer the 20 most common questions, remove outdated content and publish the answers in the helpdesk's help center. Keep internal notes in the wiki.
     in: [existing help content]
     out: [approved answers]
   - id: collect
     name: Collect and route
     executor: tool
     roles: [helpdesk]
-    does: Bring messages into one inbox and use rules to tag, assign and escalate them.
+    does: Bring messages into one inbox. Use rules to tag and assign them, and send escalated topics straight to a person.
     in: [customer messages]
-    out: [routed requests]
+    out: [routine requests, escalated requests]
+  - id: watch
+    name: Watch reply times
+    executor: tool
+    roles: [helpdesk]
+    does: Alert the owner before a reply target is missed, and someone else if it is.
+    in: [routine requests, escalated requests]
+    out: [reply time alerts]
+  - id: test-ai
+    name: Test the AI (add-on)
+    executor: human
+    roles: [rag-engine, local-llm-runtime]
+    does: Run it on about 30 real past questions, including some it should refuse. Start only if enough drafts pass and none is harmful. Test again after changing the model or the instructions.
+    in: [approved answers]
+    out: [tested AI setup]
   - id: draft
-    name: Draft a reply
+    name: Draft a reply (add-on)
     executor: agent
     roles: [rag-engine, local-llm-runtime, workflow-engine]
-    does: Draft from approved answers only and link the source. If there is no answer, say so and pass it on.
-    in: [routed requests, approved answers]
+    does: Draft from approved answers only and link the source. If there is no answer, write no draft and leave it to a person.
+    in: [routine requests, approved answers, tested AI setup]
     out: [draft replies]
   - id: reply
-    name: Check and send
+    name: Answer
     executor: human
     roles: [helpdesk]
-    does: Fix or approve the draft, then send it. People handle every escalated topic.
-    in: [draft replies]
+    does: Answer from the approved answers, or check and fix the draft if there is one, then send. A person writes every reply to an escalated request.
+    in: [routine requests, escalated requests, reply time alerts, approved answers, draft replies]
     out: [answered requests]
   - id: improve
     name: Improve the answers
     executor: human
-    roles: [team-wiki]
-    does: Each week, review repeated questions and rejected drafts, then update the help center.
-    in: [answered requests, draft replies]
+    roles: [helpdesk, team-wiki]
+    does: Each week, review repeated questions, missed targets and rejected drafts, then update the help center.
+    in: [answered requests, reply time alerts, draft replies]
     out: [improved help center]
 variants:
-  - name: No AI
-    changes: Use the inbox, saved replies and help center only. Often enough for a small team.
+  - name: No AI (start here)
+    changes: Skip the two add-on steps and their three roles. Use the inbox, saved replies and help center. Often enough for a small team.
+  - name: AI drafts
+    changes: Add the test and draft steps once the answers are good and volume is high enough to matter.
   - name: Built-in AI
-    changes: Use LibreDesk's own help center and AI assistant instead of separate drafting tools.
+    changes: Use LibreDesk's own AI assistant instead of separate drafting tools. It answers live chat itself, so test it first and limit it to low-risk topics.
   - name: Automatic answers
-    changes: Send without approval only for low-risk topics whose drafts were rarely changed for a month.
+    changes: Send without approval only for low-risk topics with at least 50 drafts, 95% or more of them sent unchanged. Go back to approval if that drops.
 wrapper:
   fit: none
   sketch: The helpdesk already has an API and holds the record of each conversation.
@@ -86,10 +105,12 @@ risks:
   - Customer messages can contain instructions aimed at the AI; the drafting step must not be able to refund, delete or change accounts
   - A confident wrong answer costs more than a slow one
   - Messages hold personal data; set how long to keep them
-  - Chatwoot's enterprise folder needs a paid license
+  - Chatwoot's help center is free, but its reply time targets are a paid feature
   - n8n is for internal use only; use Huginn if you run this for clients
 related: [private-document-ai-service, meetings-to-actions]
 notes: >
   Pick one helpdesk. LibreDesk is light, Zammad suits formal ticketing,
-  FreeScout suits a shared mailbox and Chatwoot suits live chat. Facts checked
-  2026-12-27; nothing was installed or run.
+  FreeScout suits a shared mailbox and Chatwoot suits live chat. LibreDesk and
+  Zammad include both a help center and reply time targets; FreeScout's README
+  lists neither, so check its modules. The AI limits are suggested starting
+  points, not standards. Facts checked 2026-12-27; nothing was installed or run.
