@@ -24,7 +24,7 @@ Teams whose numbers live in several tools and never match. Not for live machine 
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
-| `data-integration` | Copies data out of the business apps into one database. | [dlt](https://github.com/dlt-hub/dlt) (unreviewed), [Meltano](https://github.com/meltano/meltano) (unreviewed), [Airbyte](https://github.com/airbytehq/airbyte) (unreviewed) | no |
+| `data-integration` | Copies data out of the business apps into one database. | [dlt](https://github.com/dlt-hub/dlt), [Meltano](https://github.com/meltano/meltano), [Airbyte](https://github.com/airbytehq/airbyte) | no |
 | `data-transformation` | Builds and tests clean tables from raw data. | [dbt](https://github.com/dbt-labs/dbt) | no |
 | `business-intelligence` | Shows the numbers and lets people explore them. | [Metabase](https://github.com/metabase/metabase), [Superset](https://github.com/apache/superset), [Evidence](https://github.com/evidence-dev/evidence) | yes |
 | `metrics-layer` | Makes an AI agent use the agreed definitions when it writes a query. | [WrenAI](https://github.com/Canner/WrenAI) | no |

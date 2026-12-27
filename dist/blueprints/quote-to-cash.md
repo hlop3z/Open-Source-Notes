@@ -28,7 +28,7 @@ Service businesses and small teams that quote, deliver and invoice. Not for shop
 | `e-signature` | Sends the agreement and keeps the signed copy. | [DocuSeal](https://github.com/docusealco/docuseal), [Documenso](https://github.com/documenso/documenso) | yes |
 | `time-tracking` | Records billable hours for work that isn't a fixed price. | [Kimai](https://github.com/kimai/kimai) | no |
 | `accounting` | Creates invoices, records payments and keeps the books. | [Bigcapital](https://github.com/bigcapitalhq/bigcapital), [ERPNext](https://github.com/frappe/erpnext), [Odoo](https://github.com/odoo/odoo) | yes |
-| `payment-processing` | Takes card payments. Bigcapital can also connect to Stripe itself, so try that first. | [Hyperswitch](https://github.com/juspay/hyperswitch) (unreviewed), [Kill Bill](https://github.com/killbill/killbill) (unreviewed) | no |
+| `payment-processing` | Takes card payments. Bigcapital can also connect to Stripe itself, so try that first. | [Hyperswitch](https://github.com/juspay/hyperswitch), [Kill Bill](https://github.com/killbill/killbill) | no |
 | `document-parser` | Turns receipts and supplier bills into records to check. | [TaxHacker](https://github.com/vas3k/TaxHacker) | no |
 | `workflow-engine` | Passes details between tools and sends reminders. | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | no |
 

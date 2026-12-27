@@ -1961,7 +1961,7 @@
             "payments",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). You still need an account with a payment provider",
@@ -1984,7 +1984,7 @@
             "billing",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). You still need a payment gateway; enterprise extras are paid",
@@ -2002,7 +2002,7 @@
             "data",
             "python"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Needs some Python",
@@ -2023,7 +2023,7 @@
             "data",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: MIT, commercial use OK (checked 2026-12-27). Check the license of each connector",
@@ -2044,7 +2044,7 @@
             "data",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "limits": {

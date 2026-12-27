@@ -400,7 +400,7 @@ projects:
     capabilities: [payment-processing]
     purpose: "Payments layer that connects one checkout to many payment providers"
     tags: [payments, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). You still need an account with a payment provider"
@@ -410,7 +410,7 @@ projects:
     replaces: [Chargebee, Recurly]
     purpose: "Subscription billing and payments through gateway plugins"
     tags: [payments, billing, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). You still need a payment gateway; enterprise extras are paid"
@@ -419,7 +419,7 @@ projects:
     capabilities: [data-integration]
     purpose: "Python library that loads data from APIs and databases"
     tags: [data, python]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Needs some Python"
@@ -429,7 +429,7 @@ projects:
     replaces: [Fivetran]
     purpose: "Moves data from 600+ APIs and databases, set up in text files"
     tags: [data, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: MIT, commercial use OK (checked 2026-12-27). Check the license of each connector"
@@ -439,7 +439,7 @@ projects:
     replaces: [Fivetran]
     purpose: "Copies data from apps and databases into one store"
     tags: [data, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     limits:
