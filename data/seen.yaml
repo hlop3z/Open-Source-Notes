@@ -739,3 +739,27 @@ seen:
   - repo: jgthms/bulma
     reason: generic dev infrastructure (language/framework/runtime/library)
     date: '2026-12-18'
+  - repo: Ray-lea/Argus
+    reason: Windows task manager, off theme
+    date: '2026-12-27'
+  - repo: google/or-tools
+    reason: generic dev infrastructure (library)
+    date: '2026-12-27'
+  - repo: deepseek-ai/3FS
+    reason: data-center file system, off theme
+    date: '2026-12-27'
+  - repo: NVIDIA/warp
+    reason: simulation library, off theme
+    date: '2026-12-27'
+  - repo: google/GNM
+    reason: 3D human model research library, off theme
+    date: '2026-12-27'
+  - repo: google-gemini/demolab
+    reason: demo-only
+    date: '2026-12-27'
+  - repo: alesha-pro/llm.asm
+    reason: one-off bare-metal experiment
+    date: '2026-12-27'
+  - repo: vAPI-Network/vapi-network
+    reason: narrow crypto payment client, off theme
+    date: '2026-12-27'

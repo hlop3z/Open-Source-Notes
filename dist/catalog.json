@@ -359,6 +359,21 @@
           "via": "search: stars:50000..100000",
           "url": "https://github.com/headroomlabs-ai/headroom",
           "category": "agent-tools"
+        },
+        {
+          "name": "garak",
+          "repo": "NVIDIA/garak",
+          "purpose": "Tests AI apps for prompt injection, data leaks and other weaknesses",
+          "tags": [
+            "security",
+            "testing"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "GitHub Trending (weekly)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
+          "url": "https://github.com/NVIDIA/garak",
+          "category": "agent-tools"
         }
       ]
     },
@@ -717,6 +732,29 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/KeygraphHQ/shannon",
+          "category": "agents"
+        },
+        {
+          "name": "Kortix CompanyOS",
+          "repo": "kortix-ai/CompanyOS",
+          "limits": {
+            "commercial": "can't be offered as a hosted or managed service"
+          },
+          "replaces": [
+            "Claude Cowork",
+            "ChatGPT Work"
+          ],
+          "purpose": "Team workspace that connects data sources and runs scheduled agents",
+          "tags": [
+            "agents",
+            "automation",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: topic:open-source-alternative",
+          "notes": "License: Elastic License 2.0, not OSI. You can't offer it to others as a hosted or managed service (checked 2026-12-27)",
+          "url": "https://github.com/kortix-ai/CompanyOS",
           "category": "agents"
         }
       ]
@@ -1442,6 +1480,326 @@
           "notes": "README and default sources lean Chinese; add your own RSS feeds and searches",
           "url": "https://github.com/sansan0/TrendRadar",
           "category": "business"
+        },
+        {
+          "name": "Libredesk",
+          "repo": "abhinavxd/libredesk",
+          "replaces": [
+            "Intercom",
+            "Zendesk"
+          ],
+          "purpose": "Lightweight customer support desk for email, live chat and WhatsApp",
+          "tags": [
+            "support",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
+          "url": "https://github.com/abhinavxd/libredesk",
+          "category": "business"
+        },
+        {
+          "name": "Zammad",
+          "repo": "zammad/zammad",
+          "replaces": [
+            "Zendesk"
+          ],
+          "purpose": "Full helpdesk and ticketing system",
+          "tags": [
+            "support",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
+          "url": "https://github.com/zammad/zammad",
+          "category": "business"
+        },
+        {
+          "name": "FreeScout",
+          "repo": "freescout-help-desk/freescout",
+          "replaces": [
+            "Help Scout",
+            "Zendesk"
+          ],
+          "purpose": "Shared mailbox and help desk",
+          "tags": [
+            "support",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
+          "url": "https://github.com/freescout-help-desk/freescout",
+          "category": "business"
+        },
+        {
+          "name": "anarlog",
+          "repo": "fastrepl/anarlog",
+          "replaces": [
+            "Granola"
+          ],
+          "purpose": "Local-first AI notepad for private meetings, no bot",
+          "tags": [
+            "meetings",
+            "local"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "GitHub Trending (weekly)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
+          "url": "https://github.com/fastrepl/anarlog",
+          "category": "business"
+        },
+        {
+          "name": "Vexa",
+          "repo": "Vexa-ai/vexa",
+          "purpose": "Meeting bots and live transcripts for Meet, Teams and Zoom through an API",
+          "tags": [
+            "meetings",
+            "api",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
+          "url": "https://github.com/Vexa-ai/vexa",
+          "category": "business"
+        },
+        {
+          "name": "WrenAI",
+          "repo": "Canner/WrenAI",
+          "purpose": "Lets agents query business data through agreed metric definitions",
+          "tags": [
+            "bi",
+            "analytics",
+            "agents"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: mixed by folder (Apache-2.0, AGPL-3.0, CC-BY-4.0); check the folder you use (checked 2026-12-27)",
+          "url": "https://github.com/Canner/WrenAI",
+          "category": "business"
+        },
+        {
+          "name": "Evidence",
+          "repo": "evidence-dev/evidence",
+          "purpose": "Business reports written in SQL and Markdown",
+          "tags": [
+            "bi",
+            "analytics"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
+          "url": "https://github.com/evidence-dev/evidence",
+          "category": "business"
+        },
+        {
+          "name": "DocuSeal",
+          "repo": "docusealco/docuseal",
+          "replaces": [
+            "DocuSign"
+          ],
+          "purpose": "Fill and sign documents",
+          "tags": [
+            "documents",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
+          "url": "https://github.com/docusealco/docuseal",
+          "category": "business"
+        },
+        {
+          "name": "Documenso",
+          "repo": "documenso/documenso",
+          "replaces": [
+            "DocuSign"
+          ],
+          "purpose": "Document signing",
+          "tags": [
+            "documents",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
+          "url": "https://github.com/documenso/documenso",
+          "category": "business"
+        },
+        {
+          "name": "ERPNext",
+          "repo": "frappe/erpnext",
+          "replaces": [
+            "SAP",
+            "NetSuite"
+          ],
+          "purpose": "Accounting, orders, stock and operations in one system",
+          "tags": [
+            "erp",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)",
+          "url": "https://github.com/frappe/erpnext",
+          "category": "business"
+        },
+        {
+          "name": "Bigcapital",
+          "repo": "bigcapitalhq/bigcapital",
+          "replaces": [
+            "QuickBooks",
+            "Xero"
+          ],
+          "purpose": "Accounting and inventory for small businesses",
+          "tags": [
+            "accounting",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Enterprise features need a separate license",
+          "url": "https://github.com/bigcapitalhq/bigcapital",
+          "category": "business"
+        },
+        {
+          "name": "TaxHacker",
+          "repo": "vas3k/TaxHacker",
+          "purpose": "Extracts receipts and invoices into bookkeeping records with AI",
+          "tags": [
+            "accounting",
+            "ai",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). README says early development, use at your own risk",
+          "url": "https://github.com/vas3k/TaxHacker",
+          "category": "business"
+        },
+        {
+          "name": "Kimai",
+          "repo": "kimai/kimai",
+          "replaces": [
+            "Toggl Track",
+            "Harvest"
+          ],
+          "purpose": "Time tracking with invoicing and exports",
+          "tags": [
+            "time-tracking",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
+          "url": "https://github.com/kimai/kimai",
+          "category": "business"
+        },
+        {
+          "name": "Mautic",
+          "repo": "mautic/mautic",
+          "replaces": [
+            "HubSpot"
+          ],
+          "purpose": "Marketing automation: email campaigns, segments and lead nurturing",
+          "tags": [
+            "marketing",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: GPL-3.0 or later, commercial use OK (checked 2026-12-27)",
+          "url": "https://github.com/mautic/mautic",
+          "category": "business"
+        },
+        {
+          "name": "TryPost",
+          "repo": "trypostit/trypost",
+          "replaces": [
+            "Buffer",
+            "Hootsuite"
+          ],
+          "purpose": "Social media scheduler for people and agents, with approvals",
+          "tags": [
+            "marketing",
+            "social",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
+          "url": "https://github.com/trypostit/trypost",
+          "category": "business"
+        },
+        {
+          "name": "Umami",
+          "repo": "umami-software/umami",
+          "replaces": [
+            "Google Analytics"
+          ],
+          "purpose": "Privacy-first web and product analytics",
+          "tags": [
+            "analytics",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
+          "url": "https://github.com/umami-software/umami",
+          "category": "business"
+        },
+        {
+          "name": "Docmost",
+          "repo": "docmost/docmost",
+          "replaces": [
+            "Confluence",
+            "Notion"
+          ],
+          "purpose": "Team wiki and documentation",
+          "tags": [
+            "docs",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Some features are paid",
+          "url": "https://github.com/docmost/docmost",
+          "category": "business"
+        },
+        {
+          "name": "Horizon",
+          "repo": "Thysrael/Horizon",
+          "purpose": "Collects and filters news into daily AI briefings",
+          "tags": [
+            "monitoring",
+            "news"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "GitHub Trending (daily)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
+          "url": "https://github.com/Thysrael/Horizon",
+          "category": "business"
         }
       ]
     },
@@ -1785,6 +2143,41 @@
           "via": "search: stars:50000..100000",
           "notes": "License: MIT, commercial use OK. BMad names are trademarks (checked 2026-12-26)",
           "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+          "category": "coding-agents"
+        },
+        {
+          "name": "OpenQodex",
+          "repo": "openqodex/openqodex",
+          "replaces": [
+            "CodeRabbit",
+            "Greptile"
+          ],
+          "purpose": "AI code review with your choice of model",
+          "tags": [
+            "coding",
+            "code-review"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
+          "url": "https://github.com/openqodex/openqodex",
+          "category": "coding-agents"
+        },
+        {
+          "name": "Zeroshot",
+          "repo": "the-open-engine/zeroshot",
+          "purpose": "Runs coding agents through enforced write, review and repair steps",
+          "tags": [
+            "coding",
+            "agents",
+            "workflow"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
+          "url": "https://github.com/the-open-engine/zeroshot",
           "category": "coding-agents"
         }
       ]
@@ -2552,6 +2945,21 @@
           "via": "manual search: job queues",
           "notes": "License: MIT, commercial use OK (checked 2026-12-26). Own server plus a database; docs describe a small setup with one process and one PostgreSQL. More than simple app jobs need",
           "url": "https://github.com/temporalio/temporal",
+          "category": "dev"
+        },
+        {
+          "name": "dbt",
+          "repo": "dbt-labs/dbt",
+          "purpose": "Turns raw data into tested, documented tables for reporting",
+          "tags": [
+            "data",
+            "analytics"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: Apache-2.0 for the main branch, commercial use OK (checked 2026-12-27)",
+          "url": "https://github.com/dbt-labs/dbt",
           "category": "dev"
         }
       ]
@@ -3926,6 +4334,22 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/openai/openai-cookbook",
+          "category": "skills"
+        },
+        {
+          "name": "Claude SEO",
+          "repo": "AgriciDaniel/claude-seo",
+          "purpose": "SEO audit skills for Claude Code",
+          "tags": [
+            "skills",
+            "seo",
+            "marketing"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "search: blueprint gaps (one-off)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
+          "url": "https://github.com/AgriciDaniel/claude-seo",
           "category": "skills"
         }
       ]

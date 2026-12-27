@@ -354,3 +354,11 @@ projects:
     found: 2026-12-26
     via: "manual search: job queues"
     notes: "License: MIT, commercial use OK (checked 2026-12-26). Own server plus a database; docs describe a small setup with one process and one PostgreSQL. More than simple app jobs need"
+  - name: dbt
+    repo: dbt-labs/dbt
+    purpose: "Turns raw data into tested, documented tables for reporting"
+    tags: [data, analytics]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: Apache-2.0 for the main branch, commercial use OK (checked 2026-12-27)"

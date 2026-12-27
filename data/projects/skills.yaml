@@ -244,3 +244,11 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
+  - name: Claude SEO
+    repo: AgriciDaniel/claude-seo
+    purpose: "SEO audit skills for Claude Code"
+    tags: [skills, seo, marketing]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"

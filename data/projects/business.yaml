@@ -205,3 +205,160 @@ projects:
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "README and default sources lean Chinese; add your own RSS feeds and searches"
+  - name: Libredesk
+    repo: abhinavxd/libredesk
+    replaces: [Intercom, Zendesk]
+    purpose: "Lightweight customer support desk for email, live chat and WhatsApp"
+    tags: [support, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
+  - name: Zammad
+    repo: zammad/zammad
+    replaces: [Zendesk]
+    purpose: "Full helpdesk and ticketing system"
+    tags: [support, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
+  - name: FreeScout
+    repo: freescout-help-desk/freescout
+    replaces: [Help Scout, Zendesk]
+    purpose: "Shared mailbox and help desk"
+    tags: [support, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
+  - name: anarlog
+    repo: fastrepl/anarlog
+    replaces: [Granola]
+    purpose: "Local-first AI notepad for private meetings, no bot"
+    tags: [meetings, local]
+    status: candidate
+    found: 2026-12-27
+    via: "GitHub Trending (weekly)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
+  - name: Vexa
+    repo: Vexa-ai/vexa
+    purpose: "Meeting bots and live transcripts for Meet, Teams and Zoom through an API"
+    tags: [meetings, api, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
+  - name: WrenAI
+    repo: Canner/WrenAI
+    purpose: "Lets agents query business data through agreed metric definitions"
+    tags: [bi, analytics, agents]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: mixed by folder (Apache-2.0, AGPL-3.0, CC-BY-4.0); check the folder you use (checked 2026-12-27)"
+  - name: Evidence
+    repo: evidence-dev/evidence
+    purpose: "Business reports written in SQL and Markdown"
+    tags: [bi, analytics]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
+  - name: DocuSeal
+    repo: docusealco/docuseal
+    replaces: [DocuSign]
+    purpose: "Fill and sign documents"
+    tags: [documents, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
+  - name: Documenso
+    repo: documenso/documenso
+    replaces: [DocuSign]
+    purpose: "Document signing"
+    tags: [documents, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
+  - name: ERPNext
+    repo: frappe/erpnext
+    replaces: [SAP, NetSuite]
+    purpose: "Accounting, orders, stock and operations in one system"
+    tags: [erp, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27)"
+  - name: Bigcapital
+    repo: bigcapitalhq/bigcapital
+    replaces: [QuickBooks, Xero]
+    purpose: "Accounting and inventory for small businesses"
+    tags: [accounting, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Enterprise features need a separate license"
+  - name: TaxHacker
+    repo: vas3k/TaxHacker
+    purpose: "Extracts receipts and invoices into bookkeeping records with AI"
+    tags: [accounting, ai, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). README says early development, use at your own risk"
+  - name: Kimai
+    repo: kimai/kimai
+    replaces: [Toggl Track, Harvest]
+    purpose: "Time tracking with invoicing and exports"
+    tags: [time-tracking, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
+  - name: Mautic
+    repo: mautic/mautic
+    replaces: [HubSpot]
+    purpose: "Marketing automation: email campaigns, segments and lead nurturing"
+    tags: [marketing, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: GPL-3.0 or later, commercial use OK (checked 2026-12-27)"
+  - name: TryPost
+    repo: trypostit/trypost
+    replaces: [Buffer, Hootsuite]
+    purpose: "Social media scheduler for people and agents, with approvals"
+    tags: [marketing, social, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
+  - name: Umami
+    repo: umami-software/umami
+    replaces: [Google Analytics]
+    purpose: "Privacy-first web and product analytics"
+    tags: [analytics, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
+  - name: Docmost
+    repo: docmost/docmost
+    replaces: [Confluence, Notion]
+    purpose: "Team wiki and documentation"
+    tags: [docs, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: AGPLv3, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Some features are paid"
+  - name: Horizon
+    repo: Thysrael/Horizon
+    purpose: "Collects and filters news into daily AI briefings"
+    tags: [monitoring, news]
+    status: candidate
+    found: 2026-12-27
+    via: "GitHub Trending (daily)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"

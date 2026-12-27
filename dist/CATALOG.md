@@ -28,6 +28,7 @@ _Generated from `data/` — do not edit._
 | [Agent Browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI for agents | candidate |  |
 | [RTK](https://github.com/rtk-ai/rtk) | CLI proxy that cuts LLM tokens on dev commands | candidate |  |
 | [Headroom](https://github.com/headroomlabs-ai/headroom) | Compress tool output and context before the LLM | candidate |  |
+| [garak](https://github.com/NVIDIA/garak) | Tests AI apps for prompt injection, data leaks and other weaknesses | candidate |  |
 
 ## AI Agents & Frameworks
 
@@ -58,6 +59,7 @@ _Generated from `data/` — do not edit._
 | [Daily Stock Analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | LLM stock analysis with news and alerts | candidate |  |
 | [Strix](https://github.com/usestrix/strix) | AI penetration testing | candidate |  |
 | [Shannon](https://github.com/KeygraphHQ/shannon) | AI pentester for web apps and APIs | candidate |  |
+| [Kortix CompanyOS](https://github.com/kortix-ai/CompanyOS) | Claude Cowork, ChatGPT Work | candidate |  |
 
 ## AI Animation, Motion Capture & Digital Humans
 
@@ -122,6 +124,24 @@ _Generated from `data/` — do not edit._
 | [Freqtrade](https://github.com/freqtrade/freqtrade) | Crypto trading bot | candidate |  |
 | [World Monitor](https://github.com/koala73/worldmonitor) | Real-time global intelligence dashboard and MCP | candidate |  |
 | [TrendRadar](https://github.com/sansan0/TrendRadar) | AI trend and public-opinion monitor | idea | [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
+| [Libredesk](https://github.com/abhinavxd/libredesk) | Intercom, Zendesk | candidate |  |
+| [Zammad](https://github.com/zammad/zammad) | Zendesk | candidate |  |
+| [FreeScout](https://github.com/freescout-help-desk/freescout) | Help Scout, Zendesk | candidate |  |
+| [anarlog](https://github.com/fastrepl/anarlog) | Granola | candidate |  |
+| [Vexa](https://github.com/Vexa-ai/vexa) | Meeting bots and live transcripts for Meet, Teams and Zoom through an API | candidate |  |
+| [WrenAI](https://github.com/Canner/WrenAI) | Lets agents query business data through agreed metric definitions | candidate |  |
+| [Evidence](https://github.com/evidence-dev/evidence) | Business reports written in SQL and Markdown | candidate |  |
+| [DocuSeal](https://github.com/docusealco/docuseal) | DocuSign | candidate |  |
+| [Documenso](https://github.com/documenso/documenso) | DocuSign | candidate |  |
+| [ERPNext](https://github.com/frappe/erpnext) | SAP, NetSuite | candidate |  |
+| [Bigcapital](https://github.com/bigcapitalhq/bigcapital) | QuickBooks, Xero | candidate |  |
+| [TaxHacker](https://github.com/vas3k/TaxHacker) | Extracts receipts and invoices into bookkeeping records with AI | candidate |  |
+| [Kimai](https://github.com/kimai/kimai) | Toggl Track, Harvest | candidate |  |
+| [Mautic](https://github.com/mautic/mautic) | HubSpot | candidate |  |
+| [TryPost](https://github.com/trypostit/trypost) | Buffer, Hootsuite | candidate |  |
+| [Umami](https://github.com/umami-software/umami) | Google Analytics | candidate |  |
+| [Docmost](https://github.com/docmost/docmost) | Confluence, Notion | candidate |  |
+| [Horizon](https://github.com/Thysrael/Horizon) | Collects and filters news into daily AI briefings | candidate |  |
 
 ## Coding Agents & Agentic Dev Workflow
 
@@ -148,6 +168,8 @@ _Generated from `data/` — do not edit._
 | [Open Code Review](https://github.com/alibaba/open-code-review) | AI code review | candidate |  |
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | Spec-driven development for coding agents | candidate |  |
 | [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | Agile AI-driven development method | candidate |  |
+| [OpenQodex](https://github.com/openqodex/openqodex) | CodeRabbit, Greptile | candidate |  |
+| [Zeroshot](https://github.com/the-open-engine/zeroshot) | Runs coding agents through enforced write, review and repair steps | candidate |  |
 
 ## Development, Data & Automation
 
@@ -199,6 +221,7 @@ _Generated from `data/` — do not edit._
 | [Hatchet](https://github.com/hatchet-dev/hatchet) | Background tasks and durable workflows for Python, TypeScript, Go and Ruby | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [BullMQ](https://github.com/taskforcesh/bullmq) | Redis-based job queue for Node.js, Python and more | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Temporal](https://github.com/temporalio/temporal) | Durable execution for long-running, multi-step workflows written in code | idea |  |
+| [dbt](https://github.com/dbt-labs/dbt) | Turns raw data into tested, documented tables for reporting | candidate |  |
 
 ## LLMs: Local Models, Inference, Gateways & Chat UIs
 
@@ -298,6 +321,7 @@ _Generated from `data/` — do not edit._
 | [Claude Code Best Practice](https://github.com/shanraisshan/claude-code-best-practice) | Agentic engineering practices for Claude Code | candidate |  |
 | [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) | Claude API recipes | candidate |  |
 | [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | OpenAI API recipes | candidate |  |
+| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | SEO audit skills for Claude Code | candidate |  |
 
 ## Utilities & Desktop Tools
 

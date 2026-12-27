@@ -163,3 +163,20 @@ projects:
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: MIT, commercial use OK. BMad names are trademarks (checked 2026-12-26)"
+  - name: OpenQodex
+    repo: openqodex/openqodex
+    replaces: [CodeRabbit, Greptile]
+    purpose: "AI code review with your choice of model"
+    tags: [coding, code-review]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
+  - name: Zeroshot
+    repo: the-open-engine/zeroshot
+    purpose: "Runs coding agents through enforced write, review and repair steps"
+    tags: [coding, agents, workflow]
+    status: candidate
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"

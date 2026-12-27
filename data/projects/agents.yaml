@@ -169,3 +169,13 @@ projects:
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
+  - name: Kortix CompanyOS
+    repo: kortix-ai/CompanyOS
+    limits: {commercial: "can't be offered as a hosted or managed service"}
+    replaces: [Claude Cowork, ChatGPT Work]
+    purpose: "Team workspace that connects data sources and runs scheduled agents"
+    tags: [agents, automation, self-hosted]
+    status: candidate
+    found: 2026-12-27
+    via: "search: topic:open-source-alternative"
+    notes: "License: Elastic License 2.0, not OSI. You can't offer it to others as a hosted or managed service (checked 2026-12-27)"
