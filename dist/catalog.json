@@ -2437,7 +2437,7 @@
             "jobs",
             "postgres"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-26",
           "via": "manual search: job queues",
           "notes": "License: MIT, commercial use OK; the separate Pro console is paid (checked 2026-12-26). Needs only Postgres; single maintainer",
@@ -2457,7 +2457,7 @@
             "workflows",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-26",
           "via": "manual search: job queues",
           "notes": "License: MIT, commercial use OK (checked 2026-12-26). Runs as its own server plus Postgres; still 0.x",
@@ -2475,7 +2475,7 @@
             "jobs",
             "redis"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-26",
           "via": "manual search: job queues",
           "notes": "License: MIT, commercial use OK; some features are only in the paid Pro version (checked 2026-12-26). Needs Redis; Postgres support is listed but its maturity was not checked",
@@ -2493,7 +2493,7 @@
             "workflows",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-26",
           "via": "manual search: job queues",
           "notes": "License: MIT, commercial use OK (checked 2026-12-26). Own server plus a database; docs describe a small setup with one process and one PostgreSQL. More than simple app jobs need",

@@ -29,7 +29,7 @@ You'll build more than one product, or one product with tenants (organizations, 
 | `identity` | Organizations, roles, SSO and per-tenant login, beyond basic app auth. | [Zitadel](https://github.com/zitadel/zitadel), [Keycloak](https://github.com/keycloak/keycloak) | yes |
 | `search-engine` | Fast in-app search over tenant content. | [Meilisearch](https://github.com/meilisearch/meilisearch) | no |
 | `email-server` | Transactional email (invites, resets, notifications). | [Stalwart](https://github.com/stalwartlabs/stalwart), [Mailflare](https://github.com/coworkinc/mailflare) | no |
-| `job-queue` | The app's own background jobs (invites, resets, notifications) with retries. | [pg-boss](https://github.com/timgit/pg-boss) (unreviewed), [Hatchet](https://github.com/hatchet-dev/hatchet) (unreviewed), [BullMQ](https://github.com/taskforcesh/bullmq) (unreviewed) | no |
+| `job-queue` | The app's own background jobs (invites, resets, notifications) with retries. | [pg-boss](https://github.com/timgit/pg-boss), [Hatchet](https://github.com/hatchet-dev/hatchet), [BullMQ](https://github.com/taskforcesh/bullmq) | no |
 | `workflow-engine` | Optional integrations with outside services, not the app's own jobs. | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | no |
 | `uptime-monitoring` | Know when something is down before customers do. | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | yes |
 | `observability` | Metrics and dashboards for capacity and debugging. | [Grafana](https://github.com/grafana/grafana), [Netdata](https://github.com/netdata/netdata) | no |
