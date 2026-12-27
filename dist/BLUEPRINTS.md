@@ -10,6 +10,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 
 - [Content research to publish](blueprints/content-research-to-publish.md)
 - [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md)
+- [Local media generation studio](blueprints/local-media-studio.md)
 - [Private document AI service](blueprints/private-document-ai-service.md)
 - [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md)
 
@@ -17,6 +18,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 
 - [Content research to publish](blueprints/content-research-to-publish.md)
 - [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md)
+- [Local media generation studio](blueprints/local-media-studio.md)
 - [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md)
 - [Private document AI service](blueprints/private-document-ai-service.md)
 - [Repo scout mini-bot](blueprints/repo-scout-minibot.md)
@@ -25,6 +27,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 **Personal**
 
 - [Content research to publish](blueprints/content-research-to-publish.md)
+- [Local media generation studio](blueprints/local-media-studio.md)
 - [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md)
 - [Repo scout mini-bot](blueprints/repo-scout-minibot.md)
 
@@ -35,6 +38,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 ## Content
 
 - [Content research to publish](blueprints/content-research-to-publish.md) — draft — Turn a topic into a researched, edited article, publish it, and repurpose it into short videos and social posts, with a human editor in the loop.
+- [Local media generation studio](blueprints/local-media-studio.md) — draft — Generate and finish images, video, voice and music on your own GPU.
 
 ## Software
 
@@ -64,9 +68,9 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `web-change-monitor` Web change monitor | [ChangeDetection](https://github.com/dgtlmoon/changedetection.io) | opportunity-scan-and-validation |
 | `seo-research` SEO research | [Open SEO](https://github.com/every-app/open-seo) | opportunity-scan-and-validation |
 | `llm-gateway` LLM gateway | [LiteLLM](https://github.com/BerriAI/litellm), [New API](https://github.com/QuantumNous/new-api), [OmniRoute](https://github.com/cheaper-inference/OmniRoute), [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) | content-research-to-publish, lead-generation-pipeline, opportunity-scan-and-validation, repo-scout-minibot |
-| `local-llm-runtime` Local LLM runtime | [Ollama](https://github.com/ollama/ollama), [llama.cpp](https://github.com/ggml-org/llama.cpp), [vLLM](https://github.com/vllm-project/vllm), [LocalAI](https://github.com/mudler/LocalAI) | lead-generation-pipeline, private-document-ai-service, repo-scout-minibot |
+| `local-llm-runtime` Local LLM runtime | [Ollama](https://github.com/ollama/ollama), [llama.cpp](https://github.com/ggml-org/llama.cpp), [vLLM](https://github.com/vllm-project/vllm), [LocalAI](https://github.com/mudler/LocalAI) | lead-generation-pipeline, local-media-studio, private-document-ai-service, repo-scout-minibot |
 | `small-llm` Small LLM | [MiniMind](https://github.com/jingyaogong/minimind) | repo-scout-minibot |
-| `model-finetuning` Model fine-tuning | [Unsloth](https://github.com/unslothai/unsloth), [LlamaFactory](https://github.com/hiyouga/LlamaFactory) | repo-scout-minibot |
+| `model-finetuning` Model fine-tuning | [Unsloth](https://github.com/unslothai/unsloth), [LlamaFactory](https://github.com/hiyouga/LlamaFactory), [AI Toolkit](https://github.com/ostris/ai-toolkit) | local-media-studio, repo-scout-minibot |
 | `rag-engine` RAG engine | [LlamaIndex](https://github.com/run-llama/llama_index), [RAGFlow](https://github.com/infiniflow/ragflow), [Serviette](https://github.com/pathwaycom/serviette), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm), [PrivateGPT](https://github.com/zylon-ai/private-gpt) | private-document-ai-service |
 | `research-agent` Research agent | [Vane](https://github.com/ItzCrazyKns/Vane), [DeerFlow](https://github.com/bytedance/deer-flow) | opportunity-scan-and-validation |
 | `agent-skills` Agent skills | [Superpowers](https://github.com/obra/superpowers), [Humanizer](https://github.com/blader/humanizer), [Last30days-skill](https://github.com/mvanhorn/last30days-skill), [Matt Pocock Skills](https://github.com/mattpocock/skills), [Anthropic Skills](https://github.com/anthropics/skills), [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills), [Ponytail](https://github.com/DietrichGebert/ponytail), [Caveman](https://github.com/JuliusBrussee/caveman), [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [Taste Skill](https://github.com/Leonxlnx/taste-skill), [Impeccable](https://github.com/pbakaus/impeccable), [Security Audit Skill](https://github.com/cloudflare/security-audit-skill), [Hallmark](https://github.com/Nutlope/hallmark), [Emil Kowalski Skills](https://github.com/emilkowalski/skills), [Marketing Skills](https://github.com/coreyhaines31/marketingskills), [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills), [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills), [Nature Skills](https://github.com/Yuan1z0825/nature-skills), [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) | lead-generation-pipeline |
@@ -78,7 +82,17 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `email-server` Email server | [Stalwart](https://github.com/stalwartlabs/stalwart), [Mailflare](https://github.com/coworkinc/mailflare) | lead-generation-pipeline, self-hosted-saas-foundation |
 | `cms` CMS / publishing | [Ghost](https://github.com/TryGhost/Ghost), [Strapi](https://github.com/strapi/strapi) | content-research-to-publish |
 | `writing-assistant` Writing assistant | [Harper](https://github.com/automattic/harper), [Humanizer](https://github.com/blader/humanizer) | content-research-to-publish |
-| `video-generation` Video generation | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo), [Remotion](https://github.com/remotion-dev/remotion) | content-research-to-publish |
+| `video-generation` Video generation | [Hyperframes](https://github.com/heygen-com/hyperframes), [FreeField](https://github.com/neuregex/freefield), [OpenJutsu](https://github.com/D3voz/openjutsu), [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo), [Remotion](https://github.com/remotion-dev/remotion) | content-research-to-publish, local-media-studio |
+| `media-engine` Media engine | [LocalAI](https://github.com/mudler/LocalAI), [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | local-media-studio |
+| `image-generation` Image generation | [FreeField](https://github.com/neuregex/freefield), [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [InvokeAI](https://github.com/invoke-ai/InvokeAI), [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) | local-media-studio |
+| `3d-generation` 3D generation | [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | local-media-studio |
+| `voice-generation` Voice generation | [VoiceStudio](https://github.com/debpalash/voicestudio), [Chatterbox](https://github.com/resemble-ai/chatterbox), [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS), [Voicebox](https://github.com/jamiepine/voicebox) | local-media-studio |
+| `music-generation` Music generation | [VoiceStudio](https://github.com/debpalash/voicestudio), [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5), [FreeField](https://github.com/neuregex/freefield) | local-media-studio |
+| `speech-to-text` Speech to text | [Whisper](https://github.com/openai/whisper), [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | local-media-studio |
+| `media-upscaler` Media upscaler | [FreeField](https://github.com/neuregex/freefield), [Upscayl](https://github.com/upscayl/upscayl) | local-media-studio |
+| `image-editor` Image editor | [PhotoCraft](https://github.com/storytold/photocraft), [InvokeAI](https://github.com/invoke-ai/InvokeAI), [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) | local-media-studio |
+| `video-editor` Video editor | [OpenMontage](https://github.com/openmontageinc/openmontage), [OpenCut](https://github.com/OpenCut-app/OpenCut) | local-media-studio |
+| `media-library` Media library | [Immich](https://github.com/immich-app/immich) | local-media-studio |
 | `workflow-engine` Workflow engine | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn), [Hatchet](https://github.com/hatchet-dev/hatchet), [Temporal](https://github.com/temporalio/temporal) | content-research-to-publish, lead-generation-pipeline, opportunity-scan-and-validation, self-hosted-saas-foundation |
 | `job-queue` Job queue | [pg-boss](https://github.com/timgit/pg-boss), [Hatchet](https://github.com/hatchet-dev/hatchet), [BullMQ](https://github.com/taskforcesh/bullmq) | self-hosted-saas-foundation |
 | `backend-platform` Backend platform | [Supabase](https://github.com/supabase/supabase), [Appwrite](https://github.com/appwrite/appwrite) | self-hosted-saas-foundation |

@@ -75,6 +75,37 @@ capabilities:
   - id: video-generation
     title: Video generation
     description: Produces videos from scripts, templates or code.
+  # Media
+  - id: media-engine
+    title: Media engine
+    description: Runs open image, video and audio models on your hardware behind an API other apps can share.
+  - id: image-generation
+    title: Image generation
+    description: Creates or edits images from prompts and reference pictures.
+  - id: 3d-generation
+    title: 3D generation
+    description: Creates 3D models from images or prompts.
+  - id: voice-generation
+    title: Voice generation
+    description: Text-to-speech, voice cloning and dubbing.
+  - id: music-generation
+    title: Music generation
+    description: Creates songs, instrumentals and background tracks.
+  - id: speech-to-text
+    title: Speech to text
+    description: Transcribes speech into text or timed subtitles.
+  - id: media-upscaler
+    title: Media upscaler
+    description: Raises the resolution of images or video.
+  - id: image-editor
+    title: Image editor
+    description: Hands-on photo and image editing.
+  - id: video-editor
+    title: Video editor
+    description: Cuts and combines clips, audio and subtitles into a finished video.
+  - id: media-library
+    title: Media library
+    description: Stores, browses and searches photos and videos.
   # Automation and platform
   - id: workflow-engine
     title: Workflow engine

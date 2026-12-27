@@ -144,7 +144,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: LocalAI
     repo: mudler/LocalAI
-    capabilities: [local-llm-runtime]
+    capabilities: [local-llm-runtime, media-engine]
     replaces: [OpenAI API]
     purpose: "Local engine for LLM, vision, voice and image models"
     tags: [llm, local, self-hosted]

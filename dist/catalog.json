@@ -840,6 +840,14 @@
         {
           "name": "VoiceStudio",
           "repo": "debpalash/voicestudio",
+          "limits": {
+            "commercial": "default OmniVoice weights are non-commercial",
+            "internal": "default OmniVoice weights are non-commercial"
+          },
+          "capabilities": [
+            "voice-generation",
+            "music-generation"
+          ],
           "replaces": [
             "ElevenLabs"
           ],
@@ -858,6 +866,9 @@
         {
           "name": "Chatterbox",
           "repo": "resemble-ai/chatterbox",
+          "capabilities": [
+            "voice-generation"
+          ],
           "purpose": "Text-to-speech",
           "status": "idea",
           "url": "https://github.com/resemble-ai/chatterbox",
@@ -866,6 +877,9 @@
         {
           "name": "Whisper",
           "repo": "openai/whisper",
+          "capabilities": [
+            "speech-to-text"
+          ],
           "purpose": "Speech recognition model",
           "tags": [
             "speech-to-text",
@@ -880,6 +894,9 @@
         {
           "name": "GPT-SoVITS",
           "repo": "bilibili/GPT-SoVITS",
+          "capabilities": [
+            "voice-generation"
+          ],
           "purpose": "Few-shot voice cloning TTS",
           "tags": [
             "tts",
@@ -894,6 +911,9 @@
         {
           "name": "Voicebox",
           "repo": "jamiepine/voicebox",
+          "capabilities": [
+            "voice-generation"
+          ],
           "replaces": [
             "ElevenLabs"
           ],
@@ -925,6 +945,9 @@
         {
           "name": "whisper.cpp",
           "repo": "ggml-org/whisper.cpp",
+          "capabilities": [
+            "speech-to-text"
+          ],
           "purpose": "Whisper speech recognition in C/C++",
           "tags": [
             "speech-to-text",
@@ -934,6 +957,28 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/ggml-org/whisper.cpp",
+          "category": "audio"
+        },
+        {
+          "name": "ACE-Step 1.5",
+          "repo": "ACE-Music/ACE-Step-1.5",
+          "capabilities": [
+            "music-generation"
+          ],
+          "replaces": [
+            "Suno"
+          ],
+          "purpose": "Local music generation model",
+          "tags": [
+            "music",
+            "generative-ai",
+            "local"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "manual: local media studio blueprint",
+          "notes": "License: README and repo state MIT; weights license not checked separately. XL models need 12 GB VRAM with offload, 20 GB without (checked 2026-12-27)",
+          "url": "https://github.com/ACE-Music/ACE-Step-1.5",
           "category": "audio"
         }
       ]
@@ -2820,7 +2865,8 @@
           "name": "LocalAI",
           "repo": "mudler/LocalAI",
           "capabilities": [
-            "local-llm-runtime"
+            "local-llm-runtime",
+            "media-engine"
           ],
           "replaces": [
             "OpenAI API"
@@ -2942,6 +2988,9 @@
         {
           "name": "Hyperframes",
           "repo": "heygen-com/hyperframes",
+          "capabilities": [
+            "video-generation"
+          ],
           "purpose": "AI video editor",
           "status": "idea",
           "url": "https://github.com/heygen-com/hyperframes",
@@ -2950,6 +2999,9 @@
         {
           "name": "OpenMontage",
           "repo": "openmontageinc/openmontage",
+          "capabilities": [
+            "video-editor"
+          ],
           "purpose": "AI video editor",
           "status": "idea",
           "url": "https://github.com/openmontageinc/openmontage",
@@ -2958,6 +3010,16 @@
         {
           "name": "FreeField",
           "repo": "neuregex/freefield",
+          "limits": {
+            "commercial": "model weights carry their own licenses, some non-commercial",
+            "internal": "model weights carry their own licenses, some non-commercial"
+          },
+          "capabilities": [
+            "image-generation",
+            "video-generation",
+            "music-generation",
+            "media-upscaler"
+          ],
           "replaces": [
             "Higgsfield"
           ],
@@ -2968,6 +3030,9 @@
         {
           "name": "OpenJutsu",
           "repo": "D3voz/openjutsu",
+          "capabilities": [
+            "video-generation"
+          ],
           "purpose": "Character replacement",
           "status": "idea",
           "url": "https://github.com/D3voz/openjutsu",
@@ -3010,6 +3075,11 @@
         {
           "name": "ComfyUI",
           "repo": "Comfy-Org/ComfyUI",
+          "capabilities": [
+            "media-engine",
+            "image-generation",
+            "video-generation"
+          ],
           "purpose": "Node-based diffusion image and video generation",
           "tags": [
             "image",
@@ -3056,6 +3126,9 @@
         {
           "name": "OpenCut",
           "repo": "OpenCut-app/OpenCut",
+          "capabilities": [
+            "video-editor"
+          ],
           "replaces": [
             "CapCut"
           ],
@@ -3073,6 +3146,9 @@
         {
           "name": "Immich",
           "repo": "immich-app/immich",
+          "capabilities": [
+            "media-library"
+          ],
           "replaces": [
             "Google Photos"
           ],
@@ -3090,6 +3166,9 @@
         {
           "name": "PhotoCraft",
           "repo": "storytold/photocraft",
+          "capabilities": [
+            "image-editor"
+          ],
           "replaces": [
             "Photoshop"
           ],
@@ -3107,6 +3186,9 @@
         {
           "name": "Upscayl",
           "repo": "upscayl/upscayl",
+          "capabilities": [
+            "media-upscaler"
+          ],
           "purpose": "AI image upscaler",
           "tags": [
             "image",
@@ -3216,6 +3298,83 @@
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "url": "https://github.com/jellyfin/jellyfin",
+          "category": "media"
+        },
+        {
+          "name": "InvokeAI",
+          "repo": "invoke-ai/InvokeAI",
+          "capabilities": [
+            "image-generation",
+            "image-editor"
+          ],
+          "purpose": "Creative studio for local image and video models",
+          "tags": [
+            "image",
+            "generative-ai",
+            "local"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "manual: local media studio blueprint",
+          "notes": "License: Apache-2.0 for the app; models carry their own licenses. Has its own engine, so it works without ComfyUI (checked 2026-12-27)",
+          "url": "https://github.com/invoke-ai/InvokeAI",
+          "category": "media"
+        },
+        {
+          "name": "Krita AI Diffusion",
+          "repo": "Acly/krita-ai-diffusion",
+          "capabilities": [
+            "image-generation",
+            "image-editor"
+          ],
+          "purpose": "AI generation and inpainting inside Krita",
+          "tags": [
+            "image",
+            "editor",
+            "comfyui"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "manual: local media studio blueprint",
+          "notes": "License: GPL-3.0. Uses ComfyUI as its backend and can connect to an existing server; needs 6 GB+ VRAM (checked 2026-12-27)",
+          "url": "https://github.com/Acly/krita-ai-diffusion",
+          "category": "media"
+        },
+        {
+          "name": "AI Toolkit",
+          "repo": "ostris/ai-toolkit",
+          "capabilities": [
+            "model-finetuning"
+          ],
+          "purpose": "Fine-tune diffusion models and train LoRAs",
+          "tags": [
+            "training",
+            "lora",
+            "generative-ai"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "manual: local media studio blueprint",
+          "notes": "License: MIT; base models carry their own licenses. Runs on Windows and Linux (checked 2026-12-27)",
+          "url": "https://github.com/ostris/ai-toolkit",
+          "category": "media"
+        },
+        {
+          "name": "TRELLIS.2",
+          "repo": "microsoft/TRELLIS.2",
+          "capabilities": [
+            "3d-generation"
+          ],
+          "purpose": "Generate 3D models from images",
+          "tags": [
+            "3d",
+            "generative-ai"
+          ],
+          "status": "candidate",
+          "found": "2026-12-27",
+          "via": "manual: local media studio blueprint",
+          "notes": "License: MIT; some dependencies (nvdiffrast, nvdiffrec) have their own licenses. Needs 24 GB+ VRAM; authors tested only on Linux. No official Docker image; open PR 180 adds one (checked 2026-12-27)",
+          "url": "https://github.com/microsoft/TRELLIS.2",
           "category": "media"
         }
       ]
@@ -4192,6 +4351,56 @@
       "description": "Produces videos from scripts, templates or code."
     },
     {
+      "id": "media-engine",
+      "title": "Media engine",
+      "description": "Runs open image, video and audio models on your hardware behind an API other apps can share."
+    },
+    {
+      "id": "image-generation",
+      "title": "Image generation",
+      "description": "Creates or edits images from prompts and reference pictures."
+    },
+    {
+      "id": "3d-generation",
+      "title": "3D generation",
+      "description": "Creates 3D models from images or prompts."
+    },
+    {
+      "id": "voice-generation",
+      "title": "Voice generation",
+      "description": "Text-to-speech, voice cloning and dubbing."
+    },
+    {
+      "id": "music-generation",
+      "title": "Music generation",
+      "description": "Creates songs, instrumentals and background tracks."
+    },
+    {
+      "id": "speech-to-text",
+      "title": "Speech to text",
+      "description": "Transcribes speech into text or timed subtitles."
+    },
+    {
+      "id": "media-upscaler",
+      "title": "Media upscaler",
+      "description": "Raises the resolution of images or video."
+    },
+    {
+      "id": "image-editor",
+      "title": "Image editor",
+      "description": "Hands-on photo and image editing."
+    },
+    {
+      "id": "video-editor",
+      "title": "Video editor",
+      "description": "Cuts and combines clips, audio and subtitles into a finished video."
+    },
+    {
+      "id": "media-library",
+      "title": "Media library",
+      "description": "Stores, browses and searches photos and videos."
+    },
+    {
       "id": "workflow-engine",
       "title": "Workflow engine",
       "description": "Runs multi-step automations triggered by events or schedules."
@@ -4722,6 +4931,337 @@
       ],
       "notes": "The score step is where a mini-bot pays off: the rubric is narrow and stable, so a small model works and it keeps cost proportional to volume. The human review before sending is deliberate; don't automate it away.\n",
       "id": "lead-generation-pipeline"
+    },
+    {
+      "title": "Local media generation studio",
+      "domain": "content",
+      "uses": [
+        "commercial",
+        "internal",
+        "personal"
+      ],
+      "status": "draft",
+      "summary": "Generate and finish images, video, voice and music on your own GPU. ComfyUI is the shared engine, but most jobs have their own app and a fallback, so no single tool or model is a point of failure.\n",
+      "when_to_use": "Creators and small teams with an NVIDIA GPU (24 GB of VRAM is comfortable) who want to replace several media subscriptions. Not for many people generating at once on one GPU, or for machines without a strong graphics card.\n",
+      "parameters": [
+        {
+          "name": "media_types",
+          "description": "Which of image, video, voice and music you need. Install only those."
+        },
+        {
+          "name": "hardware",
+          "description": "GPU VRAM, system RAM and free SSD space. These decide which models fit."
+        },
+        {
+          "name": "intended_use",
+          "description": "Personal, internal or client work. This decides which model weights are allowed."
+        },
+        {
+          "name": "style_guide",
+          "description": "Look, characters, voices and formats to keep consistent."
+        }
+      ],
+      "inputs": [
+        "creative brief",
+        "style guide"
+      ],
+      "outputs": [
+        "finished media",
+        "saved recipes"
+      ],
+      "roles": [
+        {
+          "role": "media-engine",
+          "why": "Runs the open image, video and audio models behind one local API that other apps share.",
+          "candidates": [
+            "Comfy-Org/ComfyUI",
+            "mudler/LocalAI"
+          ],
+          "required": true
+        },
+        {
+          "role": "image-generation",
+          "why": "Ready-made image apps for daily use, with raw ComfyUI graphs when an app isn't enough.",
+          "candidates": [
+            "neuregex/freefield",
+            "invoke-ai/InvokeAI",
+            "Comfy-Org/ComfyUI"
+          ],
+          "required": true
+        },
+        {
+          "role": "video-generation",
+          "why": "Generated clips, character swaps, stock-based shorts and code-rendered motion graphics are different jobs.",
+          "candidates": [
+            "neuregex/freefield",
+            "D3voz/openjutsu",
+            "harry0703/MoneyPrinterTurbo",
+            "heygen-com/hyperframes"
+          ]
+        },
+        {
+          "role": "3d-generation",
+          "why": "Turn an approved still into a 3D model for renders, games or printing.",
+          "candidates": [
+            "microsoft/TRELLIS.2"
+          ]
+        },
+        {
+          "role": "voice-generation",
+          "why": "Narration, voice cloning and dubbing.",
+          "candidates": [
+            "jamiepine/voicebox",
+            "debpalash/voicestudio",
+            "bilibili/GPT-SoVITS",
+            "resemble-ai/chatterbox"
+          ]
+        },
+        {
+          "role": "music-generation",
+          "why": "Background tracks and songs. ACE-Step is a dedicated tool; the others bundle a music model.",
+          "candidates": [
+            "ACE-Music/ACE-Step-1.5",
+            "neuregex/freefield",
+            "debpalash/voicestudio"
+          ]
+        },
+        {
+          "role": "speech-to-text",
+          "why": "Subtitles and transcripts from the finished narration.",
+          "candidates": [
+            "ggml-org/whisper.cpp",
+            "openai/whisper"
+          ]
+        },
+        {
+          "role": "media-upscaler",
+          "why": "Raise resolution only on the takes you keep.",
+          "candidates": [
+            "upscayl/upscayl",
+            "neuregex/freefield"
+          ]
+        },
+        {
+          "role": "image-editor",
+          "why": "Manual fixes that prompting can't do reliably.",
+          "candidates": [
+            "Acly/krita-ai-diffusion",
+            "storytold/photocraft"
+          ]
+        },
+        {
+          "role": "video-editor",
+          "why": "Assemble clips, voice, music and subtitles.",
+          "candidates": [
+            "OpenCut-app/OpenCut",
+            "openmontageinc/openmontage"
+          ],
+          "required": true
+        },
+        {
+          "role": "local-llm-runtime",
+          "why": "Write scripts and expand prompts without a cloud API.",
+          "candidates": [
+            "ollama/ollama",
+            "ggml-org/llama.cpp"
+          ]
+        },
+        {
+          "role": "media-library",
+          "why": "Browse and search what you've made.",
+          "candidates": [
+            "immich-app/immich"
+          ]
+        },
+        {
+          "role": "model-finetuning",
+          "why": "Train LoRAs so characters, products and styles stay consistent.",
+          "candidates": [
+            "ostris/ai-toolkit"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "plan",
+          "name": "Plan shots",
+          "executor": "human",
+          "roles": [
+            "local-llm-runtime"
+          ],
+          "does": "Turn the brief into a shot list and script, using a local LLM for drafts. Pick models whose licenses allow the intended use. Unload the LLM before generating, so the GPU is free.\n",
+          "in": [
+            "creative brief",
+            "style guide"
+          ],
+          "out": [
+            "shot list",
+            "script"
+          ]
+        },
+        {
+          "id": "stills",
+          "name": "Generate stills",
+          "executor": "tool",
+          "roles": [
+            "media-engine",
+            "image-generation"
+          ],
+          "does": "Generate several cheap, low-resolution options per shot, keeping the seed and workflow of each.",
+          "in": [
+            "shot list",
+            "style guide"
+          ],
+          "out": [
+            "image options"
+          ]
+        },
+        {
+          "id": "select",
+          "name": "Pick and fix stills",
+          "executor": "human",
+          "roles": [
+            "image-editor"
+          ],
+          "does": "Choose one still per shot and repair it by hand or by inpainting. Fixing here is much cheaper than after animation.",
+          "in": [
+            "image options"
+          ],
+          "out": [
+            "approved stills"
+          ]
+        },
+        {
+          "id": "animate",
+          "name": "Make clips",
+          "executor": "tool",
+          "roles": [
+            "media-engine",
+            "video-generation"
+          ],
+          "does": "Animate approved stills into short clips. Use a character-swap app for footage you already have, and code rendering for titles and diagrams.\n",
+          "in": [
+            "approved stills",
+            "shot list"
+          ],
+          "out": [
+            "raw clips"
+          ]
+        },
+        {
+          "id": "sound",
+          "name": "Make voice and music",
+          "executor": "tool",
+          "roles": [
+            "voice-generation",
+            "music-generation"
+          ],
+          "does": "Narrate the script and generate music. Run after video, not alongside it, so models don't compete for VRAM.",
+          "in": [
+            "script",
+            "style guide"
+          ],
+          "out": [
+            "narration",
+            "music"
+          ]
+        },
+        {
+          "id": "enhance",
+          "name": "Upscale and subtitle",
+          "executor": "tool",
+          "roles": [
+            "media-upscaler",
+            "speech-to-text"
+          ],
+          "does": "Upscale only the clips being used, and transcribe the narration into timed subtitles.",
+          "in": [
+            "raw clips",
+            "narration"
+          ],
+          "out": [
+            "enhanced clips",
+            "subtitles"
+          ]
+        },
+        {
+          "id": "assemble",
+          "name": "Assemble",
+          "executor": "human",
+          "roles": [
+            "video-editor"
+          ],
+          "does": "Cut clips, narration, music and subtitles into the final piece.",
+          "in": [
+            "enhanced clips",
+            "narration",
+            "music",
+            "subtitles"
+          ],
+          "out": [
+            "draft edit"
+          ]
+        },
+        {
+          "id": "review",
+          "name": "Review and archive",
+          "executor": "human",
+          "roles": [
+            "media-library"
+          ],
+          "does": "Check for visual errors, consent for any real face or voice, model license and disclosure rules. Archive the result with its workflow, seed and model names.\n",
+          "in": [
+            "draft edit"
+          ],
+          "out": [
+            "finished media",
+            "saved recipes"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "Images only",
+          "changes": "Keep the engine, image, editor and upscaler roles. Works on much smaller GPUs."
+        },
+        {
+          "name": "Faceless shorts",
+          "changes": "Use MoneyPrinterTurbo with stock footage and local narration instead of generated clips."
+        },
+        {
+          "name": "Client-safe models",
+          "changes": "Prefer weights listed as Apache-2.0 on Hugging Face (Z-Image Turbo, Qwen Image Edit 2509, Wan 2.2 5B, SeedVR2 3B, Kokoro, Qwen3-TTS), run through ComfyUI or Voicebox.\n"
+        },
+        {
+          "name": "Rented GPU for heavy apps",
+          "changes": "Run Freefield's few apps that exceed 24 GB on a rented GPU and keep everything else local."
+        },
+        {
+          "name": "Docker on Windows",
+          "changes": "Run the server-style tools as containers through Docker Desktop and WSL2, one GPU tool at a time, and keep hands-on editors as desktop apps. Ready-made compose file in stacks/local-media-studio.\n"
+        },
+        {
+          "name": "3D assets",
+          "changes": "Feed approved stills to TRELLIS.2 instead of animating them. On Windows, run it in a Linux container; it needs at least 24 GB of VRAM.\n"
+        }
+      ],
+      "wrapper": {
+        "fit": "none",
+        "sketch": "ComfyUI already exposes an API that Freefield and Openjutsu both build on, and Voicebox has its own REST API and MCP server. Another layer would add upkeep without new ability.\n"
+      },
+      "risks": [
+        "An open-source app does not mean open model weights; LTX-2.x, FLUX 3 Klein, Krea 2 and MiniMax H3 each use their own license, so check per model",
+        "OmniVoice, VoiceStudio's default voice model, is non-commercial; switch engines before business or client work",
+        "Cloned voices and swapped faces need the person's consent",
+        "ComfyUI custom nodes run arbitrary code; install few, from known authors, and keep the API off the public internet",
+        "Running two GPU apps at once can exhaust VRAM; large video models also need plenty of system RAM",
+        "ACE-Step is the preferred music option for client work (its repo is MIT), but confirm the license of the weights you download"
+      ],
+      "related": [
+        "content-research-to-publish"
+      ],
+      "notes": "Freefield, Openjutsu and Krita AI Diffusion use ComfyUI, so they add convenience, not independence. Real fallbacks are InvokeAI for images, LocalAI for the engine, and the voice, music and code-rendered video tools. LoRA training and 3D are optional and happen outside the main flow. TRELLIS.2 has no official Docker image yet; an open pull request adds one. VibeVoice was left out because its authors advise against commercial or real-world use. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "id": "local-media-studio"
     },
     {
       "title": "Opportunity scan and validation",

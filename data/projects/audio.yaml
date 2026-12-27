@@ -2,15 +2,19 @@ title: Audio, Speech & Voice
 projects:
   - name: VoiceStudio
     repo: debpalash/voicestudio
+    limits: {commercial: "default OmniVoice weights are non-commercial", internal: "default OmniVoice weights are non-commercial"}
+    capabilities: [voice-generation, music-generation]
     replaces: [ElevenLabs]
   - name: Handy
     repo: cjpais/handy
     purpose: Speech-to-text
   - name: Chatterbox
     repo: resemble-ai/chatterbox
+    capabilities: [voice-generation]
     purpose: Text-to-speech
   - name: Whisper
     repo: openai/whisper
+    capabilities: [speech-to-text]
     purpose: Speech recognition model
     tags: [speech-to-text, model]
     status: candidate
@@ -18,6 +22,7 @@ projects:
     via: "search: stars:>100000 (one-off 100K+ sweep)"
   - name: GPT-SoVITS
     repo: bilibili/GPT-SoVITS
+    capabilities: [voice-generation]
     purpose: "Few-shot voice cloning TTS"
     tags: [tts, voice-cloning]
     status: candidate
@@ -25,6 +30,7 @@ projects:
     via: "search: stars:50000..100000"
   - name: Voicebox
     repo: jamiepine/voicebox
+    capabilities: [voice-generation]
     replaces: [ElevenLabs]
     purpose: "AI voice studio (clone, dictate, create)"
     tags: [tts, voice-cloning]
@@ -40,8 +46,19 @@ projects:
     via: "search: stars:50000..100000"
   - name: whisper.cpp
     repo: ggml-org/whisper.cpp
+    capabilities: [speech-to-text]
     purpose: "Whisper speech recognition in C/C++"
     tags: [speech-to-text, local]
     status: candidate
     found: 2026-12-18
     via: "search: stars:50000..100000"
+  - name: ACE-Step 1.5
+    repo: ACE-Music/ACE-Step-1.5
+    capabilities: [music-generation]
+    replaces: [Suno]
+    purpose: "Local music generation model"
+    tags: [music, generative-ai, local]
+    status: candidate
+    found: 2026-12-27
+    via: "manual: local media studio blueprint"
+    notes: "License: README and repo state MIT; weights license not checked separately. XL models need 12 GB VRAM with offload, 20 GB without (checked 2026-12-27)"
