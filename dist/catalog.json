@@ -3328,7 +3328,7 @@
           "tags": [
             "security"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: MIT, commercial use OK (checked 2026-12-27). Newer project; can also test and revoke some keys, so read the options before using it on client keys",

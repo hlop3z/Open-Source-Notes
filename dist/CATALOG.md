@@ -229,7 +229,7 @@ _Generated from `data/` — do not edit._
 | [dbt](https://github.com/dbt-labs/dbt) | Turns raw data into tested, documented tables for reporting | idea | [Business reporting](blueprints/business-reporting.md) |
 | [Trivy](https://github.com/aquasecurity/trivy) | Snyk | idea | [App security check](blueprints/app-security-check.md) |
 | [Gitleaks](https://github.com/gitleaks/gitleaks) | Finds passwords and keys in code and its git history | idea | [App security check](blueprints/app-security-check.md) |
-| [Betterleaks](https://github.com/betterleaks/betterleaks) | Finds leaked secrets; from the author of Gitleaks | candidate | [App security check](blueprints/app-security-check.md) |
+| [Betterleaks](https://github.com/betterleaks/betterleaks) | Finds leaked secrets; from the author of Gitleaks | idea | [App security check](blueprints/app-security-check.md) |
 
 ## LLMs: Local Models, Inference, Gateways & Chat UIs
 

@@ -23,7 +23,7 @@ Before a launch or after a large change. Not a certified penetration test, and n
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
-| `security-scanning` | Quick, repeatable checks for vulnerable packages, setup mistakes and leaked secrets. | [Trivy](https://github.com/aquasecurity/trivy), [Gitleaks](https://github.com/gitleaks/gitleaks), [Betterleaks](https://github.com/betterleaks/betterleaks) (unreviewed) | yes |
+| `security-scanning` | Quick, repeatable checks for vulnerable packages, setup mistakes and leaked secrets. | [Trivy](https://github.com/aquasecurity/trivy), [Gitleaks](https://github.com/gitleaks/gitleaks), [Betterleaks](https://github.com/betterleaks/betterleaks) | yes |
 | `security-testing` | Second stage. Finds and proves weaknesses in the running app. | [Strix](https://github.com/usestrix/strix), [Shannon](https://github.com/KeygraphHQ/shannon) | no |
 | `agent-skills` | Gives a coding agent a structured way to audit the code. | [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | no |
 | `ai-red-teaming` | Tests chat and AI features for prompt injection and data leaks. | [garak](https://github.com/NVIDIA/garak) | no |
