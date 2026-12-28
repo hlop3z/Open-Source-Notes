@@ -80,7 +80,7 @@ flowchart TD
    _tested tables, metric definitions → draft explanation_
 
 6. **Check and send** · human
-   Compare each number with the dashboard, add context and send.
+   Compare each number with the dashboard. Check the draft's claims about period lengths, percentages and causes against the data, and look for orders listed twice. Compare price with quantity, and each channel on its own, because the AI often misses those. Remove any cause the data doesn't show, add context and send.
    _draft explanation, trusted dashboard → weekly report_
 
 ## Variants
@@ -111,5 +111,5 @@ WrenAI already gives agents access through MCP, and the BI tool serves people.
 
 ## Notes
 
-Start with exports or one direct database connection; add a data integration tool once several apps feed the report. The small start is in stacks/business-reporting. On 2026-12-27 it was run with made-up invoices from stacks/quote-to-cash, and its totals matched. Data copying, dbt, the metrics layer, web analytics, AI explanations and scheduled reports have not been run. The questions in the explanation step were added on 2026-12-28 and are untested.
+Start with exports or one direct database connection; add a data integration tool once several apps feed the report. The small start is in stacks/business-reporting. On 2026-12-27 it was run with made-up invoices from stacks/quote-to-cash, and its totals matched. Data copying, dbt, the metrics layer, web analytics and scheduled reports have not been run. The questions in the explanation step were tested on 2026-12-28 with gpt-oss 20B on ten small made-up reports, three times each, against the first two sentences alone. With the questions, the draft gave the real cause, or said the data can't tell, for 19 of 30 points instead of 7.5. Drafts that named a reason the data doesn't contain, even as a possibility, fell from 29 to 9 of 30. Drafts with a wrong figure or false statement rose from 4 to 16 of 30, often a claim that two months were equally long. Neither found orders listed twice, and the questions did worse when a price rise hid falling sales. Half the reports had causes the questions ask about, which is where most of the gain came from. The same AI assistant wrote the reports, the questions and the grades, and could often tell the drafts apart while grading.
 
