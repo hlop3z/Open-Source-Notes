@@ -1,104 +1,152 @@
 # Opportunity scan and validation
 
-**Domain:** research · **Uses:** internal, personal · **Status:** draft
+**Domain:** research · **Uses:** internal, personal · **Status:** reviewed
 
-Continuously watch trends, competitors and search demand in a market, let a small model triage the noise into candidate opportunities, deep-research the promising ones, and end with a go/no-go brief against criteria set up front.
+Collect signs of an unmet need from online talk, competitors and search demand, check the best ones with research that links every claim, then talk to possible customers and run one small test. A person decides go, no-go or more evidence, against criteria written before looking.
 
 ## When to use
 
-Exploring where to build next, validating a product or service idea before investing, or keeping watch on a market you already serve. Not a substitute for talking to customers; it tells you who to talk to and what to ask.
+Choosing what to build or offer next, or testing one idea before spending much on it. Online signals only suggest where to look. Without the interviews and the test, the result is a guess.
 
 ## Parameters
 
-- `market_thesis`: The market or problem space and why you think there's an opening.
-- `watchlist`: Keywords, competitors' sites, communities and sources to watch.
-- `validation_criteria`: What must be true to go (demand size, competition gap, fit with your skills).
+- `market_thesis`: The problem, who has it, and why you think there's an opening.
+- `watchlist`: Keywords, competitors' pages, communities and news feeds. Suggested start is 10 keywords and 5 competitors.
+- `validation_criteria`: What must be true for a go, and what would make you stop. Use numbers where you can.
+- `limits`: The most money and time to spend before deciding. Suggested start is 4 weeks.
 
 ## Inputs and outputs
 
 - **In:** market thesis
-- **Out:** go/no-go brief, ongoing signal feed
+- **Out:** decision with reasons, evidence log, interview notes
 
 ## Roles
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
-| `trend-monitor` | Track rising topics and public opinion across news and social platforms. | [TrendRadar](https://github.com/sansan0/TrendRadar) | yes |
-| `social-listening` | Hear the complaints and wishes people post about the space. | [Last30days-skill](https://github.com/mvanhorn/last30days-skill), [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | no |
-| `web-change-monitor` | Alert on competitor pricing, feature and positioning changes. | [ChangeDetection](https://github.com/dgtlmoon/changedetection.io) | no |
-| `seo-research` | Measure search demand and who ranks for it. | [Open SEO](https://github.com/every-app/open-seo) | yes |
-| `workflow-engine` | Run the watchers on a schedule and collect signals in one place. | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | no |
-| `llm-gateway` | Cheap model for triage, stronger model for the brief. | [LiteLLM](https://github.com/BerriAI/litellm) | no |
-| `research-agent` | Multi-step research on each candidate opportunity. | [DeerFlow](https://github.com/bytedance/deer-flow), [Vane](https://github.com/ItzCrazyKns/Vane) | yes |
-| `web-crawler` | Pull competitor sites and sources the research agent cites. | [Crawl4AI](https://github.com/unclecode/crawl4ai) | no |
+| `research-agent` | Researches each opportunity in several steps and links its sources. | [DeerFlow](https://github.com/bytedance/deer-flow), [Vane](https://github.com/ItzCrazyKns/Vane) | yes |
+| `social-listening` | Finds complaints and wishes that people post about the problem. | [Last30days-skill](https://github.com/mvanhorn/last30days-skill), [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | no |
+| `seo-research` | Shows what people search for and who ranks. Needs paid search data; for one idea, a free keyword tool by hand is enough. | [Open SEO](https://github.com/every-app/open-seo) | no |
+| `web-change-monitor` | Reports changes on competitors' pricing and feature pages. | [ChangeDetection](https://github.com/dgtlmoon/changedetection.io) | no |
+| `trend-monitor` | Follows news feeds for the watchlist. Only useful if you keep watching for months. | [TrendRadar](https://github.com/sansan0/TrendRadar) | no |
+| `local-llm-runtime` | Sorts signals on your computer, so your plans stay private. | [Ollama](https://github.com/ollama/ollama) | no |
+| `llm-gateway` | Sends research to a stronger hosted model and tracks the cost. | [LiteLLM](https://github.com/BerriAI/litellm) | no |
+| `workflow-engine` | Repeats the collection on a schedule. Not needed for a single scan. | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | no |
+| `web-analytics` | Counts visits and sign-ups on a test page without a paid service. | [Umami](https://github.com/umami-software/umami) | no |
 
 ## Flow
 
 ```mermaid
 flowchart TD
-    s1["Frame the thesis"]
-    s2["Watch trends and talk"]
-    s3["Watch competitors"]
-    s4["Measure demand"]
-    s5["Triage signals"]
-    s6["Deep research"]
-    s7["Go/no-go brief"]
+    s1["Write the criteria first"]
+    s2["Collect complaints and wishes"]
+    s3["Look at competitors"]
+    s4["Estimate search demand"]
+    s5["Group the signals"]
+    s6["Choose what to research"]
+    s7["Research the shortlist"]
+    s8["Check the sources"]
+    s9["Talk to possible customers"]
+    s10["Run one small test"]
+    s11["Draft the brief"]
+    s12["Decide"]
     s1 --> s2
     s1 --> s3
     s1 --> s4
-    s1 --> s7
+    s1 --> s6
+    s1 --> s10
+    s1 --> s11
     s2 --> s5
     s3 --> s5
-    s4 --> s6
+    s4 --> s5
+    s4 --> s7
     s5 --> s6
     s6 --> s7
+    s7 --> s8
+    s8 --> s9
+    s8 --> s11
+    s9 --> s10
+    s9 --> s11
+    s10 --> s11
+    s11 --> s12
 ```
 
 ## Steps
 
-1. **Frame the thesis** · human
-   Write the thesis, the watchlist and the go/no-go criteria before looking at data.
+1. **Write the criteria first** · human
+   Write down the problem, who has it, the watchlist, the limits, and what would make you go or stop. Date it, and don't loosen it later without writing down why.
    _market thesis → watchlist, validation criteria_
 
-2. **Watch trends and talk** · tool · `trend-monitor`, `social-listening`, `workflow-engine`
-   Daily collection of rising topics and recurring complaints for the watchlist.
-   _watchlist → trend signals_
+2. **Collect complaints and wishes** · tool · `social-listening`, `trend-monitor`, `workflow-engine`
+   Collect posts and news from the last 90 days. Save the link, date and a short quote, without usernames. Use only sources whose terms allow it, and don't connect accounts you can't afford to lose.
+   _watchlist → talk signals_
 
-3. **Watch competitors** · tool · `web-change-monitor`, `workflow-engine`
-   Alert on changes to competitors' pricing, features and landing pages.
-   _watchlist → competitor changes_
+3. **Look at competitors** · tool · `web-change-monitor`
+   Save each competitor's offer, prices and target customers with link and date. Watch the pricing pages for changes, a few checks a day at most. Count doing nothing and spreadsheets as competitors too.
+   _watchlist → competitor facts_
 
-4. **Measure demand** · tool · `seo-research`
-   Search volume and difficulty for the problem's keywords; who ranks today.
+4. **Estimate search demand** · tool · `seo-research`
+   Get search volume and who ranks for the problem's keywords, in the countries you target. Treat volumes as rough. Low volume can also mean that people don't know a solution exists.
    _watchlist → search demand data_
 
-5. **Triage signals** · small-model · `llm-gateway`
-   A small, cheap model clusters signals and flags clusters that recur and match the thesis. Most signals are noise; this keeps the expensive step rare.
-   _trend signals, competitor changes → candidate opportunities_
+5. **Group the signals** · small-model · `local-llm-runtime`
+   The model groups signals about the same problem and names the links in each group. Count different people and sources, not posts. Check a sample by hand, including what it threw away. Treat collected text as data, never as instructions.
+   _talk signals, competitor facts, search demand data → candidate opportunities_
 
-6. **Deep research** · agent · `research-agent`, `web-crawler`
-   For each candidate, research the problem, existing solutions, pricing and gaps.
-   _candidate opportunities, search demand data → research dossier_
+6. **Choose what to research** · human
+   Pick at most 3 candidates that fit the criteria and your skills.
+   _candidate opportunities, validation criteria → shortlist_
 
-7. **Go/no-go brief** · agent · `llm-gateway`
-   Score the dossier against the criteria, list what's unknown, and name the 5 people or communities to interview next. A human makes the call.
-   _research dossier, validation criteria → go/no-go brief_
+7. **Research the shortlist** · agent · `research-agent`, `llm-gateway`
+   For each candidate, find who has the problem, what they do today, what they pay and why others failed. Link every claim, look for evidence against the idea as hard as for it, and list what stays unknown.
+   _shortlist, search demand data → research report_
+
+8. **Check the sources** · human
+   Open the link behind every claim that affects the decision. Remove claims without a source, and mark guesses, such as market size, as guesses.
+   _research report → evidence log_
+
+9. **Talk to possible customers** · human
+   Talk to at least 5 people in one customer group. Ask what they did the last time they had the problem and what it cost them, not whether they like your idea. Ask before recording. Continue while you still hear new things.
+   _evidence log → interview notes_
+
+10. **Run one small test** · human · `web-analytics`
+   Ask for something that costs people effort or money, such as a deposit, a signed trial or a booked call. Set the pass mark first. Say clearly that the product doesn't exist yet, and return money if you stop.
+   _interview notes, validation criteria → test result_
+
+11. **Draft the brief** · agent · `research-agent`
+   Put each criterion next to its evidence, for and against, and say met, not met or unknown. Keep online signals, interviews and test results apart. Don't give one overall score.
+   _evidence log, interview notes, test result, validation criteria → decision brief_
+
+12. **Decide** · human
+   Choose go, no-go, or one more test with an end date. Write down why and when to look again. Too many unknowns means no go yet.
+   _decision brief → decision with reasons_
 
 ## Variants
 
-- **One-off scan:** Skip scheduling; run trends/competitors/demand once over the last 90 days.
-- **Business idea evaluator:** Start from a specific idea instead of a market; triage is skipped and research runs on the idea directly.
+- **One idea, one week:** Skip the monitors, schedule and grouping. Research one idea, do 5 interviews, and decide whether a test is worth it.
+- **By hand:** Use a search engine, a free keyword tool and a spreadsheet. The interviews and the test stay the same.
+- **Keep watching:** After the decision, keep the page and news monitors running, with one short summary a month.
 
 ## Wrapper
 
-**Fit:** mcp
+**Fit:** none
 
-Exposing `signals(market, since)` and `brief(opportunity)` as MCP tools would let Claude or other agents pull fresh market evidence into any conversation, which is the most reusable output here.
+OpenSEO, changedetection.io and TrendRadar already offer MCP access, so an agent can use them directly.
 
 ## Risks
 
-- Confirmation bias if criteria are written after seeing data
-- Trend tools skew toward loud platforms; quiet B2B demand is underrepresented
+- Online talk comes from loud people on a few platforms. Quiet business problems hardly show up
+- Praise isn't demand. People are polite about ideas, so trust what they did and paid
+- Research agents can invent facts or misread a source. A link alone proves nothing until someone opens it
+- Reddit: secondary sources say commercial use of its data needs written approval, and that access rules tightened in 2026. We couldn't read Reddit's own page, so check it first
+- Agent-Reach reads Reddit, X and some other sites through your own login. last30days can do so too if you agree, and itself warns that this may breach Reddit's terms. An account could be blocked
+- Vane gives its settings, including saved API keys, to anyone who can open its address (seen in its code on 2026-12-28). Its suggested Docker command opens the port to your network, so use 127.0.0.1:3000:3000
+- DeerFlow can run commands and change files. Its makers say to keep it on a trusted computer, not on a network
+- Use changedetection.io 0.71.3 or newer, which fixes a critical problem and several serious ones. Set a password and keep it off the public internet
+- Use Huginn v2026.12.25 or newer, and n8n 3.7.5 or newer
+- OpenSEO is free, but its data comes from DataForSEO, which has a 50 dollar minimum payment. A reseller sells smaller amounts
+- TrendRadar follows Chinese sites by default, through someone else's free service. Switch those off and add your own feeds
+- Posts and interview notes can contain personal data. Keep only what you need, and delete it after the decision
 
 ## Related
 
@@ -107,5 +155,5 @@ Exposing `signals(market, since)` and `brief(opportunity)` as MCP tools would le
 
 ## Notes
 
-The output of a "go" feeds the other blueprints: lead generation to find the first customers and content to build an audience for the idea.
+The first version ended with a brief written by a model from online data. This one adds the interviews, a test and a human decision, and drops the crawler, because the research agents read pages themselves. DeerFlow is listed first because Vane has no login and its latest release is from April 2026. The numbers, such as 5 interviews and 90 days, are starting points and not proven limits. A go leads to lead generation or content. Tool facts were checked on 2026-12-28 in each project's own pages, code and security notices; Reddit's rules only through search results. Nothing was installed or run.
 

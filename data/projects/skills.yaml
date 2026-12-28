@@ -12,6 +12,7 @@ projects:
     repo: mvanhorn/last30days-skill
     capabilities: [social-listening, agent-skills]
     purpose: AI-powered research
+    notes: "License: MIT, commercial use OK (checked 2026-12-28). Works without keys; reading browser logins is optional, and using yours on Reddit may breach its terms"
   - name: SkillSpector
     repo: NVIDIA/SkillSpector
     purpose: Agent skills scanner

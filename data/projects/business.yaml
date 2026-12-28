@@ -224,7 +224,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: "README and default sources lean Chinese; add your own RSS feeds and searches"
+    notes: "License: GPL-3.0, commercial use OK; if you pass on a changed version, you must share its source (checked 2026-12-28). Default sources are mostly Chinese; add your own RSS feeds and searches"
   - name: Libredesk
     repo: abhinavxd/libredesk
     capabilities: [helpdesk]

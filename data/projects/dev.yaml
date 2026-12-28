@@ -16,6 +16,7 @@ projects:
     repo: dgtlmoon/changedetection.io
     capabilities: [web-change-monitor]
     purpose: Website monitoring
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-28). Use 0.71.3 or later, which fixes a critical problem"
   - name: Web Cloner
     repo: JCodesMore/ai-website-cloner-template
     purpose: AI website cloning
@@ -23,6 +24,7 @@ projects:
     repo: every-app/open-seo
     capabilities: [seo-research]
     replaces: [Semrush]
+    notes: "License: MIT, commercial use OK (checked 2026-12-28). Needs paid data from DataForSEO (50 dollar minimum) or a reseller"
   - name: Harper
     repo: automattic/harper
     capabilities: [writing-assistant]

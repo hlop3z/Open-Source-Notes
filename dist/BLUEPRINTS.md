@@ -79,7 +79,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 
 ## Research
 
-- [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) — draft — Continuously watch trends, competitors and search demand in a market, let a small model triage the noise into candidate opportunities, deep-research the promising ones, and end with a go/no-go brief against criteria set up front.
+- [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) — reviewed — Collect signs of an unmet need from online talk, competitors and search demand, check the best ones with research that links every claim, then talk to possible customers and run one small test.
 
 ## Agents
 
@@ -89,7 +89,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 
 | Role | Projects | Used in |
 | --- | --- | --- |
-| `web-crawler` Web crawler | [Scrapling](https://github.com/d4vinci/Scrapling), [Firecrawl](https://github.com/firecrawl/firecrawl), [Crawl4AI](https://github.com/unclecode/crawl4ai), [Scrapy](https://github.com/scrapy/scrapy) | content-research-to-publish, lead-generation-pipeline, opportunity-scan-and-validation |
+| `web-crawler` Web crawler | [Scrapling](https://github.com/d4vinci/Scrapling), [Firecrawl](https://github.com/firecrawl/firecrawl), [Crawl4AI](https://github.com/unclecode/crawl4ai), [Scrapy](https://github.com/scrapy/scrapy) | content-research-to-publish, lead-generation-pipeline |
 | `document-parser` Document parser | [TaxHacker](https://github.com/vas3k/TaxHacker), [MarkItDown](https://github.com/microsoft/markitdown), [MinerU](https://github.com/opendatalab/MinerU), [Docling](https://github.com/docling-project/docling) | private-document-ai-service, quote-to-cash |
 | `ocr` OCR | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR), [Tesseract](https://github.com/tesseract-ocr/tesseract) | private-document-ai-service |
 | `social-listening` Social listening | [Agent-Reach](https://github.com/Panniantong/Agent-Reach), [Last30days-skill](https://github.com/mvanhorn/last30days-skill) | content-research-to-publish, opportunity-scan-and-validation |
@@ -97,7 +97,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `web-change-monitor` Web change monitor | [ChangeDetection](https://github.com/dgtlmoon/changedetection.io) | opportunity-scan-and-validation |
 | `seo-research` SEO research | [Open SEO](https://github.com/every-app/open-seo), [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | marketing-engine, opportunity-scan-and-validation |
 | `llm-gateway` LLM gateway | [LiteLLM](https://github.com/BerriAI/litellm), [New API](https://github.com/QuantumNous/new-api), [OmniRoute](https://github.com/cheaper-inference/OmniRoute), [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) | ai-leadership-team, content-research-to-publish, lead-generation-pipeline, opportunity-scan-and-validation, repo-scout-minibot |
-| `local-llm-runtime` Local LLM runtime | [Ollama](https://github.com/ollama/ollama), [llama.cpp](https://github.com/ggml-org/llama.cpp), [vLLM](https://github.com/vllm-project/vllm), [LocalAI](https://github.com/mudler/LocalAI) | ai-leadership-team, business-reporting, customer-support-desk, lead-generation-pipeline, local-media-studio, meetings-to-actions, private-document-ai-service, repo-scout-minibot, software-delivery-with-agents |
+| `local-llm-runtime` Local LLM runtime | [Ollama](https://github.com/ollama/ollama), [llama.cpp](https://github.com/ggml-org/llama.cpp), [vLLM](https://github.com/vllm-project/vllm), [LocalAI](https://github.com/mudler/LocalAI) | ai-leadership-team, business-reporting, customer-support-desk, lead-generation-pipeline, local-media-studio, meetings-to-actions, opportunity-scan-and-validation, private-document-ai-service, repo-scout-minibot, software-delivery-with-agents |
 | `small-llm` Small LLM | [MiniMind](https://github.com/jingyaogong/minimind) | repo-scout-minibot |
 | `model-finetuning` Model fine-tuning | [Unsloth](https://github.com/unslothai/unsloth), [LlamaFactory](https://github.com/hiyouga/LlamaFactory), [AI Toolkit](https://github.com/ostris/ai-toolkit) | local-media-studio, repo-scout-minibot |
 | `rag-engine` RAG engine | [LlamaIndex](https://github.com/run-llama/llama_index), [RAGFlow](https://github.com/infiniflow/ragflow), [Serviette](https://github.com/pathwaycom/serviette), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm), [PrivateGPT](https://github.com/zylon-ai/private-gpt) | customer-support-desk, private-document-ai-service |
@@ -142,7 +142,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `e-signature` E-signature | [DocuSeal](https://github.com/docusealco/docuseal), [Documenso](https://github.com/documenso/documenso) | quote-to-cash |
 | `marketing-automation` Marketing automation | [Mautic](https://github.com/mautic/mautic) | marketing-engine |
 | `social-publishing` Social publishing | [TryPost](https://github.com/trypostit/trypost) | marketing-engine |
-| `web-analytics` Web analytics | [Umami](https://github.com/umami-software/umami) | business-reporting, marketing-engine |
+| `web-analytics` Web analytics | [Umami](https://github.com/umami-software/umami) | business-reporting, marketing-engine, opportunity-scan-and-validation |
 | `data-integration` Data integration | [dlt](https://github.com/dlt-hub/dlt), [Meltano](https://github.com/meltano/meltano), [Airbyte](https://github.com/airbytehq/airbyte) | business-reporting |
 | `data-transformation` Data transformation | [dbt](https://github.com/dbt-labs/dbt) | business-reporting |
 | `metrics-layer` Metrics layer | [WrenAI](https://github.com/Canner/WrenAI) | business-reporting |

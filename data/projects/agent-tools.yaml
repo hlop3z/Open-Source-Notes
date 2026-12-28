@@ -17,7 +17,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
-    notes: "Free version uses your own logged-in social accounts"
+    notes: "License: MIT, commercial use OK (checked 2026-12-28). Free version reads Reddit, X and some other sites through your own login; accounts could be blocked"
   - name: Claude-Mem
     repo: thedotmack/claude-mem
     capabilities: [agent-memory]
