@@ -81,7 +81,7 @@ flowchart TD
    _leaked secrets → replaced secrets_
 
 4. **Review the code** · agent · `agent-skills`, `coding-agent`
-   Look for what scanners miss and point to the line behind each finding. Can one customer open another's data by changing an ID? Which pages or actions work without logging in? Does user input reach the database, files or commands unchecked? Are prices, roles and permissions checked on the server?
+   Look for what scanners miss and point to the line behind each finding. Can one customer open another's data by changing an ID? Which pages or actions work without logging in? Does user input reach the database, files or commands unchecked? Are prices, roles and permissions checked on the server? Expect false alarms, and check two things by hand that the model never found in our test: uploaded files shown as web pages, and short codes that can be guessed without a limit.
    _approved scope, source code, scan findings → code findings_
 
 5. **Prepare staging (second stage)** · human
@@ -142,5 +142,5 @@ Combining attack tools behind one command would make it easier to hit the wrong 
 
 ## Notes
 
-Shannon needs the source code. Strix needs Docker and can use a local model. The severity rules are a suggested start, not a standard. High-risk apps still need a professional test. Facts checked 2026-12-27, when the scan step was run with Trivy and Gitleaks on a small app with planted problems, using stacks/app-security-check. The AI code review, live attacks, AI feature tests and Betterleaks have not been run. The questions in the code review step were added on 2026-12-28 and are untested.
+Shannon needs the source code. Strix needs Docker and can use a local model. The severity rules are a suggested start, not a standard. High-risk apps still need a professional test. Facts checked 2026-12-27, when the scan step was run with Trivy and Gitleaks on a small app with planted problems, using stacks/app-security-check. Live attacks, AI feature tests and Betterleaks have not been run. The code review questions were tested on 2026-12-28 with gpt-oss 20B, without the listed review tools. Five small made-up apps had 20 planted holes, and each was reviewed three times. The questions found 52 of 60 and the shorter old instruction 50 of 60, too close to call one better. Both always missed the same two holes. On two safe apps, 10 of 12 reviews still raised false alarms, 17 in total with the questions and 13 without, mostly about forged requests that the prompt had said were already handled. Real apps are larger, so expect worse results. The same AI assistant wrote the apps, the questions and the grades.
 
