@@ -74,7 +74,11 @@ steps:
     name: Draft the explanation
     executor: agent
     roles: [metrics-layer, local-llm-runtime]
-    does: Describe the largest changes using queried numbers only. Separate facts from possible causes.
+    does: >
+      Describe the largest changes using queried numbers only. Separate facts from
+      possible causes. For each change, answer first: are both periods complete and
+      equally long? Is it a big percentage of a small number? Did one customer or
+      order cause it? Did the way it's counted change? Say so when the data can't tell.
     in: [tested tables, metric definitions]
     out: [draft explanation]
   - id: send
@@ -107,4 +111,5 @@ notes: >
   small start is in stacks/business-reporting. On 2026-12-27 it was run with
   made-up invoices from stacks/quote-to-cash, and its totals matched. Data
   copying, dbt, the metrics layer, web analytics, AI explanations and scheduled
-  reports have not been run.
+  reports have not been run. The questions in the explanation step were added on
+  2026-12-28 and are untested.

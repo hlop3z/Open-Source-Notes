@@ -81,7 +81,7 @@ flowchart TD
    _leaked secrets → replaced secrets_
 
 4. **Review the code** · agent · `agent-skills`, `coding-agent`
-   Check login, permissions, input handling and separation between customers, which scanners miss.
+   Look for what scanners miss and point to the line behind each finding. Can one customer open another's data by changing an ID? Which pages or actions work without logging in? Does user input reach the database, files or commands unchecked? Are prices, roles and permissions checked on the server?
    _approved scope, source code, scan findings → code findings_
 
 5. **Prepare staging (second stage)** · human
@@ -142,5 +142,5 @@ Combining attack tools behind one command would make it easier to hit the wrong 
 
 ## Notes
 
-Shannon needs the source code. Strix needs Docker and can use a local model. The severity rules are a suggested start, not a standard. High-risk apps still need a professional test. Facts checked 2026-12-27, when the scan step was run with Trivy and Gitleaks on a small app with planted problems, using stacks/app-security-check. The AI code review, live attacks, AI feature tests and Betterleaks have not been run.
+Shannon needs the source code. Strix needs Docker and can use a local model. The severity rules are a suggested start, not a standard. High-risk apps still need a professional test. Facts checked 2026-12-27, when the scan step was run with Trivy and Gitleaks on a small app with planted problems, using stacks/app-security-check. The AI code review, live attacks, AI feature tests and Betterleaks have not been run. The questions in the code review step were added on 2026-12-28 and are untested.
 

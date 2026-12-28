@@ -112,7 +112,10 @@ steps:
     executor: agent
     does: >
       Coding agents build the product on the skeleton; specs and review stay
-      with a human.
+      with a human. For every change the agent answers, with the file or test that
+      shows it: does each new table keep customers' data apart? Is there a test
+      where customer A tries to read and change customer B's data? Can the
+      database change be undone? Which packages were added, and why?
     in: [tenant-aware login, repos with CI]
     out: [test app]
   - id: search
@@ -222,4 +225,5 @@ notes: >
   made-up tenants: attacks through the API, login, files and live updates all
   failed, and everything was restored from the backup alone. The setup is in
   stacks/self-hosted-saas-foundation. Coolify, Gitea, Appwrite, outside login,
-  search, email, jobs, monitoring and a second server weren't tried.
+  search, email, jobs, monitoring and a second server weren't tried. The
+  questions in the feature step were added on 2026-12-28 and are untested.

@@ -76,7 +76,7 @@ flowchart TD
    _tested tables, metric definitions → trusted dashboard_
 
 5. **Draft the explanation** · agent · `metrics-layer`, `local-llm-runtime`
-   Describe the largest changes using queried numbers only. Separate facts from possible causes.
+   Describe the largest changes using queried numbers only. Separate facts from possible causes. For each change, answer first: are both periods complete and equally long? Is it a big percentage of a small number? Did one customer or order cause it? Did the way it's counted change? Say so when the data can't tell.
    _tested tables, metric definitions → draft explanation_
 
 6. **Check and send** · human
@@ -111,5 +111,5 @@ WrenAI already gives agents access through MCP, and the BI tool serves people.
 
 ## Notes
 
-Start with exports or one direct database connection; add a data integration tool once several apps feed the report. The small start is in stacks/business-reporting. On 2026-12-27 it was run with made-up invoices from stacks/quote-to-cash, and its totals matched. Data copying, dbt, the metrics layer, web analytics, AI explanations and scheduled reports have not been run.
+Start with exports or one direct database connection; add a data integration tool once several apps feed the report. The small start is in stacks/business-reporting. On 2026-12-27 it was run with made-up invoices from stacks/quote-to-cash, and its totals matched. Data copying, dbt, the metrics layer, web analytics, AI explanations and scheduled reports have not been run. The questions in the explanation step were added on 2026-12-28 and are untested.
 

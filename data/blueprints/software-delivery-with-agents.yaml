@@ -107,7 +107,10 @@ steps:
     does: >
       A new session, ideally with a different model, compares the change with
       the spec and points to the line behind each finding. It can't edit the
-      change. It lists every test that was removed, skipped or loosened.
+      change. It lists every test that was removed, skipped or loosened. It also
+      answers: what happens with empty, wrong or very large input? What if it fails
+      halfway? Does it break anything that already uses this code? Does it
+      change who can see or do what?
     in: [proposed change, approved spec, test results]
     out: [review findings]
   - id: repair
@@ -183,4 +186,5 @@ notes: >
   merge without approval failed. The reviewer found all 7 planted bugs, but the
   writer's code was wrong in 1 of 9 small tasks and both the tests and the
   reviewer missed it. The other tools, releasing and several agents at once
-  weren't tried.
+  weren't tried. The review questions about input, failures, existing code and
+  access were added on 2026-12-28 and are untested.

@@ -62,7 +62,11 @@ steps:
     name: Review the code
     executor: agent
     roles: [agent-skills, coding-agent]
-    does: Check login, permissions, input handling and separation between customers, which scanners miss.
+    does: >
+      Look for what scanners miss and point to the line behind each finding. Can one
+      customer open another's data by changing an ID? Which pages or actions work
+      without logging in? Does user input reach the database, files or commands
+      unchecked? Are prices, roles and permissions checked on the server?
     in: [approved scope, source code, scan findings]
     out: [code findings]
   - id: prepare
@@ -139,4 +143,5 @@ notes: >
   still need a professional test. Facts checked 2026-12-27, when
   the scan step was run with Trivy and Gitleaks on a small app with planted
   problems, using stacks/app-security-check. The AI code review, live attacks,
-  AI feature tests and Betterleaks have not been run.
+  AI feature tests and Betterleaks have not been run. The questions in the code
+  review step were added on 2026-12-28 and are untested.

@@ -5993,7 +5993,7 @@
             "agent-skills",
             "coding-agent"
           ],
-          "does": "Check login, permissions, input handling and separation between customers, which scanners miss.",
+          "does": "Look for what scanners miss and point to the line behind each finding. Can one customer open another's data by changing an ID? Which pages or actions work without logging in? Does user input reach the database, files or commands unchecked? Are prices, roles and permissions checked on the server?\n",
           "in": [
             "approved scope",
             "source code",
@@ -6150,7 +6150,7 @@
         "software-delivery-with-agents",
         "self-hosted-saas-foundation"
       ],
-      "notes": "Shannon needs the source code. Strix needs Docker and can use a local model. The severity rules are a suggested start, not a standard. High-risk apps still need a professional test. Facts checked 2026-12-27, when the scan step was run with Trivy and Gitleaks on a small app with planted problems, using stacks/app-security-check. The AI code review, live attacks, AI feature tests and Betterleaks have not been run.\n",
+      "notes": "Shannon needs the source code. Strix needs Docker and can use a local model. The severity rules are a suggested start, not a standard. High-risk apps still need a professional test. Facts checked 2026-12-27, when the scan step was run with Trivy and Gitleaks on a small app with planted problems, using stacks/app-security-check. The AI code review, live attacks, AI feature tests and Betterleaks have not been run. The questions in the code review step were added on 2026-12-28 and are untested.\n",
       "id": "app-security-check"
     },
     {
@@ -6317,7 +6317,7 @@
             "metrics-layer",
             "local-llm-runtime"
           ],
-          "does": "Describe the largest changes using queried numbers only. Separate facts from possible causes.",
+          "does": "Describe the largest changes using queried numbers only. Separate facts from possible causes. For each change, answer first: are both periods complete and equally long? Is it a big percentage of a small number? Did one customer or order cause it? Did the way it's counted change? Say so when the data can't tell.\n",
           "in": [
             "tested tables",
             "metric definitions"
@@ -6370,7 +6370,7 @@
         "ai-leadership-team",
         "quote-to-cash"
       ],
-      "notes": "Start with exports or one direct database connection; add a data integration tool once several apps feed the report. The small start is in stacks/business-reporting. On 2026-12-27 it was run with made-up invoices from stacks/quote-to-cash, and its totals matched. Data copying, dbt, the metrics layer, web analytics, AI explanations and scheduled reports have not been run.\n",
+      "notes": "Start with exports or one direct database connection; add a data integration tool once several apps feed the report. The small start is in stacks/business-reporting. On 2026-12-27 it was run with made-up invoices from stacks/quote-to-cash, and its totals matched. Data copying, dbt, the metrics layer, web analytics, AI explanations and scheduled reports have not been run. The questions in the explanation step were added on 2026-12-28 and are untested.\n",
       "id": "business-reporting"
     },
     {
@@ -9582,7 +9582,7 @@
           "id": "features",
           "name": "Build product features",
           "executor": "agent",
-          "does": "Coding agents build the product on the skeleton; specs and review stay with a human.\n",
+          "does": "Coding agents build the product on the skeleton; specs and review stay with a human. For every change the agent answers, with the file or test that shows it: does each new table keep customers' data apart? Is there a test where customer A tries to read and change customer B's data? Can the database change be undone? Which packages were added, and why?\n",
           "in": [
             "tenant-aware login",
             "repos with CI"
@@ -9723,7 +9723,7 @@
         "private-office",
         "app-security-check"
       ],
-      "notes": "Self-hosted Supabase is one project per install, so each product needs its own (at least 4 GB of memory, 8 GB advised). Supabase has a built-in Keycloak sign-in. For Zitadel it means a custom OpenID Connect provider, and the self-hosted guide doesn't describe that setup, so try it first. After an outside sign-in, Supabase issues its own session token, so the organization id has to be added with a token hook or looked up in the membership table. Coolify backs up databases it knows, on a schedule and to other storage; check that it covers the one inside your backend. Mailflare was removed from this blueprint because it's a Google Workspace alternative, for people's mailboxes rather than an app's messages. The catalog has no tool made for sending app email. Billing isn't covered here; quote-to-cash and the payment projects in the catalog can add it. Facts checked 2026-12-27. Supabase and restic were tried that day on one computer with two made-up tenants: attacks through the API, login, files and live updates all failed, and everything was restored from the backup alone. The setup is in stacks/self-hosted-saas-foundation. Coolify, Gitea, Appwrite, outside login, search, email, jobs, monitoring and a second server weren't tried.\n",
+      "notes": "Self-hosted Supabase is one project per install, so each product needs its own (at least 4 GB of memory, 8 GB advised). Supabase has a built-in Keycloak sign-in. For Zitadel it means a custom OpenID Connect provider, and the self-hosted guide doesn't describe that setup, so try it first. After an outside sign-in, Supabase issues its own session token, so the organization id has to be added with a token hook or looked up in the membership table. Coolify backs up databases it knows, on a schedule and to other storage; check that it covers the one inside your backend. Mailflare was removed from this blueprint because it's a Google Workspace alternative, for people's mailboxes rather than an app's messages. The catalog has no tool made for sending app email. Billing isn't covered here; quote-to-cash and the payment projects in the catalog can add it. Facts checked 2026-12-27. Supabase and restic were tried that day on one computer with two made-up tenants: attacks through the API, login, files and live updates all failed, and everything was restored from the backup alone. The setup is in stacks/self-hosted-saas-foundation. Coolify, Gitea, Appwrite, outside login, search, email, jobs, monitoring and a second server weren't tried. The questions in the feature step were added on 2026-12-28 and are untested.\n",
       "id": "self-hosted-saas-foundation"
     },
     {
@@ -9934,7 +9934,7 @@
             "code-review",
             "local-llm-runtime"
           ],
-          "does": "A new session, ideally with a different model, compares the change with the spec and points to the line behind each finding. It can't edit the change. It lists every test that was removed, skipped or loosened.\n",
+          "does": "A new session, ideally with a different model, compares the change with the spec and points to the line behind each finding. It can't edit the change. It lists every test that was removed, skipped or loosened. It also answers: what happens with empty, wrong or very large input? What if it fails halfway? Does it break anything that already uses this code? Does it change who can see or do what?\n",
           "in": [
             "proposed change",
             "approved spec",
@@ -10036,7 +10036,7 @@
         "app-security-check",
         "self-hosted-saas-foundation"
       ],
-      "notes": "Start with one spec tool, one agent and one reviewer. OpenSpec calls itself lighter than Spec Kit; use one, not both. Good tests matter more than more agents. The catalog has no tool made for isolating agents, so this uses an ordinary container or virtual machine; OpenHands documents a Docker setup. Codex is listed first because it limits files and network by default. Open Code Review is listed first because it can use any model, including a local one, and has usage reporting off by default. OpenQodex dates from October 2026. Facts checked 2026-12-27 against each project's own documentation, license and published security problems. OpenCode, Open Code Review, Trivy, Gitea and Ollama with gpt-oss:20b were tried that day on one computer; the setup is in stacks/software-delivery-with-agents. Every attempt to leave the container or merge without approval failed. The reviewer found all 7 planted bugs, but the writer's code was wrong in 1 of 9 small tasks and both the tests and the reviewer missed it. The other tools, releasing and several agents at once weren't tried.\n",
+      "notes": "Start with one spec tool, one agent and one reviewer. OpenSpec calls itself lighter than Spec Kit; use one, not both. Good tests matter more than more agents. The catalog has no tool made for isolating agents, so this uses an ordinary container or virtual machine; OpenHands documents a Docker setup. Codex is listed first because it limits files and network by default. Open Code Review is listed first because it can use any model, including a local one, and has usage reporting off by default. OpenQodex dates from October 2026. Facts checked 2026-12-27 against each project's own documentation, license and published security problems. OpenCode, Open Code Review, Trivy, Gitea and Ollama with gpt-oss:20b were tried that day on one computer; the setup is in stacks/software-delivery-with-agents. Every attempt to leave the container or merge without approval failed. The reviewer found all 7 planted bugs, but the writer's code was wrong in 1 of 9 small tasks and both the tests and the reviewer missed it. The other tools, releasing and several agents at once weren't tried. The review questions about input, failures, existing code and access were added on 2026-12-28 and are untested.\n",
       "id": "software-delivery-with-agents"
     }
   ],
