@@ -9,7 +9,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
-    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Use 2.2.6 or later, which fixes a serious problem (checked 2026-12-28)"
   - name: Codex
     repo: openai/codex
     capabilities: [coding-agent]
@@ -113,7 +113,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Use 1.61.1 or later, which fixes serious problems (checked 2026-12-28)"
   - name: Open Interpreter
     repo: openinterpreter/openinterpreter
     capabilities: [coding-agent]

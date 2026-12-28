@@ -1,19 +1,19 @@
 # AI leadership team
 
-**Domain:** business · **Uses:** internal · **Status:** draft
+**Domain:** business · **Uses:** internal · **Status:** reviewed
 
-Get a decision memo each week from a small team of AI executives. Finance, strategy, operations, product, technology and growth roles each answer one real business question from the same fact sheet, a critic attacks the leading option, and a chief of staff writes a one-page memo. A person decides, and the result is checked later.
+Prepare a hard business decision with a local AI model. You write your own answer first, the numbers come from your records, separate AI sessions look at the question from different sides, a critic attacks the options, and you get a one-page memo. A person decides, and the result is checked later.
 
 ## When to use
 
-Owners and small teams who make strategic decisions without a full leadership team and want structured challenge on private numbers. Not a source of facts, not legal, tax or investment advice, and not for decisions that are cheap to just try.
+Owners and small teams who face a decision that is expensive or hard to reverse, and want structured criticism on private numbers. Not a source of facts or forecasts, not legal, tax or investment advice, not for decisions about individual people, and not for choices that are cheap to just try.
 
 ## Parameters
 
 - `business_profile`: What you sell, prices, customers, capacity, goals and promises you won't break. One page.
 - `decision`: One question with two to four real options, including doing nothing, and a deadline.
-- `metrics`: The 5-10 numbers that matter, such as cash, sales by offer, margin, hours per job and lead sources.
-- `seats`: Which executive roles to use. Start with four to six; add one only when it changes decisions.
+- `metrics`: The 5-10 numbers that matter here, such as cash, sales by offer, margin and hours per job.
+- `views`: The sides to look from, each as questions to answer. Suggested start is money, customers, and time and people. Add one only when it changes a decision.
 - `privacy_rule`: What must stay on the local model and what may go to a hosted one.
 
 ## Inputs and outputs
@@ -25,104 +25,125 @@ Owners and small teams who make strategic decisions without a full leadership te
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
-| `agent-skills` | Ready-made executive roles. In Agency-Agents, use Chief of Staff, Chief Financial Officer, Business Strategist, Operations Manager, Product Manager, Software Architect and Growth Hacker. It has no CEO; that's you. | [Agency-Agents](https://github.com/msitarzewski/agency-agents) | yes |
-| `coding-agent` | Runs each role as a separate agent that can read the fact sheet and save its answer to a file. | [OpenCode](https://github.com/anomalyco/opencode), [Goose](https://github.com/aaif-goose/goose) | yes |
-| `local-llm-runtime` | Keeps business numbers on your own computer. Any OpenAI-compatible server works, so one is enough. | [llama.cpp](https://github.com/ggml-org/llama.cpp), [Ollama](https://github.com/ollama/ollama), [vLLM](https://github.com/vllm-project/vllm) | yes |
-| `business-intelligence` | Calculates the numbers, so the model explains figures instead of inventing them. | [Metabase](https://github.com/metabase/metabase), [Superset](https://github.com/apache/superset) | no |
+| `local-llm-runtime` | Keeps business numbers on your own computer. One of these is enough. | [Ollama](https://github.com/ollama/ollama), [llama.cpp](https://github.com/ggml-org/llama.cpp), [vLLM](https://github.com/vllm-project/vllm) | yes |
+| `coding-agent` | Runs each view as a separate session and saves the answers to files. For a first try, separate chats do the same. | [OpenCode](https://github.com/anomalyco/opencode), [Goose](https://github.com/aaif-goose/goose) | no |
+| `agent-skills` | Ready-made executive roles, such as Chief Financial Officer, Business Strategist and Operations Manager. Useful as lists of what to ask; a job title doesn't make the model more correct. | [Agency-Agents](https://github.com/msitarzewski/agency-agents) | no |
+| `business-intelligence` | Calculates the numbers, so the model doesn't have to. | [Metabase](https://github.com/metabase/metabase), [Superset](https://github.com/apache/superset) | no |
 | `research-agent` | Finds outside evidence when the decision depends on the market or competitors. | [DeerFlow](https://github.com/bytedance/deer-flow), [Vane](https://github.com/ItzCrazyKns/Vane) | no |
-| `llm-gateway` | Sends an approved, cleaned-up memo to a stronger hosted model for a second opinion. | [LiteLLM](https://github.com/BerriAI/litellm) | no |
-| `workflow-engine` | Refreshes the numbers and sends reminders once the manual version has proved useful. | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn) | no |
+| `llm-gateway` | Sends an approved memo without private details to a stronger hosted model for a second opinion. | [LiteLLM](https://github.com/BerriAI/litellm) | no |
 
 ## Flow
 
 ```mermaid
 flowchart TD
-    s1["Frame the decision"]
+    s1["Write your own answer first"]
     s2["Build the fact sheet"]
     s3["Gather outside evidence"]
-    s4["Ask each seat separately"]
-    s5["Attack the leading option"]
-    s6["Write the memo"]
-    s7["Check and decide"]
-    s8["Compare with reality"]
+    s4["Ask one plain question"]
+    s5["Look from each side separately"]
+    s6["Attack the options"]
+    s7["Write the memo"]
+    s8["Check it and ask a person"]
+    s9["Decide"]
+    s10["Compare with reality"]
     s1 --> s3
     s1 --> s4
+    s1 --> s5
+    s1 --> s9
+    s1 --> s10
     s2 --> s4
     s2 --> s5
     s2 --> s6
     s2 --> s7
+    s2 --> s8
     s3 --> s4
     s3 --> s5
-    s4 --> s5
+    s3 --> s6
     s4 --> s6
+    s4 --> s10
     s5 --> s6
+    s5 --> s7
     s6 --> s7
     s7 --> s8
+    s8 --> s9
+    s9 --> s10
 ```
 
 ## Steps
 
-1. **Frame the decision** · human
-   Write the question, the options, the deadline and what would change your mind. Do this before looking at any AI output.
-   _open decision, business profile → decision brief_
+1. **Write your own answer first** · human
+   Write the question, the options and the deadline. Then write what you would choose today, what you expect to happen, how sure you are, and what would change your mind. Do this before any AI output, and don't show it to the model.
+   _open decision, business profile → decision brief, own answer_
 
 2. **Build the fact sheet** · tool · `business-intelligence`
-   Export the chosen metrics with dates and sources. A spreadsheet is enough at first. Mark missing numbers as unknown.
+   Export the metrics with dates and sources, and calculate totals, margins and a bad case here. A spreadsheet is enough. Mark missing numbers as unknown and leave out names of customers and staff.
    _business records → fact sheet_
 
 3. **Gather outside evidence** · agent · `research-agent`
-   Research only what the brief needs, with a link for every claim. Skip it for purely internal decisions.
+   Research only what the brief needs, in a session without private files, with a link for every claim. A person opens the links that matter. Skip this for purely internal decisions.
    _decision brief → market evidence_
 
-4. **Ask each seat separately** · agent · `agent-skills`, `coding-agent`, `local-llm-runtime`
-   Run one role at a time in a fresh session, so none sees another's answer. Each gives a recommendation, the numbers it used, its biggest risk, its confidence and what would change its mind. Mark assumptions clearly.
-   _decision brief, fact sheet, market evidence, business profile → executive opinions_
+4. **Ask one plain question** · agent · `local-llm-runtime`
+   Give one session the brief, fact sheet and evidence, and ask for the best case for and against each option. This is the yardstick: the longer process below has to add something to it.
+   _decision brief, fact sheet, market evidence, business profile → plain answer_
 
-5. **Attack the leading option** · agent · `agent-skills`, `coding-agent`, `local-llm-runtime`
-   A critic assumes the most popular option failed in six months and explains why. It also flags any claim not backed by the fact sheet or a link.
-   _executive opinions, fact sheet, market evidence → objections_
+5. **Look from each side separately** · agent · `coding-agent`, `agent-skills`, `local-llm-runtime`
+   Run one view at a time in a new session that sees no other answer. Each gives the case for and against every option, the figures it used, its biggest risk, and what information is missing. Mark assumptions. Change the order of the options between sessions.
+   _decision brief, fact sheet, market evidence, business profile → separate views_
 
-6. **Write the memo** · agent · `agent-skills`, `coding-agent`, `local-llm-runtime`
-   The Chief of Staff writes one page: options, recommendation, strongest disagreement, unknowns, cheapest test and a stop condition. Disagreement stays visible and is never averaged away.
-   _executive opinions, objections, fact sheet → draft memo_
+6. **Attack the options** · agent · `coding-agent`, `local-llm-runtime`
+   A critic, on a different model if you have one, assumes each option failed after six months and explains why. It also lists every claim that isn't in the fact sheet or behind a link.
+   _separate views, plain answer, fact sheet, market evidence → objections_
 
-7. **Check and decide** · human
-   Check every number against the fact sheet, make the decision, and record the reason, the expected result and a review date.
-   _draft memo, fact sheet → decision memo, decision record_
+7. **Write the memo** · agent · `coding-agent`, `local-llm-runtime`
+   Write one page: options, strongest case for and against each, where the views disagree, unknowns, the cheapest test, and a reason to stop. Don't count votes and don't give percentages of certainty.
+   _separate views, objections, fact sheet → draft memo_
 
-8. **Compare with reality** · human
-   On the review date, compare the expected and actual results. Drop seats that never change a decision, and update the business profile.
-   _decision record → decision log_
+8. **Check it and ask a person** · human
+   Compare every number with the fact sheet and remove what has no source. Then talk to someone who knows the business or is affected, and to a professional for legal, tax or large money questions.
+   _draft memo, fact sheet → checked memo, advice from people_
+
+9. **Decide** · human
+   Read your own answer again, then decide. If you changed your mind, write down which fact changed it. Record the reason, the expected result and a review date.
+   _checked memo, advice from people, own answer → decision memo, decision record_
+
+10. **Compare with reality** · human
+   On the review date, compare what happened with your own answer, the plain answer and the memo. After about five decisions, drop views that never helped. If the plain answer was just as useful, stop doing the rest.
+   _decision record, own answer, plain answer → decision log_
 
 ## Variants
 
-- **First run by hand:** Use only the three required roles, a spreadsheet and four seats. No schedule, dashboard or gateway.
-- **Hosted second opinion:** Remove private details, then have a stronger model critique the memo for expensive or hard-to-reverse decisions.
-- **Different models per seat:** Give the critic a different model. This helps more than adding seats, because one model repeats its own blind spots.
-- **Always-on company:** Move to Paperclip when you need budgets, approvals and recurring agent tasks. It supports OpenCode, but is more than a weekly memo needs.
+- **First run by hand:** Use one local model, a spreadsheet and separate chats. Nothing else to install.
+- **Short version:** Do your own answer, the plain question, the critic and the check. Skip the separate views.
+- **Hosted second opinion:** Remove private details, then have a stronger model criticize the memo for expensive or hard-to-reverse decisions.
 
 ## Wrapper
 
 **Fit:** none
 
-The agent app already runs the roles, and plain files hold the brief, opinions, memo and log. A wrapper would add upkeep without new ability.
+Plain files hold the brief, answers, memo and log. A wrapper would add upkeep without new ability.
 
 ## Risks
 
-- Seats that share one model aren't independent, so agreement between them proves little
-- Roles can sound expert and still be wrong; check finance, tax and legal points with a professional
+- Job titles don't make a model more accurate. Two studies found no reliable gain from expert roles on factual questions
+- Several sessions on one model share the same mistakes, so agreement proves little. One study found that AI debates often did no better than a single model, and that mixing models helped
+- AI advice can hurt. In a trial with 640 small businesses in Kenya, the average effect was close to zero, and weaker businesses did about 8% worse
+- Confident text makes people too sure. In one study, managers who asked ChatGPT made worse stock forecasts than those who talked to colleagues
 - Models make up or miscalculate numbers; use only figures from the fact sheet
-- Web pages can contain hidden instructions; do research in a session without private files
-- Role files are third-party instructions; read the ones you install and don't give them shell access
-- n8n is free for internal use only; use Huginn if this becomes a client service
+- Web pages can contain hidden instructions, so research runs without private files
+- Decisions about hiring, firing or rating people have extra legal rules in the EU and elsewhere. Don't use this for them
+- OpenCode allows most actions by default, including outside its folder in version 2. Turn off shell and web access, never share a session by link, and give it a folder with only these files. Use 2.2.6 or newer, which fixes a serious problem
+- Use goose 1.61.1 or newer, which fixes problems that let files you open run commands
+- Metabase fixed several critical problems in 2026. Use a current release and keep it, and the model's address, off the public internet
+- Role files are instructions written by strangers. Read each one before you use it, and install only those you need
 
 ## Related
 
+- [business-reporting](./business-reporting.md)
 - [opportunity-scan-and-validation](./opportunity-scan-and-validation.md)
-- [content-research-to-publish](./content-research-to-publish.md)
-- [lead-generation-pipeline](./lead-generation-pipeline.md)
+- [meetings-to-actions](./meetings-to-actions.md)
 
 ## Notes
 
-On a 24 GB GPU, expect one model at a time, so seats run in turn and can't share the GPU with media generation. Leave room for context as well as the model; Ollama's docs ask for 64K or more with OpenCode. Install only the seats you use, with Agency-Agents' own installer, because OpenCode rejects the raw files and the project reports it drops agents past about 119. The installer's output hasn't been tested here with OpenCode 2. Paperclip is mentioned as a later step, not a role. Facts checked 2026-12-27; nothing was installed or run.
+The first version relied on a team of executive roles and asked for a memo every week. This one makes the roles optional, puts your own answer first, compares the result with one plain question, and is meant for few, important decisions. Whether it improves real decisions is unproven, so keep the log. On a 24 GB graphics card, run one model at a time. Agency-Agents has its own installer for OpenCode; the project reports that OpenCode drops agents past about 119. Tool facts were checked on 2026-12-28 in each project's own files; the studies were seen through search results only. Nothing was installed or run.
 

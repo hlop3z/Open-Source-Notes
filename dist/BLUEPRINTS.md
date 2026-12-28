@@ -53,7 +53,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 
 ## Business
 
-- [AI leadership team](blueprints/ai-leadership-team.md) — draft — Get a decision memo each week from a small team of AI executives.
+- [AI leadership team](blueprints/ai-leadership-team.md) — reviewed — Prepare a hard business decision with a local AI model.
 - [Business reporting](blueprints/business-reporting.md) — tried — Agree what each number means, calculate it the same way every time, show it on one page and send a short weekly explanation that a person has checked.
 - [Customer support desk](blueprints/customer-support-desk.md) — tried — Bring customer messages into one inbox, answer them from an approved help center, watch reply times, and turn repeated questions into better docs.
 - [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) — tried — Find companies that match an ideal customer profile, collect facts from their public pages, score the fit with a local model, keep the good ones in a CRM, and draft short emails that a person checks and sends.
@@ -123,7 +123,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `image-editor` Image editor | [PhotoCraft](https://github.com/storytold/photocraft), [InvokeAI](https://github.com/invoke-ai/InvokeAI), [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) | local-media-studio |
 | `video-editor` Video editor | [OpenMontage](https://github.com/openmontageinc/openmontage), [OpenCut](https://github.com/OpenCut-app/OpenCut) | local-media-studio |
 | `media-library` Media library | [Immich](https://github.com/immich-app/immich) | local-media-studio, private-office |
-| `workflow-engine` Workflow engine | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn), [Hatchet](https://github.com/hatchet-dev/hatchet), [Temporal](https://github.com/temporalio/temporal) | ai-leadership-team, business-reporting, customer-support-desk, lead-generation-pipeline, meetings-to-actions, opportunity-scan-and-validation, quote-to-cash, self-hosted-saas-foundation |
+| `workflow-engine` Workflow engine | [n8n](https://github.com/n8n-io/n8n), [Huginn](https://github.com/huginn/huginn), [Hatchet](https://github.com/hatchet-dev/hatchet), [Temporal](https://github.com/temporalio/temporal) | business-reporting, customer-support-desk, lead-generation-pipeline, meetings-to-actions, opportunity-scan-and-validation, quote-to-cash, self-hosted-saas-foundation |
 | `job-queue` Job queue | [pg-boss](https://github.com/timgit/pg-boss), [Hatchet](https://github.com/hatchet-dev/hatchet), [BullMQ](https://github.com/taskforcesh/bullmq) | self-hosted-saas-foundation |
 | `backend-platform` Backend platform | [Supabase](https://github.com/supabase/supabase), [Appwrite](https://github.com/appwrite/appwrite) | self-hosted-saas-foundation |
 | `identity` Identity & auth | [Zitadel](https://github.com/zitadel/zitadel), [Keycloak](https://github.com/keycloak/keycloak) | self-hosted-saas-foundation |
