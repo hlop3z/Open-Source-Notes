@@ -1,0 +1,30 @@
+# The only way in. Anything not listed here, such as admin pages, can't be reached.
+{
+	admin off
+	auto_https off
+}
+
+:8080 {
+	handle_path /auth/v1/* {
+		# User management is for your server, through the internal network.
+		respond /admin/* 404
+		reverse_proxy auth:9999
+	}
+	handle_path /rest/v1/* {
+		reverse_proxy rest:3000
+	}
+	handle_path /storage/v1/* {
+		reverse_proxy storage:5000 {
+			header_up X-Forwarded-Prefix /storage/v1
+		}
+	}
+	handle /realtime/v1/websocket {
+		rewrite * /socket/websocket
+		reverse_proxy realtime:4000 {
+			header_up Host realtime-dev.supabase-realtime
+		}
+	}
+	handle {
+		respond 404
+	}
+}

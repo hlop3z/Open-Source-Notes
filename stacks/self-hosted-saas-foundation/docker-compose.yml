@@ -1,0 +1,236 @@
+# The core of a multi-tenant app: Supabase's database, login, API, files and live
+# updates, with rules that keep customers apart, and backups you can restore.
+# Part of the self-hosted-saas-foundation blueprint. See README.md.
+# Trimmed from Supabase's self-hosting files v0.8.7 (Apache-2.0).
+name: self-hosted-saas-foundation
+
+services:
+  gateway:
+    image: caddy:2.11.9-alpine
+    restart: unless-stopped
+    ports: ["127.0.0.1:8250:8080"]
+    volumes: ["./Caddyfile:/etc/caddy/Caddyfile:ro"]
+    depends_on: [auth, rest, storage, realtime]
+
+  db:
+    image: &postgres supabase/postgres:17.6.1.136
+    restart: unless-stopped
+    command: ["postgres", "-c", "config_file=/etc/postgresql/postgresql.conf", "-c", "hba_file=/etc/postgresql-access.conf", "-c", "log_min_messages=fatal"]
+    environment: &db
+      POSTGRES_HOST: /var/run/postgresql
+      POSTGRES_DB: postgres
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?run "uv run setup.py" first}
+      PGPASSWORD: ${DB_PASSWORD}
+    volumes:
+      - db:/var/lib/postgresql/data
+      - db-config:/etc/postgresql-custom  # holds the key for data Supabase encrypts
+      - ./sql/pg_hba.conf:/etc/postgresql-access.conf:ro
+      - ./sql/roles.sql:/docker-entrypoint-initdb.d/init-scripts/99-roles.sql:ro
+      - ./sql/start.sql:/docker-entrypoint-initdb.d/migrations/99-start.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-h", "localhost"]
+      interval: 5s
+      retries: 30
+
+  # Sign-up and login.
+  auth:
+    image: supabase/gotrue:v2.200.0
+    restart: unless-stopped
+    environment:
+      GOTRUE_API_HOST: 0.0.0.0
+      GOTRUE_API_PORT: 9999
+      API_EXTERNAL_URL: ${PUBLIC_URL:-http://localhost:8250}/auth/v1
+      GOTRUE_SITE_URL: ${PUBLIC_URL:-http://localhost:8250}
+      GOTRUE_DB_DRIVER: postgres
+      GOTRUE_DB_DATABASE_URL: postgres://supabase_auth_admin:${DB_PASSWORD}@db:5432/postgres
+      GOTRUE_JWT_SECRET: ${JWT_SECRET:?run "uv run setup.py" first}
+      GOTRUE_JWT_EXP: ${LOGIN_SECONDS:-600}
+      GOTRUE_JWT_AUD: authenticated
+      GOTRUE_JWT_DEFAULT_GROUP_NAME: authenticated
+      GOTRUE_JWT_ADMIN_ROLES: service_role
+      GOTRUE_EXTERNAL_EMAIL_ENABLED: "true"
+      GOTRUE_MAILER_AUTOCONFIRM: ${SKIP_EMAIL_CHECK:-false}
+    depends_on: &after-db
+      db: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:9999/health"]
+      interval: 5s
+      retries: 20
+
+  # Turns tables into a web API. The database applies the rules, not this.
+  rest:
+    image: postgrest/postgrest:v14.18
+    restart: unless-stopped
+    environment:
+      PGRST_DB_URI: postgres://authenticator:${DB_PASSWORD}@db:5432/postgres
+      PGRST_DB_SCHEMAS: public
+      PGRST_DB_MAX_ROWS: 1000
+      PGRST_DB_ANON_ROLE: anon
+      PGRST_JWT_SECRET: ${JWT_SECRET}
+      PGRST_ADMIN_SERVER_PORT: 3001
+      PGRST_ADMIN_SERVER_HOST: localhost
+    depends_on: *after-db
+    healthcheck:
+      test: ["CMD", "postgrest", "--ready"]
+      interval: 5s
+      retries: 20
+
+  # Live updates.
+  realtime:
+    image: supabase/realtime:v2.190.20
+    restart: unless-stopped
+    environment:
+      PORT: 4000
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_USER: supabase_admin
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: postgres
+      DB_AFTER_CONNECT_QUERY: SET search_path TO _realtime
+      DB_ENC_KEY: ${REALTIME_DB_KEY:?run "uv run setup.py" first}
+      API_JWT_SECRET: ${JWT_SECRET}
+      METRICS_JWT_SECRET: ${JWT_SECRET}
+      SECRET_KEY_BASE: ${REALTIME_SECRET:?run "uv run setup.py" first}
+      RELEASE_COOKIE: ${REALTIME_SECRET}
+      ERL_AFLAGS: -proto_dist inet_tcp
+      GEN_RPC_SOCKET_IP: 127.0.0.1
+      CLUSTER_STRATEGIES: ""
+      RLIMIT_NOFILE: "10000"
+      APP_NAME: realtime
+      SEED_SELF_HOST: "true"
+      RUN_JANITOR: "true"
+      DISABLE_HEALTHCHECK_LOGGING: "true"
+    depends_on: *after-db
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sSfL --head -o /dev/null -H 'Authorization: Bearer ${PUBLIC_KEY}' http://localhost:4000/api/tenants/realtime-dev/health"]
+      interval: 5s
+      retries: 30
+
+  # Files.
+  storage:
+    image: supabase/storage-api:v1.112.8
+    restart: unless-stopped
+    environment:
+      ANON_KEY: ${PUBLIC_KEY:?run "uv run setup.py" first}
+      SERVICE_KEY: ${SECRET_KEY:?run "uv run setup.py" first}
+      AUTH_JWT_SECRET: ${JWT_SECRET}
+      DATABASE_URL: postgres://supabase_storage_admin:${DB_PASSWORD}@db:5432/postgres
+      STORAGE_PUBLIC_URL: ${PUBLIC_URL:-http://localhost:8250}
+      FILE_SIZE_LIMIT: 52428800
+      STORAGE_BACKEND: file
+      FILE_STORAGE_BACKEND_PATH: /var/lib/storage
+      GLOBAL_S3_BUCKET: files
+      TENANT_ID: main
+      REGION: local
+      ENABLE_IMAGE_TRANSFORMATION: "false"
+    volumes: ["storage:/var/lib/storage"]
+    depends_on: *after-db
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:5000/status"]
+      interval: 5s
+      retries: 30
+
+  # Creates the sample app, once: docker compose run --rm schema
+  schema:
+    image: *postgres
+    profiles: [tools]
+    environment: *db
+    volumes: ["./sql:/sql:ro"]
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        psql -qh db -U supabase_admin -d postgres -f /sql/private-only.sql
+        psql -qh db -U postgres -d postgres -f /sql/app.sql
+        echo "Created. Now run: docker compose restart realtime"
+    depends_on: &after-all
+      auth: {condition: service_healthy}
+      storage: {condition: service_healthy}
+      realtime: {condition: service_healthy}
+
+  # Looks for holes in the rules: docker compose run --rm check
+  check:
+    image: *postgres
+    profiles: [tools]
+    environment: *db
+    volumes: ["./sql:/sql:ro"]
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        found=$$(psql -h db -U supabase_admin -d postgres -v ON_ERROR_STOP=1 -Atf /sql/check.sql)
+        if [ -n "$$found" ]; then echo "$$found"; exit 1; fi
+        echo "No holes found by these checks"
+    depends_on: *after-all
+
+  # --- Back up: docker compose run --rm backup ---
+  # Asks the running database for a complete, consistent copy, including logins.
+  export-db:
+    image: *postgres
+    profiles: [backup]
+    environment: *db
+    volumes: ["exports:/exports"]
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        rm -rf /exports/db
+        pg_basebackup -h db -U supabase_admin -D /exports/db -Ft -X stream --checkpoint=fast
+    depends_on: *after-db
+
+  backup:
+    image: restic/restic:0.20.0
+    profiles: [backup]
+    environment: &restic
+      RESTIC_REPOSITORY: /backup
+      RESTIC_PASSWORD: ${RESTIC_PASSWORD:?run "uv run setup.py" first}
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        [ -f /backup/config ] || restic init
+        restic backup /source --host self-hosted-saas-foundation
+        restic check
+    volumes:
+      - ${BACKUP_DIR:-./backup}:/backup
+      - exports:/source/exports:ro
+      - db-config:/source/db-config:ro
+      - storage:/source/storage:ro
+      - ./.env:/source/settings/env:ro
+    depends_on:
+      export-db: {condition: service_completed_successfully}
+
+  # --- Restore into empty storage: docker compose run --rm restore ---
+  restore-files:
+    image: restic/restic:0.20.0
+    profiles: [restore]
+    environment: *restic
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        if [ -e /db/PG_VERSION ]; then
+          echo "There is already data here. Restore only into a new, empty install."; exit 1
+        fi
+        restic restore latest --no-lock --target / --include /source/exports --include /source/db-config --include /source/storage
+    volumes:
+      - ${BACKUP_DIR:-./backup}:/backup:ro
+      - exports:/source/exports
+      - db-config:/source/db-config
+      - storage:/source/storage
+      - db:/db:ro
+
+  restore:
+    image: *postgres
+    profiles: [restore]
+    user: root
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        tar -xpf /exports/db/base.tar -C /db
+        tar -xpf /exports/db/pg_wal.tar -C /db/pg_wal
+        echo "Restored. Now run: docker compose up -d"
+    volumes: ["exports:/exports:ro", "db:/db"]
+    depends_on:
+      restore-files: {condition: service_completed_successfully}
+
+volumes:
+  db:
+  db-config:
+  storage:
+  exports:

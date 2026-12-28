@@ -1,6 +1,6 @@
 # Self-hosted SaaS foundation
 
-**Domain:** software · **Uses:** commercial, internal · **Status:** reviewed
+**Domain:** software · **Uses:** commercial, internal · **Status:** tried
 
 The reusable base for a multi-tenant SaaS on your own servers: deploy platform, git and CI, backend, tenant-aware login, search, email, backups and monitoring, so each new product starts from features instead of plumbing.
 
@@ -84,7 +84,7 @@ flowchart TD
    _platform host → repos with CI_
 
 3. **Deploy backend** · tool · `backend-platform`
-   Deploy the backend with new secrets instead of the example ones. Create tenant and membership tables, put a tenant id on every tenant table, and turn on row-level security for each one (or teams and permissions in Appwrite). Keep the secret key on the server, because it skips those rules.
+   Deploy the backend with new secrets instead of the example ones. Create tenant and membership tables, put a tenant id on every tenant table, and turn on row-level security for each one (or teams and permissions in Appwrite). Give each tenant its own private channel for live updates. Keep the secret key on the server, because it skips those rules.
    _platform host → database and APIs_
 
 4. **Add tenant-aware login** · tool · `backend-platform`, `identity`
@@ -104,7 +104,7 @@ flowchart TD
    _test app → transactional email_
 
 8. **Test tenant separation** · human
-   Create two tenants and try to read, change and delete the other's data through the API, files, search, live updates and background jobs. Try with no login and after removing a member too. Make these automatic tests that block a release.
+   Create two tenants and try to read, change and delete the other's data through the API, files, search, live updates and background jobs. Try with no login and after removing a member too. Do the same on your own data to prove each request works, and switch a rule off to prove the test notices. Make these automatic tests that block a release.
    _test app, search index, transactional email → isolation report_
 
 9. **Back up and test a restore** · human · `backup`, `deploy-platform`
@@ -139,6 +139,8 @@ The deploy platform already starts services from a repo. Keep the setup files an
 - Zitadel and Keycloak both fixed critical login or takeover problems in late 2026; an identity server needs updates within days
 - Coolify's own backup covers its settings, not the data in your apps, files or volumes. Its encryption key (APP_KEY) must be saved separately, or the backup can't be used
 - Self-hosted Supabase has no managed backups or point-in-time recovery, so you must set them up
+- In Supabase, a removed member who stays connected keeps getting live updates until their login token ends; use short tokens
+- Self-hosted Supabase allows public live channels unless you turn them off, and forgets that setting at every restart. Its "Postgres Changes" can't apply tenant rules to deleted rows
 - Mail from a new server often lands in spam, and many hosting companies block sending; an outside sending service may be needed
 - One server for everything means one failure stops everything, including the monitoring
 - n8n's license covers internal business use only; Huginn (MIT) can cover schedules and alerts in what customers pay for. Run the app's own background jobs on the job queue, not on either of these
@@ -151,5 +153,5 @@ The deploy platform already starts services from a repo. Keep the setup files an
 
 ## Notes
 
-Self-hosted Supabase is one project per install, so each product needs its own (at least 4 GB of memory, 8 GB advised). Supabase has a built-in Keycloak sign-in. For Zitadel it means a custom OpenID Connect provider, and the self-hosted guide doesn't describe that setup, so try it first. After an outside sign-in, Supabase issues its own session token, so the organization id has to be added with a token hook or looked up in the membership table. Coolify backs up databases it knows, on a schedule and to other storage; check that it covers the one inside your backend. Mailflare was removed from this blueprint because it's a Google Workspace alternative, for people's mailboxes rather than an app's messages. The catalog has no tool made for sending app email. Billing isn't covered here; quote-to-cash and the payment projects in the catalog can add it. Facts checked 2026-12-27; nothing was installed or run.
+Self-hosted Supabase is one project per install, so each product needs its own (at least 4 GB of memory, 8 GB advised). Supabase has a built-in Keycloak sign-in. For Zitadel it means a custom OpenID Connect provider, and the self-hosted guide doesn't describe that setup, so try it first. After an outside sign-in, Supabase issues its own session token, so the organization id has to be added with a token hook or looked up in the membership table. Coolify backs up databases it knows, on a schedule and to other storage; check that it covers the one inside your backend. Mailflare was removed from this blueprint because it's a Google Workspace alternative, for people's mailboxes rather than an app's messages. The catalog has no tool made for sending app email. Billing isn't covered here; quote-to-cash and the payment projects in the catalog can add it. Facts checked 2026-12-27. Supabase and restic were tried that day on one computer with two made-up tenants: attacks through the API, login, files and live updates all failed, and everything was restored from the backup alone. The setup is in stacks/self-hosted-saas-foundation. Coolify, Gitea, Appwrite, outside login, search, email, jobs, monitoring and a second server weren't tried.
 
