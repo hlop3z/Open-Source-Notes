@@ -1,6 +1,6 @@
 # Meetings to actions
 
-**Domain:** business · **Uses:** commercial, internal, personal · **Status:** reviewed
+**Domain:** business · **Uses:** commercial, internal, personal · **Status:** tried
 
 Record a meeting with consent, turn it into decisions and tasks with owners and dates, have a person confirm them, and follow up until they're done.
 
@@ -68,7 +68,7 @@ flowchart TD
    _meeting audio, agreed agenda → transcript_
 
 3. **Find decisions and tasks** · agent · `local-llm-runtime`
-   List decisions, tasks, owners and dates, each with the exact quote it came from. Give it the meeting date, so "next Friday" becomes a real date. Mark missing owners and dates as unknown. Drop anything whose quote isn't in the transcript. Give it no tools, only text in and text out.
+   List decisions, tasks, owners and dates, each with the exact quote it came from. Give it the meeting date, so "next Friday" becomes a real date. Read long meetings in parts, or it misses tasks. Mark missing owners and dates as unknown, and owners whose name isn't in the quote as guesses. Set aside anything whose quote isn't in the transcript. Give it no tools, only text in and text out.
    _transcript, agreed agenda → draft notes_
 
 4. **Confirm** · human
@@ -104,7 +104,7 @@ The recorder and the task board already have what's needed; the approved notes a
 - Recording without consent is illegal in many places
 - Transcripts mix up names, numbers and speakers, so tasks need a person's approval
 - A model can invent tasks or miss real ones; an exact quote exposes many inventions, but only a person who was there can spot what's missing
-- Anyone in the meeting can say something the model takes as an instruction, so it must not create tasks or send messages by itself
+- Anyone in the meeting can say something the model takes as an instruction (a spoken prank payment became a task in 5 of 12 tries), so it must not create tasks or send messages by itself
 - Transcripts, notes and backups can leak even after the audio is deleted; protect them all and delete them on schedule
 - Vexa keeps a raw copy of the sound by default, even with recording off; set VEXA_CAPTURE_SIGNAL_DEFAULT=false. It deletes nothing by age until you set one
 - Vexa needs an up-to-date version; an older one let anyone who could reach it read transcripts without signing in (fixed in April 2026)
@@ -119,5 +119,5 @@ The recorder and the task board already have what's needed; the approved notes a
 
 ## Notes
 
-Start with one weekly meeting and create the tasks by hand. Speaker names: Meetily's free edition has none (they're in its paid version). anarlog's on-device ones need an Apple Silicon Mac; elsewhere, plan to label speakers yourself. Vexa names speakers but leaves some blank when people talk over each other. whisper.cpp has only experimental speaker-change marks. anarlog's Windows and Linux builds are beta and transcribe after the meeting, not live. Custom note templates are paid in both Meetily and anarlog, so for your own template, send the transcript to the local model yourself. Vexa 1.0 is a pre-release, and its README says Zoom sound and transcripts aren't proven yet. Docmost's API keys are paid, so in the free edition paste the decisions in by hand. Plane's default installer sets up its Commercial Edition; the open-source Community Edition is a separate install. Facts checked 2026-12-27; nothing was installed or run.
+Start with one weekly meeting and create the tasks by hand. Speaker names: Meetily's free edition has none (they're in its paid version). anarlog's on-device ones need an Apple Silicon Mac; elsewhere, plan to label speakers yourself. Vexa names speakers but leaves some blank when people talk over each other. whisper.cpp has only experimental speaker-change marks. anarlog's Windows and Linux builds are beta and transcribe after the meeting, not live. Custom note templates are paid in both Meetily and anarlog, so for your own template, use the setup in stacks/meetings-to-actions. Vexa 1.0 is a pre-release, and its README says Zoom sound and transcripts aren't proven yet. Docmost's API keys are paid, so in the free edition paste the decisions in by hand. Plane's default installer sets up its Commercial Edition; the open-source Community Edition is a separate install. Facts checked 2026-12-27. The record and extract steps were tried that day with whisper.cpp and Ollama on finished recordings; the setup is in stacks/meetings-to-actions. In made-up meetings read by computer voices, 223 of 228 tasks were found, and owners were right for 74 of 76 when the tasks were read aloud at the end but only 103 of 152 when they weren't. In two real public meetings it found 4 of 5 official actions, but also listed 8 things that weren't, and took proposals for decisions. Recording a live call, Meetily, anarlog, Vexa, Plane, the wiki and the automatic steps weren't tried.
 

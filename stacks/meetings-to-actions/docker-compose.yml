@@ -1,0 +1,96 @@
+# Turn a meeting recording into draft decisions and tasks, on your own GPU:
+# part of the meetings-to-actions blueprint. See README.md.
+# Nothing opens a port, and only the two download steps have internet access.
+name: meetings-to-actions
+
+services:
+  # Turns speech into text.
+  speech:
+    image: &whisper ghcr.io/ggml-org/whisper.cpp:main-cuda-c331e9ca30b539cb5104150cabd654b6d6cd011c@sha256:7a2de719380b636ee4e59504b63870853e60b348fa3e206f50e765809af132ad
+    restart: unless-stopped
+    networks: [private]
+    entrypoint: ["whisper-server"]
+    command: >
+      --host 0.0.0.0 --port 8080 --convert --threads 8 --language ${LANGUAGE:?set LANGUAGE in .env}
+      --model /models/${SPEECH_MODEL:?set SPEECH_MODEL in .env}
+      --vad --vad-model /models/ggml-silero-v6.2.0.bin
+    volumes: ["speech-models:/models:ro"]
+    # It writes a copy of each recording to its working folder. Keep that in memory, never on disk.
+    working_dir: /work
+    tmpfs: ["/work"]
+    healthcheck: &health
+      test: ["CMD", "curl", "-fs", "http://127.0.0.1:8080/health"]
+      interval: 3s
+      retries: 40
+    deploy: &gpu
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+
+  # Finds decisions and tasks in the text.
+  model:
+    image: &ollama ollama/ollama:0.40.26
+    restart: unless-stopped
+    networks: [private]
+    environment: &ollama-settings
+      OLLAMA_NO_CLOUD: "1"
+      OLLAMA_CONTEXT_LENGTH: "32768"
+    volumes: ["models:/root/.ollama"]
+    healthcheck:
+      <<: *health
+      test: ["CMD", "ollama", "list"]
+    deploy: *gpu
+
+  # docker compose run --rm notes recording.m4a --date 2026-03-10
+  notes:
+    image: python:3.13-slim
+    profiles: [run]
+    networks: [private]
+    environment:
+      NOTES_MODEL: ${NOTES_MODEL:?set NOTES_MODEL in .env}
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes:
+      - ./notes.py:/app/notes.py:ro
+      - ./meetings:/meetings
+    working_dir: /meetings
+    entrypoint: ["python", "/app/notes.py"]
+    depends_on:
+      speech: {condition: service_healthy}
+      model: {condition: service_healthy}
+
+  # Run once: docker compose run --rm download-speech
+  download-speech:
+    image: *whisper
+    profiles: [download]
+    networks: [web]
+    volumes: ["speech-models:/models"]
+    entrypoint: ["/bin/bash", "-ec"]
+    command:
+      - |
+        get() { [ -f "/models/$$2" ] || { curl -fL --retry 3 -o /models/part "https://huggingface.co/$$1/resolve/main/$$2"; mv /models/part "/models/$$2"; }; }
+        get ggerganov/whisper.cpp ${SPEECH_MODEL}
+        get ggml-org/whisper-vad ggml-silero-v6.2.0.bin
+        echo "Speech model ready"
+
+  # Run once: docker compose run --rm download-model
+  download-model:
+    image: *ollama
+    profiles: [download]
+    networks: [web]
+    environment: *ollama-settings
+    volumes: ["models:/root/.ollama"]
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        ollama serve >/dev/null 2>&1 &
+        until ollama list >/dev/null 2>&1; do sleep 1; done
+        ollama pull ${NOTES_MODEL}
+
+networks:
+  web:
+  private:
+    internal: true
+
+volumes:
+  speech-models:
+  models:
