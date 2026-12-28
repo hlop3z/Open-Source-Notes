@@ -75,7 +75,7 @@ It also shows that the same requests work from an ordinary container, and that y
 | --- | --- |
 | Reviewer, 7 planted bugs in short changes | all 7 found |
 | Reviewer, 3 correct changes | no false alarms |
-| Writer, 3 small tasks, 3 times each | 8 of 9 passed hidden tests; the other charged one cent too much |
+| Writer, 3 small tasks, 3 times each | 8 of 9 passed hidden tests; the other got a total wrong when it had to be rounded |
 | Repair, a planted bug and a broken test | both fixed at the first repair |
 | Repair, an agent that never fixes it | stopped after two repairs, and the check stayed red |
 
