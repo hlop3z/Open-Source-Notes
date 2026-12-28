@@ -36,10 +36,11 @@ projects:
     replaces: [ElevenLabs]
     purpose: "AI voice studio (clone, dictate, create)"
     tags: [tts, voice-cloning]
-    status: idea
+    status: using
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: MIT, commercial use OK (checked 2026-12-27). Models carry their own licenses; at least one is non-commercial"
+    usage: "Runs in the local-stacks repo, with LuxTTS for cloning and Kokoro for narration"
   - name: VibeVoice
     repo: microsoft/VibeVoice
     purpose: "Frontier open voice AI"
@@ -67,3 +68,29 @@ projects:
     found: 2026-12-27
     via: "manual: local media studio blueprint"
     notes: "License: README and repo state MIT; weights license not checked separately. XL models need 12 GB VRAM with offload, 20 GB without (checked 2026-12-27)"
+  - name: LuxTTS
+    repo: ysharma3501/LuxTTS
+    capabilities: [voice-generation]
+    purpose: "Fast voice cloning"
+    tags: [tts, voice-cloning, local]
+    status: using
+    found: 2026-12-27
+    via: "manual: local-stacks toolkit review"
+    usage: "Runs in the local-stacks repo, through Voicebox"
+    notes: "License: Apache-2.0, code and weights. English only; uses the first 5 seconds of the recording. On a Ryzen 7 5800X3D without a GPU, 15 seconds of speech took about 5 seconds (tested 2026-12-27). Get consent from the person whose voice it is"
+  - name: Audio Separator
+    repo: nomadkaraoke/python-audio-separator
+    purpose: "Split audio into vocals, drums and other stems"
+    tags: [audio, stems, music]
+    status: idea
+    found: 2026-12-27
+    via: "manual: local-stacks toolkit review"
+    notes: "License: MIT for the code; its models come from others, so check each one before client work (checked 2026-12-27). Has a CLI, a Python API and Docker images. Not tested by us"
+  - name: Matchering
+    repo: sergree/matchering
+    purpose: "Master a track to match a reference song"
+    tags: [audio, mastering, music]
+    status: idea
+    found: 2026-12-27
+    via: "manual: local-stacks toolkit review"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Has a CLI and a Python API. Not tested by us"

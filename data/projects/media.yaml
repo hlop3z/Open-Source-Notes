@@ -3,7 +3,8 @@ projects:
   - name: Hyperframes
     repo: heygen-com/hyperframes
     capabilities: [video-generation]
-    purpose: AI video editor
+    purpose: Motion graphics and video editing from HTML, by command or with an AI agent
+    notes: "License: Apache-2.0. Renders titles, captions, charts and maps to video from its CLI (checked 2026-12-27). HyperFrames Studio is a separate hosted product with a paid plan"
   - name: OpenMontage
     repo: openmontageinc/openmontage
     capabilities: [video-editor]
@@ -13,6 +14,8 @@ projects:
     limits: {commercial: "model weights carry their own licenses, some non-commercial", internal: "model weights carry their own licenses, some non-commercial"}
     capabilities: [image-generation, video-generation, music-generation, media-upscaler]
     replaces: [Higgsfield]
+    status: using
+    usage: "Runs in the local-stacks repo, with ComfyUI inside"
   - name: OpenJutsu
     repo: D3voz/openjutsu
     capabilities: [video-generation]
@@ -34,10 +37,11 @@ projects:
     capabilities: [media-engine, image-generation, video-generation]
     purpose: Node-based diffusion image and video generation
     tags: [image, video, generative-ai]
-    status: idea
+    status: using
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Models carry their own licenses; custom nodes run code on your PC"
+    usage: "Runs in the local-stacks repo, inside FreeField"
   - name: Open Design
     repo: nexu-io/open-design
     purpose: Local-first AI design agent workspace
@@ -83,7 +87,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Early alpha; not yet a full Photoshop replacement"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Early alpha; not yet a full Photoshop replacement. Every action is a command, usable from a CLI, a batch mode, JSON or an MCP server, so it can run unattended (README, checked 2026-12-27)"
   - name: Upscayl
     repo: upscayl/upscayl
     capabilities: [media-upscaler]
@@ -155,7 +159,7 @@ projects:
     status: idea
     found: 2026-12-27
     via: "manual: local media studio blueprint"
-    notes: "License: Apache-2.0 for the app; models carry their own licenses. Has its own engine, so it works without ComfyUI (checked 2026-12-27)"
+    notes: "License: Apache-2.0 for the app; models carry their own licenses. Has its own engine, so it works without ComfyUI (checked 2026-12-27). Version 7 has a layered canvas with inpainting and PSD export, but is made for working by hand (checked 2026-12-27)"
   - name: Krita AI Diffusion
     repo: Acly/krita-ai-diffusion
     capabilities: [image-generation, image-editor]
@@ -170,16 +174,46 @@ projects:
     capabilities: [model-finetuning]
     purpose: "Fine-tune diffusion models and train LoRAs"
     tags: [training, lora, generative-ai]
-    status: idea
+    status: using
     found: 2026-12-27
     via: "manual: local media studio blueprint"
     notes: "License: MIT; base models carry their own licenses. Runs on Windows and Linux (checked 2026-12-27)"
+    usage: "Runs in the local-stacks repo, to train LoRAs"
   - name: TRELLIS.2
     repo: microsoft/TRELLIS.2
     capabilities: [3d-generation]
     purpose: "Generate 3D models from images"
     tags: [3d, generative-ai]
-    status: idea
+    status: using
     found: 2026-12-27
     via: "manual: local media studio blueprint"
-    notes: "License: MIT; some dependencies (nvdiffrast, nvdiffrec) have their own licenses. Needs 24 GB+ VRAM; authors tested only on Linux. No official Docker image; open PR 180 adds one (checked 2026-12-27)"
+    notes: "License: MIT; ComfyUI's version also uses DINOv3, which has its own license. No separate image needed: ComfyUI runs it natively with compressed weights. On an RTX 4090 it peaked at 15.5 GB and took about 5 minutes per model; clean backs, washed-out colors (two pictures, tested 2026-12-27). The original code asks for 24 GB+ and Linux"
+    usage: "Runs in the local-stacks repo, inside ComfyUI"
+  - name: Pixal3D
+    repo: TencentARC/Pixal3D
+    capabilities: [3d-generation]
+    purpose: "Generate 3D models that closely match an image"
+    tags: [3d, generative-ai, comfyui]
+    status: using
+    found: 2026-12-27
+    via: "manual: local-stacks toolkit review"
+    usage: "Runs in the local-stacks repo, inside ComfyUI"
+    notes: "License: MIT, but its Hugging Face page is flagged as not for the EU; it also uses DINOv3, which has its own license. On an RTX 4090 about 3 minutes per model and up to 13.5 GB; closest solid model to the picture, weaker backs (two pictures, tested 2026-12-27)"
+  - name: TripoSplat
+    repo: VAST-AI-Research/TripoSplat
+    capabilities: [3d-generation]
+    purpose: "Image to Gaussian splat and turntable video"
+    tags: [3d, generative-ai, comfyui]
+    status: using
+    found: 2026-12-27
+    via: "manual: local-stacks toolkit review"
+    usage: "Runs in the local-stacks repo, inside ComfyUI"
+    notes: "License: MIT; also uses DINOv3, which has its own license. Makes a splat for viewing, not a clean mesh. On an RTX 4090 about 1 minute and 6.4 GB at peak; best colors of the three 3D models (two pictures, tested 2026-12-27)"
+  - name: Blender
+    repo: blender/blender
+    purpose: "3D scenes, animation and rendering, scriptable in Python"
+    tags: [3d, animation, rendering]
+    status: idea
+    found: 2026-12-27
+    via: "manual: local-stacks toolkit review"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Can render from the command line without its window. Not tested by us. This repo is a mirror"

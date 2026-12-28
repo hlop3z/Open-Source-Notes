@@ -34,11 +34,11 @@ roles:
     why: Generated clips, character swaps, stock-based shorts and code-rendered motion graphics are different jobs.
     candidates: [neuregex/freefield, D3voz/openjutsu, harry0703/MoneyPrinterTurbo, heygen-com/hyperframes]
   - role: 3d-generation
-    why: Turn an approved still into a 3D model for renders, games or printing.
-    candidates: [microsoft/TRELLIS.2]
+    why: Turn an approved still into a 3D model for renders, games or printing, or into a turntable video.
+    candidates: [TencentARC/Pixal3D, microsoft/TRELLIS.2, VAST-AI-Research/TripoSplat]
   - role: voice-generation
     why: Narration, voice cloning and dubbing.
-    candidates: [jamiepine/voicebox, debpalash/voicestudio, bilibili/GPT-SoVITS, resemble-ai/chatterbox]
+    candidates: [jamiepine/voicebox, ysharma3501/LuxTTS, debpalash/voicestudio, bilibili/GPT-SoVITS, resemble-ai/chatterbox]
   - role: music-generation
     why: Background tracks and songs. ACE-Step is a dedicated tool; the others bundle a music model.
     candidates: [ACE-Music/ACE-Step-1.5, neuregex/freefield, debpalash/voicestudio]
@@ -49,8 +49,8 @@ roles:
     why: Raise resolution only on the takes you keep.
     candidates: [upscayl/upscayl, neuregex/freefield]
   - role: image-editor
-    why: Manual fixes that prompting can't do reliably.
-    candidates: [Acly/krita-ai-diffusion, storytold/photocraft]
+    why: Exact fixes that prompting can't do reliably. PhotoCraft can also run by command, without a person.
+    candidates: [storytold/photocraft, Acly/krita-ai-diffusion, invoke-ai/InvokeAI]
   - role: video-editor
     why: Assemble clips, voice, music and subtitles.
     candidates: [OpenCut-app/OpenCut, openmontageinc/openmontage]
@@ -145,8 +145,9 @@ variants:
       GPU tool at a time, and keep hands-on editors as desktop apps.
   - name: 3D assets
     changes: >
-      Feed approved stills to TRELLIS.2 instead of animating them. On Windows, run it
-      in a Linux container; it needs at least 24 GB of VRAM.
+      Feed approved stills to Pixal3D, or to TRELLIS.2 when the back looks wrong, instead
+      of animating them. Use TripoSplat for turntable videos. All three run inside ComfyUI
+      and used at most 15.5 GB of VRAM on an RTX 4090.
 wrapper:
   fit: none
   sketch: >
@@ -164,6 +165,8 @@ notes: >
   Freefield, Openjutsu and Krita AI Diffusion use ComfyUI, so they add
   convenience, not independence. Real fallbacks are InvokeAI for images, LocalAI
   for the engine, and the voice, music and code-rendered video tools. LoRA
-  training and 3D are optional and happen outside the main flow. TRELLIS.2 has no
-  official Docker image yet; an open pull request adds one. VibeVoice was left out because its authors advise against commercial or
-  real-world use. Facts checked 2026-12-27; nothing was installed or run.
+  training and 3D are optional and happen outside the main flow. VibeVoice was left out
+  because its authors advise against commercial or real-world use. Facts checked
+  2026-12-27. The local-stacks repo runs Freefield with ComfyUI, llama.cpp, AI Toolkit
+  and Voicebox; the 3D models and LuxTTS were tested there on 2026-12-27. The whole
+  flow has not been run from start to finish.
