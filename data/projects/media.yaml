@@ -58,6 +58,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-28). Its included music comes from YouTube videos; replace it with licensed music"
   - name: OpenCut
     repo: OpenCut-app/OpenCut
     capabilities: [video-editor]

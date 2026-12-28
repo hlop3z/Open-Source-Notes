@@ -136,6 +136,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-28). Self-hosted newsletters need a Mailgun account. Use 6.81.0 or later, which fixes serious problems"
   - name: Memos
     repo: usememos/memos
     capabilities: [team-wiki]

@@ -29,6 +29,7 @@ projects:
     repo: automattic/harper
     capabilities: [writing-assistant]
     replaces: [Grammarly]
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-28). English only; runs on your computer"
   - name: n8n
     repo: n8n-io/n8n
     limits: {commercial: "internal business use only"}

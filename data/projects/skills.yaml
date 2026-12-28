@@ -8,6 +8,7 @@ projects:
     repo: blader/humanizer
     capabilities: [writing-assistant, agent-skills]
     purpose: Agent writing skill
+    notes: "License: MIT, commercial use OK (checked 2026-12-28). English only. Can add facts that weren't in your draft, so check afterwards"
   - name: Last30days-skill
     repo: mvanhorn/last30days-skill
     capabilities: [social-listening, agent-skills]
