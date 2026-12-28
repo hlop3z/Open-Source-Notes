@@ -3464,6 +3464,7 @@
           "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: MIT, commercial use OK; each model has its own license (checked 2026-12-27)",
           "url": "https://github.com/ollama/ollama",
           "category": "llm"
         },
@@ -3483,6 +3484,7 @@
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "usage": "Runs in the local-stacks repo, serving Gemma 4 26B",
+          "notes": "License: MIT, commercial use OK; each model has its own license (checked 2026-12-27)",
           "url": "https://github.com/ggml-org/llama.cpp",
           "category": "llm"
         },
@@ -3717,6 +3719,7 @@
           "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK; each model has its own license (checked 2026-12-27)",
           "url": "https://github.com/vllm-project/vllm",
           "category": "llm"
         },
@@ -9455,17 +9458,17 @@
         "internal",
         "personal"
       ],
-      "status": "draft",
-      "summary": "Move a change from idea to release with coding agents: agree a short spec, build in an isolated copy, test it, have a separate agent review it, and let a person approve the merge and release.\n",
-      "when_to_use": "Teams with a repository, tests and someone able to review code. Not for people who can't judge the result, or for untested critical systems.\n",
+      "status": "reviewed",
+      "summary": "Move a change from idea to release with coding agents: agree a short spec, build it in a container or virtual machine, test it outside the agent, have a separate agent review it, and let a person approve the merge and release.\n",
+      "when_to_use": "Teams with a repository, tests and someone able to review code. Not for people who can't judge the result, or for critical systems without tests.\n",
       "parameters": [
         {
           "name": "repository_rules",
-          "description": "Commands to build and test, code style and files agents must not touch."
+          "description": "Commands to build and test, code style, and files agents must not touch, such as pipeline files, deploy scripts and the rules themselves."
         },
         {
           "name": "risk_levels",
-          "description": "What counts as low, medium or high risk, and who approves each."
+          "description": "What counts as low, medium or high risk, and who approves each. Suggested high risk is login, permissions, payments, personal data, database changes and new packages."
         },
         {
           "name": "model_policy",
@@ -9473,7 +9476,7 @@
         },
         {
           "name": "budget",
-          "description": "Limits on time, tokens and repair attempts per task."
+          "description": "Limits on time, spending and repair attempts per task. Suggested start is two repair attempts, then a person looks."
         }
       ],
       "inputs": [
@@ -9499,13 +9502,38 @@
           "role": "coding-agent",
           "why": "Writes the change and its tests.",
           "candidates": [
-            "anomalyco/opencode",
             "openai/codex",
+            "anomalyco/opencode",
+            "OpenHands/OpenHands",
             "aaif-goose/goose",
-            "cline/cline",
-            "OpenHands/OpenHands"
+            "cline/cline"
           ],
           "required": true
+        },
+        {
+          "role": "code-review",
+          "why": "Checks the change with fresh eyes before a person does.",
+          "candidates": [
+            "alibaba/open-code-review",
+            "openqodex/openqodex"
+          ],
+          "required": true
+        },
+        {
+          "role": "git-hosting",
+          "why": "Holds branches, pull requests and automated checks, and enforces who may merge. An existing GitHub or GitLab account also works.",
+          "candidates": [
+            "go-gitea/gitea"
+          ]
+        },
+        {
+          "role": "security-scanning",
+          "why": "Finds leaked secrets and vulnerable packages in the change.",
+          "candidates": [
+            "aquasecurity/trivy",
+            "gitleaks/gitleaks",
+            "betterleaks/betterleaks"
+          ]
         },
         {
           "role": "agent-orchestration",
@@ -9515,15 +9543,6 @@
             "stablyai/orca",
             "multica-ai/multica"
           ]
-        },
-        {
-          "role": "code-review",
-          "why": "Checks the change with fresh eyes before a person does.",
-          "candidates": [
-            "openqodex/openqodex",
-            "alibaba/open-code-review"
-          ],
-          "required": true
         },
         {
           "role": "browser-automation",
@@ -9552,13 +9571,6 @@
           ]
         },
         {
-          "role": "git-hosting",
-          "why": "Holds branches, pull requests and automated checks.",
-          "candidates": [
-            "go-gitea/gitea"
-          ]
-        },
-        {
           "role": "deploy-platform",
           "why": "Releases the change and makes going back easy.",
           "candidates": [
@@ -9568,16 +9580,33 @@
       ],
       "steps": [
         {
+          "id": "prepare",
+          "name": "Set the limits (once)",
+          "executor": "human",
+          "roles": [
+            "git-hosting",
+            "coding-agent"
+          ],
+          "does": "Give the agent its own account that can push branches but not merge, approve or change settings. Protect the main branch, for administrators too: passing checks, a person's approval, and a new approval after every new commit. Prepare a container or virtual machine for the agent with only the repository, test data and the internet addresses it needs. Leave out your home folder, production passwords and the Docker socket.\n",
+          "in": [
+            "repository"
+          ],
+          "out": [
+            "protected repository",
+            "isolated workspace"
+          ]
+        },
+        {
           "id": "spec",
           "name": "Agree the spec",
           "executor": "human",
           "roles": [
             "spec-planning"
           ],
-          "does": "Write the goal, limits and acceptance tests. Split anything too large to review in one sitting.",
+          "does": "Write the goal, limits, risk level and acceptance tests. Split anything too large to review in one sitting. An agent may draft it; a person approves it.",
           "in": [
             "change request",
-            "repository"
+            "protected repository"
           ],
           "out": [
             "approved spec"
@@ -9593,10 +9622,11 @@
             "agent-memory",
             "local-llm-runtime"
           ],
-          "does": "Work on a separate branch or worktree without production secrets. Stop at the budget and report.",
+          "does": "Run the existing tests first, so old failures aren't blamed on the change. Then work on a new branch inside the isolated workspace. List any new package and why it's needed. Stop at the budget and report what's unfinished.\n",
           "in": [
             "approved spec",
-            "repository"
+            "protected repository",
+            "isolated workspace"
           ],
           "out": [
             "proposed change"
@@ -9608,11 +9638,13 @@
           "executor": "tool",
           "roles": [
             "browser-automation",
+            "security-scanning",
             "git-hosting"
           ],
-          "does": "Run the build, tests and main user journeys outside the agent, so it can't mark its own work as passed.",
+          "does": "Run the build, tests, main user journeys, and scans for secrets and vulnerable packages in a clean pipeline outside the agent, so it can't mark its own work as passed. Use pipeline files from the main branch and give this run no deploy keys or other secrets, because it runs code nobody has read yet.\n",
           "in": [
-            "proposed change"
+            "proposed change",
+            "protected repository"
           ],
           "out": [
             "test results"
@@ -9623,9 +9655,10 @@
           "name": "Independent review",
           "executor": "agent",
           "roles": [
-            "code-review"
+            "code-review",
+            "local-llm-runtime"
           ],
-          "does": "A different session, ideally a different model, compares the change with the spec and reports evidence.",
+          "does": "A new session, ideally with a different model, compares the change with the spec and points to the line behind each finding. It can't edit the change. It lists every test that was removed, skipped or loosened.\n",
           "in": [
             "proposed change",
             "approved spec",
@@ -9636,15 +9669,35 @@
           ]
         },
         {
+          "id": "repair",
+          "name": "Repair or stop",
+          "executor": "agent",
+          "roles": [
+            "coding-agent",
+            "agent-orchestration"
+          ],
+          "does": "Fix failed checks and confirmed findings in the isolated workspace, then repeat the checks and review on the new version. At the repair limit, stop and hand it to a person.\n",
+          "in": [
+            "proposed change",
+            "test results",
+            "review findings",
+            "isolated workspace"
+          ],
+          "out": [
+            "checked change"
+          ]
+        },
+        {
           "id": "approve",
           "name": "Approve",
           "executor": "human",
           "roles": [
             "git-hosting"
           ],
-          "does": "Read the change, tests and findings. Send it back or merge it. Watch for tests that were weakened.",
+          "does": "Read the whole change, the latest test results and the findings. Look closely at loosened tests, new packages, pipeline files and anything outside the spec. Send it back or merge it. High-risk changes need the person named in the risk levels.\n",
           "in": [
-            "proposed change",
+            "checked change",
+            "approved spec",
             "test results",
             "review findings"
           ],
@@ -9659,7 +9712,7 @@
           "roles": [
             "deploy-platform"
           ],
-          "does": "Release, check it works, and note what the agents missed so the rules improve.",
+          "does": "Take a backup if the database changes and know how to go back before you start. Release, check it works, and go back if it doesn't. Note the cost and what the agents missed, so the rules improve.\n",
           "in": [
             "merged change"
           ],
@@ -9672,32 +9725,41 @@
       "variants": [
         {
           "name": "Solo developer",
-          "changes": "One spec, one agent and one reviewer. Skip orchestration."
+          "changes": "One spec, one agent and one reviewer. Skip orchestration. Nobody else can approve your work, so read the change yourself before merging."
         },
         {
           "name": "Private code",
-          "changes": "Use a local model for every step, with smaller tasks and closer review."
+          "changes": "Use a local model for writing and review, with smaller tasks and closer reading. Both listed reviewers can use a local model. Block the workspace's internet access and turn off usage reporting."
         },
         {
           "name": "Several agents",
-          "changes": "Give each task its own worktree. Only run tasks together when they touch different files."
+          "changes": "Give each task its own isolated workspace and branch. Only run tasks together when they touch different files, and test again after each merge."
         }
       ],
       "wrapper": {
         "fit": "none",
-        "sketch": "Zeroshot already covers the fixed write, review and repair loop."
+        "sketch": "Zeroshot already covers the write, review and repair loop. With --pr a person merges; its --ship option merges by itself, so don't use it here."
       },
       "risks": [
-        "Agents often claim success when bugs remain, so tests must run outside the agent",
-        "Instructions hidden in issues, web pages or packages can mislead an agent",
-        "Agents can change tests to make them pass",
-        "Multica needs a commercial license if you host it for others or embed it in a product"
+        "A branch or worktree only keeps changes apart. It doesn't stop an agent reading your files, passwords or network, so use a container or virtual machine",
+        "Permission prompts aren't protection. OpenCode says it has no sandbox, Goose acts without asking by default, and Cline lets the model decide which commands are safe. Codex limits files and network by default",
+        "Zeroshot can switch off the permission prompts and sandbox of Codex and Claude Code on local runs when you haven't set a permission policy",
+        "All five coding agents have had high or critical security problems, some set off by opening a web page or an untrusted repository. Keep them updated and don't expose their servers to a network",
+        "Instructions hidden in issues, web pages, code or packages can mislead an agent, including the reviewer",
+        "Agents often claim success when bugs remain, and can change tests to make them pass",
+        "Agents can invent package names, and attackers register them. Check that each new package is real and maintained",
+        "A review by AI misses problems and invents others. It never replaces the person's approval",
+        "Hosted models receive the code they work on, even when the agent itself runs on your own server",
+        "OpenSpec, OpenQodex, Chrome DevTools MCP and Multica send usage statistics unless you turn them off. CodeGraph asks when you install it, and Orca has an opt-out",
+        "Gitea fixed serious problems in 28.5.0 and in runner 5.3.0, where one branch could tamper with the main branch's builds. Zeroshot's delivery supports GitHub, GitLab, Azure DevOps and Forgejo, not Gitea",
+        "Coolify fixed critical problems in 4.2.0 in December 2026. Never give an agent access to it",
+        "Multica needs a commercial license if you host it for others, even free, or embed it in a product"
       ],
       "related": [
         "app-security-check",
         "self-hosted-saas-foundation"
       ],
-      "notes": "OpenSpec calls itself lighter than Spec Kit; start with one, not both. Good tests matter more than more agents. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "notes": "Start with one spec tool, one agent and one reviewer. OpenSpec calls itself lighter than Spec Kit; use one, not both. Good tests matter more than more agents. The catalog has no tool made for isolating agents, so this uses an ordinary container or virtual machine; OpenHands documents a Docker setup. Codex is listed first because it limits files and network by default. Open Code Review is listed first because it can use any model, including a local one, and has usage reporting off by default. OpenQodex dates from October 2026. Facts checked 2026-12-27 against each project's own documentation, license and published security problems; nothing was installed or run.\n",
       "id": "software-delivery-with-agents"
     }
   ],

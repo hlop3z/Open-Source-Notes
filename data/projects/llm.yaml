@@ -26,6 +26,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: MIT, commercial use OK; each model has its own license (checked 2026-12-27)"
   - name: llama.cpp
     repo: ggml-org/llama.cpp
     capabilities: [local-llm-runtime]
@@ -35,6 +36,7 @@ projects:
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     usage: "Runs in the local-stacks repo, serving Gemma 4 26B"
+    notes: "License: MIT, commercial use OK; each model has its own license (checked 2026-12-27)"
   - name: LobeHub
     repo: lobehub/lobehub
     limits: {commercial: "distributing a modified version needs a license"}
@@ -147,6 +149,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK; each model has its own license (checked 2026-12-27)"
   - name: LocalAI
     repo: mudler/LocalAI
     capabilities: [local-llm-runtime, media-engine]

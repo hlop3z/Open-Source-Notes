@@ -71,7 +71,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 
 - [App security check](blueprints/app-security-check.md) — tried — Check an app you own, or have written permission to test, before launch: scan and review the code, confirm each problem by hand and verify the fixes.
 - [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) — tried — The reusable base for a multi-tenant SaaS on your own servers: deploy platform, git and CI, backend, tenant-aware login, search, email, backups and monitoring, so each new product starts from features instead of plumbing.
-- [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) — draft — Move a change from idea to release with coding agents: agree a short spec, build in an isolated copy, test it, have a separate agent review it, and let a person approve the merge and release.
+- [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) — reviewed — Move a change from idea to release with coding agents: agree a short spec, build it in a container or virtual machine, test it outside the agent, have a separate agent review it, and let a person approve the merge and release.
 
 ## Products
 
@@ -150,7 +150,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `agent-orchestration` Agent orchestration | [Paperclip](https://github.com/paperclipai/paperclip), [Orca](https://github.com/stablyai/orca), [Multica](https://github.com/multica-ai/multica), [Zeroshot](https://github.com/the-open-engine/zeroshot) | software-delivery-with-agents |
 | `code-review` Code review | [Open Code Review](https://github.com/alibaba/open-code-review), [OpenQodex](https://github.com/openqodex/openqodex) | software-delivery-with-agents |
 | `browser-automation` Browser automation | [Browser Use](https://github.com/browser-use/browser-use), [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp), [Agent Browser](https://github.com/vercel-labs/agent-browser), [Playwright](https://github.com/microsoft/playwright) | software-delivery-with-agents |
-| `security-scanning` Security scanning | [Trivy](https://github.com/aquasecurity/trivy), [Gitleaks](https://github.com/gitleaks/gitleaks), [Betterleaks](https://github.com/betterleaks/betterleaks) | app-security-check |
+| `security-scanning` Security scanning | [Trivy](https://github.com/aquasecurity/trivy), [Gitleaks](https://github.com/gitleaks/gitleaks), [Betterleaks](https://github.com/betterleaks/betterleaks) | app-security-check, software-delivery-with-agents |
 | `security-testing` Security testing | [Strix](https://github.com/usestrix/strix), [Shannon](https://github.com/KeygraphHQ/shannon) | app-security-check |
 | `ai-red-teaming` AI red teaming | [garak](https://github.com/NVIDIA/garak) | app-security-check |
 | `security-reference` Security reference | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings), [SecLists](https://github.com/danielmiessler/SecLists) | app-security-check |

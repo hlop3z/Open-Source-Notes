@@ -230,9 +230,9 @@ _Generated from `data/` — do not edit._
 | [BullMQ](https://github.com/taskforcesh/bullmq) | Redis-based job queue for Node.js, Python and more | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Temporal](https://github.com/temporalio/temporal) | Durable execution for long-running, multi-step workflows written in code | idea |  |
 | [dbt](https://github.com/dbt-labs/dbt) | Turns raw data into tested, documented tables for reporting | idea | [Business reporting](blueprints/business-reporting.md) |
-| [Trivy](https://github.com/aquasecurity/trivy) | Snyk | idea | [App security check](blueprints/app-security-check.md) |
-| [Gitleaks](https://github.com/gitleaks/gitleaks) | Finds passwords and keys in code and its git history | idea | [App security check](blueprints/app-security-check.md) |
-| [Betterleaks](https://github.com/betterleaks/betterleaks) | Finds leaked secrets; from the author of Gitleaks | idea | [App security check](blueprints/app-security-check.md) |
+| [Trivy](https://github.com/aquasecurity/trivy) | Snyk | idea | [App security check](blueprints/app-security-check.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [Gitleaks](https://github.com/gitleaks/gitleaks) | Finds passwords and keys in code and its git history | idea | [App security check](blueprints/app-security-check.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [Betterleaks](https://github.com/betterleaks/betterleaks) | Finds leaked secrets; from the author of Gitleaks | idea | [App security check](blueprints/app-security-check.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 
 ## LLMs: Local Models, Inference, Gateways & Chat UIs
 
