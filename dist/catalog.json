@@ -7270,7 +7270,7 @@
         },
         {
           "name": "Docker on Windows",
-          "changes": "Run the server-style tools as containers through Docker Desktop and WSL2, one GPU tool at a time, and keep hands-on editors as desktop apps. Ready-made compose file in stacks/local-media-studio.\n"
+          "changes": "Run the server-style tools as containers through Docker Desktop and WSL2, one GPU tool at a time, and keep hands-on editors as desktop apps.\n"
         },
         {
           "name": "3D assets",

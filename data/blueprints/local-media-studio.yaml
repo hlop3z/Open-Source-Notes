@@ -142,8 +142,7 @@ variants:
   - name: Docker on Windows
     changes: >
       Run the server-style tools as containers through Docker Desktop and WSL2, one
-      GPU tool at a time, and keep hands-on editors as desktop apps. Ready-made
-      compose file in stacks/local-media-studio.
+      GPU tool at a time, and keep hands-on editors as desktop apps.
   - name: 3D assets
     changes: >
       Feed approved stills to TRELLIS.2 instead of animating them. On Windows, run it

@@ -19,7 +19,6 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKIP = {"local-media-studio"}  # tens of gigabytes of GPU images, too big for a GitHub runner
 LABEL = "image-scan"
 TITLE = "Critical problems with a fix in our stack images"
 CACHE = "image-scan-cache"
@@ -87,7 +86,6 @@ def issue_body(current, unchecked, seen):
     if unchecked:
         parts.append("Not checked, because the scanner can't read them: "
                      + ", ".join(code(i) for i in sorted(unchecked)) + ". Read their release notes instead.")
-    parts.append("Skipped because of their size: " + ", ".join(code(s) for s in sorted(SKIP)) + ".")
     parts.append(f"<!-- seen: {json.dumps(sorted(seen))} -->")
     return "\n\n".join(parts)
 
@@ -122,10 +120,9 @@ def stack_images():
     """Images of every stack, without needing its .env."""
     images = set()
     for path in sorted((ROOT / "stacks").glob("*/docker-compose.yml")):
-        if path.parent.name not in SKIP:
-            config = json.loads(must("docker", "compose", "-f", str(path), "--profile", "*", "config",
-                                     "--no-interpolate", "--format", "json"))
-            images |= {s["image"] for s in config["services"].values()}
+        config = json.loads(must("docker", "compose", "-f", str(path), "--profile", "*", "config",
+                                 "--no-interpolate", "--format", "json"))
+        images |= {s["image"] for s in config["services"].values()}
     return sorted(images)
 
 

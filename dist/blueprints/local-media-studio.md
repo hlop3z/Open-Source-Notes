@@ -109,7 +109,7 @@ flowchart TD
 - **Faceless shorts:** Use MoneyPrinterTurbo with stock footage and local narration instead of generated clips.
 - **Client-safe models:** Prefer weights listed as Apache-2.0 on Hugging Face (Z-Image Turbo, Qwen Image Edit 2509, Wan 2.2 5B, SeedVR2 3B, Kokoro, Qwen3-TTS), run through ComfyUI or Voicebox.
 - **Rented GPU for heavy apps:** Run Freefield's few apps that exceed 24 GB on a rented GPU and keep everything else local.
-- **Docker on Windows:** Run the server-style tools as containers through Docker Desktop and WSL2, one GPU tool at a time, and keep hands-on editors as desktop apps. Ready-made compose file in stacks/local-media-studio.
+- **Docker on Windows:** Run the server-style tools as containers through Docker Desktop and WSL2, one GPU tool at a time, and keep hands-on editors as desktop apps.
 - **3D assets:** Feed approved stills to TRELLIS.2 instead of animating them. On Windows, run it in a Linux container; it needs at least 24 GB of VRAM.
 
 ## Wrapper
