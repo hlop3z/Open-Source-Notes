@@ -69,7 +69,7 @@ projects:
     notes: "License: MPL-2.0, commercial use OK; share changes to its own files if you distribute them (checked 2026-12-27)"
   - name: rclone
     repo: rclone/rclone
-    capabilities: [file-sync]
+    capabilities: [file-sync, backup]
     purpose: "Sync files to any cloud storage"
     tags: [sync, cloud]
     status: idea

@@ -1,6 +1,6 @@
 # Private office
 
-**Domain:** business · **Uses:** commercial, internal, personal · **Status:** draft
+**Domain:** business · **Uses:** commercial, internal, personal · **Status:** reviewed
 
 Replace common office subscriptions with tools you host: passwords, files, documents, notes, projects, photos and remote help, with backups that have been tested.
 
@@ -25,7 +25,8 @@ Small teams or homes that want control of their data and have someone to look af
 | --- | --- | --- | --- |
 | `deploy-platform` | Installs and updates the services in one place. | [Coolify](https://github.com/coollabsio/coolify) | no |
 | `password-manager` | Shared and private passwords. | [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | yes |
-| `file-sync` | Keeps files the same across devices and copies backups elsewhere. | [Syncthing](https://github.com/syncthing/syncthing), [rclone](https://github.com/rclone/rclone) | yes |
+| `file-sync` | Keeps files the same across devices. | [Syncthing](https://github.com/syncthing/syncthing), [rclone](https://github.com/rclone/rclone) | no |
+| `backup` | Keeps dated, encrypted copies away from the server. Rclone can copy and encrypt, but you must manage the dated copies yourself. | [rclone](https://github.com/rclone/rclone) | yes |
 | `team-wiki` | Shared documents and notes. | [Docmost](https://github.com/docmost/docmost), [AFFiNE](https://github.com/toeverything/AFFiNE), [Memos](https://github.com/usememos/memos) | no |
 | `project-management` | Shared tasks. | [Plane](https://github.com/makeplane/plane) | no |
 | `media-library` | Photos and videos. | [Immich](https://github.com/immich-app/immich) | no |
@@ -39,41 +40,55 @@ flowchart TD
     s1["Choose what to move"]
     s2["Prepare the server"]
     s3["Install the tools"]
-    s4["Back up and restore"]
-    s5["Move people"]
+    s4["Set up backups"]
+    s5["Test the restore"]
+    s6["Watch it"]
+    s7["Move people"]
     s1 --> s2
     s1 --> s3
     s2 --> s3
     s3 --> s4
-    s3 --> s5
+    s3 --> s6
+    s3 --> s7
     s4 --> s5
+    s4 --> s6
+    s5 --> s7
+    s6 --> s7
 ```
 
 ## Steps
 
 1. **Choose what to move** · human
-   List each subscription, its cost, its data and how to export it. Start with two.
+   List each subscription, its cost, its data and how to export it. Try the export now. Start with two, and name who looks after the server and who stands in for them.
    _current subscriptions → move plan_
 
 2. **Prepare the server** · human · `deploy-platform`
-   Set up updates, HTTPS, a private network and separate admin accounts.
+   Set up updates, HTTPS, a private network and separate admin accounts. Vaultwarden's web page needs HTTPS to work in most browsers.
    _server, move plan → prepared server_
 
-3. **Install the tools** · tool · `password-manager`, `team-wiki`, `project-management`, `media-library`, `remote-access`
-   Install only the chosen services at fixed versions and turn off open sign-up.
+3. **Install the tools** · tool · `password-manager`, `file-sync`, `team-wiki`, `project-management`, `media-library`, `remote-access`
+   Install only the chosen services at fixed versions and turn off open sign-up. Use test data only.
    _prepared server, move plan → installed tools_
 
-4. **Back up and restore** · human · `file-sync`, `uptime-monitoring`
-   Keep an encrypted copy elsewhere, restore it on another machine and turn on alerts.
-   _installed tools → tested backup_
+4. **Set up backups** · tool · `backup`
+   Export each database with its own tool, then copy the exports, uploaded files, settings and secret keys to encrypted storage somewhere else. Without its keys, an app may not be able to read restored data. Keep several dated copies, and don't let the server delete old ones. Store the backup password outside the password manager.
+   _installed tools → off-site backup_
 
-5. **Move people** · human
-   Import the data, run both systems for two weeks, then cancel the subscription.
-   _installed tools, tested backup → running office tools_
+5. **Test the restore** · human
+   On another machine, using only the off-site copy and the written instructions, restore every service. Sign in, open a password, a page and an attached file, and time it. Compare with the recovery target. Repeat every few months.
+   _off-site backup → tested backup_
+
+6. **Watch it** · tool · `uptime-monitoring`
+   Alert when a service stops or a backup doesn't arrive. Run the monitor on a different machine, or it goes down with the server.
+   _installed tools, off-site backup → alerts_
+
+7. **Move people** · human
+   Only after the restore works, import the real data. Run both systems for two weeks, then cancel the subscription and delete the exported files, which can hold passwords in plain text.
+   _installed tools, tested backup, alerts → running office tools_
 
 ## Variants
 
-- **Personal:** Passwords, file sync and photos only.
+- **Personal:** Passwords, file sync and photos only, still with tested backups.
 - **Managed for clients:** One separate server per client, with updates and restore tests in the contract.
 
 ## Wrapper
@@ -84,10 +99,13 @@ Coolify already manages the services.
 
 ## Risks
 
-- File sync is not a backup; a deletion is copied everywhere
-- Losing the password server's backup can lock everyone out
+- File sync is not a backup; a deletion is copied everywhere, and Rclone's sync command also deletes at the destination
+- Copying a database's files while it runs can give a broken backup; use its export command
+- Losing the password server's backup can lock everyone out, and so can keeping the backup password only inside it
+- Vaultwarden, Plane, Immich, Docmost, Rclone and Uptime Kuma all published high or critical security problems in 2026; install updates promptly
+- Coolify controls the whole server and had critical problems in 2026; keep its page on the private network
 - You become responsible for updates and outages
-- Remote access tools are a target for attackers; limit who can connect
+- Remote access tools are a target for attackers; limit who can connect. RustDesk uses its makers' public server unless you run your own
 - Docmost and AFFiNE have paid parts with separate licenses
 
 ## Related
@@ -96,5 +114,5 @@ Coolify already manages the services.
 
 ## Notes
 
-Email is left out on purpose because running a mail server is much harder. Vaultwarden is unofficial but works with Bitwarden apps. Facts checked 2026-12-27; nothing was installed or run.
+Email is left out on purpose because running a mail server is much harder. Vaultwarden is unofficial but works with Bitwarden apps. The catalog has no dedicated backup tool; restic and Kopia are open-source options to consider adding. RustDesk's own server program isn't in the catalog either. The Personal variant is the easiest first try. Facts checked 2026-12-27; nothing was installed or run.
 

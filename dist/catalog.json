@@ -4923,7 +4923,8 @@
           "name": "rclone",
           "repo": "rclone/rclone",
           "capabilities": [
-            "file-sync"
+            "file-sync",
+            "backup"
           ],
           "purpose": "Sync files to any cloud storage",
           "tags": [
@@ -5447,6 +5448,11 @@
       "id": "file-sync",
       "title": "File sync",
       "description": "Syncs or copies files between devices and storage."
+    },
+    {
+      "id": "backup",
+      "title": "Backup",
+      "description": "Keeps dated, encrypted copies that can be restored after loss or deletion."
     },
     {
       "id": "remote-access",
@@ -8210,7 +8216,7 @@
         "internal",
         "personal"
       ],
-      "status": "draft",
+      "status": "reviewed",
       "summary": "Replace common office subscriptions with tools you host: passwords, files, documents, notes, projects, photos and remote help, with backups that have been tested.\n",
       "when_to_use": "Small teams or homes that want control of their data and have someone to look after a server. Not for teams with nobody to handle updates and backups.\n",
       "parameters": [
@@ -8253,9 +8259,16 @@
         },
         {
           "role": "file-sync",
-          "why": "Keeps files the same across devices and copies backups elsewhere.",
+          "why": "Keeps files the same across devices.",
           "candidates": [
             "syncthing/syncthing",
+            "rclone/rclone"
+          ]
+        },
+        {
+          "role": "backup",
+          "why": "Keeps dated, encrypted copies away from the server. Rclone can copy and encrypt, but you must manage the dated copies yourself.\n",
+          "candidates": [
             "rclone/rclone"
           ],
           "required": true
@@ -8304,7 +8317,7 @@
           "id": "choose",
           "name": "Choose what to move",
           "executor": "human",
-          "does": "List each subscription, its cost, its data and how to export it. Start with two.",
+          "does": "List each subscription, its cost, its data and how to export it. Try the export now. Start with two, and name who looks after the server and who stands in for them.\n",
           "in": [
             "current subscriptions"
           ],
@@ -8319,7 +8332,7 @@
           "roles": [
             "deploy-platform"
           ],
-          "does": "Set up updates, HTTPS, a private network and separate admin accounts.",
+          "does": "Set up updates, HTTPS, a private network and separate admin accounts. Vaultwarden's web page needs HTTPS to work in most browsers.\n",
           "in": [
             "server",
             "move plan"
@@ -8334,12 +8347,13 @@
           "executor": "tool",
           "roles": [
             "password-manager",
+            "file-sync",
             "team-wiki",
             "project-management",
             "media-library",
             "remote-access"
           ],
-          "does": "Install only the chosen services at fixed versions and turn off open sign-up.",
+          "does": "Install only the chosen services at fixed versions and turn off open sign-up. Use test data only.",
           "in": [
             "prepared server",
             "move plan"
@@ -8350,28 +8364,56 @@
         },
         {
           "id": "backup",
-          "name": "Back up and restore",
-          "executor": "human",
+          "name": "Set up backups",
+          "executor": "tool",
           "roles": [
-            "file-sync",
-            "uptime-monitoring"
+            "backup"
           ],
-          "does": "Keep an encrypted copy elsewhere, restore it on another machine and turn on alerts.",
+          "does": "Export each database with its own tool, then copy the exports, uploaded files, settings and secret keys to encrypted storage somewhere else. Without its keys, an app may not be able to read restored data. Keep several dated copies, and don't let the server delete old ones. Store the backup password outside the password manager.\n",
           "in": [
             "installed tools"
+          ],
+          "out": [
+            "off-site backup"
+          ]
+        },
+        {
+          "id": "restore",
+          "name": "Test the restore",
+          "executor": "human",
+          "does": "On another machine, using only the off-site copy and the written instructions, restore every service. Sign in, open a password, a page and an attached file, and time it. Compare with the recovery target. Repeat every few months.\n",
+          "in": [
+            "off-site backup"
           ],
           "out": [
             "tested backup"
           ]
         },
         {
+          "id": "watch",
+          "name": "Watch it",
+          "executor": "tool",
+          "roles": [
+            "uptime-monitoring"
+          ],
+          "does": "Alert when a service stops or a backup doesn't arrive. Run the monitor on a different machine, or it goes down with the server.\n",
+          "in": [
+            "installed tools",
+            "off-site backup"
+          ],
+          "out": [
+            "alerts"
+          ]
+        },
+        {
           "id": "move",
           "name": "Move people",
           "executor": "human",
-          "does": "Import the data, run both systems for two weeks, then cancel the subscription.",
+          "does": "Only after the restore works, import the real data. Run both systems for two weeks, then cancel the subscription and delete the exported files, which can hold passwords in plain text.\n",
           "in": [
             "installed tools",
-            "tested backup"
+            "tested backup",
+            "alerts"
           ],
           "out": [
             "running office tools"
@@ -8381,7 +8423,7 @@
       "variants": [
         {
           "name": "Personal",
-          "changes": "Passwords, file sync and photos only."
+          "changes": "Passwords, file sync and photos only, still with tested backups."
         },
         {
           "name": "Managed for clients",
@@ -8393,16 +8435,19 @@
         "sketch": "Coolify already manages the services."
       },
       "risks": [
-        "File sync is not a backup; a deletion is copied everywhere",
-        "Losing the password server's backup can lock everyone out",
+        "File sync is not a backup; a deletion is copied everywhere, and Rclone's sync command also deletes at the destination",
+        "Copying a database's files while it runs can give a broken backup; use its export command",
+        "Losing the password server's backup can lock everyone out, and so can keeping the backup password only inside it",
+        "Vaultwarden, Plane, Immich, Docmost, Rclone and Uptime Kuma all published high or critical security problems in 2026; install updates promptly",
+        "Coolify controls the whole server and had critical problems in 2026; keep its page on the private network",
         "You become responsible for updates and outages",
-        "Remote access tools are a target for attackers; limit who can connect",
+        "Remote access tools are a target for attackers; limit who can connect. RustDesk uses its makers' public server unless you run your own",
         "Docmost and AFFiNE have paid parts with separate licenses"
       ],
       "related": [
         "self-hosted-saas-foundation"
       ],
-      "notes": "Email is left out on purpose because running a mail server is much harder. Vaultwarden is unofficial but works with Bitwarden apps. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "notes": "Email is left out on purpose because running a mail server is much harder. Vaultwarden is unofficial but works with Bitwarden apps. The catalog has no dedicated backup tool; restic and Kopia are open-source options to consider adding. RustDesk's own server program isn't in the catalog either. The Personal variant is the easiest first try. Facts checked 2026-12-27; nothing was installed or run.\n",
       "id": "private-office"
     },
     {

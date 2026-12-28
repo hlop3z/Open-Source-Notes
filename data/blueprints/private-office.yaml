@@ -1,7 +1,7 @@
 title: Private office
 domain: business
 uses: [commercial, internal, personal]
-status: draft
+status: reviewed
 summary: >
   Replace common office subscriptions with tools you host: passwords, files,
   documents, notes, projects, photos and remote help, with backups that have
@@ -27,8 +27,13 @@ roles:
     candidates: [dani-garcia/vaultwarden]
     required: true
   - role: file-sync
-    why: Keeps files the same across devices and copies backups elsewhere.
+    why: Keeps files the same across devices.
     candidates: [syncthing/syncthing, rclone/rclone]
+  - role: backup
+    why: >
+      Keeps dated, encrypted copies away from the server. Rclone can copy and
+      encrypt, but you must manage the dated copies yourself.
+    candidates: [rclone/rclone]
     required: true
   - role: team-wiki
     why: Shared documents and notes.
@@ -50,52 +55,90 @@ steps:
   - id: choose
     name: Choose what to move
     executor: human
-    does: List each subscription, its cost, its data and how to export it. Start with two.
+    does: >
+      List each subscription, its cost, its data and how to export it. Try the
+      export now. Start with two, and name who looks after the server and who
+      stands in for them.
     in: [current subscriptions]
     out: [move plan]
   - id: base
     name: Prepare the server
     executor: human
     roles: [deploy-platform]
-    does: Set up updates, HTTPS, a private network and separate admin accounts.
+    does: >
+      Set up updates, HTTPS, a private network and separate admin accounts.
+      Vaultwarden's web page needs HTTPS to work in most browsers.
     in: [server, move plan]
     out: [prepared server]
   - id: install
     name: Install the tools
     executor: tool
-    roles: [password-manager, team-wiki, project-management, media-library, remote-access]
-    does: Install only the chosen services at fixed versions and turn off open sign-up.
+    roles: [password-manager, file-sync, team-wiki, project-management, media-library, remote-access]
+    does: Install only the chosen services at fixed versions and turn off open sign-up. Use test data only.
     in: [prepared server, move plan]
     out: [installed tools]
   - id: backup
-    name: Back up and restore
-    executor: human
-    roles: [file-sync, uptime-monitoring]
-    does: Keep an encrypted copy elsewhere, restore it on another machine and turn on alerts.
+    name: Set up backups
+    executor: tool
+    roles: [backup]
+    does: >
+      Export each database with its own tool, then copy the exports, uploaded
+      files, settings and secret keys to encrypted storage somewhere else.
+      Without its keys, an app may not be able to read restored data. Keep several dated
+      copies, and don't let the server delete old ones. Store the backup
+      password outside the password manager.
     in: [installed tools]
+    out: [off-site backup]
+  - id: restore
+    name: Test the restore
+    executor: human
+    does: >
+      On another machine, using only the off-site copy and the written
+      instructions, restore every service. Sign in, open a password, a page and
+      an attached file, and time it. Compare with the recovery target. Repeat
+      every few months.
+    in: [off-site backup]
     out: [tested backup]
+  - id: watch
+    name: Watch it
+    executor: tool
+    roles: [uptime-monitoring]
+    does: >
+      Alert when a service stops or a backup doesn't arrive. Run the monitor on
+      a different machine, or it goes down with the server.
+    in: [installed tools, off-site backup]
+    out: [alerts]
   - id: move
     name: Move people
     executor: human
-    does: Import the data, run both systems for two weeks, then cancel the subscription.
-    in: [installed tools, tested backup]
+    does: >
+      Only after the restore works, import the real data. Run both systems for
+      two weeks, then cancel the subscription and delete the exported files,
+      which can hold passwords in plain text.
+    in: [installed tools, tested backup, alerts]
     out: [running office tools]
 variants:
   - name: Personal
-    changes: Passwords, file sync and photos only.
+    changes: Passwords, file sync and photos only, still with tested backups.
   - name: Managed for clients
     changes: One separate server per client, with updates and restore tests in the contract.
 wrapper:
   fit: none
   sketch: Coolify already manages the services.
 risks:
-  - File sync is not a backup; a deletion is copied everywhere
-  - Losing the password server's backup can lock everyone out
+  - File sync is not a backup; a deletion is copied everywhere, and Rclone's sync command also deletes at the destination
+  - Copying a database's files while it runs can give a broken backup; use its export command
+  - Losing the password server's backup can lock everyone out, and so can keeping the backup password only inside it
+  - Vaultwarden, Plane, Immich, Docmost, Rclone and Uptime Kuma all published high or critical security problems in 2026; install updates promptly
+  - Coolify controls the whole server and had critical problems in 2026; keep its page on the private network
   - You become responsible for updates and outages
-  - Remote access tools are a target for attackers; limit who can connect
+  - Remote access tools are a target for attackers; limit who can connect. RustDesk uses its makers' public server unless you run your own
   - Docmost and AFFiNE have paid parts with separate licenses
 related: [self-hosted-saas-foundation]
 notes: >
   Email is left out on purpose because running a mail server is much harder.
-  Vaultwarden is unofficial but works with Bitwarden apps. Facts checked
-  2026-12-27; nothing was installed or run.
+  Vaultwarden is unofficial but works with Bitwarden apps. The catalog has no
+  dedicated backup tool; restic and Kopia are open-source options to consider
+  adding. RustDesk's own server program isn't in the catalog either. The
+  Personal variant is the easiest first try. Facts checked 2026-12-27; nothing
+  was installed or run.

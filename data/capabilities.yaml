@@ -212,6 +212,9 @@ capabilities:
   - id: file-sync
     title: File sync
     description: Syncs or copies files between devices and storage.
+  - id: backup
+    title: Backup
+    description: Keeps dated, encrypted copies that can be restored after loss or deletion.
   - id: remote-access
     title: Remote access
     description: Views and controls another computer.
