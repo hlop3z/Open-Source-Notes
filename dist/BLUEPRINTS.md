@@ -70,7 +70,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 ## Software
 
 - [App security check](blueprints/app-security-check.md) — tried — Check an app you own, or have written permission to test, before launch: scan and review the code, confirm each problem by hand and verify the fixes.
-- [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) — draft — The reusable base for a multi-tenant SaaS on your own servers: deploy platform, git and CI, backend, tenant-aware auth, search, transactional email and monitoring, so each new product starts from features instead of plumbing.
+- [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) — reviewed — The reusable base for a multi-tenant SaaS on your own servers: deploy platform, git and CI, backend, tenant-aware login, search, email, backups and monitoring, so each new product starts from features instead of plumbing.
 - [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) — draft — Move a change from idea to release with coding agents: agree a short spec, build in an isolated copy, test it, have a separate agent review it, and let a person approve the merge and release.
 
 ## Products
@@ -156,7 +156,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `security-reference` Security reference | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings), [SecLists](https://github.com/danielmiessler/SecLists) | app-security-check |
 | `password-manager` Password manager | [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | private-office |
 | `file-sync` File sync | [Syncthing](https://github.com/syncthing/syncthing), [rclone](https://github.com/rclone/rclone) | private-office |
-| `backup` Backup | [rclone](https://github.com/rclone/rclone), [restic](https://github.com/restic/restic) | private-office |
+| `backup` Backup | [rclone](https://github.com/rclone/rclone), [restic](https://github.com/restic/restic) | private-office, self-hosted-saas-foundation |
 | `remote-access` Remote access | [RustDesk](https://github.com/rustdesk/rustdesk) | private-office |
 
 ## Gaps

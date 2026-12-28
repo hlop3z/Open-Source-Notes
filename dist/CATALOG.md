@@ -106,7 +106,7 @@ _Generated from `data/` — do not edit._
 | [Open Notebook](https://github.com/lfnovo/open-notebook) | AI knowledge management | idea |  |
 | [Meetily](https://github.com/Zackriya-Solutions/meetily) | Otter.ai | idea | [Meetings to actions](blueprints/meetings-to-actions.md) |
 | [Stalwart](https://github.com/stalwartlabs/stalwart) | Email & collaboration server | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
-| [Mailflare](https://github.com/coworkinc/mailflare) | Email infrastructure | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Mailflare](https://github.com/coworkinc/mailflare) | Email infrastructure | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | Miro | idea |  |
 | [Awesome Self-Hosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Directory of self-hostable software | idea |  |
 | [Free for Dev](https://github.com/ripienaar/free-for-dev) | SaaS/PaaS/IaaS services with free tiers | idea |  |
@@ -353,7 +353,7 @@ _Generated from `data/` — do not edit._
 | [Home Assistant](https://github.com/home-assistant/core) | Local home automation | idea |  |
 | [Syncthing](https://github.com/syncthing/syncthing) | Dropbox | idea | [Private office](blueprints/private-office.md) |
 | [rclone](https://github.com/rclone/rclone) | Sync files to any cloud storage | idea | [Private office](blueprints/private-office.md) |
-| [restic](https://github.com/restic/restic) | Encrypted, dated backups to a disk, server or cloud | idea | [Private office](blueprints/private-office.md) |
+| [restic](https://github.com/restic/restic) | Encrypted, dated backups to a disk, server or cloud | idea | [Private office](blueprints/private-office.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [AList](https://github.com/AlistGo/alist) | File list and WebDAV over many storages | idea |  |
 | [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | 1Password, Bitwarden | idea | [Private office](blueprints/private-office.md) |
 | [Pi-hole](https://github.com/pi-hole/pi-hole) | Network-wide ad blocking | idea |  |

@@ -46,6 +46,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Self-hosting runs one project per install, without managed backups"
   - name: Firecrawl
     repo: firecrawl/firecrawl
     capabilities: [web-crawler]
@@ -191,6 +192,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Published critical security problems in December 2026, fixed in 4.2.0; keep it updated and off the public internet"
   - name: Appwrite
     repo: appwrite/appwrite
     capabilities: [backend-platform]
@@ -200,6 +202,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: BSD-3-Clause, commercial use OK (checked 2026-12-27)"
   - name: Zitadel
     repo: zitadel/zitadel
     capabilities: [identity]
@@ -209,7 +212,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "manual (fills identity gap)"
-    notes: Local repo zitadel-envoy builds an edge identity platform around it
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Fixed critical takeover problems in December 2026; keep it updated. Local repo zitadel-envoy builds an edge identity platform around it"
   - name: Keycloak
     repo: keycloak/keycloak
     capabilities: [identity]
@@ -219,6 +222,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "manual (fills identity gap)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Fixed a critical account takeover in November 2026; keep it updated"
   - name: Meilisearch
     repo: meilisearch/meilisearch
     capabilities: [search-engine]
@@ -238,6 +242,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: DBeaver
     repo: dbeaver/dbeaver
     replaces: [DataGrip]
@@ -256,6 +261,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Grafana
     repo: grafana/grafana
     capabilities: [observability]
@@ -265,6 +271,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)"
   - name: Netdata
     repo: netdata/netdata
     capabilities: [observability]
@@ -274,6 +281,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: GPL-3.0 for the agent, commercial use OK. Its dashboard is closed source but free to use (checked 2026-12-27)"
   - name: Huginn
     repo: huginn/huginn
     capabilities: [workflow-engine]

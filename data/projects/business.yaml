@@ -41,6 +41,7 @@ projects:
     repo: coworkinc/mailflare
     capabilities: [email-server]
     purpose: Email infrastructure
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). When self-hosting with Node, versions up to 0.5.5 have a critical password-reset problem; use a newer one and set APP_URL"
   - name: Excalidraw
     repo: excalidraw/excalidraw
     replaces: [Miro]

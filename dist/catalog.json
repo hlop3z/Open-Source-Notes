@@ -1255,6 +1255,7 @@
             "email-server"
           ],
           "purpose": "Email infrastructure",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). When self-hosting with Node, versions up to 0.5.5 have a critical password-reset problem; use a newer one and set APP_URL",
           "status": "idea",
           "url": "https://github.com/coworkinc/mailflare",
           "category": "business"
@@ -2650,6 +2651,7 @@
           "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Self-hosting runs one project per install, without managed backups",
           "url": "https://github.com/supabase/supabase",
           "category": "dev"
         },
@@ -2940,6 +2942,7 @@
           "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Published critical security problems in December 2026, fixed in 4.2.0; keep it updated and off the public internet",
           "url": "https://github.com/coollabsio/coolify",
           "category": "dev"
         },
@@ -2960,6 +2963,7 @@
           "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: BSD-3-Clause, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/appwrite/appwrite",
           "category": "dev"
         },
@@ -2981,7 +2985,7 @@
           "status": "idea",
           "found": "2026-12-18",
           "via": "manual (fills identity gap)",
-          "notes": "Local repo zitadel-envoy builds an edge identity platform around it",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Fixed critical takeover problems in December 2026; keep it updated. Local repo zitadel-envoy builds an edge identity platform around it",
           "url": "https://github.com/zitadel/zitadel",
           "category": "dev"
         },
@@ -3005,6 +3009,7 @@
           "status": "idea",
           "found": "2026-12-18",
           "via": "manual (fills identity gap)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Fixed a critical account takeover in November 2026; keep it updated",
           "url": "https://github.com/keycloak/keycloak",
           "category": "dev"
         },
@@ -3045,6 +3050,7 @@
           "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/go-gitea/gitea",
           "category": "dev"
         },
@@ -3082,6 +3088,7 @@
           "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/louislam/uptime-kuma",
           "category": "dev"
         },
@@ -3101,6 +3108,7 @@
           "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27)",
           "url": "https://github.com/grafana/grafana",
           "category": "dev"
         },
@@ -3120,6 +3128,7 @@
           "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
+          "notes": "License: GPL-3.0 for the agent, commercial use OK. Its dashboard is closed source but free to use (checked 2026-12-27)",
           "url": "https://github.com/netdata/netdata",
           "category": "dev"
         },
@@ -9107,21 +9116,25 @@
         "commercial",
         "internal"
       ],
-      "status": "draft",
-      "summary": "The reusable base for a multi-tenant SaaS on your own servers: deploy platform, git and CI, backend, tenant-aware auth, search, transactional email and monitoring, so each new product starts from features instead of plumbing.\n",
-      "when_to_use": "You'll build more than one product, or one product with tenants (organizations, workspaces), and want control over cost and data location. Not worth it for a weekend prototype; a hosted free tier is faster there.\n",
+      "status": "reviewed",
+      "summary": "The reusable base for a multi-tenant SaaS on your own servers: deploy platform, git and CI, backend, tenant-aware login, search, email, backups and monitoring, so each new product starts from features instead of plumbing.\n",
+      "when_to_use": "You'll build more than one product, or one product with tenants (organizations, workspaces), and want control over cost and data location. Not worth it for a weekend prototype, or if nobody can patch servers every week; a hosted service is safer there.\n",
       "parameters": [
         {
           "name": "tenancy",
-          "description": "Single-tenant, shared database with tenant ids, or database per tenant."
+          "description": "Shared database with tenant ids, or a separate database per tenant for customers who need stronger separation."
         },
         {
           "name": "hosting",
-          "description": "Number and size of servers, region, backups."
+          "description": "Number and size of servers, and region. Plan one for production, one for builds and tests, and one elsewhere for monitoring."
         },
         {
           "name": "domain",
           "description": "Root domain and subdomain scheme per tenant."
+        },
+        {
+          "name": "recovery_goal",
+          "description": "How much data you can afford to lose, and how long you can be down."
         }
       ],
       "inputs": [
@@ -9129,13 +9142,15 @@
         "domain"
       ],
       "outputs": [
-        "deployed multi-tenant app skeleton",
-        "monitoring and alerts"
+        "live multi-tenant app",
+        "isolation report",
+        "restore report",
+        "alerts and dashboards"
       ],
       "roles": [
         {
           "role": "deploy-platform",
-          "why": "Build and run every service and database from git pushes.",
+          "why": "Builds and runs every service and database from git pushes.",
           "candidates": [
             "coollabsio/coolify"
           ],
@@ -9150,7 +9165,7 @@
         },
         {
           "role": "backend-platform",
-          "why": "Postgres, APIs, storage and functions without writing the plumbing.",
+          "why": "Database, login, APIs, storage and functions without writing the plumbing. Supabase separates tenants with Postgres row-level security; Appwrite does it with teams and permissions.\n",
           "candidates": [
             "supabase/supabase",
             "appwrite/appwrite"
@@ -9159,12 +9174,11 @@
         },
         {
           "role": "identity",
-          "why": "Organizations, roles, SSO and per-tenant login, beyond basic app auth.",
+          "why": "Single sign-on for business customers, and one login across several products. For one product, the backend platform's own login is enough.\n",
           "candidates": [
             "zitadel/zitadel",
             "keycloak/keycloak"
-          ],
-          "required": true
+          ]
         },
         {
           "role": "search-engine",
@@ -9175,10 +9189,9 @@
         },
         {
           "role": "email-server",
-          "why": "Transactional email (invites, resets, notifications).",
+          "why": "Sends invites, resets and notifications from a server you control.",
           "candidates": [
-            "stalwartlabs/stalwart",
-            "coworkinc/mailflare"
+            "stalwartlabs/stalwart"
           ]
         },
         {
@@ -9199,8 +9212,16 @@
           ]
         },
         {
+          "role": "backup",
+          "why": "Encrypted copies away from the servers, including files the deploy platform's database backups leave out.",
+          "candidates": [
+            "restic/restic"
+          ],
+          "required": true
+        },
+        {
           "role": "uptime-monitoring",
-          "why": "Know when something is down before customers do.",
+          "why": "Know when something is down before customers do. Run it on a different server.",
           "candidates": [
             "louislam/uptime-kuma"
           ],
@@ -9223,7 +9244,7 @@
           "roles": [
             "deploy-platform"
           ],
-          "does": "Install the deploy platform on the servers, point the domain, set up backups.",
+          "does": "Install the deploy platform and create its admin account right away. Turn on two-factor login, and keep admin pages and databases off the public internet. Run test and production separately.\n",
           "in": [
             "servers",
             "domain"
@@ -9239,7 +9260,7 @@
           "roles": [
             "git-hosting"
           ],
-          "does": "Host repos and connect push-to-deploy for each service.",
+          "does": "Host repos and connect push-to-deploy, to test first. Run CI jobs on a separate server, and only for repos you trust, because they run code.\n",
           "in": [
             "platform host"
           ],
@@ -9254,7 +9275,7 @@
           "roles": [
             "backend-platform"
           ],
-          "does": "Deploy the backend platform; define the tenant table and row-level security.",
+          "does": "Deploy the backend with new secrets instead of the example ones. Create tenant and membership tables, put a tenant id on every tenant table, and turn on row-level security for each one (or teams and permissions in Appwrite). Keep the secret key on the server, because it skips those rules.\n",
           "in": [
             "platform host"
           ],
@@ -9264,17 +9285,18 @@
         },
         {
           "id": "auth",
-          "name": "Add tenant-aware auth",
+          "name": "Add tenant-aware login",
           "executor": "tool",
           "roles": [
+            "backend-platform",
             "identity"
           ],
-          "does": "Connect an identity provider for organizations, roles and SSO; map its organization id to the tenant id in the database.\n",
+          "does": "Decide who belongs to which tenant from the membership table, or from a token field only the server can set, never one users can edit. With an outside identity provider, map its organization id to that membership; this doesn't happen by itself.\n",
           "in": [
             "database and APIs"
           ],
           "out": [
-            "tenant-aware auth"
+            "tenant-aware login"
           ]
         },
         {
@@ -9283,11 +9305,11 @@
           "executor": "agent",
           "does": "Coding agents build the product on the skeleton; specs and review stay with a human.\n",
           "in": [
-            "tenant-aware auth",
+            "tenant-aware login",
             "repos with CI"
           ],
           "out": [
-            "deployed app"
+            "test app"
           ]
         },
         {
@@ -9297,9 +9319,9 @@
           "roles": [
             "search-engine"
           ],
-          "does": "Index tenant content with the tenant id as a filter.",
+          "does": "Index tenant content with its tenant id. Give each user a short-lived tenant token made on the server, so the filter can't be removed in the browser.\n",
           "in": [
-            "deployed app"
+            "test app"
           ],
           "out": [
             "search index"
@@ -9313,12 +9335,42 @@
             "email-server",
             "job-queue"
           ],
-          "does": "Send invites, password resets and notifications as queued jobs with retries.",
+          "does": "Send invites, password resets and notifications as queued jobs with retries. Each job carries its tenant id and checks it. Set up SPF, DKIM and DMARC, and test delivery to the big mail providers.\n",
           "in": [
-            "deployed app"
+            "test app"
           ],
           "out": [
             "transactional email"
+          ]
+        },
+        {
+          "id": "isolation",
+          "name": "Test tenant separation",
+          "executor": "human",
+          "does": "Create two tenants and try to read, change and delete the other's data through the API, files, search, live updates and background jobs. Try with no login and after removing a member too. Make these automatic tests that block a release.\n",
+          "in": [
+            "test app",
+            "search index",
+            "transactional email"
+          ],
+          "out": [
+            "isolation report"
+          ]
+        },
+        {
+          "id": "recovery",
+          "name": "Back up and test a restore",
+          "executor": "human",
+          "roles": [
+            "backup",
+            "deploy-platform"
+          ],
+          "does": "Back up databases, uploaded files, settings and keys to another location, each with its own tool. Then rebuild everything on an empty server from the backup alone, and time it. Repeat every few months.\n",
+          "in": [
+            "test app"
+          ],
+          "out": [
+            "restore report"
           ]
         },
         {
@@ -9329,38 +9381,68 @@
             "uptime-monitoring",
             "observability"
           ],
-          "does": "Health checks per service, dashboards, alert routing.",
+          "does": "Check each service from outside, plus failed backups, disk space, expiring certificates and stuck jobs. Send a test alert to be sure it arrives.\n",
           "in": [
-            "deployed app"
+            "test app"
           ],
           "out": [
             "alerts and dashboards"
+          ]
+        },
+        {
+          "id": "launch",
+          "name": "Launch",
+          "executor": "human",
+          "roles": [
+            "deploy-platform"
+          ],
+          "does": "Go live only if separation and restore both passed and alerts arrive. Agree who patches the servers and how fast.\n",
+          "in": [
+            "isolation report",
+            "restore report",
+            "alerts and dashboards",
+            "test app"
+          ],
+          "out": [
+            "live multi-tenant app"
           ]
         }
       ],
       "variants": [
         {
-          "name": "Single-tenant / simple auth",
-          "changes": "Use the backend platform's built-in auth and skip the identity step; add it later when tenants appear."
+          "name": "Simple start",
+          "changes": "One product on Coolify and Supabase, with its built-in login, pg-boss for jobs, restic and Uptime Kuma. Skip separate identity, search and your own git server until you need them. Best first try.\n"
         },
         {
           "name": "Managed backend",
-          "changes": "Use the hosted tier of the backend platform, keep everything else self-hosted."
+          "changes": "Use the hosted tier of the backend platform, keep everything else self-hosted. Its limits, price and data location then apply.\n"
+        },
+        {
+          "name": "Database per tenant",
+          "changes": "Give each customer their own backend for stronger separation. Updates, backups and monitoring multiply with every customer.\n"
         }
       ],
       "wrapper": {
-        "fit": "cli",
-        "sketch": "A `saas new <name>` CLI that creates the repo, the deploy app, the backend project and the monitors in one go is the reuse payoff: the second product takes minutes. Build it only after doing this by hand once.\n"
+        "fit": "none",
+        "sketch": "The deploy platform already starts services from a repo. Keep the setup files and the separation tests in a template repo and copy it for each new product.\n"
       },
       "risks": [
         "Operating your own servers (patching, backups) is real ongoing work",
-        "Tenant isolation bugs are the costliest class of bug here; test them first",
+        "Tenant isolation bugs are the costliest class of bug here; test them before every release",
+        "Whoever controls the deploy platform controls every product on it. Coolify published critical security problems in December 2026, including full takeover of the server, fixed in 4.2.0; keep it updated and private",
+        "Zitadel and Keycloak both fixed critical login or takeover problems in late 2026; an identity server needs updates within days",
+        "Coolify's own backup covers its settings, not the data in your apps, files or volumes. Its encryption key (APP_KEY) must be saved separately, or the backup can't be used",
+        "Self-hosted Supabase has no managed backups or point-in-time recovery, so you must set them up",
+        "Mail from a new server often lands in spam, and many hosting companies block sending; an outside sending service may be needed",
+        "One server for everything means one failure stops everything, including the monitoring",
         "n8n's license covers internal business use only; Huginn (MIT) can cover schedules and alerts in what customers pay for. Run the app's own background jobs on the job queue, not on either of these"
       ],
       "related": [
-        "private-document-ai-service"
+        "private-document-ai-service",
+        "private-office",
+        "app-security-check"
       ],
-      "notes": "Identity gap filled 2026-12-18: Zitadel and Keycloak are in the catalog and listed as candidates. Supabase Auth covers simple cases (see variant).\n",
+      "notes": "Self-hosted Supabase is one project per install, so each product needs its own (at least 4 GB of memory, 8 GB advised). Supabase has a built-in Keycloak sign-in. For Zitadel it means a custom OpenID Connect provider, and the self-hosted guide doesn't describe that setup, so try it first. After an outside sign-in, Supabase issues its own session token, so the organization id has to be added with a token hook or looked up in the membership table. Coolify backs up databases it knows, on a schedule and to other storage; check that it covers the one inside your backend. Mailflare was removed from this blueprint because it's a Google Workspace alternative, for people's mailboxes rather than an app's messages. The catalog has no tool made for sending app email. Billing isn't covered here; quote-to-cash and the payment projects in the catalog can add it. Facts checked 2026-12-27; nothing was installed or run.\n",
       "id": "self-hosted-saas-foundation"
     },
     {
