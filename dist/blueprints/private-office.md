@@ -1,6 +1,6 @@
 # Private office
 
-**Domain:** business · **Uses:** commercial, internal, personal · **Status:** reviewed
+**Domain:** business · **Uses:** commercial, internal, personal · **Status:** tried
 
 Replace common office subscriptions with tools you host: passwords, files, documents, notes, projects, photos and remote help, with backups that have been tested.
 
@@ -26,7 +26,7 @@ Small teams or homes that want control of their data and have someone to look af
 | `deploy-platform` | Installs and updates the services in one place. | [Coolify](https://github.com/coollabsio/coolify) | no |
 | `password-manager` | Shared and private passwords. | [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | yes |
 | `file-sync` | Keeps files the same across devices. | [Syncthing](https://github.com/syncthing/syncthing), [rclone](https://github.com/rclone/rclone) | no |
-| `backup` | Keeps dated, encrypted copies away from the server. Rclone can copy and encrypt, but you must manage the dated copies yourself. | [rclone](https://github.com/rclone/rclone) | yes |
+| `backup` | Keeps dated, encrypted copies away from the server. restic is made for this. Rclone can copy and encrypt, but you must manage the dated copies yourself. | [restic](https://github.com/restic/restic), [rclone](https://github.com/rclone/rclone) | yes |
 | `team-wiki` | Shared documents and notes. | [Docmost](https://github.com/docmost/docmost), [AFFiNE](https://github.com/toeverything/AFFiNE), [Memos](https://github.com/usememos/memos) | no |
 | `project-management` | Shared tasks. | [Plane](https://github.com/makeplane/plane) | no |
 | `media-library` | Photos and videos. | [Immich](https://github.com/immich-app/immich) | no |
@@ -63,7 +63,7 @@ flowchart TD
    _current subscriptions → move plan_
 
 2. **Prepare the server** · human · `deploy-platform`
-   Set up updates, HTTPS, a private network and separate admin accounts. Vaultwarden's web page needs HTTPS to work in most browsers.
+   Set up updates, HTTPS, a private network and separate admin accounts. Vaultwarden's web page doesn't work without HTTPS, even on one computer.
    _server, move plan → prepared server_
 
 3. **Install the tools** · tool · `password-manager`, `file-sync`, `team-wiki`, `project-management`, `media-library`, `remote-access`
@@ -114,5 +114,5 @@ Coolify already manages the services.
 
 ## Notes
 
-Email is left out on purpose because running a mail server is much harder. Vaultwarden is unofficial but works with Bitwarden apps. The catalog has no dedicated backup tool; restic and Kopia are open-source options to consider adding. RustDesk's own server program isn't in the catalog either. The Personal variant is the easiest first try. Facts checked 2026-12-27; nothing was installed or run.
+Email is left out on purpose because running a mail server is much harder. Vaultwarden is unofficial but works with Bitwarden apps. RustDesk's own server program isn't in the catalog. The Personal variant is the easiest first try. Facts checked 2026-12-27. Vaultwarden, Docmost and restic were tried that day on one computer: all data was deleted, then restored from the backup alone. The other tools and a second machine weren't tried. The setup is in stacks/private-office.
 

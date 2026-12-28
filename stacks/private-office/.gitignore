@@ -1,0 +1,4 @@
+.env
+.env.before-trial
+backup/
+backup-trial/

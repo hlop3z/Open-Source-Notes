@@ -347,6 +347,7 @@ _Generated from `data/` — do not edit._
 | [Home Assistant](https://github.com/home-assistant/core) | Local home automation | idea |  |
 | [Syncthing](https://github.com/syncthing/syncthing) | Dropbox | idea | [Private office](blueprints/private-office.md) |
 | [rclone](https://github.com/rclone/rclone) | Sync files to any cloud storage | idea | [Private office](blueprints/private-office.md) |
+| [restic](https://github.com/restic/restic) | Encrypted, dated backups to a disk, server or cloud | idea | [Private office](blueprints/private-office.md) |
 | [AList](https://github.com/AlistGo/alist) | File list and WebDAV over many storages | idea |  |
 | [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | 1Password, Bitwarden | idea | [Private office](blueprints/private-office.md) |
 | [Pi-hole](https://github.com/pi-hole/pi-hole) | Network-wide ad blocking | idea |  |

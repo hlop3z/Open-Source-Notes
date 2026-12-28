@@ -1,0 +1,149 @@
+# Shared passwords and documents, with encrypted backups you can restore: a small
+# version of the private-office blueprint. See README.md.
+name: private-office
+
+services:
+  # HTTPS for the password manager, which refuses to work without it. It makes its
+  # own certificate, so browsers show a warning until you trust it.
+  https:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    command: caddy reverse-proxy --from https://localhost:8240 --to vaultwarden:80 --internal-certs
+    ports: ["127.0.0.1:8240:8240"]
+    volumes: ["certificates:/data"]
+    depends_on: [vaultwarden]
+
+  # Passwords.
+  vaultwarden:
+    image: vaultwarden/server:1.38.0
+    restart: unless-stopped
+    environment:
+      DOMAIN: https://localhost:8240
+      SIGNUPS_ALLOWED: ${SIGNUPS_ALLOWED:-false}
+    volumes: ["vaultwarden:/data"]
+
+  # Shared documents.
+  docmost:
+    image: docmost/docmost:0.98.2
+    restart: unless-stopped
+    ports: ["127.0.0.1:8241:3000"]
+    environment:
+      APP_URL: http://localhost:8241
+      APP_SECRET: ${APP_SECRET:?set APP_SECRET in .env}
+      DATABASE_URL: postgresql://docmost:${DB_PASSWORD:?set DB_PASSWORD in .env}@docmost-db:5432/docmost
+      REDIS_URL: redis://redis:6379
+      DISABLE_TELEMETRY: "true"
+    volumes: ["docmost:/app/data/storage"]
+    depends_on:
+      docmost-db: {condition: service_healthy}
+      redis: {condition: service_started}
+
+  docmost-db:
+    image: postgres:18
+    restart: unless-stopped
+    environment: &db
+      POSTGRES_DB: docmost
+      POSTGRES_USER: docmost
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      PGPASSWORD: ${DB_PASSWORD}
+    volumes: ["docmost-db:/var/lib/postgresql"]
+    healthcheck:
+      # Over the network, because the first start runs a temporary local-only server.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U docmost"]
+      interval: 3s
+      retries: 30
+
+  # Short-lived working data; nothing here needs a backup.
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--maxmemory-policy", "noeviction"]
+
+  # --- Back up: docker compose run --rm backup ---
+  # Copying a running database's files can give a broken copy, so each database is
+  # exported with its own tool first.
+  export-vaultwarden:
+    image: vaultwarden/server:1.38.0
+    profiles: [backup]
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        rm -f /data/db_*.sqlite3 /exports/vaultwarden.sqlite3
+        /vaultwarden backup
+        mv /data/db_*.sqlite3 /exports/vaultwarden.sqlite3
+    volumes: ["vaultwarden:/data", "exports:/exports"]
+
+  export-docmost:
+    image: postgres:18
+    profiles: [backup]
+    environment: *db
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        rm -f /exports/docmost.dump
+        pg_dump -h docmost-db -U docmost -d docmost -Fc -f /exports/docmost.dump
+    volumes: ["exports:/exports"]
+    depends_on:
+      docmost-db: {condition: service_healthy}
+
+  backup:
+    image: restic/restic:0.20.0
+    profiles: [backup]
+    environment: &restic
+      RESTIC_REPOSITORY: /backup
+      RESTIC_PASSWORD: ${RESTIC_PASSWORD:?set RESTIC_PASSWORD in .env}
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        [ -f /backup/config ] || restic init
+        restic backup /source --host private-office --exclude '/source/vaultwarden/db.sqlite3*' --exclude /source/vaultwarden/icon_cache
+        restic check
+    volumes:
+      - ${BACKUP_DIR:-./backup}:/backup
+      - exports:/source/exports:ro
+      - vaultwarden:/source/vaultwarden:ro
+      - docmost:/source/docmost:ro
+      - ./.env:/source/settings/env:ro
+    depends_on:
+      export-vaultwarden: {condition: service_completed_successfully}
+      export-docmost: {condition: service_completed_successfully}
+
+  # --- Restore into empty storage: docker compose run --rm restore ---
+  restore-files:
+    image: restic/restic:0.20.0
+    profiles: [restore]
+    environment: *restic
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        if [ -e /source/vaultwarden/db.sqlite3 ]; then
+          echo "There is already data here. Restore only into a new, empty install."; exit 1
+        fi
+        restic restore latest --no-lock --target / --include /source/exports --include /source/vaultwarden --include /source/docmost
+        cp /source/exports/vaultwarden.sqlite3 /source/vaultwarden/db.sqlite3
+    volumes:
+      - ${BACKUP_DIR:-./backup}:/backup:ro
+      - exports:/source/exports
+      - vaultwarden:/source/vaultwarden
+      - docmost:/source/docmost
+
+  restore:
+    image: postgres:18
+    profiles: [restore]
+    environment: *db
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        pg_restore -h docmost-db -U docmost -d docmost --exit-on-error --single-transaction /exports/docmost.dump
+        echo "Restored. Now run: docker compose up -d"
+    volumes: ["exports:/exports:ro"]
+    depends_on:
+      docmost-db: {condition: service_healthy}
+      restore-files: {condition: service_completed_successfully}
+
+volumes:
+  certificates:
+  vaultwarden:
+  docmost:
+  docmost-db:
+  exports:

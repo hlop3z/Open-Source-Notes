@@ -1,7 +1,7 @@
 title: Private office
 domain: business
 uses: [commercial, internal, personal]
-status: reviewed
+status: tried
 summary: >
   Replace common office subscriptions with tools you host: passwords, files,
   documents, notes, projects, photos and remote help, with backups that have
@@ -31,9 +31,10 @@ roles:
     candidates: [syncthing/syncthing, rclone/rclone]
   - role: backup
     why: >
-      Keeps dated, encrypted copies away from the server. Rclone can copy and
-      encrypt, but you must manage the dated copies yourself.
-    candidates: [rclone/rclone]
+      Keeps dated, encrypted copies away from the server. restic is made for
+      this. Rclone can copy and encrypt, but you must manage the dated copies
+      yourself.
+    candidates: [restic/restic, rclone/rclone]
     required: true
   - role: team-wiki
     why: Shared documents and notes.
@@ -67,7 +68,7 @@ steps:
     roles: [deploy-platform]
     does: >
       Set up updates, HTTPS, a private network and separate admin accounts.
-      Vaultwarden's web page needs HTTPS to work in most browsers.
+      Vaultwarden's web page doesn't work without HTTPS, even on one computer.
     in: [server, move plan]
     out: [prepared server]
   - id: install
@@ -137,8 +138,10 @@ risks:
 related: [self-hosted-saas-foundation]
 notes: >
   Email is left out on purpose because running a mail server is much harder.
-  Vaultwarden is unofficial but works with Bitwarden apps. The catalog has no
-  dedicated backup tool; restic and Kopia are open-source options to consider
-  adding. RustDesk's own server program isn't in the catalog either. The
-  Personal variant is the easiest first try. Facts checked 2026-12-27; nothing
-  was installed or run.
+  Vaultwarden is unofficial but works with Bitwarden apps. RustDesk's
+  own server program isn't in the catalog. The
+  Personal variant is the easiest first try. Facts checked
+  2026-12-27. Vaultwarden, Docmost and restic were tried that day on one
+  computer: all data was deleted, then restored from the backup alone. The
+  other tools and a second machine weren't tried. The setup is in
+  stacks/private-office.

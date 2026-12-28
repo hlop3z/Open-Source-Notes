@@ -76,6 +76,15 @@ projects:
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
+  - name: restic
+    repo: restic/restic
+    capabilities: [backup]
+    purpose: "Encrypted, dated backups to a disk, server or cloud"
+    tags: [backup, cli]
+    status: idea
+    found: 2026-12-27
+    via: "search: blueprint gaps (one-off)"
+    notes: "License: BSD-2-Clause, commercial use OK (checked 2026-12-27). A lost password means a lost backup"
   - name: AList
     repo: AlistGo/alist
     purpose: "File list and WebDAV over many storages"

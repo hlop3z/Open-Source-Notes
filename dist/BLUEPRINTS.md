@@ -58,7 +58,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 - [Customer support desk](blueprints/customer-support-desk.md) — tried — Bring customer messages into one inbox, answer them from an approved help center, watch reply times, and turn repeated questions into better docs.
 - [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) — draft — Find companies that match an ideal customer profile, enrich them from public sources, score fit with a small local model, load the good ones into a CRM, and draft personalized outreach for a human to review and send.
 - [Meetings to actions](blueprints/meetings-to-actions.md) — draft — Record a meeting with consent, turn it into decisions and tasks with owners and dates, have a person confirm them, and follow up until they're done.
-- [Private office](blueprints/private-office.md) — reviewed — Replace common office subscriptions with tools you host: passwords, files, documents, notes, projects, photos and remote help, with backups that have been tested.
+- [Private office](blueprints/private-office.md) — tried — Replace common office subscriptions with tools you host: passwords, files, documents, notes, projects, photos and remote help, with backups that have been tested.
 - [Quote to cash](blueprints/quote-to-cash.md) — tried — Take a won conversation all the way to money in the bank: write the quote, get it signed, track the work, send the invoice, chase payment and keep the books, without retyping the same details at each step.
 
 ## Content
@@ -156,7 +156,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `security-reference` Security reference | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings), [SecLists](https://github.com/danielmiessler/SecLists) | app-security-check |
 | `password-manager` Password manager | [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | private-office |
 | `file-sync` File sync | [Syncthing](https://github.com/syncthing/syncthing), [rclone](https://github.com/rclone/rclone) | private-office |
-| `backup` Backup | [rclone](https://github.com/rclone/rclone) | private-office |
+| `backup` Backup | [rclone](https://github.com/rclone/rclone), [restic](https://github.com/restic/restic) | private-office |
 | `remote-access` Remote access | [RustDesk](https://github.com/rustdesk/rustdesk) | private-office |
 
 ## Gaps
