@@ -1230,6 +1230,8 @@
           "replaces": [
             "Otter.ai"
           ],
+          "purpose": "Records, transcribes and summarizes meetings on your computer",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Speaker names, custom templates and integrations are only in the paid version. Tell people you're recording",
           "status": "idea",
           "url": "https://github.com/Zackriya-Solutions/meetily",
           "category": "business"
@@ -1714,7 +1716,7 @@
           "status": "idea",
           "found": "2026-12-27",
           "via": "GitHub Trending (weekly)",
-          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Windows and Linux builds are beta; can summarize with a local model. Tell people you're recording",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Windows and Linux builds are beta; can summarize with a local model. On-device speaker names need an Apple Silicon Mac. Tell people you're recording",
           "url": "https://github.com/fastrepl/anarlog",
           "category": "business"
         },
@@ -1733,7 +1735,7 @@
           "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
-          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Tell people a bot is recording",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Zoom sound isn't proven in 1.0, a pre-release. Keeps a raw copy of the sound by default. Tell people a bot is recording",
           "url": "https://github.com/Vexa-ai/vexa",
           "category": "business"
         },
@@ -7673,21 +7675,25 @@
         "internal",
         "personal"
       ],
-      "status": "draft",
+      "status": "reviewed",
       "summary": "Record a meeting with consent, turn it into decisions and tasks with owners and dates, have a person confirm them, and follow up until they're done.\n",
       "when_to_use": "Teams that leave meetings unsure who does what. Not for meetings where recording is banned or where notes could cause legal problems.\n",
       "parameters": [
         {
           "name": "consent_rule",
-          "description": "How people are told about recording and how they can refuse."
+          "description": "How people are told about recording and AI notes, and how they can refuse."
         },
         {
           "name": "retention",
-          "description": "How long to keep audio, transcripts and notes."
+          "description": "How long to keep audio, transcripts and notes, including copies in backups."
         },
         {
           "name": "note_template",
           "description": "The sections you want, such as decisions, tasks, risks and open questions."
+        },
+        {
+          "name": "reminder_rule",
+          "description": "When to remind an owner, and who hears about overdue tasks."
         }
       ],
       "inputs": [
@@ -7696,12 +7702,13 @@
       ],
       "outputs": [
         "tracked tasks",
-        "decision notes"
+        "decision notes",
+        "deletion record"
       ],
       "roles": [
         {
           "role": "meeting-recorder",
-          "why": "Captures and transcribes the call, either on your computer or with a bot.",
+          "why": "Captures and transcribes the call, either on your computer or with a bot. Speaker names differ a lot between tools; see the notes.\n",
           "candidates": [
             "Zackriya-Solutions/meetily",
             "fastrepl/anarlog",
@@ -7710,8 +7717,16 @@
           "required": true
         },
         {
+          "role": "speech-to-text",
+          "why": "Transcribes a recording you already have, such as a voice memo.",
+          "candidates": [
+            "ggml-org/whisper.cpp",
+            "openai/whisper"
+          ]
+        },
+        {
           "role": "local-llm-runtime",
-          "why": "Summarizes private meetings without a hosted model.",
+          "why": "Finds decisions and tasks without sending the transcript to a hosted model.",
           "candidates": [
             "ggml-org/llama.cpp",
             "ollama/ollama"
@@ -7730,8 +7745,7 @@
           "why": "Keeps decisions where people can find them.",
           "candidates": [
             "docmost/docmost",
-            "toeverything/AFFiNE",
-            "lfnovo/open-notebook"
+            "toeverything/AFFiNE"
           ]
         },
         {
@@ -7746,9 +7760,9 @@
       "steps": [
         {
           "id": "prepare",
-          "name": "Set the agenda",
+          "name": "Set the agenda and get consent",
           "executor": "human",
-          "does": "Write the decisions needed and tell everyone if the meeting will be recorded.",
+          "does": "Write the decisions needed. Tell everyone about the recording and AI notes before it starts, and don't record if anyone refuses.\n",
           "in": [
             "agenda"
           ],
@@ -7761,9 +7775,10 @@
           "name": "Record and transcribe",
           "executor": "tool",
           "roles": [
-            "meeting-recorder"
+            "meeting-recorder",
+            "speech-to-text"
           ],
-          "does": "Transcribe the call with speaker names where possible. Stop if anyone refuses.",
+          "does": "Transcribe the call, with speaker names where the tool supports them. Before ending, read each task aloud with its owner's name and date, so they're in the transcript even without speaker names.\n",
           "in": [
             "meeting audio",
             "agreed agenda"
@@ -7779,7 +7794,7 @@
           "roles": [
             "local-llm-runtime"
           ],
-          "does": "List decisions, tasks, owners and dates, each with the quote it came from. Mark missing owners as unknown.",
+          "does": "List decisions, tasks, owners and dates, each with the exact quote it came from. Give it the meeting date, so \"next Friday\" becomes a real date. Mark missing owners and dates as unknown. Drop anything whose quote isn't in the transcript. Give it no tools, only text in and text out.\n",
           "in": [
             "transcript",
             "agreed agenda"
@@ -7792,9 +7807,10 @@
           "id": "confirm",
           "name": "Confirm",
           "executor": "human",
-          "does": "Correct names, dates and anything private, then approve the notes.",
+          "does": "Check each quote, correct names and dates, remove anything private, and add what was missed. Owners agree to their tasks before the notes are approved.\n",
           "in": [
-            "draft notes"
+            "draft notes",
+            "transcript"
           ],
           "out": [
             "approved notes"
@@ -7809,7 +7825,7 @@
             "team-wiki",
             "workflow-engine"
           ],
-          "does": "Add tasks to the board and save the decisions, both linked to the notes.",
+          "does": "Add tasks to the board and save the decisions, both linked to the notes. Check for an existing task first, so a second run doesn't create duplicates.\n",
           "in": [
             "approved notes"
           ],
@@ -7817,16 +7833,45 @@
             "tracked tasks",
             "decision notes"
           ]
+        },
+        {
+          "id": "follow-up",
+          "name": "Follow up",
+          "executor": "tool",
+          "roles": [
+            "project-management",
+            "workflow-engine"
+          ],
+          "does": "Remind owners before the date and list overdue tasks for the next agenda. People decide whether to finish, move or drop them.\n",
+          "in": [
+            "tracked tasks"
+          ],
+          "out": [
+            "open task list"
+          ]
+        },
+        {
+          "id": "clean-up",
+          "name": "Delete recordings",
+          "executor": "human",
+          "does": "Once the notes are approved, delete the audio and transcript on the agreed date, including the recorder's extra copies and backups. Note what was deleted.\n",
+          "in": [
+            "transcript",
+            "approved notes"
+          ],
+          "out": [
+            "deletion record"
+          ]
         }
       ],
       "variants": [
         {
           "name": "No bot in the call",
-          "changes": "Use Meetily or anarlog on your own computer. Best for private meetings."
+          "changes": "Use Meetily or anarlog on your own computer. Best for private meetings. Nobody sees a bot in the call, so telling people matters even more.\n"
         },
         {
           "name": "Whole team",
-          "changes": "Use a self-hosted Vexa so transcripts for Meet, Teams and Zoom arrive in one place."
+          "changes": "Use a self-hosted Vexa so Meet and Teams transcripts arrive in one place with speaker names. Run its speech service yourself too, or the audio goes to Vexa's hosted one. Try Zoom before relying on it.\n"
         },
         {
           "name": "Voice memos",
@@ -7835,19 +7880,25 @@
       ],
       "wrapper": {
         "fit": "none",
-        "sketch": "The recorder and the task board already have what's needed; the approved notes are the handover."
+        "sketch": "The recorder and the task board already have what's needed; the approved notes are the handover. Plane's API and webhooks cover automatic tasks.\n"
       },
       "risks": [
         "Recording without consent is illegal in many places",
         "Transcripts mix up names, numbers and speakers, so tasks need a person's approval",
-        "A leaked transcript is worse than a lost one; delete audio on schedule",
-        "n8n is for internal use only"
+        "A model can invent tasks or miss real ones; an exact quote exposes many inventions, but only a person who was there can spot what's missing",
+        "Anyone in the meeting can say something the model takes as an instruction, so it must not create tasks or send messages by itself",
+        "Transcripts, notes and backups can leak even after the audio is deleted; protect them all and delete them on schedule",
+        "Vexa keeps a raw copy of the sound by default, even with recording off; set VEXA_CAPTURE_SIGNAL_DEFAULT=false. It deletes nothing by age until you set one",
+        "Vexa needs an up-to-date version; an older one let anyone who could reach it read transcripts without signing in (fixed in April 2026)",
+        "Plane, n8n and Huginn all fixed security problems in December 2026, some of them serious in n8n and Huginn; keep them updated and off the internet",
+        "n8n is for internal use only, so use Huginn if you sell this as a service"
       ],
       "related": [
         "customer-support-desk",
-        "ai-leadership-team"
+        "ai-leadership-team",
+        "private-office"
       ],
-      "notes": "Start with one weekly meeting and create the tasks by hand. anarlog's Windows and Linux builds are beta. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "notes": "Start with one weekly meeting and create the tasks by hand. Speaker names: Meetily's free edition has none (they're in its paid version). anarlog's on-device ones need an Apple Silicon Mac; elsewhere, plan to label speakers yourself. Vexa names speakers but leaves some blank when people talk over each other. whisper.cpp has only experimental speaker-change marks. anarlog's Windows and Linux builds are beta and transcribe after the meeting, not live. Custom note templates are paid in both Meetily and anarlog, so for your own template, send the transcript to the local model yourself. Vexa 1.0 is a pre-release, and its README says Zoom sound and transcripts aren't proven yet. Docmost's API keys are paid, so in the free edition paste the decisions in by hand. Plane's default installer sets up its Commercial Edition; the open-source Community Edition is a separate install. Facts checked 2026-12-27; nothing was installed or run.\n",
       "id": "meetings-to-actions"
     },
     {

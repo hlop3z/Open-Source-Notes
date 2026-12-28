@@ -83,11 +83,11 @@ _Generated from `data/` — do not edit._
 | [VoiceStudio](https://github.com/debpalash/voicestudio) | ElevenLabs | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Handy](https://github.com/cjpais/handy) | Speech-to-text | idea |  |
 | [Chatterbox](https://github.com/resemble-ai/chatterbox) | Text-to-speech | idea | [Local media generation studio](blueprints/local-media-studio.md) |
-| [Whisper](https://github.com/openai/whisper) | Speech recognition model | idea | [Local media generation studio](blueprints/local-media-studio.md) |
+| [Whisper](https://github.com/openai/whisper) | Speech recognition model | idea | [Local media generation studio](blueprints/local-media-studio.md), [Meetings to actions](blueprints/meetings-to-actions.md) |
 | [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | Few-shot voice cloning TTS | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Voicebox](https://github.com/jamiepine/voicebox) | ElevenLabs | using | [Local media generation studio](blueprints/local-media-studio.md) |
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | Frontier open voice AI | idea |  |
-| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Whisper speech recognition in C/C++ | idea | [Local media generation studio](blueprints/local-media-studio.md) |
+| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Whisper speech recognition in C/C++ | idea | [Local media generation studio](blueprints/local-media-studio.md), [Meetings to actions](blueprints/meetings-to-actions.md) |
 | [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Suno | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [LuxTTS](https://github.com/ysharma3501/LuxTTS) | Fast voice cloning | using | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Audio Separator](https://github.com/nomadkaraoke/python-audio-separator) | Split audio into vocals, drums and other stems | idea |  |
@@ -103,7 +103,7 @@ _Generated from `data/` — do not edit._
 | [Paperclip](https://github.com/paperclipai/paperclip) | AI agent management | idea |  |
 | [CRM](https://github.com/trycompai/crm) | CRM | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
 | [LocalSend](https://github.com/localsend/localsend) | Local file sharing | idea |  |
-| [Open Notebook](https://github.com/lfnovo/open-notebook) | AI knowledge management | idea | [Meetings to actions](blueprints/meetings-to-actions.md) |
+| [Open Notebook](https://github.com/lfnovo/open-notebook) | AI knowledge management | idea |  |
 | [Meetily](https://github.com/Zackriya-Solutions/meetily) | Otter.ai | idea | [Meetings to actions](blueprints/meetings-to-actions.md) |
 | [Stalwart](https://github.com/stalwartlabs/stalwart) | Email & collaboration server | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Mailflare](https://github.com/coworkinc/mailflare) | Email infrastructure | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |

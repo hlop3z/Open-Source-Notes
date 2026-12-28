@@ -30,6 +30,8 @@ projects:
     repo: Zackriya-Solutions/meetily
     capabilities: [meeting-recorder]
     replaces: [Otter.ai]
+    purpose: "Records, transcribes and summarizes meetings on your computer"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Speaker names, custom templates and integrations are only in the paid version. Tell people you're recording"
   - name: Stalwart
     repo: stalwartlabs/stalwart
     capabilities: [email-server]
@@ -260,7 +262,7 @@ projects:
     status: idea
     found: 2026-12-27
     via: "GitHub Trending (weekly)"
-    notes: "License: MIT, commercial use OK (checked 2026-12-27). Windows and Linux builds are beta; can summarize with a local model. Tell people you're recording"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Windows and Linux builds are beta; can summarize with a local model. On-device speaker names need an Apple Silicon Mac. Tell people you're recording"
   - name: Vexa
     repo: Vexa-ai/vexa
     capabilities: [meeting-recorder]
@@ -269,7 +271,7 @@ projects:
     status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
-    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Tell people a bot is recording"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Zoom sound isn't proven in 1.0, a pre-release. Keeps a raw copy of the sound by default. Tell people a bot is recording"
   - name: WrenAI
     repo: Canner/WrenAI
     capabilities: [metrics-layer]
