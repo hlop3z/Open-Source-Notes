@@ -31,9 +31,10 @@ projects:
     capabilities: [local-llm-runtime]
     purpose: LLM inference in C/C++
     tags: [llm, local, inference]
-    status: idea
+    status: using
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    usage: "Runs in the local-stacks repo, serving Gemma 4 26B"
   - name: LobeHub
     repo: lobehub/lobehub
     limits: {commercial: "distributing a modified version needs a license"}

@@ -1025,10 +1025,11 @@
             "tts",
             "voice-cloning"
           ],
-          "status": "idea",
+          "status": "using",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
           "notes": "License: MIT, commercial use OK (checked 2026-12-27). Models carry their own licenses; at least one is non-commercial",
+          "usage": "Runs in the local-stacks repo, with LuxTTS for cloning and Kokoro for narration",
           "url": "https://github.com/jamiepine/voicebox",
           "category": "audio"
         },
@@ -1085,6 +1086,58 @@
           "via": "manual: local media studio blueprint",
           "notes": "License: README and repo state MIT; weights license not checked separately. XL models need 12 GB VRAM with offload, 20 GB without (checked 2026-12-27)",
           "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+          "category": "audio"
+        },
+        {
+          "name": "LuxTTS",
+          "repo": "ysharma3501/LuxTTS",
+          "capabilities": [
+            "voice-generation"
+          ],
+          "purpose": "Fast voice cloning",
+          "tags": [
+            "tts",
+            "voice-cloning",
+            "local"
+          ],
+          "status": "using",
+          "found": "2026-12-27",
+          "via": "manual: local-stacks toolkit review",
+          "usage": "Runs in the local-stacks repo, through Voicebox",
+          "notes": "License: Apache-2.0, code and weights. English only; uses the first 5 seconds of the recording. On a Ryzen 7 5800X3D without a GPU, 15 seconds of speech took about 5 seconds (tested 2026-12-27). Get consent from the person whose voice it is",
+          "url": "https://github.com/ysharma3501/LuxTTS",
+          "category": "audio"
+        },
+        {
+          "name": "Audio Separator",
+          "repo": "nomadkaraoke/python-audio-separator",
+          "purpose": "Split audio into vocals, drums and other stems",
+          "tags": [
+            "audio",
+            "stems",
+            "music"
+          ],
+          "status": "idea",
+          "found": "2026-12-27",
+          "via": "manual: local-stacks toolkit review",
+          "notes": "License: MIT for the code; its models come from others, so check each one before client work (checked 2026-12-27). Has a CLI, a Python API and Docker images. Not tested by us",
+          "url": "https://github.com/nomadkaraoke/python-audio-separator",
+          "category": "audio"
+        },
+        {
+          "name": "Matchering",
+          "repo": "sergree/matchering",
+          "purpose": "Master a track to match a reference song",
+          "tags": [
+            "audio",
+            "mastering",
+            "music"
+          ],
+          "status": "idea",
+          "found": "2026-12-27",
+          "via": "manual: local-stacks toolkit review",
+          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Has a CLI and a Python API. Not tested by us",
+          "url": "https://github.com/sergree/matchering",
           "category": "audio"
         }
       ]
@@ -3415,9 +3468,10 @@
             "local",
             "inference"
           ],
-          "status": "idea",
+          "status": "using",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
+          "usage": "Runs in the local-stacks repo, serving Gemma 4 26B",
           "url": "https://github.com/ggml-org/llama.cpp",
           "category": "llm"
         },
@@ -3789,7 +3843,8 @@
           "capabilities": [
             "video-generation"
           ],
-          "purpose": "AI video editor",
+          "purpose": "Motion graphics and video editing from HTML, by command or with an AI agent",
+          "notes": "License: Apache-2.0. Renders titles, captions, charts and maps to video from its CLI (checked 2026-12-27). HyperFrames Studio is a separate hosted product with a paid plan",
           "status": "idea",
           "url": "https://github.com/heygen-com/hyperframes",
           "category": "media"
@@ -3821,7 +3876,8 @@
           "replaces": [
             "Higgsfield"
           ],
-          "status": "idea",
+          "status": "using",
+          "usage": "Runs in the local-stacks repo, with ComfyUI inside",
           "url": "https://github.com/neuregex/freefield",
           "category": "media"
         },
@@ -3884,10 +3940,11 @@
             "video",
             "generative-ai"
           ],
-          "status": "idea",
+          "status": "using",
           "found": "2026-12-18",
           "via": "search: stars:>100000 (one-off 100K+ sweep)",
           "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Models carry their own licenses; custom nodes run code on your PC",
+          "usage": "Runs in the local-stacks repo, inside FreeField",
           "url": "https://github.com/Comfy-Org/ComfyUI",
           "category": "media"
         },
@@ -3982,7 +4039,7 @@
           "status": "idea",
           "found": "2026-12-18",
           "via": "search: stars:50000..100000",
-          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Early alpha; not yet a full Photoshop replacement",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Early alpha; not yet a full Photoshop replacement. Every action is a command, usable from a CLI, a batch mode, JSON or an MCP server, so it can run unattended (README, checked 2026-12-27)",
           "url": "https://github.com/storytold/photocraft",
           "category": "media"
         },
@@ -4125,7 +4182,7 @@
           "status": "idea",
           "found": "2026-12-27",
           "via": "manual: local media studio blueprint",
-          "notes": "License: Apache-2.0 for the app; models carry their own licenses. Has its own engine, so it works without ComfyUI (checked 2026-12-27)",
+          "notes": "License: Apache-2.0 for the app; models carry their own licenses. Has its own engine, so it works without ComfyUI (checked 2026-12-27). Version 7 has a layered canvas with inpainting and PSD export, but is made for working by hand (checked 2026-12-27)",
           "url": "https://github.com/invoke-ai/InvokeAI",
           "category": "media"
         },
@@ -4161,10 +4218,11 @@
             "lora",
             "generative-ai"
           ],
-          "status": "idea",
+          "status": "using",
           "found": "2026-12-27",
           "via": "manual: local media studio blueprint",
           "notes": "License: MIT; base models carry their own licenses. Runs on Windows and Linux (checked 2026-12-27)",
+          "usage": "Runs in the local-stacks repo, to train LoRAs",
           "url": "https://github.com/ostris/ai-toolkit",
           "category": "media"
         },
@@ -4179,11 +4237,68 @@
             "3d",
             "generative-ai"
           ],
-          "status": "idea",
+          "status": "using",
           "found": "2026-12-27",
           "via": "manual: local media studio blueprint",
-          "notes": "License: MIT; some dependencies (nvdiffrast, nvdiffrec) have their own licenses. Needs 24 GB+ VRAM; authors tested only on Linux. No official Docker image; open PR 180 adds one (checked 2026-12-27)",
+          "notes": "License: MIT; ComfyUI's version also uses DINOv3, which has its own license. No separate image needed: ComfyUI runs it natively with compressed weights. On an RTX 4090 it peaked at 15.5 GB and took about 5 minutes per model; clean backs, washed-out colors (two pictures, tested 2026-12-27). The original code asks for 24 GB+ and Linux",
+          "usage": "Runs in the local-stacks repo, inside ComfyUI",
           "url": "https://github.com/microsoft/TRELLIS.2",
+          "category": "media"
+        },
+        {
+          "name": "Pixal3D",
+          "repo": "TencentARC/Pixal3D",
+          "capabilities": [
+            "3d-generation"
+          ],
+          "purpose": "Generate 3D models that closely match an image",
+          "tags": [
+            "3d",
+            "generative-ai",
+            "comfyui"
+          ],
+          "status": "using",
+          "found": "2026-12-27",
+          "via": "manual: local-stacks toolkit review",
+          "usage": "Runs in the local-stacks repo, inside ComfyUI",
+          "notes": "License: MIT, but its Hugging Face page is flagged as not for the EU; it also uses DINOv3, which has its own license. On an RTX 4090 about 3 minutes per model and up to 13.5 GB; closest solid model to the picture, weaker backs (two pictures, tested 2026-12-27)",
+          "url": "https://github.com/TencentARC/Pixal3D",
+          "category": "media"
+        },
+        {
+          "name": "TripoSplat",
+          "repo": "VAST-AI-Research/TripoSplat",
+          "capabilities": [
+            "3d-generation"
+          ],
+          "purpose": "Image to Gaussian splat and turntable video",
+          "tags": [
+            "3d",
+            "generative-ai",
+            "comfyui"
+          ],
+          "status": "using",
+          "found": "2026-12-27",
+          "via": "manual: local-stacks toolkit review",
+          "usage": "Runs in the local-stacks repo, inside ComfyUI",
+          "notes": "License: MIT; also uses DINOv3, which has its own license. Makes a splat for viewing, not a clean mesh. On an RTX 4090 about 1 minute and 6.4 GB at peak; best colors of the three 3D models (two pictures, tested 2026-12-27)",
+          "url": "https://github.com/VAST-AI-Research/TripoSplat",
+          "category": "media"
+        },
+        {
+          "name": "Blender",
+          "repo": "blender/blender",
+          "purpose": "3D scenes, animation and rendering, scriptable in Python",
+          "tags": [
+            "3d",
+            "animation",
+            "rendering"
+          ],
+          "status": "idea",
+          "found": "2026-12-27",
+          "via": "manual: local-stacks toolkit review",
+          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Can render from the command line without its window. Not tested by us. This repo is a mirror",
+          "url": "https://github.com/blender/blender",
           "category": "media"
         }
       ]
@@ -7057,9 +7172,11 @@
         },
         {
           "role": "3d-generation",
-          "why": "Turn an approved still into a 3D model for renders, games or printing.",
+          "why": "Turn an approved still into a 3D model for renders, games or printing, or into a turntable video.",
           "candidates": [
-            "microsoft/TRELLIS.2"
+            "TencentARC/Pixal3D",
+            "microsoft/TRELLIS.2",
+            "VAST-AI-Research/TripoSplat"
           ]
         },
         {
@@ -7067,6 +7184,7 @@
           "why": "Narration, voice cloning and dubbing.",
           "candidates": [
             "jamiepine/voicebox",
+            "ysharma3501/LuxTTS",
             "debpalash/voicestudio",
             "bilibili/GPT-SoVITS",
             "resemble-ai/chatterbox"
@@ -7099,10 +7217,11 @@
         },
         {
           "role": "image-editor",
-          "why": "Manual fixes that prompting can't do reliably.",
+          "why": "Exact fixes that prompting can't do reliably. PhotoCraft can also run by command, without a person.",
           "candidates": [
+            "storytold/photocraft",
             "Acly/krita-ai-diffusion",
-            "storytold/photocraft"
+            "invoke-ai/InvokeAI"
           ]
         },
         {
@@ -7298,7 +7417,7 @@
         },
         {
           "name": "3D assets",
-          "changes": "Feed approved stills to TRELLIS.2 instead of animating them. On Windows, run it in a Linux container; it needs at least 24 GB of VRAM.\n"
+          "changes": "Feed approved stills to Pixal3D, or to TRELLIS.2 when the back looks wrong, instead of animating them. Use TripoSplat for turntable videos. All three run inside ComfyUI and used at most 15.5 GB of VRAM on an RTX 4090.\n"
         }
       ],
       "wrapper": {
@@ -7316,7 +7435,7 @@
       "related": [
         "content-research-to-publish"
       ],
-      "notes": "Freefield, Openjutsu and Krita AI Diffusion use ComfyUI, so they add convenience, not independence. Real fallbacks are InvokeAI for images, LocalAI for the engine, and the voice, music and code-rendered video tools. LoRA training and 3D are optional and happen outside the main flow. TRELLIS.2 has no official Docker image yet; an open pull request adds one. VibeVoice was left out because its authors advise against commercial or real-world use. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "notes": "Freefield, Openjutsu and Krita AI Diffusion use ComfyUI, so they add convenience, not independence. Real fallbacks are InvokeAI for images, LocalAI for the engine, and the voice, music and code-rendered video tools. LoRA training and 3D are optional and happen outside the main flow. VibeVoice was left out because its authors advise against commercial or real-world use. Facts checked 2026-12-27. The local-stacks repo runs Freefield with ComfyUI, llama.cpp, AI Toolkit and Voicebox; the 3D models and LuxTTS were tested there on 2026-12-27. The whole flow has not been run from start to finish.\n",
       "id": "local-media-studio"
     },
     {

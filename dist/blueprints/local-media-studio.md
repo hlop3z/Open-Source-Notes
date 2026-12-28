@@ -27,12 +27,12 @@ Creators and small teams with an NVIDIA GPU (24 GB of VRAM is comfortable) who w
 | `media-engine` | Runs the open image, video and audio models behind one local API that other apps share. | [ComfyUI](https://github.com/Comfy-Org/ComfyUI), [LocalAI](https://github.com/mudler/LocalAI) | yes |
 | `image-generation` | Ready-made image apps for daily use, with raw ComfyUI graphs when an app isn't enough. | [FreeField](https://github.com/neuregex/freefield), [InvokeAI](https://github.com/invoke-ai/InvokeAI), [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | yes |
 | `video-generation` | Generated clips, character swaps, stock-based shorts and code-rendered motion graphics are different jobs. | [FreeField](https://github.com/neuregex/freefield), [OpenJutsu](https://github.com/D3voz/openjutsu), [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo), [Hyperframes](https://github.com/heygen-com/hyperframes) | no |
-| `3d-generation` | Turn an approved still into a 3D model for renders, games or printing. | [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | no |
-| `voice-generation` | Narration, voice cloning and dubbing. | [Voicebox](https://github.com/jamiepine/voicebox), [VoiceStudio](https://github.com/debpalash/voicestudio), [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS), [Chatterbox](https://github.com/resemble-ai/chatterbox) | no |
+| `3d-generation` | Turn an approved still into a 3D model for renders, games or printing, or into a turntable video. | [Pixal3D](https://github.com/TencentARC/Pixal3D), [TRELLIS.2](https://github.com/microsoft/TRELLIS.2), [TripoSplat](https://github.com/VAST-AI-Research/TripoSplat) | no |
+| `voice-generation` | Narration, voice cloning and dubbing. | [Voicebox](https://github.com/jamiepine/voicebox), [LuxTTS](https://github.com/ysharma3501/LuxTTS), [VoiceStudio](https://github.com/debpalash/voicestudio), [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS), [Chatterbox](https://github.com/resemble-ai/chatterbox) | no |
 | `music-generation` | Background tracks and songs. ACE-Step is a dedicated tool; the others bundle a music model. | [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5), [FreeField](https://github.com/neuregex/freefield), [VoiceStudio](https://github.com/debpalash/voicestudio) | no |
 | `speech-to-text` | Subtitles and transcripts from the finished narration. | [whisper.cpp](https://github.com/ggml-org/whisper.cpp), [Whisper](https://github.com/openai/whisper) | no |
 | `media-upscaler` | Raise resolution only on the takes you keep. | [Upscayl](https://github.com/upscayl/upscayl), [FreeField](https://github.com/neuregex/freefield) | no |
-| `image-editor` | Manual fixes that prompting can't do reliably. | [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion), [PhotoCraft](https://github.com/storytold/photocraft) | no |
+| `image-editor` | Exact fixes that prompting can't do reliably. PhotoCraft can also run by command, without a person. | [PhotoCraft](https://github.com/storytold/photocraft), [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion), [InvokeAI](https://github.com/invoke-ai/InvokeAI) | no |
 | `video-editor` | Assemble clips, voice, music and subtitles. | [OpenCut](https://github.com/OpenCut-app/OpenCut), [OpenMontage](https://github.com/openmontageinc/openmontage) | yes |
 | `local-llm-runtime` | Write scripts and expand prompts without a cloud API. | [Ollama](https://github.com/ollama/ollama), [llama.cpp](https://github.com/ggml-org/llama.cpp) | no |
 | `media-library` | Browse and search what you've made. | [Immich](https://github.com/immich-app/immich) | no |
@@ -110,7 +110,7 @@ flowchart TD
 - **Client-safe models:** Prefer weights listed as Apache-2.0 on Hugging Face (Z-Image Turbo, Qwen Image Edit 2509, Wan 2.2 5B, SeedVR2 3B, Kokoro, Qwen3-TTS), run through ComfyUI or Voicebox.
 - **Rented GPU for heavy apps:** Run Freefield's few apps that exceed 24 GB on a rented GPU and keep everything else local.
 - **Docker on Windows:** Run the server-style tools as containers through Docker Desktop and WSL2, one GPU tool at a time, and keep hands-on editors as desktop apps.
-- **3D assets:** Feed approved stills to TRELLIS.2 instead of animating them. On Windows, run it in a Linux container; it needs at least 24 GB of VRAM.
+- **3D assets:** Feed approved stills to Pixal3D, or to TRELLIS.2 when the back looks wrong, instead of animating them. Use TripoSplat for turntable videos. All three run inside ComfyUI and used at most 15.5 GB of VRAM on an RTX 4090.
 
 ## Wrapper
 
@@ -133,5 +133,5 @@ ComfyUI already exposes an API that Freefield and Openjutsu both build on, and V
 
 ## Notes
 
-Freefield, Openjutsu and Krita AI Diffusion use ComfyUI, so they add convenience, not independence. Real fallbacks are InvokeAI for images, LocalAI for the engine, and the voice, music and code-rendered video tools. LoRA training and 3D are optional and happen outside the main flow. TRELLIS.2 has no official Docker image yet; an open pull request adds one. VibeVoice was left out because its authors advise against commercial or real-world use. Facts checked 2026-12-27; nothing was installed or run.
+Freefield, Openjutsu and Krita AI Diffusion use ComfyUI, so they add convenience, not independence. Real fallbacks are InvokeAI for images, LocalAI for the engine, and the voice, music and code-rendered video tools. LoRA training and 3D are optional and happen outside the main flow. VibeVoice was left out because its authors advise against commercial or real-world use. Facts checked 2026-12-27. The local-stacks repo runs Freefield with ComfyUI, llama.cpp, AI Toolkit and Voicebox; the 3D models and LuxTTS were tested there on 2026-12-27. The whole flow has not been run from start to finish.
 

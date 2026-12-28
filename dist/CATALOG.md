@@ -85,10 +85,13 @@ _Generated from `data/` — do not edit._
 | [Chatterbox](https://github.com/resemble-ai/chatterbox) | Text-to-speech | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Whisper](https://github.com/openai/whisper) | Speech recognition model | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | Few-shot voice cloning TTS | idea | [Local media generation studio](blueprints/local-media-studio.md) |
-| [Voicebox](https://github.com/jamiepine/voicebox) | ElevenLabs | idea | [Local media generation studio](blueprints/local-media-studio.md) |
+| [Voicebox](https://github.com/jamiepine/voicebox) | ElevenLabs | using | [Local media generation studio](blueprints/local-media-studio.md) |
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | Frontier open voice AI | idea |  |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Whisper speech recognition in C/C++ | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Suno | idea | [Local media generation studio](blueprints/local-media-studio.md) |
+| [LuxTTS](https://github.com/ysharma3501/LuxTTS) | Fast voice cloning | using | [Local media generation studio](blueprints/local-media-studio.md) |
+| [Audio Separator](https://github.com/nomadkaraoke/python-audio-separator) | Split audio into vocals, drums and other stems | idea |  |
+| [Matchering](https://github.com/sergree/matchering) | Master a track to match a reference song | idea |  |
 
 ## Productivity & Business
 
@@ -239,7 +242,7 @@ _Generated from `data/` — do not edit._
 | [MiniMind](https://github.com/jingyaogong/minimind) | LLM training & learning | idea | [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
 | [Open WebUI](https://github.com/open-webui/open-webui) | ChatGPT | idea | [Private document AI service](blueprints/private-document-ai-service.md) |
 | [Ollama](https://github.com/ollama/ollama) | Run open LLMs locally | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Business reporting](blueprints/business-reporting.md), [Customer support desk](blueprints/customer-support-desk.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Local media generation studio](blueprints/local-media-studio.md), [Meetings to actions](blueprints/meetings-to-actions.md), [Private document AI service](blueprints/private-document-ai-service.md), [Repo scout mini-bot](blueprints/repo-scout-minibot.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | idea | [AI leadership team](blueprints/ai-leadership-team.md), [Business reporting](blueprints/business-reporting.md), [Customer support desk](blueprints/customer-support-desk.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Local media generation studio](blueprints/local-media-studio.md), [Meetings to actions](blueprints/meetings-to-actions.md), [Repo scout mini-bot](blueprints/repo-scout-minibot.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | using | [AI leadership team](blueprints/ai-leadership-team.md), [Business reporting](blueprints/business-reporting.md), [Customer support desk](blueprints/customer-support-desk.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Local media generation studio](blueprints/local-media-studio.md), [Meetings to actions](blueprints/meetings-to-actions.md), [Repo scout mini-bot](blueprints/repo-scout-minibot.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [LobeHub](https://github.com/lobehub/lobehub) | Team chat workspace with AI agents | idea |  |
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | Desktop AI workspace for models and agents | idea |  |
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) | ChatGPT | idea | [Customer support desk](blueprints/customer-support-desk.md), [Private document AI service](blueprints/private-document-ai-service.md) |
@@ -265,15 +268,15 @@ _Generated from `data/` — do not edit._
 
 | Project | Alternative to / Purpose | Status | Blueprints |
 | --- | --- | --- | --- |
-| [Hyperframes](https://github.com/heygen-com/hyperframes) | AI video editor | idea | [Local media generation studio](blueprints/local-media-studio.md) |
+| [Hyperframes](https://github.com/heygen-com/hyperframes) | Motion graphics and video editing from HTML, by command or with an AI agent | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [OpenMontage](https://github.com/openmontageinc/openmontage) | AI video editor | idea | [Local media generation studio](blueprints/local-media-studio.md) |
-| [FreeField](https://github.com/neuregex/freefield) | Higgsfield | idea | [Local media generation studio](blueprints/local-media-studio.md) |
+| [FreeField](https://github.com/neuregex/freefield) | Higgsfield | using | [Local media generation studio](blueprints/local-media-studio.md) |
 | [OpenJutsu](https://github.com/D3voz/openjutsu) | Character replacement | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Presenton](https://github.com/presenton/presenton) | Decktopus | idea |  |
 | [PPT-Master](https://github.com/hugohe3/ppt-master) | AI PowerPoint | idea |  |
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Editorial diagrams | idea |  |
 | [Archify](https://github.com/tt-a1i/archify) | Interactive diagrams | idea |  |
-| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-based diffusion image and video generation | idea | [Local media generation studio](blueprints/local-media-studio.md) |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-based diffusion image and video generation | using | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Open Design](https://github.com/nexu-io/open-design) | Local-first AI design agent workspace | idea |  |
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generate short videos from a topic with AI | idea | [Content research to publish](blueprints/content-research-to-publish.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | CapCut | idea | [Local media generation studio](blueprints/local-media-studio.md) |
@@ -288,8 +291,11 @@ _Generated from `data/` — do not edit._
 | [Jellyfin](https://github.com/jellyfin/jellyfin) | Plex | idea |  |
 | [InvokeAI](https://github.com/invoke-ai/InvokeAI) | Creative studio for local image and video models | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) | AI generation and inpainting inside Krita | idea | [Local media generation studio](blueprints/local-media-studio.md) |
-| [AI Toolkit](https://github.com/ostris/ai-toolkit) | Fine-tune diffusion models and train LoRAs | idea | [Local media generation studio](blueprints/local-media-studio.md) |
-| [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Generate 3D models from images | idea | [Local media generation studio](blueprints/local-media-studio.md) |
+| [AI Toolkit](https://github.com/ostris/ai-toolkit) | Fine-tune diffusion models and train LoRAs | using | [Local media generation studio](blueprints/local-media-studio.md) |
+| [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Generate 3D models from images | using | [Local media generation studio](blueprints/local-media-studio.md) |
+| [Pixal3D](https://github.com/TencentARC/Pixal3D) | Generate 3D models that closely match an image | using | [Local media generation studio](blueprints/local-media-studio.md) |
+| [TripoSplat](https://github.com/VAST-AI-Research/TripoSplat) | Image to Gaussian splat and turntable video | using | [Local media generation studio](blueprints/local-media-studio.md) |
+| [Blender](https://github.com/blender/blender) | 3D scenes, animation and rendering, scriptable in Python | idea |  |
 
 ## Agent Skills, Plugins, Prompts & Resources
 
