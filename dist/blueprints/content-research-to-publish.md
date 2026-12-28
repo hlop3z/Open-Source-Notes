@@ -132,6 +132,7 @@ An agent with these tools and a folder per article covers it. Nothing should pub
 
 ## Risks
 
+- Use Umami 3.5.1 or newer, which fixes critical problems, and change its first password (admin / umami)
 - Models invent facts, quotes and links. A checked source is the only protection
 - Humanizer says it can add facts that weren't in the draft, so the fact check comes after it
 - EU: since 2026-08-02, AI-written text on matters of public interest must be labelled, unless a person really reviewed it and someone takes editorial responsibility. Draft EU guidance reportedly says a grammar check or quick sign-off isn't enough. Deepfakes must be labelled too (AI Act article 50). Not legal advice

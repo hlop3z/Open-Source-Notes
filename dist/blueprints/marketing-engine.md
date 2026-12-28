@@ -1,36 +1,38 @@
 # Marketing engine
 
-**Domain:** content · **Uses:** commercial, internal · **Status:** draft
+**Domain:** content · **Uses:** commercial, internal · **Status:** reviewed
 
-Run steady marketing from one plan: find search demand, prepare pages, emails and social posts, get approval, publish, and use real results to choose what to do next.
+Run one small marketing campaign at a time: measure first, choose a topic people look for, prepare a page, emails and posts, have a person approve the final versions, publish, answer people, and decide from real results what to do next.
 
 ## When to use
 
-Small teams with a clear offer that need regular marketing. Not for a product nobody has bought yet; talk to customers first.
+Small teams with an offer that people already buy and time to answer replies. Not for a product nobody has bought yet; use opportunity-scan-and-validation first. Not for writing to people who never signed up.
 
 ## Parameters
 
 - `offer`: What you sell, to whom, and proof that it works.
-- `channels`: Two or three to start, such as search, email and one social network.
+- `channels`: Suggested start is one page and one channel you already use. Add another only when the first one works.
 - `conversion_goal`: The one action that counts, such as a purchase, form or call.
-- `brand_rules`: Tone, claims you can prove and words to avoid.
+- `brand_rules`: Tone, words to avoid, and a list of claims with the proof for each.
+- `limits`: Most money and hours per month, and what result would make you stop.
 
 ## Inputs and outputs
 
 - **In:** offer, brand rules
-- **Out:** published campaign, results review
+- **Out:** published campaign, answered replies, results review
 
 ## Roles
 
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
-| `seo-research` | Finds what people search for and what is wrong with the site. | [Open SEO](https://github.com/every-app/open-seo), [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | yes |
-| `agent-skills` | Adds marketing know-how to the drafting agent. | [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | no |
-| `writing-assistant` | Cleans up drafts before review. | [Humanizer](https://github.com/blader/humanizer), [Harper](https://github.com/automattic/harper) | no |
-| `cms` | Publishes pages and articles. | [Ghost](https://github.com/TryGhost/Ghost), [Strapi](https://github.com/strapi/strapi) | no |
-| `marketing-automation` | Sends email sequences to people who agreed to receive them. | [Mautic](https://github.com/mautic/mautic) | no |
-| `social-publishing` | Schedules posts and holds them for approval. | [TryPost](https://github.com/trypostit/trypost) | no |
 | `web-analytics` | Shows which channel led to the goal. | [Umami](https://github.com/umami-software/umami) | yes |
+| `cms` | Publishes the page. Any website you can already edit works too. | [Ghost](https://github.com/TryGhost/Ghost), [Strapi](https://github.com/strapi/strapi) | no |
+| `seo-research` | Finds what people search for and what is wrong with the site. Claude SEO needs Claude Code; OpenSEO needs paid search data. | [Claude SEO](https://github.com/AgriciDaniel/claude-seo), [Open SEO](https://github.com/every-app/open-seo) | no |
+| `agent-skills` | Adds marketing know-how to the drafting agent. | [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | no |
+| `local-llm-runtime` | Drafts on your own computer at no cost per text. | [Ollama](https://github.com/ollama/ollama) | no |
+| `writing-assistant` | Cleans up drafts before the check. Both work in English only. | [Harper](https://github.com/automattic/harper), [Humanizer](https://github.com/blader/humanizer) | no |
+| `marketing-automation` | Sends email series to people who signed up. For a simple newsletter, Ghost is enough. | [Mautic](https://github.com/mautic/mautic) | no |
+| `social-publishing` | Schedules posts and holds them for approval. | [TryPost](https://github.com/trypostit/trypost) | no |
 
 ## Flow
 
@@ -40,73 +42,98 @@ flowchart TD
     s2["Find demand"]
     s3["Choose the campaign"]
     s4["Draft everything"]
-    s5["Approve"]
-    s6["Publish"]
-    s7["Review results"]
+    s5["Check and approve"]
+    s6["Check the mailing list"]
+    s7["Publish"]
+    s8["Answer people"]
+    s9["Review results"]
     s1 --> s2
-    s1 --> s7
+    s1 --> s3
+    s1 --> s9
     s2 --> s3
     s3 --> s4
+    s3 --> s9
     s4 --> s5
     s5 --> s6
+    s5 --> s7
     s6 --> s7
+    s7 --> s8
+    s7 --> s9
+    s8 --> s9
 ```
 
 ## Steps
 
 1. **Set up measurement** · human · `web-analytics`
-   Track the one goal and label links by channel before publishing anything.
+   Track the one goal, test it yourself, and write down the last 4 weeks as a baseline. Also ask new customers how they found you, because tools miss a lot.
    _offer → baseline results_
 
 2. **Find demand** · tool · `seo-research`
-   List searches that show buying intent and the site problems that hold pages back.
+   List searches that show buying intent, questions customers really asked, and problems that hold your pages back. Set a spending limit before using paid search data.
    _offer, baseline results → topic list_
 
 3. **Choose the campaign** · human
-   Pick one topic, one audience and one goal for the month.
-   _topic list → campaign brief_
+   Pick one topic, one audience, one goal and an end date. Write down now which result means repeat, change or stop.
+   _topic list, baseline results → campaign brief_
 
-4. **Draft everything** · agent · `agent-skills`, `writing-assistant`
-   Draft the page, emails and posts from the same brief. Mark every claim that needs proof.
+4. **Draft everything** · agent · `agent-skills`, `local-llm-runtime`, `writing-assistant`
+   Draft the page, emails and posts from the same brief, and clean up the language. Use only claims from the brand rules and show the proof next to each. Never write reviews, customer quotes or results. The agent can't publish or send.
    _campaign brief, brand rules → campaign drafts_
 
-5. **Approve** · human
-   Check facts, claims, tone and links. Remove anything you can't prove.
-   _campaign drafts → approved campaign_
+5. **Check and approve** · human
+   Check the final versions, after the last tool has changed them: facts, prices, links, image rights and AI labels. Remove what you can't prove. Any later change needs a new check.
+   _campaign drafts, brand rules → approved campaign_
 
-6. **Publish** · tool · `cms`, `marketing-automation`, `social-publishing`
-   Publish the page and schedule emails and posts with labelled links.
-   _approved campaign → published campaign_
+6. **Check the mailing list** · human · `marketing-automation`
+   Send only to people who agreed, and keep when and how they did. Leave out everyone who unsubscribed. Send yourself a test and click every link, including unsubscribe.
+   _approved campaign → checked mailing list_
 
-7. **Review results** · human · `web-analytics`
-   Compare with the baseline after two to four weeks. Repeat, change or stop.
-   _published campaign, baseline results → results review_
+7. **Publish** · tool · `cms`, `marketing-automation`, `social-publishing`
+   Publish the page first and test the goal. Then send exactly the approved emails and posts, with links that name the channel. Start with a small part of the list. A person can stop everything in one place.
+   _approved campaign, checked mailing list → published campaign_
+
+8. **Answer people** · human
+   Answer comments and replies, and note common questions. Handle unsubscribe requests within 2 days. Pause the campaign after a mistake, complaints or bad news that makes it look wrong.
+   _published campaign → answered replies, customer questions_
+
+9. **Review results** · human · `web-analytics`
+   On the end date, compare with the baseline and the rule you wrote. A few sales more or less can be chance. Count sales or requests, not views, include your hours, and then repeat, change or stop.
+   _published campaign, baseline results, campaign brief, customer questions → results review_
 
 ## Variants
 
-- **Search only:** Use SEO research, a CMS and analytics. Slowest to work, least to maintain.
-- **Agency:** Keep each client's accounts and data separate, and require client approval in the scheduler.
+- **Start small:** One page, one channel you already use and Umami. No email tool or scheduler.
+- **Search only:** Use SEO research, a website and analytics. Results can take months.
+- **Agency:** Keep each client's accounts and data apart. The client approves the final versions and is named as responsible.
 
 ## Wrapper
 
 **Fit:** none
 
-TryPost already offers MCP and an API; the campaign brief ties the rest together.
+TryPost and OpenSEO already offer MCP, so an agent can use them directly. The campaign brief ties the rest together.
 
 ## Risks
 
-- Bulk AI content can hurt search ranking and trust; publish less and check more
-- Marketing email needs consent and an unsubscribe link in many countries
-- Social networks can restrict automated accounts
-- Claude SEO is made for Claude Code
+- Umami before 3.5.1 has critical holes, one of which let strangers run code on the server. Use 3.5.1 or newer, change the first password (admin / umami), and avoid public share links
+- Use Mautic 7.2.2 or newer, which fixes a critical problem and several serious ones. It holds your contact list, so update it quickly. Mautic names 7.3 as its long-term version
+- Umami sets no cookies, but that alone doesn't settle whether you need consent in the EU. Rules differ by country
+- Marketing email needs consent in many countries. Gmail wants one-click unsubscribe from bulk senders, requests handled within 2 days, and reported spam below 0.1%, never 0.3%
+- USA: made-up reviews and testimonials are banned, including AI-written ones, and fines apply per violation. Other countries have similar rules
+- EU and platforms: some AI images, video and text need a label. See content-research-to-publish
+- An agent connected to TryPost can do everything its account can. Give it a member account whose posts need approval, never an admin account
+- TryPost can copy videos you post elsewhere to your other networks by itself. Leave that off, or they skip the check
+- Many pages made only to rank can lower your place in Google or remove you from it
+- Humanizer says it can add facts that weren't in the draft, so the check comes after it
+- TryPost started in January 2026 and is still small. Keep your texts somewhere else too
 
 ## Related
 
+- [opportunity-scan-and-validation](./opportunity-scan-and-validation.md)
 - [content-research-to-publish](./content-research-to-publish.md)
 - [lead-generation-pipeline](./lead-generation-pipeline.md)
 - [business-reporting](./business-reporting.md)
 
 ## Notes
 
-content-research-to-publish covers making one good article; this covers running and measuring campaigns. TryPost is small and new. Facts checked 2026-12-27; nothing was installed or run.
+content-research-to-publish covers making one good article; this covers running and measuring a campaign. The first version had an approval step, but no check of the mailing list, nobody answering replies and no rule for stopping. SEO research is no longer required, because a small team can start from customer questions. Numbers such as 4 weeks are starting points. Tool facts were checked on 2026-12-28 in each project's own pages, code and security notices; legal and email rules through search results only. Nothing was installed, sent or published.
 

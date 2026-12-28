@@ -361,7 +361,7 @@ projects:
     status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
-    notes: "License: GPL-3.0 or later, commercial use OK (checked 2026-12-27)"
+    notes: "License: GPL-3.0 or later, commercial use OK (checked 2026-12-27). Use 7.2.2 or later, which fixes a critical problem (checked 2026-12-28)"
   - name: TryPost
     repo: trypostit/trypost
     capabilities: [social-publishing]
@@ -381,7 +381,7 @@ projects:
     status: idea
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
-    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-27). Use 3.5.1 or later, which fixes critical problems, and change the first password (checked 2026-12-28)"
   - name: Docmost
     repo: docmost/docmost
     capabilities: [team-wiki]

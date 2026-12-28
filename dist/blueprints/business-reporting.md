@@ -97,6 +97,7 @@ WrenAI already gives agents access through MCP, and the BI tool serves people.
 
 ## Risks
 
+- Use Umami 3.5.1 or newer, which fixes critical problems, and change its first password (admin / umami)
 - AI can write a query that runs but answers the wrong question; keep definitions in one place
 - Give reporting tools read-only access, never write access to live systems
 - A column name can mislead; in Bigcapital, BALANCE is the subtotal before discounts, not the amount owed

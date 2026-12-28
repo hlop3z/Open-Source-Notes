@@ -135,6 +135,7 @@ OpenSEO, changedetection.io and TrendRadar already offer MCP access, so an agent
 
 ## Risks
 
+- Use Umami 3.5.1 or newer, which fixes critical problems, and change its first password (admin / umami)
 - Online talk comes from loud people on a few platforms. Quiet business problems hardly show up
 - Praise isn't demand. People are polite about ideas, so trust what they did and paid
 - Research agents can invent facts or misread a source. A link alone proves nothing until someone opens it

@@ -1925,7 +1925,7 @@
           "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
-          "notes": "License: GPL-3.0 or later, commercial use OK (checked 2026-12-27)",
+          "notes": "License: GPL-3.0 or later, commercial use OK (checked 2026-12-27). Use 7.2.2 or later, which fixes a critical problem (checked 2026-12-28)",
           "url": "https://github.com/mautic/mautic",
           "category": "business"
         },
@@ -1969,7 +1969,7 @@
           "status": "idea",
           "found": "2026-12-27",
           "via": "search: blueprint gaps (one-off)",
-          "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-27). Use 3.5.1 or later, which fixes critical problems, and change the first password (checked 2026-12-28)",
           "url": "https://github.com/umami-software/umami",
           "category": "business"
         },
@@ -6388,6 +6388,7 @@
         "sketch": "WrenAI already gives agents access through MCP, and the BI tool serves people."
       },
       "risks": [
+        "Use Umami 3.5.1 or newer, which fixes critical problems, and change its first password (admin / umami)",
         "AI can write a query that runs but answers the wrong question; keep definitions in one place",
         "Give reporting tools read-only access, never write access to live systems",
         "A column name can mislead; in Bigcapital, BALANCE is the subtotal before discounts, not the amount owed",
@@ -6708,6 +6709,7 @@
         "sketch": "An agent with these tools and a folder per article covers it. Nothing should publish without a person."
       },
       "risks": [
+        "Use Umami 3.5.1 or newer, which fixes critical problems, and change its first password (admin / umami)",
         "Models invent facts, quotes and links. A checked source is the only protection",
         "Humanizer says it can add facts that weren't in the draft, so the fact check comes after it",
         "EU: since 2026-08-02, AI-written text on matters of public interest must be labelled, unless a person really reviewed it and someone takes editorial responsibility. Draft EU guidance reportedly says a grammar check or quick sign-off isn't enough. Deepfakes must be labelled too (AI Act article 50). Not legal advice",
@@ -7613,9 +7615,9 @@
         "commercial",
         "internal"
       ],
-      "status": "draft",
-      "summary": "Run steady marketing from one plan: find search demand, prepare pages, emails and social posts, get approval, publish, and use real results to choose what to do next.\n",
-      "when_to_use": "Small teams with a clear offer that need regular marketing. Not for a product nobody has bought yet; talk to customers first.\n",
+      "status": "reviewed",
+      "summary": "Run one small marketing campaign at a time: measure first, choose a topic people look for, prepare a page, emails and posts, have a person approve the final versions, publish, answer people, and decide from real results what to do next.\n",
+      "when_to_use": "Small teams with an offer that people already buy and time to answer replies. Not for a product nobody has bought yet; use opportunity-scan-and-validation first. Not for writing to people who never signed up.\n",
       "parameters": [
         {
           "name": "offer",
@@ -7623,7 +7625,7 @@
         },
         {
           "name": "channels",
-          "description": "Two or three to start, such as search, email and one social network."
+          "description": "Suggested start is one page and one channel you already use. Add another only when the first one works."
         },
         {
           "name": "conversion_goal",
@@ -7631,7 +7633,11 @@
         },
         {
           "name": "brand_rules",
-          "description": "Tone, claims you can prove and words to avoid."
+          "description": "Tone, words to avoid, and a list of claims with the proof for each."
+        },
+        {
+          "name": "limits",
+          "description": "Most money and hours per month, and what result would make you stop."
         }
       ],
       "inputs": [
@@ -7640,17 +7646,33 @@
       ],
       "outputs": [
         "published campaign",
+        "answered replies",
         "results review"
       ],
       "roles": [
         {
-          "role": "seo-research",
-          "why": "Finds what people search for and what is wrong with the site.",
+          "role": "web-analytics",
+          "why": "Shows which channel led to the goal.",
           "candidates": [
-            "every-app/open-seo",
-            "AgriciDaniel/claude-seo"
+            "umami-software/umami"
           ],
           "required": true
+        },
+        {
+          "role": "cms",
+          "why": "Publishes the page. Any website you can already edit works too.",
+          "candidates": [
+            "TryGhost/Ghost",
+            "strapi/strapi"
+          ]
+        },
+        {
+          "role": "seo-research",
+          "why": "Finds what people search for and what is wrong with the site. Claude SEO needs Claude Code; OpenSEO needs paid search data.",
+          "candidates": [
+            "AgriciDaniel/claude-seo",
+            "every-app/open-seo"
+          ]
         },
         {
           "role": "agent-skills",
@@ -7660,24 +7682,23 @@
           ]
         },
         {
-          "role": "writing-assistant",
-          "why": "Cleans up drafts before review.",
+          "role": "local-llm-runtime",
+          "why": "Drafts on your own computer at no cost per text.",
           "candidates": [
-            "blader/humanizer",
-            "automattic/harper"
+            "ollama/ollama"
           ]
         },
         {
-          "role": "cms",
-          "why": "Publishes pages and articles.",
+          "role": "writing-assistant",
+          "why": "Cleans up drafts before the check. Both work in English only.",
           "candidates": [
-            "TryGhost/Ghost",
-            "strapi/strapi"
+            "automattic/harper",
+            "blader/humanizer"
           ]
         },
         {
           "role": "marketing-automation",
-          "why": "Sends email sequences to people who agreed to receive them.",
+          "why": "Sends email series to people who signed up. For a simple newsletter, Ghost is enough.",
           "candidates": [
             "mautic/mautic"
           ]
@@ -7688,14 +7709,6 @@
           "candidates": [
             "trypostit/trypost"
           ]
-        },
-        {
-          "role": "web-analytics",
-          "why": "Shows which channel led to the goal.",
-          "candidates": [
-            "umami-software/umami"
-          ],
-          "required": true
         }
       ],
       "steps": [
@@ -7706,7 +7719,7 @@
           "roles": [
             "web-analytics"
           ],
-          "does": "Track the one goal and label links by channel before publishing anything.",
+          "does": "Track the one goal, test it yourself, and write down the last 4 weeks as a baseline. Also ask new customers how they found you, because tools miss a lot.\n",
           "in": [
             "offer"
           ],
@@ -7721,7 +7734,7 @@
           "roles": [
             "seo-research"
           ],
-          "does": "List searches that show buying intent and the site problems that hold pages back.",
+          "does": "List searches that show buying intent, questions customers really asked, and problems that hold your pages back. Set a spending limit before using paid search data.\n",
           "in": [
             "offer",
             "baseline results"
@@ -7734,9 +7747,10 @@
           "id": "plan",
           "name": "Choose the campaign",
           "executor": "human",
-          "does": "Pick one topic, one audience and one goal for the month.",
+          "does": "Pick one topic, one audience, one goal and an end date. Write down now which result means repeat, change or stop.\n",
           "in": [
-            "topic list"
+            "topic list",
+            "baseline results"
           ],
           "out": [
             "campaign brief"
@@ -7748,9 +7762,10 @@
           "executor": "agent",
           "roles": [
             "agent-skills",
+            "local-llm-runtime",
             "writing-assistant"
           ],
-          "does": "Draft the page, emails and posts from the same brief. Mark every claim that needs proof.",
+          "does": "Draft the page, emails and posts from the same brief, and clean up the language. Use only claims from the brand rules and show the proof next to each. Never write reviews, customer quotes or results. The agent can't publish or send.\n",
           "in": [
             "campaign brief",
             "brand rules"
@@ -7761,14 +7776,30 @@
         },
         {
           "id": "approve",
-          "name": "Approve",
+          "name": "Check and approve",
           "executor": "human",
-          "does": "Check facts, claims, tone and links. Remove anything you can't prove.",
+          "does": "Check the final versions, after the last tool has changed them: facts, prices, links, image rights and AI labels. Remove what you can't prove. Any later change needs a new check.\n",
           "in": [
-            "campaign drafts"
+            "campaign drafts",
+            "brand rules"
           ],
           "out": [
             "approved campaign"
+          ]
+        },
+        {
+          "id": "consent",
+          "name": "Check the mailing list",
+          "executor": "human",
+          "roles": [
+            "marketing-automation"
+          ],
+          "does": "Send only to people who agreed, and keep when and how they did. Leave out everyone who unsubscribed. Send yourself a test and click every link, including unsubscribe.\n",
+          "in": [
+            "approved campaign"
+          ],
+          "out": [
+            "checked mailing list"
           ]
         },
         {
@@ -7780,12 +7811,26 @@
             "marketing-automation",
             "social-publishing"
           ],
-          "does": "Publish the page and schedule emails and posts with labelled links.",
+          "does": "Publish the page first and test the goal. Then send exactly the approved emails and posts, with links that name the channel. Start with a small part of the list. A person can stop everything in one place.\n",
           "in": [
-            "approved campaign"
+            "approved campaign",
+            "checked mailing list"
           ],
           "out": [
             "published campaign"
+          ]
+        },
+        {
+          "id": "respond",
+          "name": "Answer people",
+          "executor": "human",
+          "does": "Answer comments and replies, and note common questions. Handle unsubscribe requests within 2 days. Pause the campaign after a mistake, complaints or bad news that makes it look wrong.\n",
+          "in": [
+            "published campaign"
+          ],
+          "out": [
+            "answered replies",
+            "customer questions"
           ]
         },
         {
@@ -7795,10 +7840,12 @@
           "roles": [
             "web-analytics"
           ],
-          "does": "Compare with the baseline after two to four weeks. Repeat, change or stop.",
+          "does": "On the end date, compare with the baseline and the rule you wrote. A few sales more or less can be chance. Count sales or requests, not views, include your hours, and then repeat, change or stop.\n",
           "in": [
             "published campaign",
-            "baseline results"
+            "baseline results",
+            "campaign brief",
+            "customer questions"
           ],
           "out": [
             "results review"
@@ -7807,30 +7854,42 @@
       ],
       "variants": [
         {
+          "name": "Start small",
+          "changes": "One page, one channel you already use and Umami. No email tool or scheduler."
+        },
+        {
           "name": "Search only",
-          "changes": "Use SEO research, a CMS and analytics. Slowest to work, least to maintain."
+          "changes": "Use SEO research, a website and analytics. Results can take months."
         },
         {
           "name": "Agency",
-          "changes": "Keep each client's accounts and data separate, and require client approval in the scheduler."
+          "changes": "Keep each client's accounts and data apart. The client approves the final versions and is named as responsible."
         }
       ],
       "wrapper": {
         "fit": "none",
-        "sketch": "TryPost already offers MCP and an API; the campaign brief ties the rest together."
+        "sketch": "TryPost and OpenSEO already offer MCP, so an agent can use them directly. The campaign brief ties the rest together."
       },
       "risks": [
-        "Bulk AI content can hurt search ranking and trust; publish less and check more",
-        "Marketing email needs consent and an unsubscribe link in many countries",
-        "Social networks can restrict automated accounts",
-        "Claude SEO is made for Claude Code"
+        "Umami before 3.5.1 has critical holes, one of which let strangers run code on the server. Use 3.5.1 or newer, change the first password (admin / umami), and avoid public share links",
+        "Use Mautic 7.2.2 or newer, which fixes a critical problem and several serious ones. It holds your contact list, so update it quickly. Mautic names 7.3 as its long-term version",
+        "Umami sets no cookies, but that alone doesn't settle whether you need consent in the EU. Rules differ by country",
+        "Marketing email needs consent in many countries. Gmail wants one-click unsubscribe from bulk senders, requests handled within 2 days, and reported spam below 0.1%, never 0.3%",
+        "USA: made-up reviews and testimonials are banned, including AI-written ones, and fines apply per violation. Other countries have similar rules",
+        "EU and platforms: some AI images, video and text need a label. See content-research-to-publish",
+        "An agent connected to TryPost can do everything its account can. Give it a member account whose posts need approval, never an admin account",
+        "TryPost can copy videos you post elsewhere to your other networks by itself. Leave that off, or they skip the check",
+        "Many pages made only to rank can lower your place in Google or remove you from it",
+        "Humanizer says it can add facts that weren't in the draft, so the check comes after it",
+        "TryPost started in January 2026 and is still small. Keep your texts somewhere else too"
       ],
       "related": [
+        "opportunity-scan-and-validation",
         "content-research-to-publish",
         "lead-generation-pipeline",
         "business-reporting"
       ],
-      "notes": "content-research-to-publish covers making one good article; this covers running and measuring campaigns. TryPost is small and new. Facts checked 2026-12-27; nothing was installed or run.\n",
+      "notes": "content-research-to-publish covers making one good article; this covers running and measuring a campaign. The first version had an approval step, but no check of the mailing list, nobody answering replies and no rule for stopping. SEO research is no longer required, because a small team can start from customer questions. Numbers such as 4 weeks are starting points. Tool facts were checked on 2026-12-28 in each project's own pages, code and security notices; legal and email rules through search results only. Nothing was installed, sent or published.\n",
       "id": "marketing-engine"
     },
     {
@@ -8370,6 +8429,7 @@
         "sketch": "OpenSEO, changedetection.io and TrendRadar already offer MCP access, so an agent can use them directly."
       },
       "risks": [
+        "Use Umami 3.5.1 or newer, which fixes critical problems, and change its first password (admin / umami)",
         "Online talk comes from loud people on a few platforms. Quiet business problems hardly show up",
         "Praise isn't demand. People are polite about ideas, so trust what they did and paid",
         "Research agents can invent facts or misread a source. A link alone proves nothing until someone opens it",
