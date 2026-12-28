@@ -6894,7 +6894,7 @@
         "commercial",
         "internal"
       ],
-      "status": "reviewed",
+      "status": "tried",
       "summary": "Find companies that match an ideal customer profile, collect facts from their public pages, score the fit with a local model, keep the good ones in a CRM, and draft short emails that a person checks and sends. Countries where cold email needs consent are left out from the start.\n",
       "when_to_use": "B2B offers for identifiable companies with a public website, in countries where you may email them without asking first. Not for consumers, bought lists or bulk mail. In Germany, for example, email advertising needs prior consent even between businesses. Ask a lawyer about each country you target.\n",
       "parameters": [
@@ -7171,6 +7171,8 @@
         "Firecrawl fixed a critical problem in 2.11.31 that let a website run code on your server. Its GitHub release page still shows the older 2.11.0, so choose tag 2.11.32 or newer. Keep Crawl4AI at 0.9.7 or later",
         "LiteLLM fixed critical problems in 1.108.33 and n8n fixed serious ones in 3.7.5, both in December 2026. Keep them, and the CRM, off the public internet",
         "Text on a company's website can try to instruct the model. The scoring and drafting steps shouldn't be able to send, delete or read other records",
+        "Scrapy goes ahead when robots.txt can't be read, and by default follows a site that forwards to another company. The stack changes both",
+        "Deleting a lead in Twenty's own screens only moves it to a trash bin, where the data stays for a while. Its built-in opt-out list can't be filled through the API",
         "A wrong personal detail is worse than none. The model can invent facts",
         "Unwanted email can get your main domain blocked. Set up SPF, DKIM and DMARC, and keep Gmail's reported spam rate below 0.3%",
         "n8n is free inside your own business, but you can't offer it to clients as a service. Crawl4AI's license file asks for a visible credit in public uses"
@@ -7180,7 +7182,7 @@
         "content-research-to-publish",
         "quote-to-cash"
       ],
-      "notes": "Scrapy is listed first because new projects follow robots.txt and it doesn't need a server. Scoring suits a local model, because the guide is narrow and can be tested. The person who checks and sends is deliberate; don't automate that step. LinkedIn and phone calls have their own rules and aren't covered. Legal points come from the German and US laws, the GDPR text, and UK, US and Canadian regulators' pages, some seen only through search results. Tool facts come from each project's own pages. Nothing was installed, collected or sent.\n",
+      "notes": "Scrapy is listed first because new projects follow robots.txt and it doesn't need a server. Scoring suits a local model, because the guide is narrow and can be tested. The person who checks and sends is deliberate; don't automate that step. LinkedIn and phone calls have their own rules and aren't covered. Legal points come from the German and US laws, the GDPR text, and UK, US and Canadian regulators' pages, some seen only through search results. Tool facts come from each project's own pages. Scrapy, Ollama with gpt-oss:20b and Twenty were tried on 2026-12-28 on one computer, only with made-up websites; the setup is in stacks/lead-generation-pipeline. It obeyed every robots.txt and every opt-out, made the same decision as a person on 27 of 27 companies, and none of 5 websites could trick the model. But 2 of 10 drafts said something false about the offer, so read each one. Nobody was contacted, no real website was read, and the follow-up, sending and replies weren't tried.\n",
       "id": "lead-generation-pipeline"
     },
     {

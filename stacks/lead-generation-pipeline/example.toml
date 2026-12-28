@@ -1,0 +1,27 @@
+# What you sell and the rules for your leads. setup.py copies this to leads/leads.toml.
+
+# Countries where you checked that you may email companies without asking first.
+# Two-letter codes. Companies anywhere else are dropped. This is your decision, not legal advice.
+countries = ["GB", "US"]
+
+max_companies = 20      # per run; as many as you can check properly
+pages_per_site = 4
+seconds_between = 3     # between two pages of the same site
+min_score = 4           # lower scores don't reach the CRM
+months_to_keep = 6      # then "tidy" deletes leads that never replied
+
+# How your crawler introduces itself. Give a page or address where a site owner can reach you.
+user_agent = "ExampleLeads/1.0 (+https://www.example.com/crawler)"
+
+[offer]
+what = "Order Desk, a page where customers of a bakery pre-order bread and cakes and pay on collection"
+helps_with = "fewer phone calls in the morning, and no forgotten orders"
+sender = "Sam Example"
+company = "Example Ltd"
+postal_address = "1 Example Street, London, EX1 1EX, United Kingdom"
+privacy_page = "https://www.example.com/privacy"
+
+# Pages that list companies. Read each site's terms first.
+[[sources]]
+url = "https://www.example.com/directory"
+country = "GB"

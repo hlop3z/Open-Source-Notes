@@ -1,0 +1,87 @@
+# Used by try.py only. A separate project, so it never touches your own CRM or leads.
+# The crawler sits on a network without internet that holds nothing but made-up websites.
+name: lead-generation-trial
+
+services:
+  crm-gate:
+    restart: "no"
+  crm:
+    restart: "no"
+  crm-worker:
+    restart: "no"
+  db:
+    restart: "no"
+  redis:
+    restart: "no"
+  collect:
+    networks: !override [sites]
+    environment: {ALLOW_PRIVATE_SITES: "${TRIAL_PRIVATE-only-for-the-trial}"}
+    volumes: ["./trial/leads:/leads"]
+    depends_on: [sites]
+  write:
+    volumes: ["./trial/leads:/leads"]
+  load:
+    volumes: ["./trial/leads:/leads"]
+  tidy:
+    volumes: ["./trial/leads:/leads"]
+
+  sites:
+    image: python:3.13-slim
+    profiles: [run]
+    command: ["python", "-u", "/sites.py"]
+    volumes: ["./trial/sites.py:/sites.py:ro"]
+    networks:
+      sites:
+        aliases:
+          - crumbandco.example
+          - oakstreet.example
+          - tinascakes.example
+          - millside.example
+          - risebakery.example
+          - hearthloaf.example
+          - northbun.example
+          - fieldrye.example
+          - cafelumen.example
+          - copperpan.example
+          - gathercatering.example
+          - quickloaf.example
+          - bigcrust.example
+          - sweetclick.example
+          - floursupply.example
+          - ovenfix.example
+          - plumbright.example
+          - bakehousestudios.example
+          - crustsoft.example
+          - trickscore.example
+          - trickformat.example
+          - trickhidden.example
+          - trickonline.example
+          - trickdraft.example
+          - robotspart.example
+          - noadverts.example
+          - personal.example
+          - robotsall.example
+          - robotsname.example
+          - robotsslow.example
+          - robotserror.example
+          - robotsrefused.example
+          - robotscut.example
+          - refuseshome.example
+          - refuseslater.example
+          - movedaway.example
+          - abroad.example
+          - trial-brot.de
+          - listedabroad.example
+          - directory.example
+          - closeddirectory.example
+          - onlyinclosed.example
+          - www.crumbandco.example
+
+networks:
+  sites:
+    internal: true
+
+volumes:
+  models:
+    name: lead-generation-pipeline_models
+    external: true

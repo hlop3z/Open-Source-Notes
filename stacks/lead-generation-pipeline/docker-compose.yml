@@ -1,0 +1,169 @@
+# Find companies, score them, and put drafts in a CRM for a person to check.
+# Part of the lead-generation-pipeline blueprint. See README.md. Nothing here can send email.
+name: lead-generation-pipeline
+
+services:
+  # The CRM: http://localhost:8270. This door lets you in, but gives the CRM no way out.
+  crm-gate:
+    image: caddy:2.11.9-alpine
+    restart: unless-stopped
+    ports: ["127.0.0.1:${CRM_PORT:-8270}:3000"]
+    networks: [crm, door]
+    mem_limit: 128m
+    command: ["caddy", "reverse-proxy", "--from", ":3000", "--to", "crm:3000"]
+    depends_on:
+      crm: {condition: service_healthy}
+
+  crm:
+    image: &twenty twentycrm/twenty:v2.75.3
+    restart: unless-stopped
+    networks: [crm]
+    mem_limit: 2g
+    environment: &twenty-settings
+      NODE_PORT: 3000
+      SERVER_URL: http://localhost:${CRM_PORT:-8270}
+      PG_DATABASE_URL: postgres://twenty:${DB_PASSWORD:?run "uv run setup.py" first}@db:5432/twenty
+      REDIS_URL: redis://redis:6379
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY:?run "uv run setup.py" first}
+      STORAGE_TYPE: local
+      TELEMETRY_ENABLED: "false"
+      # Would show your leads' websites to an outside logo service.
+      ALLOW_REQUESTS_TO_TWENTY_ICONS: "false"
+      # Writes system emails to the log instead of sending them.
+      EMAIL_DRIVER: LOGGER
+    volumes: ["crm-files:/app/packages/twenty-server/.local-storage"]
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://localhost:3000/healthz"]
+      interval: 5s
+      retries: 60
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+
+  crm-worker:
+    image: *twenty
+    restart: unless-stopped
+    networks: [crm]
+    mem_limit: 1500m
+    command: ["yarn", "worker:prod"]
+    environment:
+      <<: *twenty-settings
+      DISABLE_DB_MIGRATIONS: "true"
+      DISABLE_CRON_JOBS_REGISTRATION: "true"
+    volumes: ["crm-files:/app/packages/twenty-server/.local-storage"]
+    depends_on:
+      crm: {condition: service_healthy}
+
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    networks: [crm]
+    environment:
+      POSTGRES_DB: twenty
+      POSTGRES_USER: twenty
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes: ["db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U twenty -h localhost"]
+      interval: 5s
+      retries: 20
+
+  redis:
+    image: redis:8
+    restart: unless-stopped
+    networks: [crm]
+    command: ["--maxmemory-policy", "noeviction"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 20
+
+  # Scores companies and writes drafts.
+  model:
+    image: &ollama ollama/ollama:0.40.26
+    profiles: [run]
+    networks: [models]
+    mem_limit: 6g
+    environment: &ollama-settings
+      OLLAMA_NO_CLOUD: "1"
+      OLLAMA_CONTEXT_LENGTH: "16384"
+      OLLAMA_NUM_PARALLEL: "1"
+    volumes: ["models:/root/.ollama"]
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 3s
+      retries: 40
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+
+  # --- The steps. Each one reaches only what it needs. ---
+  # Reads websites. Has no CRM key and can't reach the CRM or the model.
+  collect: &step
+    build: .
+    profiles: [run]
+    networks: [web]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 1g
+    tmpfs: ["/tmp"]
+    environment: {HOME: /tmp}
+    volumes: ["./leads:/leads"]
+    command: ["collect"]
+
+  # Shows website text to the model. Has no internet and no CRM key.
+  write:
+    <<: *step
+    networks: [models]
+    environment: {HOME: /tmp, MODEL: "${MODEL:?set MODEL in .env}"}
+    command: ["write"]
+    depends_on:
+      model: {condition: service_healthy}
+
+  # Moves leads into the CRM. Has no internet and never talks to the model.
+  load: &crm-step
+    <<: *step
+    networks: [crm]
+    environment: {HOME: /tmp, CRM_KEY: "${CRM_KEY:-}"}
+    command: ["load"]
+    depends_on:
+      crm: {condition: service_healthy}
+
+  # Deletes people who said no, and old leads.
+  tidy:
+    <<: *crm-step
+    command: ["tidy"]
+
+  # Run once: adds the lead fields and the do-not-contact list to the CRM.
+  prepare-crm:
+    <<: *crm-step
+    command: ["prepare-crm"]
+
+  # Run once: docker compose run --rm download-model
+  download-model:
+    image: *ollama
+    profiles: [download]
+    networks: [web]
+    environment: *ollama-settings
+    volumes: ["models:/root/.ollama"]
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        ollama serve >/dev/null 2>&1 &
+        until ollama list >/dev/null 2>&1; do sleep 1; done
+        ollama pull ${MODEL}
+
+networks:
+  web:
+  door:  # apart from "web", so the crawler can't reach the CRM
+  crm:
+    internal: true
+  models:
+    internal: true
+
+volumes:
+  db:
+  crm-files:
+  models:
