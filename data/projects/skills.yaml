@@ -157,6 +157,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: MIT, commercial use OK. Recommends some paying partners' tools, and says so (checked 2026-12-28)"
   - name: Academic Research Skills
     repo: Imbad0202/academic-research-skills
     limits: {commercial: "non-commercial license", internal: "non-commercial license"}

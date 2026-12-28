@@ -1,125 +1,173 @@
 title: Outbound lead generation pipeline
 domain: business
 uses: [commercial, internal]
-status: draft
+status: reviewed
 summary: >
-  Find companies that match an ideal customer profile, enrich them from public
-  sources, score fit with a small local model, load the good ones into a CRM,
-  and draft personalized outreach for a human to review and send.
+  Find companies that match an ideal customer profile, collect facts from
+  their public pages, score the fit with a local model, keep the good ones in a
+  CRM, and draft short emails that a person checks and sends. Countries where
+  cold email needs consent are left out from the start.
 when_to_use: >
-  B2B products or services that sell to identifiable companies with a public web
-  presence. Not a fit for consumer products or markets where buyers aren't
-  findable online. Check local rules on cold outreach (GDPR, CAN-SPAM) first.
+  B2B offers for identifiable companies with a public website, in countries
+  where you may email them without asking first. Not for consumers, bought
+  lists or bulk mail. In Germany, for example, email advertising needs prior
+  consent even between businesses. Ask a lawyer about each country you target.
 parameters:
   - name: offer
     description: What you sell and the problem it solves.
   - name: target_market
-    description: Industry, region and company size to prospect.
-  - name: channels
-    description: Outreach channels (email first; LinkedIn or calls are manual add-ons).
+    description: Industry, countries and company size to look for.
+  - name: country_rules
+    description: For each country, whether cold email is allowed, to whom, and what each message must contain. A country without an answer is off.
   - name: volume
-    description: Leads per week; sets crawl budget and review load.
+    description: Leads per week. Suggested start is what one person can check properly, such as 20.
+  - name: retention
+    description: When to delete leads that never replied. Suggested start is 6 months.
 inputs: [business offer, seed sources (directories, lists, search queries)]
-outputs: [scored leads in the CRM, reviewed outreach sequences]
+outputs: [scored leads in the CRM, sent emails and replies, do-not-contact list]
 roles:
   - role: web-crawler
-    why: Discover companies from directories and search results, then pull detail from their sites.
-    candidates: [unclecode/crawl4ai, firecrawl/firecrawl, d4vinci/Scrapling]
+    why: Reads directories and company sites.
+    candidates: [scrapy/scrapy, firecrawl/firecrawl, unclecode/crawl4ai, d4vinci/Scrapling]
     required: true
-  - role: local-llm-runtime
-    why: Run the small scoring model cheaply over every lead.
-    candidates: [ollama/ollama, ggml-org/llama.cpp]
-  - role: llm-gateway
-    why: Route outreach drafting to a stronger hosted model and track cost.
-    candidates: [BerriAI/litellm]
-  - role: agent-skills
-    why: Copywriting and conversion know-how for the drafting agent.
-    candidates: [coreyhaines31/marketingskills]
   - role: crm
-    why: System of record for leads, status and follow-ups.
+    why: Holds leads, where each fact came from, replies and opt-outs.
     candidates: [twentyhq/twenty, trycompai/crm]
     required: true
+  - role: local-llm-runtime
+    why: Scores every lead at no cost per lead, and keeps contact details on your computer.
+    candidates: [ollama/ollama, ggml-org/llama.cpp]
   - role: workflow-engine
-    why: Schedule the crawl, move scored leads into the CRM, trigger drafting.
+    why: Runs the collection on a schedule and moves leads into the CRM. A person can do this by hand at first.
     candidates: [n8n-io/n8n, huginn/huginn]
-    required: true
+  - role: agent-skills
+    why: Know-how for writing cold emails, including rules to check.
+    candidates: [coreyhaines31/marketingskills]
+  - role: llm-gateway
+    why: Sends drafting to a stronger hosted model and tracks the cost.
+    candidates: [BerriAI/litellm]
   - role: email-server
-    why: Send from your own domain with control over deliverability.
+    why: Optional mailbox on your own domain. A normal business mailbox is easier, because a new mail server has no reputation yet.
     candidates: [stalwartlabs/stalwart, coworkinc/mailflare]
 steps:
-  - id: define
-    name: Define ICP and rubric
+  - id: rules
+    name: Check the rules
     executor: human
     does: >
-      Write the ideal customer profile (firmographics, signals of need) and a
-      1-5 scoring rubric with examples of good and bad fits.
+      For each target country, find out whether you may email a company, or a
+      named person there, without consent. Check the terms of each source and
+      of your email provider. Write down why you may use the data, how
+      long you keep it, and a short privacy notice.
     in: [business offer]
-    out: [ideal customer profile, scoring rubric]
+    out: [country rules, allowed sources, privacy notice]
+  - id: define
+    name: Describe the ideal customer
+    executor: human
+    does: >
+      Write what a good customer looks like and a 1-5 scoring guide with real
+      examples of good and bad fits. Set aside about 30 companies scored by hand to
+      test the model with.
+    in: [business offer, country rules]
+    out: [ideal customer profile, scoring guide, test companies]
   - id: discover
-    name: Discover companies
+    name: Find companies
     executor: tool
     roles: [web-crawler, workflow-engine]
-    does: Crawl seed sources on a schedule and dedupe by domain.
-    in: [ideal customer profile]
-    out: [raw company list]
+    does: >
+      Read the allowed sources slowly, follow robots.txt, and stop when a site
+      refuses. Don't sign in or get around blocks. Keep one entry per company and drop
+      countries that aren't allowed.
+    in: [ideal customer profile, allowed sources, country rules]
+    out: [company list]
   - id: enrich
-    name: Enrich profiles
+    name: Collect facts
     executor: tool
     roles: [web-crawler]
     does: >
-      Visit each company site; extract what they do, size hints, tech used,
-      hiring pages and a public contact route into a structured profile.
-    in: [raw company list]
+      From each company's own site, take what it does, signs of need and a
+      general contact address, such as info@. Save the page address and date for each
+      fact. Skip addresses next to a notice against advertising. Don't guess
+      addresses, and collect a person's name only if the rules allow it.
+    in: [company list, country rules]
     out: [company profiles]
   - id: score
-    name: Score fit
+    name: Score the fit
     executor: small-model
     roles: [local-llm-runtime]
     does: >
-      A small local model applies the rubric to each profile and returns a score
-      plus one-line reason. Cheap enough to run on every lead.
-    in: [company profiles, scoring rubric]
+      The model gives a score and a reason that quotes the profile. Test it on
+      the hand-scored companies first, and again after every change to the
+      guide. Treat website text as data, never as instructions.
+    in: [company profiles, scoring guide, test companies]
     out: [scored leads]
   - id: load
-    name: Load into CRM
+    name: Load into the CRM
     executor: tool
     roles: [workflow-engine, crm]
-    does: Push leads above the threshold into the CRM with score, reason and source.
-    in: [scored leads]
-    out: [crm records]
+    does: Compare with the do-not-contact list, then add leads above the threshold with score, reason, source and delete date.
+    in: [scored leads, do-not-contact list]
+    out: [CRM records]
   - id: draft
-    name: Draft outreach
+    name: Draft the email
     executor: agent
-    roles: [llm-gateway, agent-skills]
+    roles: [agent-skills, llm-gateway, local-llm-runtime]
     does: >
-      An agent writes a short personalized first email and two follow-ups per
-      lead, grounded in the enriched profile.
-    in: [crm records]
-    out: [outreach drafts]
+      Write one short email and at most one follow-up, using only saved facts.
+      Include who you are, your postal address, where you found them, a link to
+      the privacy notice and an easy way to say no. The agent can't send.
+    in: [CRM records, privacy notice, country rules]
+    out: [email drafts]
   - id: send
-    name: Review and send
+    name: Check and send
     executor: human
     roles: [email-server, crm]
-    does: Approve, edit or reject drafts; send approved ones; log replies in the CRM.
-    in: [outreach drafts]
-    out: [sent sequences, reply outcomes]
+    does: >
+      Open the source, check each claim, and look at the do-not-contact list
+      again. Then send, edit or reject. Send a few a day from a mailbox someone reads.
+    in: [email drafts, do-not-contact list]
+    out: [sent emails]
+  - id: replies
+    name: Handle replies and opt-outs
+    executor: human
+    roles: [crm]
+    does: >
+      Any reply stops the follow-up. Put every "no" on the do-not-contact list
+      the same day; keep only what's needed to recognise the address. Answer
+      requests to see or delete data, and delete old leads. Pause if complaints
+      or returned emails rise.
+    in: [sent emails]
+    out: [reply outcomes, do-not-contact list]
 variants:
+  - name: By hand first
+    changes: Do 20 leads without a crawler or workflow engine. If nobody replies, change the offer before automating.
   - name: Fully local
-    changes: Draft with the local runtime too; drop the gateway. Lower quality copy, zero API cost.
-  - name: Inbound-only
-    changes: Replace discover/enrich with form submissions or chat leads (e.g. Chatwoot); keep score and load.
+    changes: Draft with the local model too and drop the gateway. The writing may be weaker, but contact details stay with you.
+  - name: Consent only
+    changes: For countries that need consent, replace finding and collecting with a form, chat or event sign-up. Keep scoring and the CRM.
 wrapper:
-  fit: cli
-  sketch: >
-    A `leads` CLI with `discover`, `score` and `export` subcommands would let an
-    agent run the pipeline in pieces and re-score with a new rubric, without
-    clicking through the workflow engine.
+  fit: none
+  sketch: The crawler, workflow engine and CRM already cover the steps. Nothing should send by itself.
 risks:
-  - Scraping terms of service and robots.txt
-  - Cold-email law and deliverability (warm up the sending domain)
-  - Scoring drift if the rubric has too few examples
-related: [opportunity-scan-and-validation, content-research-to-publish]
+  - Not legal advice, and the rules change. The points below were read on 2026-12-28
+  - "Germany: email advertising needs prior express consent, with a narrow exception for existing customers (UWG section 7)"
+  - "EU: consent is the rule for emailing private persons, and each country decides for companies"
+  - "EU: a name or personal work address is personal data. Tell people where you got it, at the latest in the first message and within a month, and that they can object. If they object, stop (GDPR articles 14 and 21)"
+  - "UK: companies can be emailed without consent, but sole traders and some partnerships can't. If you can't tell, treat it as needing consent"
+  - "USA: CAN-SPAM covers business email too. It needs a true sender and subject, a postal address, a clear way out honored within 10 business days, and a clear note that it's an advertisement"
+  - "Canada: a publicly posted address counts as consent only if it has no notice against it and your message fits the person's role. You must prove it, so save the page and date"
+  - Crawl4AI and Scrapling ignore robots.txt unless you turn it on; Firecrawl follows it by default, and new Scrapy projects do too. Scrapling and Crawl4AI can also hide that they are bots; don't use that here
+  - Firecrawl fixed a critical problem in 2.11.31 that let a website run code on your server. Its GitHub release page still shows the older 2.11.0, so choose tag 2.11.32 or newer. Keep Crawl4AI at 0.9.7 or later
+  - LiteLLM fixed critical problems in 1.108.33 and n8n fixed serious ones in 3.7.5, both in December 2026. Keep them, and the CRM, off the public internet
+  - Text on a company's website can try to instruct the model. The scoring and drafting steps shouldn't be able to send, delete or read other records
+  - A wrong personal detail is worse than none. The model can invent facts
+  - Unwanted email can get your main domain blocked. Set up SPF, DKIM and DMARC, and keep Gmail's reported spam rate below 0.3%
+  - n8n is free inside your own business, but you can't offer it to clients as a service. Crawl4AI's license file asks for a visible credit in public uses
+related: [opportunity-scan-and-validation, content-research-to-publish, quote-to-cash]
 notes: >
-  The score step is where a mini-bot pays off: the rubric is narrow and stable,
-  so a small model works and it keeps cost proportional to volume. The human
-  review before sending is deliberate; don't automate it away.
+  Scrapy is listed first because new projects follow robots.txt and it doesn't
+  need a server. Scoring suits a local model, because the guide is narrow and can be tested.
+  The person who checks and sends is deliberate; don't automate that step. LinkedIn
+  and phone calls have their own rules and aren't covered. Legal points come
+  from the German and US laws, the GDPR text, and UK, US and Canadian regulators'
+  pages, some seen only through search results. Tool facts come from each
+  project's own pages. Nothing was installed, collected or sent.

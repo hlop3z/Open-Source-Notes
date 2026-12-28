@@ -89,7 +89,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: "License: MIT, commercial use OK, except litellm/enterprise/ (separate license) (checked 2026-12-26)"
+    notes: "License: MIT, commercial use OK, except litellm/enterprise/ (separate license) (checked 2026-12-26). Critical problems were fixed in 1.108.33 (December 2026)"
   - name: New API
     repo: QuantumNous/new-api
     capabilities: [llm-gateway]

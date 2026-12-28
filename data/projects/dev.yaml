@@ -7,6 +7,7 @@ projects:
     repo: d4vinci/Scrapling
     capabilities: [web-crawler]
     purpose: Web crawling
+    notes: "License: BSD-3-Clause, commercial use OK. Ignores robots.txt unless you turn on robots_txt_obey (checked 2026-12-28)"
   - name: PaddleOCR
     repo: PaddlePaddle/PaddleOCR
     capabilities: [ocr]
@@ -55,6 +56,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source. Client libraries are MIT. Use 2.11.32 or later, which fixes a critical problem; the GitHub release page shows an older one (checked 2026-12-28)"
   - name: MarkItDown
     repo: microsoft/markitdown
     capabilities: [document-parser]
@@ -106,6 +108,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
+    notes: "License: Apache-2.0 plus a required credit to Crawl4AI in public uses; commercial use OK. Ignores robots.txt unless you turn on check_robots_txt. Use 0.9.7 or later (checked 2026-12-28)"
   - name: Scrapy
     repo: scrapy/scrapy
     capabilities: [web-crawler]
@@ -114,7 +117,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: "License: BSD-3-Clause, commercial use OK (checked 2026-12-27)"
+    notes: "License: BSD-3-Clause, commercial use OK (checked 2026-12-28). New projects follow robots.txt. Use 2.20.0 or later"
   - name: MinerU
     repo: opendatalab/MinerU
     limits: {commercial: "online services must credit it"}
@@ -291,7 +294,7 @@ projects:
     status: idea
     found: 2026-12-18
     via: "search: stars:50000..100000"
-    notes: "Good for schedules and alerts; not a job queue for an app's own background jobs"
+    notes: "License: MIT, commercial use OK (checked 2026-12-28). Good for schedules and alerts; not a job queue for an app's own background jobs"
   - name: PayloadsAllTheThings
     repo: swisskyrepo/PayloadsAllTheThings
     capabilities: [security-reference]

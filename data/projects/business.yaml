@@ -19,6 +19,7 @@ projects:
     repo: trycompai/crm
     capabilities: [crm]
     purpose: CRM
+    notes: "License: MIT, commercial use OK. Reports usage unless you set CRM_TELEMETRY_DISABLED=1 (checked 2026-12-28)"
   - name: LocalSend
     repo: localsend/localsend
     purpose: Local file sharing

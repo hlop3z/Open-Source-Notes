@@ -199,7 +199,7 @@ _Generated from `data/` — do not edit._
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Software reverse engineering framework | idea |  |
 | [Public APIs](https://github.com/public-apis/public-apis) | List of free public APIs | idea |  |
 | [Crawl4AI](https://github.com/unclecode/crawl4ai) | LLM-friendly web crawler | idea | [Content research to publish](blueprints/content-research-to-publish.md), [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md) |
-| [Scrapy](https://github.com/scrapy/scrapy) | Web crawling framework | idea |  |
+| [Scrapy](https://github.com/scrapy/scrapy) | Web crawling framework | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
 | [MinerU](https://github.com/opendatalab/MinerU) | PDFs and office docs to LLM-ready Markdown/JSON | idea | [Private document AI service](blueprints/private-document-ai-service.md) |
 | [Docling](https://github.com/docling-project/docling) | Document parsing for gen AI | idea | [Private document AI service](blueprints/private-document-ai-service.md) |
 | [Tesseract](https://github.com/tesseract-ocr/tesseract) | OCR engine | idea | [Private document AI service](blueprints/private-document-ai-service.md) |
