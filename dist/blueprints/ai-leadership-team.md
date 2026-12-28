@@ -2,7 +2,7 @@
 
 **Domain:** business · **Uses:** internal · **Status:** reviewed
 
-Prepare a hard business decision with a local AI model. You write your own answer first, the numbers come from your records, separate AI sessions look at the question from different sides, a critic attacks the options, and you get a one-page memo. A person decides, and the result is checked later.
+Prepare a hard business decision with a local AI model. You write your own answer first, the numbers come from your records, and one AI session works through a checklist about money, customers, and time and people. You get a one-page memo. A person decides, and the result is checked later.
 
 ## When to use
 
@@ -13,7 +13,7 @@ Owners and small teams who face a decision that is expensive or hard to reverse,
 - `business_profile`: What you sell, prices, customers, capacity, goals and promises you won't break. One page.
 - `decision`: One question with two to four real options, including doing nothing, and a deadline.
 - `metrics`: The 5-10 numbers that matter here, such as cash, sales by offer, margin and hours per job.
-- `views`: The sides to look from, each as questions to answer. Suggested start is money, customers, and time and people. Add one only when it changes a decision.
+- `checklist`: The questions the model must answer for every option, grouped by money, customers, and time and people. Add one after each decision that went wrong.
 - `privacy_rule`: What must stay on the local model and what may go to a hosted one.
 
 ## Inputs and outputs
@@ -26,8 +26,8 @@ Owners and small teams who face a decision that is expensive or hard to reverse,
 | Role | Why | Candidates | Required |
 | --- | --- | --- | --- |
 | `local-llm-runtime` | Keeps business numbers on your own computer. One of these is enough. | [Ollama](https://github.com/ollama/ollama), [llama.cpp](https://github.com/ggml-org/llama.cpp), [vLLM](https://github.com/vllm-project/vllm) | yes |
-| `coding-agent` | Runs each view as a separate session and saves the answers to files. For a first try, separate chats do the same. | [OpenCode](https://github.com/anomalyco/opencode), [Goose](https://github.com/aaif-goose/goose) | no |
-| `agent-skills` | Ready-made executive roles, such as Chief Financial Officer, Business Strategist and Operations Manager. Useful as lists of what to ask; a job title doesn't make the model more correct. | [Agency-Agents](https://github.com/msitarzewski/agency-agents) | no |
+| `coding-agent` | Only for the variant with separate sessions. Runs each one and saves the answers to files. | [OpenCode](https://github.com/anomalyco/opencode), [Goose](https://github.com/aaif-goose/goose) | no |
+| `agent-skills` | Ready-made executive roles, such as Chief Financial Officer, Business Strategist and Operations Manager. Useful as a source of checklist questions; a job title doesn't make the model more correct. | [Agency-Agents](https://github.com/msitarzewski/agency-agents) | no |
 | `business-intelligence` | Calculates the numbers, so the model doesn't have to. | [Metabase](https://github.com/metabase/metabase), [Superset](https://github.com/apache/superset) | no |
 | `research-agent` | Finds outside evidence when the decision depends on the market or competitors. | [DeerFlow](https://github.com/bytedance/deer-flow), [Vane](https://github.com/ItzCrazyKns/Vane) | no |
 | `llm-gateway` | Sends an approved memo without private details to a stronger hosted model for a second opinion. | [LiteLLM](https://github.com/BerriAI/litellm) | no |
@@ -39,34 +39,21 @@ flowchart TD
     s1["Write your own answer first"]
     s2["Build the fact sheet"]
     s3["Gather outside evidence"]
-    s4["Ask one plain question"]
-    s5["Look from each side separately"]
-    s6["Attack the options"]
-    s7["Write the memo"]
-    s8["Check it and ask a person"]
-    s9["Decide"]
-    s10["Compare with reality"]
+    s4["Ask one session with a checklist"]
+    s5["Check it and ask a person"]
+    s6["Decide"]
+    s7["Compare with reality"]
     s1 --> s3
     s1 --> s4
-    s1 --> s5
-    s1 --> s9
-    s1 --> s10
+    s1 --> s6
+    s1 --> s7
     s2 --> s4
     s2 --> s5
-    s2 --> s6
-    s2 --> s7
-    s2 --> s8
     s3 --> s4
-    s3 --> s5
-    s3 --> s6
-    s4 --> s6
-    s4 --> s10
+    s4 --> s5
     s5 --> s6
     s5 --> s7
     s6 --> s7
-    s7 --> s8
-    s8 --> s9
-    s9 --> s10
 ```
 
 ## Steps
@@ -83,38 +70,26 @@ flowchart TD
    Research only what the brief needs, in a session without private files, with a link for every claim. A person opens the links that matter. Skip this for purely internal decisions.
    _decision brief → market evidence_
 
-4. **Ask one plain question** · agent · `local-llm-runtime`
-   Give one session the brief, fact sheet and evidence, and ask for the best case for and against each option. This is the yardstick: the longer process below has to add something to it.
-   _decision brief, fact sheet, market evidence, business profile → plain answer_
+4. **Ask one session with a checklist** · agent · `local-llm-runtime`
+   Give one session the brief, fact sheet, evidence and checklist, and ask for one page: the best case for and against each option, unknowns, the cheapest test and a reason to stop. Checklist to start with. Money: do the figures add up when recalculated, is there enough cash, which costs are missing? Customers: does it break a promise, how good and how old is the evidence behind each forecast? Time and people: is there enough capacity, and where is the bottleneck?
+   _decision brief, fact sheet, market evidence, business profile → draft memo_
 
-5. **Look from each side separately** · agent · `coding-agent`, `agent-skills`, `local-llm-runtime`
-   Run one view at a time in a new session that sees no other answer. Each gives the case for and against every option, the figures it used, its biggest risk, and what information is missing. Mark assumptions. Change the order of the options between sessions.
-   _decision brief, fact sheet, market evidence, business profile → separate views_
-
-6. **Attack the options** · agent · `coding-agent`, `local-llm-runtime`
-   A critic, on a different model if you have one, assumes each option failed after six months and explains why. It also lists every claim that isn't in the fact sheet or behind a link.
-   _separate views, plain answer, fact sheet, market evidence → objections_
-
-7. **Write the memo** · agent · `coding-agent`, `local-llm-runtime`
-   Write one page: options, strongest case for and against each, where the views disagree, unknowns, the cheapest test, and a reason to stop. Don't count votes and don't give percentages of certainty.
-   _separate views, objections, fact sheet → draft memo_
-
-8. **Check it and ask a person** · human
-   Compare every number with the fact sheet and remove what has no source. Then talk to someone who knows the business or is affected, and to a professional for legal, tax or large money questions.
+5. **Check it and ask a person** · human
+   Go through the checklist yourself, because the model misses things. Recalculate the totals, compare every number with the fact sheet and remove what has no source. Then talk to someone who knows the business or is affected, and to a professional for legal, tax or large money questions.
    _draft memo, fact sheet → checked memo, advice from people_
 
-9. **Decide** · human
+6. **Decide** · human
    Read your own answer again, then decide. If you changed your mind, write down which fact changed it. Record the reason, the expected result and a review date.
    _checked memo, advice from people, own answer → decision memo, decision record_
 
-10. **Compare with reality** · human
-   On the review date, compare what happened with your own answer, the plain answer and the memo. After about five decisions, drop views that never helped. If the plain answer was just as useful, stop doing the rest.
-   _decision record, own answer, plain answer → decision log_
+7. **Compare with reality** · human
+   On the review date, compare what happened with your own answer and the memo. Add a checklist question for anything both missed. If the memos never add anything to your own answer, stop using them.
+   _decision record, own answer, checked memo → decision log, better checklist_
 
 ## Variants
 
-- **First run by hand:** Use one local model, a spreadsheet and separate chats. Nothing else to install.
-- **Short version:** Do your own answer, the plain question, the critic and the check. Skip the separate views.
+- **First run by hand:** Use one local model, a spreadsheet and one chat. Nothing else to install.
+- **Separate sessions and a critic:** One session each for money, customers, and time and people, then a critic, then a memo. In our test this beat a plain question but not the checklist, and took more than seven times as much model output. Worth trying only with different models.
 - **Hosted second opinion:** Remove private details, then have a stronger model criticize the memo for expensive or hard-to-reverse decisions.
 
 ## Wrapper
@@ -145,5 +120,5 @@ Plain files hold the brief, answers, memo and log. A wrapper would add upkeep wi
 
 ## Notes
 
-The first version relied on a team of executive roles and asked for a memo every week. This one makes the roles optional, puts your own answer first, compares the result with one plain question, and is meant for few, important decisions. Whether it improves real decisions is unproven, so keep the log. On a 24 GB graphics card, run one model at a time. Agency-Agents has its own installer for OpenCode; the project reports that OpenCode drops agents past about 119. Tool facts were checked on 2026-12-28 in each project's own files; the studies were seen through search results only. Nothing was installed or run.
+Tested on 2026-12-28 with gpt-oss 20B on six made-up business decisions, two runs each. Every decision had four planted problems, such as a wrong total, a broken promise or a full oven. Out of 48 points, a plain question scored 22.5, a plain question followed by a critic and a rewrite also 22.5, three separate views with a critic 29.5, and one session with the checklist 34.5. So good questions mattered more than more sessions. No version noticed that the bakery's stated profit was wrong or that a client paid less than the normal rate, and every version made some things up. This is a small test with weak spots. The same AI assistant wrote the cases, the checklist and the grades. The checklist was added after the other results were known and was not graded blind, and separate sessions with different models were not tried. Real decisions, OpenCode, goose and the ready-made roles were not tested either. Tool facts were checked the same day in each project's own files; the studies were seen through search results only.
 
