@@ -82,3 +82,8 @@ def test_two_versions_of_one_image_are_both_named():
         s.merge(current, found(vuln(), ref=ref))
     [row] = current.values()
     assert row["image"] == "postgres:17 / postgres:18" and row["installed"] == "1.0"
+
+
+def test_base_images_skips_a_dockerfiles_own_stages():
+    text = "FROM python:3.13-slim AS base\nRUN echo FROM x\nFROM --platform=linux/amd64 debian:13 as tools\nFROM base\nFROM Tools AS last\nFROM scratch\n"
+    assert s.base_images(text) == {"python:3.13-slim", "debian:13"}

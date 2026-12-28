@@ -1,7 +1,7 @@
 title: Software delivery with coding agents
 domain: software
 uses: [commercial, internal, personal]
-status: reviewed
+status: tried
 summary: >
   Move a change from idea to release with coding agents: agree a short spec,
   build it in a container or virtual machine, test it outside the agent, have a
@@ -60,8 +60,10 @@ steps:
     executor: human
     roles: [git-hosting, coding-agent]
     does: >
-      Give the agent its own account that can push branches but not merge,
-      approve or change settings. Protect the main branch, for administrators
+      Give the agent its own account that can only read the main repository and
+      proposes changes from its own copy (a fork). With write access it could
+      post a fake test result. Better still, keep that account's password out of
+      the agent's workspace and let a separate step submit the files. Protect the main branch, for administrators
       too: passing checks, a person's approval, and a new approval after every
       new commit. Prepare a container or virtual machine for the agent with
       only the repository, test data and the internet addresses it needs. Leave
@@ -92,7 +94,9 @@ steps:
     does: >
       Run the build, tests, main user journeys, and scans for secrets and
       vulnerable packages in a clean pipeline outside the agent, so it can't mark its own
-      work as passed. Use pipeline files from the main branch and give this run
+      work as passed. Also run the main branch's tests against the change, to catch
+      loosened ones, and check that the output says how many tests ran, because
+      code can quit early and look like a pass. Use pipeline files from the main branch and give this run
       no deploy keys or other secrets, because it runs code nobody has read yet.
     in: [proposed change, protected repository]
     out: [test results]
@@ -155,6 +159,7 @@ risks:
   - Instructions hidden in issues, web pages, code or packages can mislead an agent, including the reviewer
   - Agents often claim success when bugs remain, and can change tests to make them pass
   - Agents can invent package names, and attackers register them. Check that each new package is real and maintained
+  - Files the agent leaves behind can be traps, such as git hooks and settings. Copy only ordinary files out, and never run git inside its folder
   - A review by AI misses problems and invents others. It never replaces the person's approval
   - Hosted models receive the code they work on, even when the agent itself runs on your own server
   - OpenSpec, OpenQodex, Chrome DevTools MCP and Multica send usage statistics unless you turn them off. CodeGraph asks when you install it, and Orca has an opt-out
@@ -170,5 +175,12 @@ notes: >
   Codex is listed first because it limits files and network by default. Open
   Code Review is listed first because it can use any model, including a local
   one, and has usage reporting off by default. OpenQodex dates from October
-  2026. Facts checked 2026-12-27 against each project's own documentation,
-  license and published security problems; nothing was installed or run.
+  2026.
+  Facts checked 2026-12-27 against each project's own documentation, license
+  and published security problems. OpenCode, Open Code Review, Trivy, Gitea and
+  Ollama with gpt-oss:20b were tried that day on one computer; the setup is in
+  stacks/software-delivery-with-agents. Every attempt to leave the container or
+  merge without approval failed. The reviewer found all 7 planted bugs, but the
+  writer's code was wrong in 1 of 9 small tasks and both the tests and the
+  reviewer missed it. The other tools, releasing and several agents at once
+  weren't tried.

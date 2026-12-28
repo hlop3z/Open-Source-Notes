@@ -1,0 +1,18 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "local/coder",
+  "update": false,
+  "providers": {
+    "local": {
+      "name": "Local",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {"baseURL": "http://model-gate:8080/v1", "apiKey": "none"},
+      "models": {"coder": {"name": "Coder", "limit": {"context": 65536, "output": 8192}}}
+    }
+  },
+  "permissions": [
+    {"action": "*", "resource": "*", "effect": "allow"},
+    {"action": "webfetch", "resource": "*", "effect": "deny"},
+    {"action": "websearch", "resource": "*", "effect": "deny"}
+  ]
+}

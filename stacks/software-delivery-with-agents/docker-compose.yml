@@ -1,0 +1,193 @@
+# A coding agent that can't leave its container or merge its own work: OpenCode writes,
+# tests and a separate reviewer check, and only you can merge, in Gitea.
+# Part of the software-delivery-with-agents blueprint. See README.md.
+name: software-delivery-with-agents
+
+x-locked: &locked
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  pids_limit: 512
+  mem_limit: 4g
+  init: true
+
+services:
+  # Holds the code and enforces who may merge.
+  gitea:
+    image: gitea/gitea:28.5.0-rootless
+    restart: unless-stopped
+    ports: ["127.0.0.1:8260:3000"]
+    networks: [forge, web]
+    environment:
+      GITEA__security__INSTALL_LOCK: "true"
+      GITEA__server__ROOT_URL: http://localhost:8260/
+      GITEA__server__DISABLE_SSH: "true"
+      GITEA__server__OFFLINE_MODE: "true"
+      GITEA__database__DB_TYPE: sqlite3
+      GITEA__service__DISABLE_REGISTRATION: "true"
+      GITEA__service__REQUIRE_SIGNIN_VIEW: "true"
+      GITEA__actions__ENABLED: "false"
+    volumes:
+      - gitea:/var/lib/gitea
+      - gitea-config:/etc/gitea
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:3000/api/healthz"]
+      interval: 3s
+      retries: 40
+
+  model:
+    image: &ollama ollama/ollama:0.40.26
+    restart: unless-stopped
+    networks: [models]
+    environment: &ollama-settings
+      OLLAMA_NO_CLOUD: "1"
+      OLLAMA_CONTEXT_LENGTH: "65536"
+      OLLAMA_NUM_PARALLEL: "1"
+    volumes: ["models:/root/.ollama"]
+    healthcheck:
+      test: ["CMD", "ollama", "show", "coder"]
+      interval: 3s
+      retries: 40
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+
+  model-gate:
+    image: caddy:2.11.9-alpine
+    restart: unless-stopped
+    networks: [agent, models]
+    volumes: ["./Caddyfile:/etc/caddy/Caddyfile:ro"]
+
+  # Writes the change. It has no passwords, no internet and none of your folders.
+  agent:
+    <<: *locked
+    build: {context: ., target: agent}
+    profiles: [run]
+    networks: [agent]
+    environment:
+      HOME: /home/worker
+      OPENCODE_CONFIG: /etc/opencode.json
+      PYTHONDONTWRITEBYTECODE: "1"
+      SECONDS_ALLOWED: ${AGENT_SECONDS:-900}
+    volumes: ["workspace:/workspace"]
+    tmpfs: ["/tmp", "/home/worker:uid=1000"]
+    entrypoint: ["/bin/sh", "-c"]
+    command: ['timeout "$$SECONDS_ALLOWED" opencode run --standalone --auto "$$(cat)"']
+    depends_on: &gate
+      model: {condition: service_healthy}
+      model-gate: {condition: service_started}
+
+  # Copies files out of the agent's folder and submits them. Never runs them.
+  submit:
+    <<: *locked
+    build: &steps {context: ., target: steps}
+    profiles: [run]
+    networks: [forge]
+    environment:
+      TOKEN: ${AGENT_TOKEN:-}
+      REPO: ${REPO:?run "uv run setup.py" first}
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes: ["workspace:/workspace", "source:/source"]
+    tmpfs: ["/tmp"]
+    entrypoint: ["python", "-I", "/steps.py"]
+    depends_on: &forge
+      gitea: {condition: service_healthy}
+
+  # Runs the tests, where the agent can't touch the result. No passwords, no network.
+  test:
+    <<: *locked
+    build: *steps
+    profiles: [run]
+    network_mode: none
+    environment:
+      TEST_COMMAND: ${TEST_COMMAND:?set TEST_COMMAND in .env}
+      TEST_FOLDER: ${TEST_FOLDER:?set TEST_FOLDER in .env}
+      TEST_PASSED: ${TEST_PASSED:?set TEST_PASSED in .env}
+      PYTHONDONTWRITEBYTECODE: "1"
+    volumes: ["source:/source:ro"]
+    tmpfs: ["/tmp:exec"]
+    entrypoint: ["python", "-I", "/steps.py"]
+    command: ["test"]
+
+  # Looks for leaked passwords and vulnerable packages. Downloads its list of known problems.
+  scan:
+    image: aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36
+    profiles: [run]
+    networks: [web]
+    command: ["fs", "--scanners", "vuln,secret", "--severity", "HIGH,CRITICAL", "--exit-code", "1", "--quiet", "--disable-telemetry", "--skip-version-check", "/source"]
+    volumes: ["source:/source:ro", "trivy-cache:/root/.cache/trivy"]
+
+  # A separate session that reads the change and can't edit it.
+  review:
+    <<: *locked
+    build: {context: ., target: reviewer}
+    profiles: [run]
+    networks: [agent]
+    environment:
+      HOME: /tmp
+      OCR_LLM_TIMEOUT: "600"
+    volumes: ["source:/source:ro"]
+    tmpfs: ["/tmp"]
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        cat > /tmp/spec.md
+        set_() { ocr config set "$$1" "$$2" >/dev/null; }
+        set_ provider local
+        set_ custom_providers.local.url http://model-gate:8080/v1
+        set_ custom_providers.local.protocol openai
+        set_ custom_providers.local.model coder
+        set_ custom_providers.local.api_key none
+        ocr review --from main --to HEAD --background-file /tmp/spec.md --format json --concurrency 1
+    depends_on: *gate
+
+  # Posts results to the pull request.
+  report:
+    <<: *locked
+    build: *steps
+    profiles: [run]
+    networks: [forge]
+    environment:
+      TOKEN: ${CHECKER_TOKEN:-}
+      REPO: ${REPO}
+      TEST_FOLDER: ${TEST_FOLDER}
+    volumes: ["source:/source:ro"]
+    entrypoint: ["python", "-I", "/steps.py"]
+    command: ["report"]
+    depends_on: *forge
+
+  # Run once: docker compose run --rm download-model
+  download-model:
+    image: *ollama
+    profiles: [download]
+    networks: [web]
+    environment: *ollama-settings
+    volumes: ["models:/root/.ollama"]
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        ollama serve >/dev/null 2>&1 &
+        until ollama list >/dev/null 2>&1; do sleep 1; done
+        ollama pull ${MODEL:?set MODEL in .env}
+        ollama cp ${MODEL} coder
+
+networks:
+  web:
+  forge:
+    internal: true
+  models:
+    internal: true
+  agent:
+    internal: true
+    # On Linux, a container could otherwise still reach programs on your computer.
+    driver_opts:
+      com.docker.network.bridge.gateway_mode_ipv4: isolated
+
+volumes:
+  gitea:
+  gitea-config:
+  models:
+  workspace:
+  source:
+  trivy-cache:

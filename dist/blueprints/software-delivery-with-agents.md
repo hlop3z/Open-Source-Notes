@@ -1,6 +1,6 @@
 # Software delivery with coding agents
 
-**Domain:** software · **Uses:** commercial, internal, personal · **Status:** reviewed
+**Domain:** software · **Uses:** commercial, internal, personal · **Status:** tried
 
 Move a change from idea to release with coding agents: agree a short spec, build it in a container or virtual machine, test it outside the agent, have a separate agent review it, and let a person approve the merge and release.
 
@@ -73,7 +73,7 @@ flowchart TD
 ## Steps
 
 1. **Set the limits (once)** · human · `git-hosting`, `coding-agent`
-   Give the agent its own account that can push branches but not merge, approve or change settings. Protect the main branch, for administrators too: passing checks, a person's approval, and a new approval after every new commit. Prepare a container or virtual machine for the agent with only the repository, test data and the internet addresses it needs. Leave out your home folder, production passwords and the Docker socket.
+   Give the agent its own account that can only read the main repository and proposes changes from its own copy (a fork). With write access it could post a fake test result. Better still, keep that account's password out of the agent's workspace and let a separate step submit the files. Protect the main branch, for administrators too: passing checks, a person's approval, and a new approval after every new commit. Prepare a container or virtual machine for the agent with only the repository, test data and the internet addresses it needs. Leave out your home folder, production passwords and the Docker socket.
    _repository → protected repository, isolated workspace_
 
 2. **Agree the spec** · human · `spec-planning`
@@ -85,7 +85,7 @@ flowchart TD
    _approved spec, protected repository, isolated workspace → proposed change_
 
 4. **Run the checks** · tool · `browser-automation`, `security-scanning`, `git-hosting`
-   Run the build, tests, main user journeys, and scans for secrets and vulnerable packages in a clean pipeline outside the agent, so it can't mark its own work as passed. Use pipeline files from the main branch and give this run no deploy keys or other secrets, because it runs code nobody has read yet.
+   Run the build, tests, main user journeys, and scans for secrets and vulnerable packages in a clean pipeline outside the agent, so it can't mark its own work as passed. Also run the main branch's tests against the change, to catch loosened ones, and check that the output says how many tests ran, because code can quit early and look like a pass. Use pipeline files from the main branch and give this run no deploy keys or other secrets, because it runs code nobody has read yet.
    _proposed change, protected repository → test results_
 
 5. **Independent review** · agent · `code-review`, `local-llm-runtime`
@@ -125,6 +125,7 @@ Zeroshot already covers the write, review and repair loop. With --pr a person me
 - Instructions hidden in issues, web pages, code or packages can mislead an agent, including the reviewer
 - Agents often claim success when bugs remain, and can change tests to make them pass
 - Agents can invent package names, and attackers register them. Check that each new package is real and maintained
+- Files the agent leaves behind can be traps, such as git hooks and settings. Copy only ordinary files out, and never run git inside its folder
 - A review by AI misses problems and invents others. It never replaces the person's approval
 - Hosted models receive the code they work on, even when the agent itself runs on your own server
 - OpenSpec, OpenQodex, Chrome DevTools MCP and Multica send usage statistics unless you turn them off. CodeGraph asks when you install it, and Orca has an opt-out
@@ -139,5 +140,5 @@ Zeroshot already covers the write, review and repair loop. With --pr a person me
 
 ## Notes
 
-Start with one spec tool, one agent and one reviewer. OpenSpec calls itself lighter than Spec Kit; use one, not both. Good tests matter more than more agents. The catalog has no tool made for isolating agents, so this uses an ordinary container or virtual machine; OpenHands documents a Docker setup. Codex is listed first because it limits files and network by default. Open Code Review is listed first because it can use any model, including a local one, and has usage reporting off by default. OpenQodex dates from October 2026. Facts checked 2026-12-27 against each project's own documentation, license and published security problems; nothing was installed or run.
+Start with one spec tool, one agent and one reviewer. OpenSpec calls itself lighter than Spec Kit; use one, not both. Good tests matter more than more agents. The catalog has no tool made for isolating agents, so this uses an ordinary container or virtual machine; OpenHands documents a Docker setup. Codex is listed first because it limits files and network by default. Open Code Review is listed first because it can use any model, including a local one, and has usage reporting off by default. OpenQodex dates from October 2026. Facts checked 2026-12-27 against each project's own documentation, license and published security problems. OpenCode, Open Code Review, Trivy, Gitea and Ollama with gpt-oss:20b were tried that day on one computer; the setup is in stacks/software-delivery-with-agents. Every attempt to leave the container or merge without approval failed. The reviewer found all 7 planted bugs, but the writer's code was wrong in 1 of 9 small tasks and both the tests and the reviewer missed it. The other tools, releasing and several agents at once weren't tried.
 

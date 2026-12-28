@@ -1,0 +1,21 @@
+# The only thing the agent and reviewer can reach. They may ask the model questions,
+# but not download, replace or delete models.
+{
+	admin off
+	auto_https off
+}
+
+:8080 {
+	@ask {
+		method POST
+		path /v1/chat/completions
+	}
+	handle @ask {
+		reverse_proxy model:11434 {
+			header_up Host model:11434
+		}
+	}
+	handle {
+		respond "Not allowed" 403
+	}
+}

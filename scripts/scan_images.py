@@ -116,13 +116,28 @@ def must(*args, **kw):
     return r.stdout
 
 
+def base_images(dockerfile):
+    """Images a Dockerfile starts from, without its own named stages."""
+    found, stages = set(), set()
+    for ref, stage in re.findall(r"^FROM\s+(?:--\S+\s+)*(\S+)(?:\s+AS\s+(\S+))?", dockerfile, re.I | re.M):
+        if ref.lower() not in stages and ref != "scratch":
+            found.add(ref)
+        stages.add(stage.lower())
+    return found
+
+
 def stack_images():
-    """Images of every stack, without needing its .env."""
+    """Images of every stack, without needing its .env. For images a stack builds, what they start from."""
     images = set()
     for path in sorted((ROOT / "stacks").glob("*/docker-compose.yml")):
         config = json.loads(must("docker", "compose", "-f", str(path), "--profile", "*", "config",
                                  "--no-interpolate", "--format", "json"))
-        images |= {s["image"] for s in config["services"].values()}
+        for service in config["services"].values():
+            if "build" in service:
+                build = service["build"]
+                images |= base_images((Path(build["context"]) / build.get("dockerfile", "Dockerfile")).read_text(encoding="utf-8"))
+            else:
+                images.add(service["image"])
     return sorted(images)
 
 
