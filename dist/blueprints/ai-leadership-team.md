@@ -75,7 +75,7 @@ flowchart TD
    _decision brief, fact sheet, market evidence, business profile → draft memo_
 
 5. **Check it and ask a person** · human
-   Go through the checklist yourself, because the model misses things. Recalculate the totals, compare every number with the fact sheet and remove what has no source. Then talk to someone who knows the business or is affected, and to a professional for legal, tax or large money questions.
+   Go through the checklist yourself, because the model misses things. Recalculate the totals. Put all dates and contract lengths next to each other and look for clashes, such as a grant that ends before you decide. Compare every number with the fact sheet and remove what has no source. Then talk to someone who knows the business or is affected, and to a professional for legal, tax or large money questions.
    _draft memo, fact sheet → checked memo, advice from people_
 
 6. **Decide** · human
@@ -89,7 +89,7 @@ flowchart TD
 ## Variants
 
 - **First run by hand:** Use one local model, a spreadsheet and one chat. Nothing else to install.
-- **Separate sessions and a critic:** One session each for money, customers, and time and people, then a critic, then a memo. In our test this beat a plain question but not the checklist, and took more than seven times as much model output. Worth trying only with different models.
+- **Separate sessions and a critic:** One session each for money, customers, and time and people, then a critic, then a memo. In two tests the checklist beat this, and it took about seven times as much model output. In the second test it was hardly better than a plain question. Worth trying only with different models.
 - **Hosted second opinion:** Remove private details, then have a stronger model criticize the memo for expensive or hard-to-reverse decisions.
 
 ## Wrapper
@@ -120,5 +120,5 @@ Plain files hold the brief, answers, memo and log. A wrapper would add upkeep wi
 
 ## Notes
 
-Tested on 2026-12-28 with gpt-oss 20B on six made-up business decisions, two runs each. Every decision had four planted problems, such as a wrong total, a broken promise or a full oven. Out of 48 points, a plain question scored 22.5, a plain question followed by a critic and a rewrite also 22.5, three separate views with a critic 29.5, and one session with the checklist 34.5. So good questions mattered more than more sessions. No version noticed that the bakery's stated profit was wrong or that a client paid less than the normal rate, and every version made some things up. This is a small test with weak spots. The same AI assistant wrote the cases, the checklist and the grades. The checklist was added after the other results were known and was not graded blind, and separate sessions with different models were not tried. Real decisions, OpenCode, goose and the ready-made roles were not tested either. Tool facts were checked the same day in each project's own files; the studies were seen through search results only.
+Tested twice on 2026-12-28 with gpt-oss 20B, each time on six new made-up business decisions, two runs each. Every decision had four planted problems, such as a wrong total or a broken promise. Points out of 48, first and second test: a plain question 22.5 and 30, three separate views with a critic 29.5 and 30.5, one session with the checklist 34.5 and 34.5. A critic and a rewrite after the plain question, tried only in the first test, added nothing (22.5). In the second test the checklist and the grading rules were fixed beforehand and the memos were shuffled. Its whole lead there came from problems the checklist asks about (17.5 of 24 points, against 13.5 for the others). On other problems all three were about equal (17, 17 and 16.5 of 24), so a checklist is only as good as its questions. All versions mostly missed wrong totals in the owner's own numbers and dates or contract lengths that clash. Weak spots: small tests, and the same AI assistant wrote the cases, the checklist and the grades; a few memos could still be recognized by their layout. Different models together, real decisions, OpenCode, goose and the ready-made roles were not tested. Tool facts were checked the same day in each project's own files; the studies were seen through search results only.
 
