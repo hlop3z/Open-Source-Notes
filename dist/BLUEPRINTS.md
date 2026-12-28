@@ -75,7 +75,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 
 ## Products
 
-- [Private document AI service](blueprints/private-document-ai-service.md) — reviewed — A sellable service: ingest a client's documents, run a private question- answering assistant over them on local models, and hand over a deployed instance with an accuracy report.
+- [Private document AI service](blueprints/private-document-ai-service.md) — tried — A sellable service: ingest a client's documents, run a private question- answering assistant over them on local models, and hand over a deployed instance with an accuracy report.
 
 ## Research
 

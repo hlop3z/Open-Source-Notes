@@ -1,6 +1,6 @@
 # Private document AI service
 
-**Domain:** products · **Uses:** commercial, internal · **Status:** reviewed
+**Domain:** products · **Uses:** commercial, internal · **Status:** tried
 
 A sellable service: ingest a client's documents, run a private question- answering assistant over them on local models, and hand over a deployed instance with an accuracy report. Documents stay on hardware the client controls or has agreed to.
 
@@ -94,11 +94,11 @@ flowchart TD
    _private assistant, evaluation questions, parsing report → accuracy report_
 
 7. **Test privacy and safety** · human
-   Sign in as each group and ask about documents it may not see. Add a test document with hidden instructions and check they are ignored. Block internet access and check it still works. Delete a document and check its content is gone from answers.
+   Sign in as each group and ask about documents it may not see. Add a test document with hidden instructions and see if the model obeys them. If it does, limit who can add documents and check outside files first. Block internet access and check it still works. Delete a document and check its content is gone from answers.
    _private assistant, access rules → safety report_
 
 8. **Deploy and hand over** · human · `deploy-platform`
-   Install only if both reports pass. Repeat a short test there, set up backups, train admins, and agree who updates it and when to test again.
+   Install only if both reports are acceptable to the client, with known weaknesses written down. Repeat a short test there, set up backups, train admins, and agree who updates it and when to test again.
    _accuracy report, safety report, private assistant → deployed client instance_
 
 ## Variants
@@ -116,12 +116,12 @@ AnythingLLM's API already uploads documents and asks questions, and Docling has 
 
 - Local model quality below client expectations; set them with the evaluation
 - A citation doesn't prove the answer is right; people should open the source for anything important
-- Documents can contain hidden instructions; keep agent tools and web access off, and don't load files from strangers unchecked
+- Documents can contain hidden instructions, and a careful prompt doesn't stop them; in the trial they fooled the model in 5 of 12 questions. Load only trusted documents, and keep agent tools and web access off
 - Permissions apply per workspace in AnythingLLM, not per document, and its managers can see every workspace
 - New AnythingLLM workspaces start in automatic mode, where the model may use agent tools by itself; switch them to query mode
 - AnythingLLM's query mode only refuses when its search finds nothing, so it can still answer from a loosely related passage
 - Indexes, chat logs and backups hold the same private content as the documents; protect and delete them the same way
-- In AnythingLLM, removing a document from a workspace keeps its text; delete it from My Documents to erase it
+- In AnythingLLM, removing a document from a workspace keeps its text; delete it from My Documents. Even then, the trial found its text in the search index and chat history
 - Ollama also offers cloud models; set OLLAMA_NO_CLOUD=1 so documents can't be sent to them
 - RAGFlow published several critical security problems in 2025 and 2026, most without naming a fixed version; keep it updated and off the internet
 - An open-source app doesn't mean an open model; check the license of the weights you download
@@ -134,5 +134,5 @@ AnythingLLM's API already uploads documents and asks questions, and Docling has 
 
 ## Notes
 
-The test is the product: the accuracy report is what the client pays for confidence in. Keep the question set and reuse it after every update. The catalog has no tool made for scoring document assistants, so scoring is by hand here. PrivateGPT's open-source version has no user accounts for organizations. Ollama picks a short context on smaller GPUs, so set it yourself or retrieved text can be cut off. Facts checked 2026-12-27; nothing was installed or run.
+The test is the product: the accuracy report is what the client pays for confidence in. Keep the question set and reuse it after every update. The catalog has no tool made for scoring document assistants, so scoring is by hand here. PrivateGPT's open-source version has no user accounts for organizations. Ollama picks a short context on smaller GPUs, so set it yourself or retrieved text can be cut off. The all-in-one variant was tried on 2026-12-27 with six small made-up documents: 26 of 26 answers were right and 10 of 10 unanswerable questions were refused. Larger document sets weren't tested. The setup is in stacks/private-document-ai.
 

@@ -1,0 +1,96 @@
+# Ask questions about private documents with a model on your own GPU: the
+# "All-in-one" variant of the private-document-ai-service blueprint. See README.md.
+# The app and the model have no internet access. Only the two download steps do,
+# and they never see your documents.
+name: private-document-ai
+
+services:
+  # The only service you can reach from outside, and only from this computer.
+  web:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    command: caddy reverse-proxy --from :8080 --to app:3001
+    ports: ["127.0.0.1:8230:8080"]
+    networks: [web, private]
+    depends_on: [app]
+
+  # Documents, search, logins and chat.
+  app:
+    image: mintplexlabs/anythingllm:1.21.0
+    restart: unless-stopped
+    networks: [private]
+    environment:
+      STORAGE_DIR: /app/server/storage
+      JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in .env}
+      SIG_KEY: ${SIG_KEY:?set SIG_KEY in .env}
+      SIG_SALT: ${SIG_SALT:?set SIG_SALT in .env}
+      DISABLE_TELEMETRY: "true"
+      LLM_PROVIDER: ollama
+      OLLAMA_BASE_PATH: http://model:11434
+      OLLAMA_MODEL_PREF: ${CHAT_MODEL:?set CHAT_MODEL in .env}
+      OLLAMA_MODEL_TOKEN_LIMIT: 16384
+      EMBEDDING_ENGINE: ollama
+      EMBEDDING_BASE_PATH: http://model:11434
+      EMBEDDING_MODEL_PREF: ${SEARCH_MODEL:?set SEARCH_MODEL in .env}
+      EMBEDDING_MODEL_MAX_CHUNK_LENGTH: 8192
+      VECTOR_DB: lancedb
+    volumes:
+      - app:/app/server/storage
+      - ocr:/app/server/storage/models/tesseract
+    depends_on: [model]
+
+  # Runs the models on the GPU.
+  model:
+    image: ollama/ollama:0.40.26
+    restart: unless-stopped
+    networks: [private]
+    environment: &ollama
+      OLLAMA_NO_CLOUD: "1"
+      OLLAMA_CONTEXT_LENGTH: "16384"
+    volumes: ["models:/root/.ollama"]
+    deploy: &gpu
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+
+  # Run once to fetch the models: docker compose run --rm download
+  download:
+    image: ollama/ollama:0.40.26
+    profiles: [download]
+    networks: [web]
+    environment: *ollama
+    volumes: ["models:/root/.ollama"]
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        ollama serve >/dev/null 2>&1 &
+        until ollama list >/dev/null 2>&1; do sleep 1; done
+        ollama pull ${CHAT_MODEL}
+        ollama pull ${SEARCH_MODEL}
+
+  # Run once to fetch the data for reading scanned pages:
+  # docker compose run --rm download-ocr
+  download-ocr:
+    image: mintplexlabs/anythingllm:1.21.0
+    profiles: [download]
+    networks: [web]
+    user: root
+    working_dir: /app/collector
+    volumes: ["ocr:/ocr"]
+    entrypoint: ["node", "-e"]
+    command:
+      - |
+        require("tesseract.js").createWorker("eng", 1, { cachePath: "/ocr" })
+          .then((worker) => worker.terminate())
+          .then(() => console.log("OCR data ready"))
+          .catch((error) => { console.error(error); process.exit(1); });
+
+networks:
+  web:
+  private:
+    internal: true
+
+volumes:
+  app:
+  models:
+  ocr:
