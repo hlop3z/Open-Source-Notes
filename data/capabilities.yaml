@@ -192,7 +192,7 @@ capabilities:
     description: Automated review of code changes.
   - id: browser-automation
     title: Browser automation
-    description: Drives a browser for testing or for agents.
+    description: Drives a browser or mobile app for testing or for agents.
   - id: security-scanning
     title: Security scanning
     description: Repeatable checks for known weaknesses, setup mistakes and leaked secrets, without attacking anything.

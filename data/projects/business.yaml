@@ -452,33 +452,37 @@ projects:
     notes: "License: Elastic License 2.0, commercial use OK except hosting it for others (checked 2026-12-27)"
   - name: "agentes.chat"
     repo: agentes-chat/agentes-chat
+    capabilities: [agent-orchestration]
     replaces: [Slack]
     purpose: "Team chat where people and AI agents work together"
     tags: [chat, agents, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:self-hosted created:>{since} stars:>300"
+    notes: "License: AGPL-3.0, commercial use OK; if you offer a modified version to others, even as a service, you must share its source. Its credit must stay visible in the app (checked 2026-12-28). Use server 0.1.33 or later, which fixes known security problems. Usage statistics can be turned off. Many features are in beta"
   - name: "Hatamoto"
     repo: Zen-Labs-Corp/hatamoto
+    capabilities: [cms, web-analytics]
     replaces: [WordPress]
     purpose: "Website CMS with a page builder, SEO, forms and analytics in one program"
     tags: [cms, website, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:self-hosted created:>{since} stars:>300"
-    notes: "Sends install statistics by default; one switch turns it off"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-28). Its Docker Compose file installs 1.5.2, so set the latest version yourself. The plugin system isn't stable yet. Sends install statistics by default; one switch turns it off"
   - name: "Openship"
     repo: openshiporg/openship
     purpose: "Routes orders from sales channels to fulfillment partners"
     tags: [ecommerce, orders, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:open-source-alternative stars:>500 pushed:>{since}"
+    notes: "License: AGPL-3.0, commercial use OK; if you offer a modified version to others, even as a service, you must share its source (checked 2026-12-28). Use 4.0.0 or later: in 3.0 any signed-in user could delete other accounts. Mostly one developer. The README mentions a Dockerfile, but we didn't find one"
   - name: "Dossier"
     repo: AienTech/dossier
     purpose: "Job search tracker that writes tailored resumes and cover letters"
     tags: [career, documents, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:llm created:>{since} stars:>500"
-    notes: "Made for one person"
+    notes: "License: AGPL-3.0, commercial use OK; if you offer a modified version to others, even as a service, you must share its source (checked 2026-12-28). Made for one person"

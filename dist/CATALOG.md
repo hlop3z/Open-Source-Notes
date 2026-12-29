@@ -29,14 +29,14 @@ _Generated from `data/` — do not edit._
 | [RTK](https://github.com/rtk-ai/rtk) | CLI proxy that cuts LLM tokens on dev commands | idea |  |
 | [Headroom](https://github.com/headroomlabs-ai/headroom) | Compress tool output and context before the LLM | idea |  |
 | [garak](https://github.com/NVIDIA/garak) | Tests AI apps for prompt injection, data leaks and other weaknesses | idea | [App security check](blueprints/app-security-check.md) |
-| [MLflow](https://github.com/mlflow/mlflow) | LangSmith | candidate |  |
-| [Reverse API Engineer](https://github.com/kalil0321/reverse-api-engineer) | Turns a website without an API into a typed API client | candidate |  |
-| [TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | Cuts coding agent costs by learning from past sessions in a repo | candidate |  |
-| [Floorplan](https://github.com/haydenschmitty/floorplan) | Interactive plain-English map of a codebase, drawn by a coding agent | candidate |  |
-| [ESP32 iPhone Agent](https://github.com/onehumanbeing/esp32-iphone-agent) | Lets an AI model use a real iPhone through a $7 board | candidate |  |
-| [Lusor](https://github.com/lusor-ai/lusor) | Lets agents and scripts drive real iPhone and Android apps | candidate |  |
-| [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) | Claude Code agents that test a mobile app on many simulated phones | candidate |  |
-| [Agent WeChat](https://github.com/thisnick/agent-wechat) | WeChat client for desktop, command line, API and agents | candidate |  |
+| [MLflow](https://github.com/mlflow/mlflow) | LangSmith | idea |  |
+| [Reverse API Engineer](https://github.com/kalil0321/reverse-api-engineer) | Turns a website without an API into a typed API client | idea |  |
+| [TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | Cuts coding agent costs by learning from past sessions in a repo | idea |  |
+| [Floorplan](https://github.com/haydenschmitty/floorplan) | Interactive plain-English map of a codebase, drawn by a coding agent | dropped |  |
+| [ESP32 iPhone Agent](https://github.com/onehumanbeing/esp32-iphone-agent) | Lets an AI model use a real iPhone through a $7 board | idea |  |
+| [Lusor](https://github.com/lusor-ai/lusor) | Lets agents and scripts drive real iPhone and Android apps | idea |  |
+| [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) | Claude Code agents that test a mobile app on many simulated phones | idea |  |
+| [Agent WeChat](https://github.com/thisnick/agent-wechat) | WeChat client for desktop, command line, API and agents | dropped |  |
 
 ## AI Agents & Frameworks
 
@@ -169,10 +169,10 @@ _Generated from `data/` — do not edit._
 | [dlt](https://github.com/dlt-hub/dlt) | Python library that loads data from APIs and databases | idea | [Business reporting](blueprints/business-reporting.md) |
 | [Meltano](https://github.com/meltano/meltano) | Fivetran | idea | [Business reporting](blueprints/business-reporting.md) |
 | [Airbyte](https://github.com/airbytehq/airbyte) | Fivetran | idea | [Business reporting](blueprints/business-reporting.md) |
-| [agentes.chat](https://github.com/agentes-chat/agentes-chat) | Slack | candidate |  |
-| [Hatamoto](https://github.com/Zen-Labs-Corp/hatamoto) | WordPress | candidate |  |
-| [Openship](https://github.com/openshiporg/openship) | Routes orders from sales channels to fulfillment partners | candidate |  |
-| [Dossier](https://github.com/AienTech/dossier) | Job search tracker that writes tailored resumes and cover letters | candidate |  |
+| [agentes.chat](https://github.com/agentes-chat/agentes-chat) | Slack | idea |  |
+| [Hatamoto](https://github.com/Zen-Labs-Corp/hatamoto) | WordPress | idea |  |
+| [Openship](https://github.com/openshiporg/openship) | Routes orders from sales channels to fulfillment partners | idea |  |
+| [Dossier](https://github.com/AienTech/dossier) | Job search tracker that writes tailored resumes and cover letters | idea |  |
 
 ## Coding Agents & Agentic Dev Workflow
 

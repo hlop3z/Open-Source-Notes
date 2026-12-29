@@ -408,6 +408,10 @@
         {
           "name": "MLflow",
           "repo": "mlflow/mlflow",
+          "capabilities": [
+            "observability",
+            "llm-gateway"
+          ],
           "replaces": [
             "LangSmith"
           ],
@@ -418,9 +422,10 @@
             "evaluation",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "GitHub Trending (weekly)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-28). Use 3.18.0 or later, which fixes critical and high-severity security problems, and never expose it without a login",
           "url": "https://github.com/mlflow/mlflow",
           "category": "agent-tools"
         },
@@ -433,10 +438,10 @@
             "api",
             "reverse-engineering"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "GitHub Trending (weekly)",
-          "notes": "Check a site's terms before automating it",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-28). Hides most logins and keys from the AI model, but not all. Check a site's terms before automating it",
           "url": "https://github.com/kalil0321/reverse-api-engineer",
           "category": "agent-tools"
         },
@@ -449,10 +454,10 @@
             "coding",
             "cost"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:llm created:>{since} stars:>500",
-          "notes": "Research project",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-28). Research project with one release, 0.1.0. The 18-31% savings are its authors' own figures",
           "url": "https://github.com/microsoft/TokenEconomizer",
           "category": "agent-tools"
         },
@@ -465,31 +470,38 @@
             "coding",
             "diagrams"
           ],
-          "status": "candidate",
+          "status": "dropped",
           "found": "2026-12-28",
           "via": "search: topic:claude-code created:>{since} stars:>200",
+          "notes": "A private security report from 2026-11-16 had no reply by 2026-12-07, and the last code change was 2026-11-16 (checked 2026-12-28). Understand Anything and CodeGraph cover similar ground",
           "url": "https://github.com/haydenschmitty/floorplan",
           "category": "agent-tools"
         },
         {
           "name": "ESP32 iPhone Agent",
           "repo": "onehumanbeing/esp32-iphone-agent",
+          "capabilities": [
+            "browser-automation"
+          ],
           "purpose": "Lets an AI model use a real iPhone through a $7 board",
           "tags": [
             "agents",
             "mobile",
             "hardware"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:llm created:>{since} stars:>500",
-          "notes": "Needs an ESP32-S3 board for normal use",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-28). Needs an ESP32-S3 board, about $7. Better for experiments than client work",
           "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
           "category": "agent-tools"
         },
         {
           "name": "Lusor",
           "repo": "lusor-ai/lusor",
+          "capabilities": [
+            "browser-automation"
+          ],
           "purpose": "Lets agents and scripts drive real iPhone and Android apps",
           "tags": [
             "agents",
@@ -497,25 +509,29 @@
             "automation",
             "mcp"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "GitHub Trending (daily)",
-          "notes": "Cloud phones are a hosted service; your own phone works too",
+          "notes": "License: MIT for most of the repo, commercial use OK; its NOTICE lists the license of each folder (checked 2026-12-28). Using a local iPhone generally needs a Mac. Cloud Android phones are a paid hosted service, $40 a month each. Its benchmark score is for the hosted version",
           "url": "https://github.com/lusor-ai/lusor",
           "category": "agent-tools"
         },
         {
           "name": "Mobile Agent Testers",
           "repo": "pierridotite/mobile-agent-testers",
+          "capabilities": [
+            "browser-automation"
+          ],
           "purpose": "Claude Code agents that test a mobile app on many simulated phones",
           "tags": [
             "agents",
             "testing",
             "mobile"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:llm created:>{since} stars:>500",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-28). The app's build code can read BUILD_ARGS, so put only short-lived or staging keys there. Findings can be wrong and vary between runs, so don't let them block a release",
           "url": "https://github.com/pierridotite/mobile-agent-testers",
           "category": "agent-tools"
         },
@@ -528,10 +544,10 @@
             "messaging",
             "api"
           ],
-          "status": "candidate",
+          "status": "dropped",
           "found": "2026-12-28",
           "via": "GitHub Trending (daily)",
-          "notes": "Unofficial client: check WeChat's terms and the risk to your account",
+          "notes": "Unofficial client: several users reported forced logouts and 72-hour QR login blocks on 2026-12-27, one of them on a read-only account (checked 2026-12-28)",
           "url": "https://github.com/thisnick/agent-wechat",
           "category": "agent-tools"
         }
@@ -2430,6 +2446,9 @@
         {
           "name": "agentes.chat",
           "repo": "agentes-chat/agentes-chat",
+          "capabilities": [
+            "agent-orchestration"
+          ],
           "replaces": [
             "Slack"
           ],
@@ -2439,15 +2458,20 @@
             "agents",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "notes": "License: AGPL-3.0, commercial use OK; if you offer a modified version to others, even as a service, you must share its source. Its credit must stay visible in the app (checked 2026-12-28). Use server 0.1.33 or later, which fixes known security problems. Usage statistics can be turned off. Many features are in beta",
           "url": "https://github.com/agentes-chat/agentes-chat",
           "category": "business"
         },
         {
           "name": "Hatamoto",
           "repo": "Zen-Labs-Corp/hatamoto",
+          "capabilities": [
+            "cms",
+            "web-analytics"
+          ],
           "replaces": [
             "WordPress"
           ],
@@ -2457,10 +2481,10 @@
             "website",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:self-hosted created:>{since} stars:>300",
-          "notes": "Sends install statistics by default; one switch turns it off",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-28). Its Docker Compose file installs 1.5.2, so set the latest version yourself. The plugin system isn't stable yet. Sends install statistics by default; one switch turns it off",
           "url": "https://github.com/Zen-Labs-Corp/hatamoto",
           "category": "business"
         },
@@ -2473,9 +2497,10 @@
             "orders",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:open-source-alternative stars:>500 pushed:>{since}",
+          "notes": "License: AGPL-3.0, commercial use OK; if you offer a modified version to others, even as a service, you must share its source (checked 2026-12-28). Use 4.0.0 or later: in 3.0 any signed-in user could delete other accounts. Mostly one developer. The README mentions a Dockerfile, but we didn't find one",
           "url": "https://github.com/openshiporg/openship",
           "category": "business"
         },
@@ -2488,10 +2513,10 @@
             "documents",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:llm created:>{since} stars:>500",
-          "notes": "Made for one person",
+          "notes": "License: AGPL-3.0, commercial use OK; if you offer a modified version to others, even as a service, you must share its source (checked 2026-12-28). Made for one person",
           "url": "https://github.com/AienTech/dossier",
           "category": "business"
         }
@@ -6437,7 +6462,7 @@
     {
       "id": "browser-automation",
       "title": "Browser automation",
-      "description": "Drives a browser for testing or for agents."
+      "description": "Drives a browser or mobile app for testing or for agents."
     },
     {
       "id": "security-scanning",

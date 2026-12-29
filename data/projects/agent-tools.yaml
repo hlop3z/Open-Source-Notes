@@ -202,63 +202,70 @@ projects:
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: "MLflow"
     repo: mlflow/mlflow
+    capabilities: [observability, llm-gateway]
     replaces: [LangSmith]
     purpose: "Tracing, evaluation and prompt management for agents and LLM apps"
     tags: [agents, observability, evaluation, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "GitHub Trending (weekly)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-28). Use 3.18.0 or later, which fixes critical and high-severity security problems, and never expose it without a login"
   - name: "Reverse API Engineer"
     repo: kalil0321/reverse-api-engineer
     purpose: "Turns a website without an API into a typed API client"
     tags: [agents, api, reverse-engineering]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "GitHub Trending (weekly)"
-    notes: "Check a site's terms before automating it"
+    notes: "License: MIT, commercial use OK (checked 2026-12-28). Hides most logins and keys from the AI model, but not all. Check a site's terms before automating it"
   - name: "TokenEconomizer"
     repo: microsoft/TokenEconomizer
     purpose: "Cuts coding agent costs by learning from past sessions in a repo"
     tags: [agents, coding, cost]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:llm created:>{since} stars:>500"
-    notes: "Research project"
+    notes: "License: MIT, commercial use OK (checked 2026-12-28). Research project with one release, 0.1.0. The 18-31% savings are its authors' own figures"
   - name: "Floorplan"
     repo: haydenschmitty/floorplan
     purpose: "Interactive plain-English map of a codebase, drawn by a coding agent"
     tags: [agents, coding, diagrams]
-    status: candidate
+    status: dropped
     found: 2026-12-28
     via: "search: topic:claude-code created:>{since} stars:>200"
+    notes: "A private security report from 2026-11-16 had no reply by 2026-12-07, and the last code change was 2026-11-16 (checked 2026-12-28). Understand Anything and CodeGraph cover similar ground"
   - name: "ESP32 iPhone Agent"
     repo: onehumanbeing/esp32-iphone-agent
+    capabilities: [browser-automation]
     purpose: "Lets an AI model use a real iPhone through a $7 board"
     tags: [agents, mobile, hardware]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:llm created:>{since} stars:>500"
-    notes: "Needs an ESP32-S3 board for normal use"
+    notes: "License: MIT, commercial use OK (checked 2026-12-28). Needs an ESP32-S3 board, about $7. Better for experiments than client work"
   - name: "Lusor"
     repo: lusor-ai/lusor
+    capabilities: [browser-automation]
     purpose: "Lets agents and scripts drive real iPhone and Android apps"
     tags: [agents, mobile, automation, mcp]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "GitHub Trending (daily)"
-    notes: "Cloud phones are a hosted service; your own phone works too"
+    notes: "License: MIT for most of the repo, commercial use OK; its NOTICE lists the license of each folder (checked 2026-12-28). Using a local iPhone generally needs a Mac. Cloud Android phones are a paid hosted service, $40 a month each. Its benchmark score is for the hosted version"
   - name: "Mobile Agent Testers"
     repo: pierridotite/mobile-agent-testers
+    capabilities: [browser-automation]
     purpose: "Claude Code agents that test a mobile app on many simulated phones"
     tags: [agents, testing, mobile]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:llm created:>{since} stars:>500"
+    notes: "License: MIT, commercial use OK (checked 2026-12-28). The app's build code can read BUILD_ARGS, so put only short-lived or staging keys there. Findings can be wrong and vary between runs, so don't let them block a release"
   - name: "Agent WeChat"
     repo: thisnick/agent-wechat
     purpose: "WeChat client for desktop, command line, API and agents"
     tags: [agents, messaging, api]
-    status: candidate
+    status: dropped
     found: 2026-12-28
     via: "GitHub Trending (daily)"
-    notes: "Unofficial client: check WeChat's terms and the risk to your account"
+    notes: "Unofficial client: several users reported forced logouts and 72-hour QR login blocks on 2026-12-27, one of them on a read-only account (checked 2026-12-28)"
