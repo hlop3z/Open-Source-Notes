@@ -787,3 +787,9 @@ seen:
   - repo: mdiri-ai/SoduWork
     reason: license excludes Claude; similar tools already in the catalog
     date: '2026-12-28'
+  - repo: osohq/oso
+    reason: archived and no longer maintained; replaced by the paid Oso Cloud
+    date: '2026-12-29'
+  - repo: cel-expr/cel-spec
+    reason: language specification, not a tool you run
+    date: '2026-12-29'

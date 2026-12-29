@@ -134,6 +134,9 @@ capabilities:
   - id: identity
     title: Identity & auth
     description: Users, login, SSO, organizations and tenants.
+  - id: authorization
+    title: Authorization
+    description: Decides what a signed-in user or service may do, from roles, attributes, relationships or policies.
   - id: deploy-platform
     title: Deploy platform
     description: Self-hosted PaaS that builds and runs apps and databases on your servers.

@@ -236,8 +236,6 @@ _Generated from `data/` — do not edit._
 | [Warp](https://github.com/warpdotdev/warp) | Agentic terminal | idea |  |
 | [Coolify](https://github.com/coollabsio/coolify) | Vercel, Heroku, Netlify | idea | [Private document AI service](blueprints/private-document-ai-service.md), [Private office](blueprints/private-office.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [Appwrite](https://github.com/appwrite/appwrite) | Firebase | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
-| [Zitadel](https://github.com/zitadel/zitadel) | Auth0 | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
-| [Keycloak](https://github.com/keycloak/keycloak) | Auth0, Okta | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Meilisearch](https://github.com/meilisearch/meilisearch) | Algolia | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Gitea](https://github.com/go-gitea/gitea) | GitHub | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [DBeaver](https://github.com/dbeaver/dbeaver) | DataGrip | idea |  |
@@ -262,6 +260,22 @@ _Generated from `data/` — do not edit._
 | [Rust Anything](https://github.com/erkamyaman/rust-anything) | Checks a Rust port against the original program | idea |  |
 | [Fast Anything](https://github.com/EL4CTEO/fast-anything) | Finds slow code, tests a fix in a private copy and measures the gain | idea |  |
 | [BLA](https://github.com/qybaihe/bla) | Protects your software releases against AI reverse engineering | dropped |  |
+
+## Enterprise Foundations
+
+| Project | Alternative to / Purpose | Status | Blueprints |
+| --- | --- | --- | --- |
+| [Keycloak](https://github.com/keycloak/keycloak) | Auth0, Okta | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Zitadel](https://github.com/zitadel/zitadel) | Auth0 | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [OpenFGA](https://github.com/openfga/openfga) | Permission service that answers who can access what from stored relationships (Zanzibar style) | candidate |  |
+| [SpiceDB](https://github.com/authzed/spicedb) | Permissions database that stores relationships and answers access checks (Zanzibar style) | candidate |  |
+| [Permify](https://github.com/Permify/permify) | Permission service based on relationships and attributes (Zanzibar style) | candidate |  |
+| [Ory Keto](https://github.com/ory/keto) | Permission server based on relationships (Zanzibar style) | candidate |  |
+| [Open Policy Agent](https://github.com/open-policy-agent/opa) | General policy engine for apps, Kubernetes, CI and infrastructure, with rules written in Rego | candidate |  |
+| [Cedar](https://github.com/cedar-policy/cedar) | Policy language and engine made only for authorization | candidate |  |
+| [Cerbos](https://github.com/cerbos/cerbos) | Permission service for apps, with rules written in YAML files | candidate |  |
+| [Casbin](https://github.com/apache/casbin) | Authorization library supporting ACL, RBAC and ABAC | candidate |  |
+| [CASL](https://github.com/stalniy/casl) | JavaScript permission library that shares rules between frontend and backend | candidate |  |
 
 ## LLMs: Local Models, Inference, Gateways & Chat UIs
 

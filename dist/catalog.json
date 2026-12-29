@@ -3451,52 +3451,6 @@
           "category": "dev"
         },
         {
-          "name": "Zitadel",
-          "repo": "zitadel/zitadel",
-          "capabilities": [
-            "identity"
-          ],
-          "replaces": [
-            "Auth0"
-          ],
-          "purpose": "Cloud-native identity and access management (OIDC, OAuth2, SAML, FIDO2)",
-          "tags": [
-            "identity",
-            "auth",
-            "self-hosted"
-          ],
-          "status": "idea",
-          "found": "2026-12-18",
-          "via": "manual (fills identity gap)",
-          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Fixed critical takeover problems in December 2026; keep it updated. Local repo zitadel-envoy builds an edge identity platform around it",
-          "url": "https://github.com/zitadel/zitadel",
-          "category": "dev"
-        },
-        {
-          "name": "Keycloak",
-          "repo": "keycloak/keycloak",
-          "capabilities": [
-            "identity"
-          ],
-          "replaces": [
-            "Auth0",
-            "Okta"
-          ],
-          "purpose": "Identity and access management: SSO, OIDC, SAML, OAuth2",
-          "tags": [
-            "identity",
-            "auth",
-            "sso",
-            "self-hosted"
-          ],
-          "status": "idea",
-          "found": "2026-12-18",
-          "via": "manual (fills identity gap)",
-          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Fixed a critical account takeover in November 2026; keep it updated",
-          "url": "https://github.com/keycloak/keycloak",
-          "category": "dev"
-        },
-        {
           "name": "Meilisearch",
           "repo": "meilisearch/meilisearch",
           "capabilities": [
@@ -3928,6 +3882,239 @@
           "notes": "Its own tests show a determined attacker can still strip 97.6-99.98% of the protection (checked 2026-12-29). Keep secrets on a server instead, as its docs also recommend",
           "url": "https://github.com/qybaihe/bla",
           "category": "dev"
+        }
+      ]
+    },
+    {
+      "id": "enterprise",
+      "title": "Enterprise Foundations",
+      "projects": [
+        {
+          "name": "Keycloak",
+          "repo": "keycloak/keycloak",
+          "capabilities": [
+            "identity"
+          ],
+          "replaces": [
+            "Auth0",
+            "Okta"
+          ],
+          "purpose": "Identity and access management: SSO, OIDC, SAML, OAuth2",
+          "tags": [
+            "identity",
+            "auth",
+            "sso",
+            "self-hosted"
+          ],
+          "status": "idea",
+          "found": "2026-12-18",
+          "via": "manual (fills identity gap)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27). Fixed a critical account takeover in November 2026; keep it updated",
+          "url": "https://github.com/keycloak/keycloak",
+          "category": "enterprise"
+        },
+        {
+          "name": "Zitadel",
+          "repo": "zitadel/zitadel",
+          "capabilities": [
+            "identity"
+          ],
+          "replaces": [
+            "Auth0"
+          ],
+          "purpose": "Cloud-native identity and access management (OIDC, OAuth2, SAML, FIDO2)",
+          "tags": [
+            "identity",
+            "auth",
+            "self-hosted"
+          ],
+          "status": "idea",
+          "found": "2026-12-18",
+          "via": "manual (fills identity gap)",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Fixed critical takeover problems in December 2026; keep it updated. Local repo zitadel-envoy builds an edge identity platform around it",
+          "url": "https://github.com/zitadel/zitadel",
+          "category": "enterprise"
+        },
+        {
+          "name": "OpenFGA",
+          "repo": "openfga/openfga",
+          "capabilities": [
+            "authorization"
+          ],
+          "purpose": "Permission service that answers who can access what from stored relationships (Zanzibar style)",
+          "tags": [
+            "authorization",
+            "rebac",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (AuthZ draft)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-29). Pick it for sharing-style permissions such as folders, teams and owners. Fixed several wrong-answer bugs in 1.23.0; use that or later",
+          "url": "https://github.com/openfga/openfga",
+          "category": "enterprise"
+        },
+        {
+          "name": "SpiceDB",
+          "repo": "authzed/spicedb",
+          "capabilities": [
+            "authorization"
+          ],
+          "purpose": "Permissions database that stores relationships and answers access checks (Zanzibar style)",
+          "tags": [
+            "authorization",
+            "rebac",
+            "database",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (AuthZ draft)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-29). Same job as OpenFGA. Use 1.58.0 or later, which includes recent wrong-answer fixes. Sends anonymous usage data unless you turn it off",
+          "url": "https://github.com/authzed/spicedb",
+          "category": "enterprise"
+        },
+        {
+          "name": "Permify",
+          "repo": "Permify/permify",
+          "capabilities": [
+            "authorization"
+          ],
+          "purpose": "Permission service based on relationships and attributes (Zanzibar style)",
+          "tags": [
+            "authorization",
+            "rebac",
+            "abac",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (AuthZ draft)",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-29). Same job as OpenFGA. Now owned by FusionAuth",
+          "url": "https://github.com/Permify/permify",
+          "category": "enterprise"
+        },
+        {
+          "name": "Ory Keto",
+          "repo": "ory/keto",
+          "capabilities": [
+            "authorization"
+          ],
+          "purpose": "Permission server based on relationships (Zanzibar style)",
+          "tags": [
+            "authorization",
+            "rebac",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (AuthZ draft)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-29). Same job as OpenFGA. Its makers recommend a paid license for business-critical use, and guaranteed security fixes are only in that version. Use 26.2.0 or later, which fixes an SQL injection. Sends anonymous usage data unless you turn it off",
+          "url": "https://github.com/ory/keto",
+          "category": "enterprise"
+        },
+        {
+          "name": "Open Policy Agent",
+          "repo": "open-policy-agent/opa",
+          "capabilities": [
+            "authorization"
+          ],
+          "purpose": "General policy engine for apps, Kubernetes, CI and infrastructure, with rules written in Rego",
+          "tags": [
+            "authorization",
+            "policy-as-code",
+            "abac",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (AuthZ draft)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-29). Not only for app permissions: it can check any policy. It doesn't store users or relationships; you supply the data. Use 1.23.3 or later, which fixes a policy takeover problem",
+          "url": "https://github.com/open-policy-agent/opa",
+          "category": "enterprise"
+        },
+        {
+          "name": "Cedar",
+          "repo": "cedar-policy/cedar",
+          "capabilities": [
+            "authorization"
+          ],
+          "purpose": "Policy language and engine made only for authorization",
+          "tags": [
+            "authorization",
+            "policy-as-code",
+            "rbac",
+            "abac",
+            "library"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (AuthZ draft)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-29). A library you build into an app, not a server. It doesn't store users or relationships; you supply the data. Use 4.16.0 or later, which fixes deny rules that could be skipped",
+          "url": "https://github.com/cedar-policy/cedar",
+          "category": "enterprise"
+        },
+        {
+          "name": "Cerbos",
+          "repo": "cerbos/cerbos",
+          "capabilities": [
+            "authorization"
+          ],
+          "purpose": "Permission service for apps, with rules written in YAML files",
+          "tags": [
+            "authorization",
+            "policy-as-code",
+            "rbac",
+            "abac",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (AuthZ draft)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-29). The decision server is open source; Cerbos Hub, which manages and distributes policies, is a separate hosted product. Sends anonymous usage data unless you turn it off",
+          "url": "https://github.com/cerbos/cerbos",
+          "category": "enterprise"
+        },
+        {
+          "name": "Casbin",
+          "repo": "apache/casbin",
+          "capabilities": [
+            "authorization"
+          ],
+          "purpose": "Authorization library supporting ACL, RBAC and ABAC",
+          "tags": [
+            "authorization",
+            "rbac",
+            "abac",
+            "library"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (AuthZ draft)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-29). A library inside your app, not a separate service. Good for one app; look at a permission service when several apps share the same rules. Now an Apache project",
+          "url": "https://github.com/apache/casbin",
+          "category": "enterprise"
+        },
+        {
+          "name": "CASL",
+          "repo": "stalniy/casl",
+          "capabilities": [
+            "authorization"
+          ],
+          "purpose": "JavaScript permission library that shares rules between frontend and backend",
+          "tags": [
+            "authorization",
+            "rbac",
+            "abac",
+            "library",
+            "javascript"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (AuthZ draft)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). JavaScript and TypeScript only. Checks in the browser only hide buttons; always check on the server too. Use @casl/ability 7.1.3 or later, which fixes two ways to bypass checks",
+          "url": "https://github.com/stalniy/casl",
+          "category": "enterprise"
         }
       ]
     },
@@ -6587,6 +6774,11 @@
       "id": "identity",
       "title": "Identity & auth",
       "description": "Users, login, SSO, organizations and tenants."
+    },
+    {
+      "id": "authorization",
+      "title": "Authorization",
+      "description": "Decides what a signed-in user or service may do, from roles, attributes, relationships or policies."
     },
     {
       "id": "deploy-platform",
