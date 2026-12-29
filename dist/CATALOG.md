@@ -267,21 +267,21 @@ _Generated from `data/` — do not edit._
 | --- | --- | --- | --- |
 | [Keycloak](https://github.com/keycloak/keycloak) | Auth0, Okta | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [Zitadel](https://github.com/zitadel/zitadel) | Auth0 | idea | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
-| [OpenFGA](https://github.com/openfga/openfga) | Permission service that answers who can access what from stored relationships (Zanzibar style) | candidate |  |
+| [OpenFGA](https://github.com/openfga/openfga) | Permission service that answers who can access what from stored relationships (Zanzibar style) | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [SpiceDB](https://github.com/authzed/spicedb) | Permissions database that stores relationships and answers access checks (Zanzibar style) | candidate |  |
 | [Permify](https://github.com/Permify/permify) | Permission service based on relationships and attributes (Zanzibar style) | candidate |  |
 | [Ory Keto](https://github.com/ory/keto) | Permission server based on relationships (Zanzibar style) | candidate |  |
 | [Open Policy Agent](https://github.com/open-policy-agent/opa) | General policy engine for apps, Kubernetes, CI and infrastructure, with rules written in Rego | candidate |  |
 | [Cedar](https://github.com/cedar-policy/cedar) | Policy language and engine made only for authorization | candidate |  |
-| [Cerbos](https://github.com/cerbos/cerbos) | Permission service for apps, with rules written in YAML files | candidate |  |
-| [Casbin](https://github.com/apache/casbin) | Authorization library supporting ACL, RBAC and ABAC | candidate |  |
+| [Cerbos](https://github.com/cerbos/cerbos) | Permission service for apps, with rules written in YAML files | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Casbin](https://github.com/apache/casbin) | Authorization library supporting ACL, RBAC and ABAC | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [CASL](https://github.com/stalniy/casl) | JavaScript permission library that shares rules between frontend and backend | candidate |  |
-| [OpenBao](https://github.com/openbao/openbao) | HashiCorp Vault | candidate |  |
-| [Infisical](https://github.com/Infisical/infisical) | Doppler | candidate |  |
+| [OpenBao](https://github.com/openbao/openbao) | HashiCorp Vault | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Infisical](https://github.com/Infisical/infisical) | Doppler | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [HashiCorp Vault](https://github.com/hashicorp/vault) | Stores and hands out secrets, with encryption and short-lived credentials | candidate |  |
-| [SOPS](https://github.com/getsops/sops) | Encrypts secrets inside config files so they can be kept in Git | candidate |  |
+| [SOPS](https://github.com/getsops/sops) | Encrypts secrets inside config files so they can be kept in Git | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [External Secrets Operator](https://github.com/external-secrets/external-secrets) | Copies secrets from an outside secrets manager into Kubernetes | candidate |  |
-| [pgAudit](https://github.com/pgaudit/pgaudit) | PostgreSQL extension that logs who read or changed what in the database | candidate |  |
+| [pgAudit](https://github.com/pgaudit/pgaudit) | PostgreSQL extension that logs who read or changed what in the database | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
 | [immudb](https://github.com/codenotary/immudb) | Database that keeps every change and can prove records were not altered | candidate |  |
 | [Wazuh](https://github.com/wazuh/wazuh) | Splunk Enterprise Security | candidate |  |
 | [Audit.NET](https://github.com/thepirat000/Audit.NET) | Library that records operations in .NET apps | candidate |  |

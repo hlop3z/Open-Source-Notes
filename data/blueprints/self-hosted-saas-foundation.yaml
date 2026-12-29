@@ -21,7 +21,7 @@ parameters:
   - name: recovery_goal
     description: How much data you can afford to lose, and how long you can be down.
 inputs: [servers, domain]
-outputs: [live multi-tenant app, isolation report, restore report, alerts and dashboards]
+outputs: [live multi-tenant app, audit trail, isolation report, restore report, alerts and dashboards]
 roles:
   - role: deploy-platform
     why: Builds and runs every service and database from git pushes.
@@ -42,6 +42,24 @@ roles:
       Single sign-on for business customers, and one login across several
       products. For one product, the backend platform's own login is enough.
     candidates: [zitadel/zitadel, keycloak/keycloak]
+  - role: authorization
+    why: >
+      Only when permissions go beyond "member of this tenant with this role".
+      OpenFGA fits sharing, such as folders, teams and owners. Cerbos fits
+      written rules shared by several apps. Casbin is a library inside one app.
+      This adds to the database's tenant rules and never replaces them.
+    candidates: [openfga/openfga, cerbos/cerbos, apache/casbin]
+  - role: secrets-management
+    why: >
+      Only when several people or services need the same keys. SOPS keeps them
+      encrypted in Git with no server to run. OpenBao and Infisical are servers,
+      for access per person and a record of who read what.
+    candidates: [getsops/sops, openbao/openbao, Infisical/infisical]
+  - role: audit-log
+    why: >
+      Only when customers or auditors ask who did what, and when. pgAudit records
+      database activity; the app has to record its own actions.
+    candidates: [pgaudit/pgaudit]
   - role: search-engine
     why: Fast in-app search over tenant content.
     candidates: [meilisearch/meilisearch]
@@ -85,6 +103,19 @@ steps:
       separate server, and only for repos you trust, because they run code.
     in: [platform host]
     out: [repos with CI]
+  - id: secrets
+    name: Set up shared secrets
+    executor: human
+    roles: [secrets-management]
+    does: >
+      Optional. Create new secrets for each environment and decide who can read
+      which. With SOPS, commit only encrypted files, block plain ones with a
+      check before each commit, and copy the values into the deploy platform.
+      Keep a copy of the main key away from the servers and the repo. When
+      someone leaves, change the secrets they could read; removing their key
+      isn't enough. Without this role, keep secrets in the deploy platform.
+    in: [platform host, repos with CI]
+    out: [managed secrets]
   - id: backend
     name: Deploy backend
     executor: tool
@@ -94,7 +125,7 @@ steps:
       tenant and membership tables, put a tenant id on every tenant table, and
       turn on row-level security for each one (or teams and permissions in
       Appwrite). Give each tenant its own private channel for live updates. Keep the secret key on the server, because it skips those rules.
-    in: [platform host]
+    in: [platform host, managed secrets]
     out: [database and APIs]
   - id: auth
     name: Add tenant-aware login
@@ -107,6 +138,18 @@ steps:
       this doesn't happen by itself.
     in: [database and APIs]
     out: [tenant-aware login]
+  - id: permissions
+    name: Add detailed permissions
+    executor: agent
+    roles: [authorization]
+    does: >
+      Optional. Write down who may do what, get a human to approve it, then turn
+      it into rules. Check them on the server for every request, and refuse when
+      the permission service doesn't answer. Include the tenant in every check,
+      and test what must be refused as well as what is allowed. Without this
+      role, a role column in the membership table is enough.
+    in: [tenant-aware login]
+    out: [permission rules]
   - id: features
     name: Build product features
     executor: agent
@@ -116,7 +159,7 @@ steps:
       shows it: does each new table keep customers' data apart? Is there a test
       where customer A tries to read and change customer B's data? Can the
       database change be undone? Which packages were added, and why?
-    in: [tenant-aware login, repos with CI]
+    in: [tenant-aware login, permission rules, repos with CI]
     out: [test app]
   - id: search
     name: Add search
@@ -137,16 +180,28 @@ steps:
       DMARC, and test delivery to the big mail providers.
     in: [test app]
     out: [transactional email]
+  - id: audit
+    name: Record who did what
+    executor: agent
+    roles: [audit-log]
+    does: >
+      Optional. For actions such as invites, role changes, exports and deletes,
+      the app writes the person, tenant, action, item and time to a table it can
+      add to but not change. Use pgAudit for database activity, limited to
+      sensitive tables. Send both to a separate server, leave out passwords and
+      personal data, and decide how long to keep them.
+    in: [test app]
+    out: [audit trail]
   - id: isolation
     name: Test tenant separation
     executor: human
     does: >
       Create two tenants and try to read, change and delete the other's data
-      through the API, files, search, live updates and background jobs. Try with
+      through the API, files, search, live updates, background jobs and audit records. Try with
       no login and after removing a member too. Do the same on your own data to
       prove each request works, and switch a rule off to prove the test notices.
       Make these automatic tests that block a release.
-    in: [test app, search index, transactional email]
+    in: [test app, search index, transactional email, audit trail]
     out: [isolation report]
   - id: recovery
     name: Back up and test a restore
@@ -181,7 +236,10 @@ variants:
     changes: >
       One product on Coolify and Supabase, with its built-in login, pg-boss for
       jobs, restic and Uptime Kuma. Skip separate identity, search and your own
-      git server until you need them. Best first try.
+      git server until you need them. Also skip the permission service, shared
+      secrets and audit log until, in that order, customers need sharing or
+      custom roles, a second person needs the keys, or a customer asks for
+      activity records. Best first try.
   - name: Managed backend
     changes: >
       Use the hosted tier of the backend platform, keep everything else
@@ -206,6 +264,10 @@ risks:
   - Self-hosted Supabase allows public live channels unless you turn them off, and forgets that setting at every restart. Its "Postgres Changes" can't apply tenant rules to deleted rows
   - Mail from a new server often lands in spam, and many hosting companies block sending; an outside sending service may be needed
   - One server for everything means one failure stops everything, including the monitoring
+  - A SOPS file names the key server to contact, so opening a malicious one can send your Vault or OpenBao token to an attacker. Use 3.13.2 or later, set SOPS_HC_VAULT_ALLOWLIST to your own server, and don't open files from strangers
+  - If the main secrets key is lost, the secrets can't be recovered; if it leaks, everything encrypted with it can be read, including old versions in Git
+  - A separate permission service can go down or fall out of step with the app's data. Use OpenFGA 1.23.0 or later, which fixes several wrong answers
+  - pgAudit can produce very large logs, and whoever controls the database server can change them; send them elsewhere
   - n8n's license covers internal business use only; Huginn (MIT) can cover schedules and alerts in what customers pay for. Run the app's own background jobs on the job queue, not on either of these
 related: [private-document-ai-service, private-office, app-security-check]
 notes: >
@@ -219,6 +281,11 @@ notes: >
   that it covers the one inside your backend. Mailflare was removed from this
   blueprint because it's a Google Workspace alternative, for people's mailboxes
   rather than an app's messages.
+  Authorization, secrets management and audit log were added on 2026-12-29 and
+  are untested. HashiCorp Vault and immudb were left out because their license
+  limits selling them inside a competing product. The catalog has no general tool
+  for recording actions inside an app: Audit.NET and PaperTrail do it, but only
+  for .NET and Rails.
   The catalog has no tool made for sending app email. Billing isn't covered here;
   quote-to-cash and the payment projects in the catalog can add it. Facts checked
   2026-12-27. Supabase and restic were tried that day on one computer with two
