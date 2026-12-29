@@ -335,6 +335,10 @@ _Generated from `data/` — do not edit._
 | [raea](https://github.com/shinyobjectz/raea) | Renders video, motion graphics, 3D and games from React code | idea |  |
 | [Doory](https://github.com/shaongitbd/doory) | Canva | idea |  |
 | [HolyArrs](https://github.com/HolyArrs/HolyArrs) | One app to manage, request and download shows, movies and music | dropped |  |
+| [Pixelorama](https://github.com/Orama-Interactive/Pixelorama) | Aseprite | idea | [Game asset production](blueprints/game-asset-production.md) |
+| [LibreSprite](https://github.com/LibreSprite/LibreSprite) | Aseprite | idea | [Game asset production](blueprints/game-asset-production.md) |
+| [Tiled](https://github.com/mapeditor/tiled) | Tile map editor for 2D games | idea | [Game asset production](blueprints/game-asset-production.md) |
+| [LDtk](https://github.com/deepnight/ldtk) | Easy-to-use 2D level editor | idea | [Game asset production](blueprints/game-asset-production.md) |
 
 ## Agent Skills, Plugins, Prompts & Resources
 

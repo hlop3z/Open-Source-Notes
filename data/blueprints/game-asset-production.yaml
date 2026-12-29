@@ -42,8 +42,10 @@ roles:
     candidates: [Acly/krita-ai-diffusion, invoke-ai/InvokeAI, storytold/photocraft]
     required: true
   - role: game-art-editor
-    why: Lines up animation frames, builds tile sets and maps, and exports them for the engine.
-    candidates: []
+    why: >
+      Lines up animation frames, builds tile sets and maps, and exports them. Choose one
+      sprite editor (Pixelorama or LibreSprite) and, for tile maps, one map editor (Tiled or LDtk).
+    candidates: [Orama-Interactive/Pixelorama, LibreSprite/LibreSprite, mapeditor/tiled, deepnight/ldtk]
     required: true
   - role: agent-skills
     why: Optional. Sprite Forge guides an agent through sprites, animations and maps; Blender Skills does the same for 3D scenes.
@@ -240,9 +242,12 @@ notes: >
   2D comes first because it suits the widest range of small games. 3D helps where 2D is
   weakest: a finished model can be rendered from any angle, while keeping a character
   the same across many separate pictures is hard. World, items and characters can be
-  made in any order after the look is approved. Gaps: the catalog has no sprite editor,
-  tile map editor or dedicated background remover. Agent Sprite Forge covers parts of
-  these jobs, but it isn't an editor for working by hand. Making 3D models from pictures
+  made in any order after the look is approved. Pixelorama
+  and Tiled are the first choices for sprites and maps; LDtk's last release is from
+  January 2024. Both sprite editors are made for pixel art, so painted frames are better
+  repaired in the image editor. Gap: the catalog has no dedicated background remover.
+  The four game art editors were reviewed from their documentation on 2026-12-29 and
+  have not been run. Making 3D models from pictures
   was tested on 2026-12-27 on an RTX 4090 with two pictures. Rigging, rendering back to
   2D and the whole flow have not been run. The advice on pixel art comes from Agent
   Sprite Forge's documentation, read 2026-12-29.

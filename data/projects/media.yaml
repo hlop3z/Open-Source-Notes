@@ -294,3 +294,41 @@ projects:
     found: 2026-12-28
     via: "search: topic:self-hosted created:>{since} stars:>300"
     notes: "Beta with 26 published security problems, two of them high severity; the newest fixes need 1.4.17 or later. Built around torrent and Usenet downloads, with little business use (checked 2026-12-29). Jellyfin covers playing your own media"
+  - name: Pixelorama
+    repo: Orama-Interactive/Pixelorama
+    capabilities: [game-art-editor]
+    replaces: [Aseprite]
+    purpose: "Pixel art editor for sprites, animations and tiles"
+    tags: [pixel-art, sprites, animation, games]
+    status: idea
+    found: 2026-12-29
+    via: "manual: game asset production blueprint"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). Runs on Windows, Linux, macOS and in the browser. Has tile map layers, exports PNG, sprite sheets, GIF and video, and can export in bulk from the command line (README, not tested by us)"
+  - name: LibreSprite
+    repo: LibreSprite/LibreSprite
+    capabilities: [game-art-editor]
+    replaces: [Aseprite]
+    purpose: "Editor for animated sprites, forked from the last open version of Aseprite"
+    tags: [pixel-art, sprites, animation, games]
+    status: idea
+    found: 2026-12-29
+    via: "manual: game asset production blueprint"
+    notes: "License: GPL-2.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-29). Slower releases than Pixelorama: 1.3 came out in October 2026, the stable version before it in 2023. Asks for security problems to be reported in public. Not tested by us"
+  - name: Tiled
+    repo: mapeditor/tiled
+    capabilities: [game-art-editor]
+    purpose: "Tile map editor for 2D games"
+    tags: [maps, tiles, games]
+    status: idea
+    found: 2026-12-29
+    via: "manual: game asset production blueprint"
+    notes: "License: GPL for the editor, BSD for its map library, commercial use OK; if you distribute a modified editor you must share its source (checked 2026-12-29). Can export from the command line. Only the latest stable version gets security fixes. Not tested by us"
+  - name: LDtk
+    repo: deepnight/ldtk
+    capabilities: [game-art-editor]
+    purpose: "Easy-to-use 2D level editor"
+    tags: [maps, levels, games]
+    status: idea
+    found: 2026-12-29
+    via: "manual: game asset production blueprint"
+    notes: "License: MIT, commercial use OK; its sample art has separate licenses (checked 2026-12-29). Last release is 1.5.3 from January 2024, built on Electron 24, which no longer gets security fixes, so open only projects you trust. Prefer Tiled for new work. Not tested by us"

@@ -5046,6 +5046,90 @@
           "notes": "Beta with 26 published security problems, two of them high severity; the newest fixes need 1.4.17 or later. Built around torrent and Usenet downloads, with little business use (checked 2026-12-29). Jellyfin covers playing your own media",
           "url": "https://github.com/HolyArrs/HolyArrs",
           "category": "media"
+        },
+        {
+          "name": "Pixelorama",
+          "repo": "Orama-Interactive/Pixelorama",
+          "capabilities": [
+            "game-art-editor"
+          ],
+          "replaces": [
+            "Aseprite"
+          ],
+          "purpose": "Pixel art editor for sprites, animations and tiles",
+          "tags": [
+            "pixel-art",
+            "sprites",
+            "animation",
+            "games"
+          ],
+          "status": "idea",
+          "found": "2026-12-29",
+          "via": "manual: game asset production blueprint",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). Runs on Windows, Linux, macOS and in the browser. Has tile map layers, exports PNG, sprite sheets, GIF and video, and can export in bulk from the command line (README, not tested by us)",
+          "url": "https://github.com/Orama-Interactive/Pixelorama",
+          "category": "media"
+        },
+        {
+          "name": "LibreSprite",
+          "repo": "LibreSprite/LibreSprite",
+          "capabilities": [
+            "game-art-editor"
+          ],
+          "replaces": [
+            "Aseprite"
+          ],
+          "purpose": "Editor for animated sprites, forked from the last open version of Aseprite",
+          "tags": [
+            "pixel-art",
+            "sprites",
+            "animation",
+            "games"
+          ],
+          "status": "idea",
+          "found": "2026-12-29",
+          "via": "manual: game asset production blueprint",
+          "notes": "License: GPL-2.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-29). Slower releases than Pixelorama: 1.3 came out in October 2026, the stable version before it in 2023. Asks for security problems to be reported in public. Not tested by us",
+          "url": "https://github.com/LibreSprite/LibreSprite",
+          "category": "media"
+        },
+        {
+          "name": "Tiled",
+          "repo": "mapeditor/tiled",
+          "capabilities": [
+            "game-art-editor"
+          ],
+          "purpose": "Tile map editor for 2D games",
+          "tags": [
+            "maps",
+            "tiles",
+            "games"
+          ],
+          "status": "idea",
+          "found": "2026-12-29",
+          "via": "manual: game asset production blueprint",
+          "notes": "License: GPL for the editor, BSD for its map library, commercial use OK; if you distribute a modified editor you must share its source (checked 2026-12-29). Can export from the command line. Only the latest stable version gets security fixes. Not tested by us",
+          "url": "https://github.com/mapeditor/tiled",
+          "category": "media"
+        },
+        {
+          "name": "LDtk",
+          "repo": "deepnight/ldtk",
+          "capabilities": [
+            "game-art-editor"
+          ],
+          "purpose": "Easy-to-use 2D level editor",
+          "tags": [
+            "maps",
+            "levels",
+            "games"
+          ],
+          "status": "idea",
+          "found": "2026-12-29",
+          "via": "manual: game asset production blueprint",
+          "notes": "License: MIT, commercial use OK; its sample art has separate licenses (checked 2026-12-29). Last release is 1.5.3 from January 2024, built on Electron 24, which no longer gets security fixes, so open only projects you trust. Prefer Tiled for new work. Not tested by us",
+          "url": "https://github.com/deepnight/ldtk",
+          "category": "media"
         }
       ]
     },
@@ -8011,8 +8095,13 @@
         },
         {
           "role": "game-art-editor",
-          "why": "Lines up animation frames, builds tile sets and maps, and exports them for the engine.",
-          "candidates": [],
+          "why": "Lines up animation frames, builds tile sets and maps, and exports them. Choose one sprite editor (Pixelorama or LibreSprite) and, for tile maps, one map editor (Tiled or LDtk).\n",
+          "candidates": [
+            "Orama-Interactive/Pixelorama",
+            "LibreSprite/LibreSprite",
+            "mapeditor/tiled",
+            "deepnight/ldtk"
+          ],
           "required": true
         },
         {
@@ -8357,7 +8446,7 @@
       "related": [
         "local-media-studio"
       ],
-      "notes": "2D comes first because it suits the widest range of small games. 3D helps where 2D is weakest: a finished model can be rendered from any angle, while keeping a character the same across many separate pictures is hard. World, items and characters can be made in any order after the look is approved. Gaps: the catalog has no sprite editor, tile map editor or dedicated background remover. Agent Sprite Forge covers parts of these jobs, but it isn't an editor for working by hand. Making 3D models from pictures was tested on 2026-12-27 on an RTX 4090 with two pictures. Rigging, rendering back to 2D and the whole flow have not been run. The advice on pixel art comes from Agent Sprite Forge's documentation, read 2026-12-29.\n",
+      "notes": "2D comes first because it suits the widest range of small games. 3D helps where 2D is weakest: a finished model can be rendered from any angle, while keeping a character the same across many separate pictures is hard. World, items and characters can be made in any order after the look is approved. Pixelorama and Tiled are the first choices for sprites and maps; LDtk's last release is from January 2024. Both sprite editors are made for pixel art, so painted frames are better repaired in the image editor. Gap: the catalog has no dedicated background remover. The four game art editors were reviewed from their documentation on 2026-12-29 and have not been run. Making 3D models from pictures was tested on 2026-12-27 on an RTX 4090 with two pictures. Rigging, rendering back to 2D and the whole flow have not been run. The advice on pixel art comes from Agent Sprite Forge's documentation, read 2026-12-29.\n",
       "id": "game-asset-production"
     },
     {
