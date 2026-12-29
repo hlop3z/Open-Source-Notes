@@ -4,9 +4,10 @@ The core of an app with many customers, where nobody can see another customer's 
 separation and backup steps of the
 [self-hosted-saas-foundation blueprint](../../dist/blueprints/self-hosted-saas-foundation.md):
 [Supabase](https://github.com/supabase/supabase)'s database, login, API, files and live updates, a small sample app, and
-[restic](https://github.com/restic/restic) backups. It's a trimmed copy of Supabase's own self-hosting setup, v0.8.7.
+[restic](https://github.com/restic/restic) backups. It's a trimmed copy of Supabase's own self-hosting setup, v0.8.7,
+with a newer database image.
 
-Tried on 2026-12-27 with two made-up customers: every break-in attempt failed, and everything came back from the backup
+Tried on 2026-12-28 with two made-up customers: every break-in attempt failed, and everything came back from the backup
 alone.
 
 ## Start
@@ -88,7 +89,10 @@ that the test notices. Turn it into a test for your own tables, and run it befor
 - **Don't use "Postgres Changes" for live updates.** Supabase can't apply these rules to deleted rows there.
 - **Use HTTPS** when anyone else connects, with a real domain in front of port 8250 and in `PUBLIC_URL`.
 - **Your server code can still leak.** Anything using `SECRET_KEY`, such as background jobs, must check the tenant itself.
-- **Known security issues:** scanned on 2026-12-27, the database image had one critical problem with a fix, in a compression
-  library (CVE-2026-111497). Whether it can be used against the database wasn't checked. The other images had none.
+- **Known security issues:** the database image was updated from 17.6.1.136 to 17.12.0.013 on 2026-12-28, which fixed a
+  critical problem in a compression library (CVE-2026-111497). Supabase's own setup, v0.8.7, still uses the older image.
+  The scanner can't read PostgREST; it found no critical problems with a fix in the other images.
+- **Updating an older install:** back up first, get the new files, then run `docker compose up -d --wait`. Tried once with
+  sample data: rows, files and logins were kept, and the break-in attempts still failed. Back up again afterwards.
 - **Not included:** Supabase's web dashboard, functions, image resizing and connection pooling; Coolify, single sign-on,
   search, sending email, background jobs and monitoring. Only one computer was used.

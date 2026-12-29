@@ -137,7 +137,7 @@ services:
 
   # Turns invoices into PDFs. It opens web pages, so it gets no internet access.
   gotenberg:
-    image: gotenberg/gotenberg:8.40.0-chromium
+    image: gotenberg/gotenberg:9.17.1-chromium
     networks: [pdf]
     restart: unless-stopped
     command:

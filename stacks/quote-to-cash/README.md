@@ -61,11 +61,12 @@ The two apps are not connected to each other yet. The agreement number is what l
 
 The images were scanned with Trivy on 2026-12-27; see the [app-security-check stack](../app-security-check/README.md).
 
-- **Bigcapital's server** (0.25.60, the newest version that day) includes libraries with 13 known critical problems.
-  Most can only be fixed by Bigcapital. Whether they can be used against the app wasn't checked, so keep this stack on
+- **Bigcapital's server** (0.25.60) includes libraries with 13 known critical problems. Version 0.25.61, from
+  2026-12-28, has the same ones. Most can only be fixed by Bigcapital. Whether they can be used against the app wasn't checked, so keep this stack on
   your own computer or a private network, and turn off sign-ups.
-- **Gotenberg** (8.40.0) has a browser with 3 known critical problems, already fixed in later browser versions, and one
-  in an XML library with no fix yet. It has no internet access and runs no JavaScript here. Update it when a new version comes out.
+- **Gotenberg** was updated from 8.40.0 to 9.17.1 on 2026-12-28, which fixed 3 critical problems in its browser. One in an
+  XML library has no fix yet. It has no internet access and runs no JavaScript here. Invoice PDFs and images from the file
+  storage still worked after the update.
 - **The database images** have one critical finding in a small start-up helper, which doesn't use the affected feature.
   The Postgres image also has one in an XML library, with no fix yet.
 - **Garage** can't be checked by the scanner. It was updated to 2.6.0 for its security fixes. Don't go back to an older

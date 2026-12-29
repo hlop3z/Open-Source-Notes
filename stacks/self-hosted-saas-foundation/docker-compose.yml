@@ -1,7 +1,7 @@
 # The core of a multi-tenant app: Supabase's database, login, API, files and live
 # updates, with rules that keep customers apart, and backups you can restore.
 # Part of the self-hosted-saas-foundation blueprint. See README.md.
-# Trimmed from Supabase's self-hosting files v0.8.7 (Apache-2.0).
+# Trimmed from Supabase's self-hosting files v0.8.7 (Apache-2.0), with a newer database image.
 name: self-hosted-saas-foundation
 
 services:
@@ -13,7 +13,7 @@ services:
     depends_on: [auth, rest, storage, realtime]
 
   db:
-    image: &postgres supabase/postgres:17.6.1.136
+    image: &postgres supabase/postgres:17.12.0.013
     restart: unless-stopped
     command: ["postgres", "-c", "config_file=/etc/postgresql/postgresql.conf", "-c", "hba_file=/etc/postgresql-access.conf", "-c", "log_min_messages=fatal"]
     environment: &db
