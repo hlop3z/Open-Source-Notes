@@ -281,55 +281,65 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: "Cinetic Studio"
     repo: Leonxlnx/cinetic
+    capabilities: [agent-skills]
     purpose: "Motion design skill for launch films, demos and explainers made from code"
     tags: [skills, video, marketing]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "GitHub Trending (weekly)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). The sounds it links to have their own licenses, so check each one"
   - name: "Agent Sprite Forge"
     repo: 0x0funky/agent-sprite-forge
+    capabilities: [agent-skills]
     purpose: "Skills that make 2D game characters, maps and browser games"
     tags: [skills, games, image]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "GitHub Trending (daily)"
-    notes: "Claude Code can't draw the art itself; it needs Codex, Grok or Antigravity too"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). Claude Code can't draw the art itself; it needs Codex, Grok or Antigravity too. Tested by its author only on Windows. Generated art follows the AI provider's terms"
   - name: "Huashu Art Motion"
     repo: alchaincyf/huashu-art-motion
+    capabilities: [agent-skills]
     purpose: "Skill for animated art styles and explainer animations"
     tags: [skills, animation]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:claude-code created:>{since} stars:>200"
-    notes: "The skill's instructions are mostly in Chinese"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). The skill's instructions are mostly in Chinese"
   - name: "LinkedIn Skills"
     repo: sergebulaev/linkedin-skills
+    capabilities: [writing-assistant, agent-skills]
     purpose: "Skills that draft LinkedIn posts, comments and replies in your voice"
     tags: [skills, marketing, social]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "GitHub Trending (daily)"
-    notes: "Asks for approval before anything is published"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). Asks for approval before posting. Publishes through Publora, an outside service. Optional data reading uses paid Apify scrapers, so check LinkedIn's rules"
   - name: "Transitions.dev"
     repo: Jakubantalik/transitions.dev
+    capabilities: [agent-skills]
     limits: {commercial: "can't be redistributed as a competing library"}
     purpose: "UI transitions and motion skills for coding agents"
     tags: [skills, ui, animation]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "GitHub Trending (weekly)"
-    notes: "License: custom. Commercial use in your own products is OK, but you can't redistribute the library as a competing one. Tooling is MIT; 15 of 66 transitions are paid"
+    notes: "License: custom. The 51 free transitions are OK in commercial products, but can't be redistributed as a competing library; the tooling is MIT (checked 2026-12-29). Companies need the Business plan for the 15 paid transitions"
   - name: "Blender Skills"
     repo: EL4CTEO/blender-skills
+    capabilities: [agent-skills]
     purpose: "Blender skills and tools for modeling, animation, rendering and export"
     tags: [skills, 3d, animation]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:ai-agents created:>{since} stars:>300"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). Needs Blender; its README covers 5.2 LTS and 5.3"
   - name: "Answer Me with HTML"
     repo: QingYunA/answer-me-with-html
+    capabilities: [agent-skills]
     purpose: "Skill that answers hard questions with a readable one-page HTML"
     tags: [skills, writing]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:llm created:>{since} stars:>500"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). Needs Node.js 20 or later"

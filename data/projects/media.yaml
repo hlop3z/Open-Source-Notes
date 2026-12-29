@@ -220,67 +220,76 @@ projects:
     notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Can render from the command line without its window. Not tested by us. This repo is a mirror"
   - name: "Sculta"
     repo: wrong-nebula/sculta
+    capabilities: [3d-generation]
     purpose: "3D and CAD modeling engine for AI agents"
     tags: [3d, cad, agents, mcp]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:ai-agents created:>{since} stars:>300"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). Dates from December 2026. When an agent uses it, limit it to one folder with --root"
   - name: "SolidCraft"
     repo: tangency-labs/solidcraft
     replaces: [Autodesk Fusion]
     purpose: "Parametric 3D CAD for desktop and web"
     tags: [3d, cad, mcp]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:mcp created:>{since} stars:>300"
+    notes: "License: MIT or Apache-2.0, your choice, commercial use OK (checked 2026-12-29). Its name, logo and icons have a separate license. Use 0.45.0 or later, which fixes known security problems"
   - name: "Rea-video"
     repo: JuneYaooo/rea-video
     purpose: "Breaks a video down shot by shot and explains how to remake it"
     tags: [video, agents]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:claude-code created:>{since} stars:>200"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-29). Works offline for free, but less accurately on videos downloaded from social sites; a paid video model helps there"
   - name: "Popost"
     repo: PopostAI/popost
+    capabilities: [video-generation, image-generation]
     limits: {commercial: "hosting it for others or selling it needs a license"}
     replaces: [Higgsfield, Canva, CapCut]
     purpose: "Remakes social videos and image posts from a link"
     tags: [video, social, marketing]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:ai-agents created:>{since} stars:>300"
-    notes: "License: Apache-2.0 with extra terms, not OSI. Client work is OK; hosting it for others or selling it needs a commercial license. You need rights to the reference material"
+    notes: "License: Apache-2.0 with extra terms, not OSI. Client work is OK; hosting it for others or selling it needs a commercial license (checked 2026-12-29). Closely copying someone's video can break copyright, so use your own material"
   - name: "OpenFilm"
     repo: openfilm/openfilm
+    capabilities: [video-generation, video-editor]
     purpose: "Turns a coding agent into a video agent with a live editor"
     tags: [video, agents, editor]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:claude-code created:>{since} stars:>200"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). Works with Claude Code or Codex. Without the desktop app, its service keys are stored as plain text"
   - name: "raea"
     repo: shinyobjectz/raea
+    capabilities: [video-generation]
     limits: {commercial: "can't be used in a competing product"}
     purpose: "Renders video, motion graphics, 3D and games from React code"
     tags: [video, 3d, agents]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:ai-agents created:>{since} stars:>300"
-    notes: "License: FSL-1.1-ALv2, not OSI. No competing commercial product. The app is unstable for now, especially on Linux and Windows"
+    notes: "License: FSL-1.1-ALv2, not OSI. Can't be used in a competing commercial product (checked 2026-12-29). Unstable for now, especially on Linux and Windows. Sends no telemetry"
   - name: "Doory"
     repo: shaongitbd/doory
-    limits: {commercial: "redistributed copies must show the author's credit"}
+    capabilities: [image-editor]
+    limits: {commercial: "running app must show the author's credit"}
     replaces: [Canva]
     purpose: "Browser design editor for posts, slides, posters and cards"
     tags: [design, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:self-hosted created:>{since} stars:>300"
-    notes: "License: Attribution Assurance License. Redistributed copies must show the author's credit at each launch. Young project with ten starter templates"
+    notes: "License: Attribution Assurance License, commercial use OK if the running app shows the author's credit (checked 2026-12-29). Young project with ten starter templates"
   - name: "HolyArrs"
     repo: HolyArrs/HolyArrs
     purpose: "One app to manage, request and download shows, movies and music"
     tags: [media, self-hosted]
-    status: candidate
+    status: dropped
     found: 2026-12-28
     via: "search: topic:self-hosted created:>{since} stars:>300"
-    notes: "Use only with content you have the rights to"
+    notes: "Beta with 26 published security problems, two of them high severity; the newest fixes need 1.4.17 or later. Built around torrent and Usenet downloads, with little business use (checked 2026-12-29). Jellyfin covers playing your own media"

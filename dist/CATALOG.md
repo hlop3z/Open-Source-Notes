@@ -327,14 +327,14 @@ _Generated from `data/` — do not edit._
 | [Pixal3D](https://github.com/TencentARC/Pixal3D) | Generate 3D models that closely match an image | using | [Local media generation studio](blueprints/local-media-studio.md) |
 | [TripoSplat](https://github.com/VAST-AI-Research/TripoSplat) | Image to Gaussian splat and turntable video | using | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Blender](https://github.com/blender/blender) | 3D scenes, animation and rendering, scriptable in Python | idea |  |
-| [Sculta](https://github.com/wrong-nebula/sculta) | 3D and CAD modeling engine for AI agents | candidate |  |
-| [SolidCraft](https://github.com/tangency-labs/solidcraft) | Autodesk Fusion | candidate |  |
-| [Rea-video](https://github.com/JuneYaooo/rea-video) | Breaks a video down shot by shot and explains how to remake it | candidate |  |
-| [Popost](https://github.com/PopostAI/popost) | Higgsfield, Canva, CapCut | candidate |  |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Turns a coding agent into a video agent with a live editor | candidate |  |
-| [raea](https://github.com/shinyobjectz/raea) | Renders video, motion graphics, 3D and games from React code | candidate |  |
-| [Doory](https://github.com/shaongitbd/doory) | Canva | candidate |  |
-| [HolyArrs](https://github.com/HolyArrs/HolyArrs) | One app to manage, request and download shows, movies and music | candidate |  |
+| [Sculta](https://github.com/wrong-nebula/sculta) | 3D and CAD modeling engine for AI agents | idea |  |
+| [SolidCraft](https://github.com/tangency-labs/solidcraft) | Autodesk Fusion | idea |  |
+| [Rea-video](https://github.com/JuneYaooo/rea-video) | Breaks a video down shot by shot and explains how to remake it | idea |  |
+| [Popost](https://github.com/PopostAI/popost) | Higgsfield, Canva, CapCut | idea |  |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Turns a coding agent into a video agent with a live editor | idea |  |
+| [raea](https://github.com/shinyobjectz/raea) | Renders video, motion graphics, 3D and games from React code | idea |  |
+| [Doory](https://github.com/shaongitbd/doory) | Canva | idea |  |
+| [HolyArrs](https://github.com/HolyArrs/HolyArrs) | One app to manage, request and download shows, movies and music | dropped |  |
 
 ## Agent Skills, Plugins, Prompts & Resources
 
@@ -375,13 +375,13 @@ _Generated from `data/` — do not edit._
 | [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) | Claude API recipes | idea |  |
 | [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | OpenAI API recipes | idea |  |
 | [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | SEO audit skills for Claude Code | idea | [Marketing engine](blueprints/marketing-engine.md) |
-| [Cinetic Studio](https://github.com/Leonxlnx/cinetic) | Motion design skill for launch films, demos and explainers made from code | candidate |  |
-| [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) | Skills that make 2D game characters, maps and browser games | candidate |  |
-| [Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion) | Skill for animated art styles and explainer animations | candidate |  |
-| [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills) | Skills that draft LinkedIn posts, comments and replies in your voice | candidate |  |
-| [Transitions.dev](https://github.com/Jakubantalik/transitions.dev) | UI transitions and motion skills for coding agents | candidate |  |
-| [Blender Skills](https://github.com/EL4CTEO/blender-skills) | Blender skills and tools for modeling, animation, rendering and export | candidate |  |
-| [Answer Me with HTML](https://github.com/QingYunA/answer-me-with-html) | Skill that answers hard questions with a readable one-page HTML | candidate |  |
+| [Cinetic Studio](https://github.com/Leonxlnx/cinetic) | Motion design skill for launch films, demos and explainers made from code | idea |  |
+| [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) | Skills that make 2D game characters, maps and browser games | idea |  |
+| [Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion) | Skill for animated art styles and explainer animations | idea |  |
+| [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills) | Skills that draft LinkedIn posts, comments and replies in your voice | idea |  |
+| [Transitions.dev](https://github.com/Jakubantalik/transitions.dev) | UI transitions and motion skills for coding agents | idea |  |
+| [Blender Skills](https://github.com/EL4CTEO/blender-skills) | Blender skills and tools for modeling, animation, rendering and export | idea |  |
+| [Answer Me with HTML](https://github.com/QingYunA/answer-me-with-html) | Skill that answers hard questions with a readable one-page HTML | idea |  |
 
 ## Utilities & Desktop Tools
 

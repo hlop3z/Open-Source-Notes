@@ -4868,6 +4868,9 @@
         {
           "name": "Sculta",
           "repo": "wrong-nebula/sculta",
+          "capabilities": [
+            "3d-generation"
+          ],
           "purpose": "3D and CAD modeling engine for AI agents",
           "tags": [
             "3d",
@@ -4875,9 +4878,10 @@
             "agents",
             "mcp"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). Dates from December 2026. When an agent uses it, limit it to one folder with --root",
           "url": "https://github.com/wrong-nebula/sculta",
           "category": "media"
         },
@@ -4893,9 +4897,10 @@
             "cad",
             "mcp"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:mcp created:>{since} stars:>300",
+          "notes": "License: MIT or Apache-2.0, your choice, commercial use OK (checked 2026-12-29). Its name, logo and icons have a separate license. Use 0.45.0 or later, which fixes known security problems",
           "url": "https://github.com/tangency-labs/solidcraft",
           "category": "media"
         },
@@ -4907,15 +4912,20 @@
             "video",
             "agents"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:claude-code created:>{since} stars:>200",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-29). Works offline for free, but less accurately on videos downloaded from social sites; a paid video model helps there",
           "url": "https://github.com/JuneYaooo/rea-video",
           "category": "media"
         },
         {
           "name": "Popost",
           "repo": "PopostAI/popost",
+          "capabilities": [
+            "video-generation",
+            "image-generation"
+          ],
           "limits": {
             "commercial": "hosting it for others or selling it needs a license"
           },
@@ -4930,31 +4940,39 @@
             "social",
             "marketing"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:ai-agents created:>{since} stars:>300",
-          "notes": "License: Apache-2.0 with extra terms, not OSI. Client work is OK; hosting it for others or selling it needs a commercial license. You need rights to the reference material",
+          "notes": "License: Apache-2.0 with extra terms, not OSI. Client work is OK; hosting it for others or selling it needs a commercial license (checked 2026-12-29). Closely copying someone's video can break copyright, so use your own material",
           "url": "https://github.com/PopostAI/popost",
           "category": "media"
         },
         {
           "name": "OpenFilm",
           "repo": "openfilm/openfilm",
+          "capabilities": [
+            "video-generation",
+            "video-editor"
+          ],
           "purpose": "Turns a coding agent into a video agent with a live editor",
           "tags": [
             "video",
             "agents",
             "editor"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:claude-code created:>{since} stars:>200",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). Works with Claude Code or Codex. Without the desktop app, its service keys are stored as plain text",
           "url": "https://github.com/openfilm/openfilm",
           "category": "media"
         },
         {
           "name": "raea",
           "repo": "shinyobjectz/raea",
+          "capabilities": [
+            "video-generation"
+          ],
           "limits": {
             "commercial": "can't be used in a competing product"
           },
@@ -4964,18 +4982,21 @@
             "3d",
             "agents"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:ai-agents created:>{since} stars:>300",
-          "notes": "License: FSL-1.1-ALv2, not OSI. No competing commercial product. The app is unstable for now, especially on Linux and Windows",
+          "notes": "License: FSL-1.1-ALv2, not OSI. Can't be used in a competing commercial product (checked 2026-12-29). Unstable for now, especially on Linux and Windows. Sends no telemetry",
           "url": "https://github.com/shinyobjectz/raea",
           "category": "media"
         },
         {
           "name": "Doory",
           "repo": "shaongitbd/doory",
+          "capabilities": [
+            "image-editor"
+          ],
           "limits": {
-            "commercial": "redistributed copies must show the author's credit"
+            "commercial": "running app must show the author's credit"
           },
           "replaces": [
             "Canva"
@@ -4985,10 +5006,10 @@
             "design",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:self-hosted created:>{since} stars:>300",
-          "notes": "License: Attribution Assurance License. Redistributed copies must show the author's credit at each launch. Young project with ten starter templates",
+          "notes": "License: Attribution Assurance License, commercial use OK if the running app shows the author's credit (checked 2026-12-29). Young project with ten starter templates",
           "url": "https://github.com/shaongitbd/doory",
           "category": "media"
         },
@@ -5000,10 +5021,10 @@
             "media",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "dropped",
           "found": "2026-12-28",
           "via": "search: topic:self-hosted created:>{since} stars:>300",
-          "notes": "Use only with content you have the rights to",
+          "notes": "Beta with 26 published security problems, two of them high severity; the newest fixes need 1.4.17 or later. Built around torrent and Usenet downloads, with little business use (checked 2026-12-29). Jellyfin covers playing your own media",
           "url": "https://github.com/HolyArrs/HolyArrs",
           "category": "media"
         }
@@ -5597,68 +5618,85 @@
         {
           "name": "Cinetic Studio",
           "repo": "Leonxlnx/cinetic",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Motion design skill for launch films, demos and explainers made from code",
           "tags": [
             "skills",
             "video",
             "marketing"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "GitHub Trending (weekly)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). The sounds it links to have their own licenses, so check each one",
           "url": "https://github.com/Leonxlnx/cinetic",
           "category": "skills"
         },
         {
           "name": "Agent Sprite Forge",
           "repo": "0x0funky/agent-sprite-forge",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Skills that make 2D game characters, maps and browser games",
           "tags": [
             "skills",
             "games",
             "image"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "GitHub Trending (daily)",
-          "notes": "Claude Code can't draw the art itself; it needs Codex, Grok or Antigravity too",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). Claude Code can't draw the art itself; it needs Codex, Grok or Antigravity too. Tested by its author only on Windows. Generated art follows the AI provider's terms",
           "url": "https://github.com/0x0funky/agent-sprite-forge",
           "category": "skills"
         },
         {
           "name": "Huashu Art Motion",
           "repo": "alchaincyf/huashu-art-motion",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Skill for animated art styles and explainer animations",
           "tags": [
             "skills",
             "animation"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:claude-code created:>{since} stars:>200",
-          "notes": "The skill's instructions are mostly in Chinese",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). The skill's instructions are mostly in Chinese",
           "url": "https://github.com/alchaincyf/huashu-art-motion",
           "category": "skills"
         },
         {
           "name": "LinkedIn Skills",
           "repo": "sergebulaev/linkedin-skills",
+          "capabilities": [
+            "writing-assistant",
+            "agent-skills"
+          ],
           "purpose": "Skills that draft LinkedIn posts, comments and replies in your voice",
           "tags": [
             "skills",
             "marketing",
             "social"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "GitHub Trending (daily)",
-          "notes": "Asks for approval before anything is published",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). Asks for approval before posting. Publishes through Publora, an outside service. Optional data reading uses paid Apify scrapers, so check LinkedIn's rules",
           "url": "https://github.com/sergebulaev/linkedin-skills",
           "category": "skills"
         },
         {
           "name": "Transitions.dev",
           "repo": "Jakubantalik/transitions.dev",
+          "capabilities": [
+            "agent-skills"
+          ],
           "limits": {
             "commercial": "can't be redistributed as a competing library"
           },
@@ -5668,39 +5706,47 @@
             "ui",
             "animation"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "GitHub Trending (weekly)",
-          "notes": "License: custom. Commercial use in your own products is OK, but you can't redistribute the library as a competing one. Tooling is MIT; 15 of 66 transitions are paid",
+          "notes": "License: custom. The 51 free transitions are OK in commercial products, but can't be redistributed as a competing library; the tooling is MIT (checked 2026-12-29). Companies need the Business plan for the 15 paid transitions",
           "url": "https://github.com/Jakubantalik/transitions.dev",
           "category": "skills"
         },
         {
           "name": "Blender Skills",
           "repo": "EL4CTEO/blender-skills",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Blender skills and tools for modeling, animation, rendering and export",
           "tags": [
             "skills",
             "3d",
             "animation"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). Needs Blender; its README covers 5.2 LTS and 5.3",
           "url": "https://github.com/EL4CTEO/blender-skills",
           "category": "skills"
         },
         {
           "name": "Answer Me with HTML",
           "repo": "QingYunA/answer-me-with-html",
+          "capabilities": [
+            "agent-skills"
+          ],
           "purpose": "Skill that answers hard questions with a readable one-page HTML",
           "tags": [
             "skills",
             "writing"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:llm created:>{since} stars:>500",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). Needs Node.js 20 or later",
           "url": "https://github.com/QingYunA/answer-me-with-html",
           "category": "skills"
         }
