@@ -68,7 +68,10 @@ capabilities:
     description: Queries business data and shows it as metrics, charts and dashboards.
   - id: email-server
     title: Email server
-    description: Sends and receives email you control (transactional, outreach, inboxes).
+    description: Mailboxes on your own domain that people send from and read.
+  - id: app-email
+    title: App email sending
+    description: Sends the messages an app writes itself, such as invites, password resets and receipts.
   - id: cms
     title: CMS / publishing
     description: Stores and publishes content such as posts, pages and newsletters.

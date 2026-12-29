@@ -63,9 +63,13 @@ roles:
   - role: search-engine
     why: Fast in-app search over tenant content.
     candidates: [meilisearch/meilisearch]
-  - role: email-server
-    why: Sends invites, resets and notifications from a server you control.
-    candidates: [stalwartlabs/stalwart]
+  - role: app-email
+    why: >
+      Sends invites, resets and notifications. Posthorn passes them to an outside
+      provider you choose, the easiest way to stay out of spam. Plunk adds a
+      dashboard and templates but needs Amazon SES. Postal sends from your own
+      server.
+    candidates: [craigmccaskill/posthorn, useplunk/plunk, postalserver/postal]
   - role: job-queue
     why: The app's own background jobs (invites, resets, notifications) with retries.
     candidates: [timgit/pg-boss, hatchet-dev/hatchet, taskforcesh/bullmq]
@@ -173,11 +177,13 @@ steps:
   - id: email
     name: Wire email and jobs
     executor: tool
-    roles: [email-server, job-queue]
+    roles: [app-email, job-queue]
     does: >
       Send invites, password resets and notifications as queued jobs with
       retries. Each job carries its tenant id and checks it. Set up SPF, DKIM and
-      DMARC, and test delivery to the big mail providers.
+      DMARC. Point the backend's own login emails at the same sender. On the test
+      server, catch all mail with a tool such as Mailpit so nothing reaches real
+      people. Before launch, test real delivery to the big mail providers.
     in: [test app]
     out: [transactional email]
   - id: audit
@@ -262,7 +268,7 @@ risks:
   - Self-hosted Supabase has no managed backups or point-in-time recovery, so you must set them up
   - In Supabase, a removed member who stays connected keeps getting live updates until their login token ends; use short tokens
   - Self-hosted Supabase allows public live channels unless you turn them off, and forgets that setting at every restart. Its "Postgres Changes" can't apply tenant rules to deleted rows
-  - Mail from a new server often lands in spam, and many hosting companies block sending; an outside sending service may be needed
+  - Mail from a new server often lands in spam, and many hosting companies block sending. This applies to Postal; Posthorn and Plunk avoid it by using an outside service, which then sees your messages and has its own price and limits
   - One server for everything means one failure stops everything, including the monitoring
   - A SOPS file names the key server to contact, so opening a malicious one can send your Vault or OpenBao token to an attacker. Use 3.13.2 or later, set SOPS_HC_VAULT_ALLOWLIST to your own server, and don't open files from strangers
   - If the main secrets key is lost, the secrets can't be recovered; if it leaks, everything encrypted with it can be read, including old versions in Git
@@ -286,7 +292,8 @@ notes: >
   limits selling them inside a competing product. The catalog has no general tool
   for recording actions inside an app: Audit.NET and PaperTrail do it, but only
   for .NET and Rails.
-  The catalog has no tool made for sending app email. Billing isn't covered here;
+  App email tools were added on 2026-12-29 and are untested. They replace
+  Stalwart here, which is mainly for people's mailboxes. Billing isn't covered here;
   quote-to-cash and the payment projects in the catalog can add it. Facts checked
   2026-12-27. Supabase and restic were tried that day on one computer with two
   made-up tenants: attacks through the API, login, files and live updates all

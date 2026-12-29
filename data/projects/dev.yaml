@@ -427,3 +427,40 @@ projects:
     found: 2026-12-28
     via: "search: topic:mcp created:>{since} stars:>300"
     notes: "Its own tests show a determined attacker can still strip 97.6-99.98% of the protection (checked 2026-12-29). Keep secrets on a server instead, as its docs also recommend"
+  - name: Posthorn
+    repo: craigmccaskill/posthorn
+    capabilities: [app-email]
+    purpose: "One gateway between your apps and the email provider you choose"
+    tags: [email, transactional, self-hosted]
+    status: candidate
+    found: 2026-12-29
+    via: "manual (fills app email gap)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-29). Needs an outside provider: Postmark, Resend, Mailgun, Amazon SES or an SMTP relay. Young project, started April 2026"
+  - name: Postal
+    repo: postalserver/postal
+    capabilities: [app-email]
+    replaces: [SendGrid, Mailgun, Postmark]
+    purpose: "Mail delivery platform for apps that sends from your own server"
+    tags: [email, transactional, self-hosted]
+    status: candidate
+    found: 2026-12-29
+    via: "manual (fills app email gap)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). You handle the server's sending reputation yourself, and many hosts block sending. Use 3.3.5 or later, which fixes an HTML injection problem"
+  - name: Plunk
+    repo: useplunk/plunk
+    capabilities: [app-email]
+    replaces: [SendGrid, Resend, Mailgun]
+    purpose: "Email platform for app messages, campaigns and automations, with a dashboard"
+    tags: [email, transactional, marketing, self-hosted]
+    status: candidate
+    found: 2026-12-29
+    via: "manual (fills app email gap)"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-29). Needs an Amazon SES account, even when self-hosted. Use 0.21.0 or later; December 2026 releases fixed a critical takeover of another project's sending domain"
+  - name: Mailpit
+    repo: axllent/mailpit
+    purpose: "Catches an app's test emails so you can check them without sending to real people"
+    tags: [email, testing, self-hosted]
+    status: candidate
+    found: 2026-12-29
+    via: "manual (fills app email gap)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). For testing only, so keep it off the public internet. Use 1.35.1 or later, which fixes a way to crash it"

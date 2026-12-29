@@ -808,3 +808,18 @@ seen:
   - repo: phasehq/phase
     reason: same job as Infisical, which is already in the catalog
     date: '2026-12-29'
+  - repo: usesend/useSend
+    reason: same job as Plunk, and its README still says beta
+    date: '2026-12-29'
+  - repo: hyvor/relay
+    reason: promising but smaller than Postal, with a critical access bug fixed November 2026; look again later
+    date: '2026-12-29'
+  - repo: goposta/posta
+    reason: young, with several serious security notices on 2026-12-27; look again later
+    date: '2026-12-29'
+  - repo: knadh/listmonk
+    reason: mainly newsletters, not the app email gap; reconsider for marketing
+    date: '2026-12-29'
+  - repo: Billionmail/BillionMail
+    reason: abandoned; last push June 2026, last release December 2025
+    date: '2026-12-29'

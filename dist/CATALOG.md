@@ -124,7 +124,7 @@ _Generated from `data/` — do not edit._
 | [LocalSend](https://github.com/localsend/localsend) | Local file sharing | idea |  |
 | [Open Notebook](https://github.com/lfnovo/open-notebook) | AI knowledge management | idea |  |
 | [Meetily](https://github.com/Zackriya-Solutions/meetily) | Otter.ai | idea | [Meetings to actions](blueprints/meetings-to-actions.md) |
-| [Stalwart](https://github.com/stalwartlabs/stalwart) | Email & collaboration server | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Stalwart](https://github.com/stalwartlabs/stalwart) | Email & collaboration server | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
 | [Mailflare](https://github.com/coworkinc/mailflare) | Email infrastructure | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md) |
 | [Excalidraw](https://github.com/excalidraw/excalidraw) | Miro | idea |  |
 | [Awesome Self-Hosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Directory of self-hostable software | idea |  |
@@ -260,6 +260,10 @@ _Generated from `data/` — do not edit._
 | [Rust Anything](https://github.com/erkamyaman/rust-anything) | Checks a Rust port against the original program | idea |  |
 | [Fast Anything](https://github.com/EL4CTEO/fast-anything) | Finds slow code, tests a fix in a private copy and measures the gain | idea |  |
 | [BLA](https://github.com/qybaihe/bla) | Protects your software releases against AI reverse engineering | dropped |  |
+| [Posthorn](https://github.com/craigmccaskill/posthorn) | One gateway between your apps and the email provider you choose | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Postal](https://github.com/postalserver/postal) | SendGrid, Mailgun, Postmark | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Plunk](https://github.com/useplunk/plunk) | SendGrid, Resend, Mailgun | candidate | [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) |
+| [Mailpit](https://github.com/axllent/mailpit) | Catches an app's test emails so you can check them without sending to real people | candidate |  |
 
 ## Enterprise Foundations
 

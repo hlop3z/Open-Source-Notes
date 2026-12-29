@@ -3882,6 +3882,90 @@
           "notes": "Its own tests show a determined attacker can still strip 97.6-99.98% of the protection (checked 2026-12-29). Keep secrets on a server instead, as its docs also recommend",
           "url": "https://github.com/qybaihe/bla",
           "category": "dev"
+        },
+        {
+          "name": "Posthorn",
+          "repo": "craigmccaskill/posthorn",
+          "capabilities": [
+            "app-email"
+          ],
+          "purpose": "One gateway between your apps and the email provider you choose",
+          "tags": [
+            "email",
+            "transactional",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (fills app email gap)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-29). Needs an outside provider: Postmark, Resend, Mailgun, Amazon SES or an SMTP relay. Young project, started April 2026",
+          "url": "https://github.com/craigmccaskill/posthorn",
+          "category": "dev"
+        },
+        {
+          "name": "Postal",
+          "repo": "postalserver/postal",
+          "capabilities": [
+            "app-email"
+          ],
+          "replaces": [
+            "SendGrid",
+            "Mailgun",
+            "Postmark"
+          ],
+          "purpose": "Mail delivery platform for apps that sends from your own server",
+          "tags": [
+            "email",
+            "transactional",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (fills app email gap)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). You handle the server's sending reputation yourself, and many hosts block sending. Use 3.3.5 or later, which fixes an HTML injection problem",
+          "url": "https://github.com/postalserver/postal",
+          "category": "dev"
+        },
+        {
+          "name": "Plunk",
+          "repo": "useplunk/plunk",
+          "capabilities": [
+            "app-email"
+          ],
+          "replaces": [
+            "SendGrid",
+            "Resend",
+            "Mailgun"
+          ],
+          "purpose": "Email platform for app messages, campaigns and automations, with a dashboard",
+          "tags": [
+            "email",
+            "transactional",
+            "marketing",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (fills app email gap)",
+          "notes": "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-29). Needs an Amazon SES account, even when self-hosted. Use 0.21.0 or later; December 2026 releases fixed a critical takeover of another project's sending domain",
+          "url": "https://github.com/useplunk/plunk",
+          "category": "dev"
+        },
+        {
+          "name": "Mailpit",
+          "repo": "axllent/mailpit",
+          "purpose": "Catches an app's test emails so you can check them without sending to real people",
+          "tags": [
+            "email",
+            "testing",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (fills app email gap)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). For testing only, so keep it off the public internet. Use 1.35.1 or later, which fixes a way to crash it",
+          "url": "https://github.com/axllent/mailpit",
+          "category": "dev"
         }
       ]
     },
@@ -6872,7 +6956,12 @@
     {
       "id": "email-server",
       "title": "Email server",
-      "description": "Sends and receives email you control (transactional, outreach, inboxes)."
+      "description": "Mailboxes on your own domain that people send from and read."
+    },
+    {
+      "id": "app-email",
+      "title": "App email sending",
+      "description": "Sends the messages an app writes itself, such as invites, password resets and receipts."
     },
     {
       "id": "cms",
@@ -11731,10 +11820,12 @@
           ]
         },
         {
-          "role": "email-server",
-          "why": "Sends invites, resets and notifications from a server you control.",
+          "role": "app-email",
+          "why": "Sends invites, resets and notifications. Posthorn passes them to an outside provider you choose, the easiest way to stay out of spam. Plunk adds a dashboard and templates but needs Amazon SES. Postal sends from your own server.\n",
           "candidates": [
-            "stalwartlabs/stalwart"
+            "craigmccaskill/posthorn",
+            "useplunk/plunk",
+            "postalserver/postal"
           ]
         },
         {
@@ -11908,10 +11999,10 @@
           "name": "Wire email and jobs",
           "executor": "tool",
           "roles": [
-            "email-server",
+            "app-email",
             "job-queue"
           ],
-          "does": "Send invites, password resets and notifications as queued jobs with retries. Each job carries its tenant id and checks it. Set up SPF, DKIM and DMARC, and test delivery to the big mail providers.\n",
+          "does": "Send invites, password resets and notifications as queued jobs with retries. Each job carries its tenant id and checks it. Set up SPF, DKIM and DMARC. Point the backend's own login emails at the same sender. On the test server, catch all mail with a tool such as Mailpit so nothing reaches real people. Before launch, test real delivery to the big mail providers.\n",
           "in": [
             "test app"
           ],
@@ -12027,7 +12118,7 @@
         "Self-hosted Supabase has no managed backups or point-in-time recovery, so you must set them up",
         "In Supabase, a removed member who stays connected keeps getting live updates until their login token ends; use short tokens",
         "Self-hosted Supabase allows public live channels unless you turn them off, and forgets that setting at every restart. Its \"Postgres Changes\" can't apply tenant rules to deleted rows",
-        "Mail from a new server often lands in spam, and many hosting companies block sending; an outside sending service may be needed",
+        "Mail from a new server often lands in spam, and many hosting companies block sending. This applies to Postal; Posthorn and Plunk avoid it by using an outside service, which then sees your messages and has its own price and limits",
         "One server for everything means one failure stops everything, including the monitoring",
         "A SOPS file names the key server to contact, so opening a malicious one can send your Vault or OpenBao token to an attacker. Use 3.13.2 or later, set SOPS_HC_VAULT_ALLOWLIST to your own server, and don't open files from strangers",
         "If the main secrets key is lost, the secrets can't be recovered; if it leaks, everything encrypted with it can be read, including old versions in Git",
@@ -12040,7 +12131,7 @@
         "private-office",
         "app-security-check"
       ],
-      "notes": "Self-hosted Supabase is one project per install, so each product needs its own (at least 4 GB of memory, 8 GB advised). Supabase has a built-in Keycloak sign-in. For Zitadel it means a custom OpenID Connect provider, and the self-hosted guide doesn't describe that setup, so try it first. After an outside sign-in, Supabase issues its own session token, so the organization id has to be added with a token hook or looked up in the membership table. Coolify backs up databases it knows, on a schedule and to other storage; check that it covers the one inside your backend. Mailflare was removed from this blueprint because it's a Google Workspace alternative, for people's mailboxes rather than an app's messages. Authorization, secrets management and audit log were added on 2026-12-29 and are untested. HashiCorp Vault and immudb were left out because their license limits selling them inside a competing product. The catalog has no general tool for recording actions inside an app: Audit.NET and PaperTrail do it, but only for .NET and Rails. The catalog has no tool made for sending app email. Billing isn't covered here; quote-to-cash and the payment projects in the catalog can add it. Facts checked 2026-12-27. Supabase and restic were tried that day on one computer with two made-up tenants: attacks through the API, login, files and live updates all failed, and everything was restored from the backup alone. The setup is in stacks/self-hosted-saas-foundation. Coolify, Gitea, Appwrite, outside login, search, email, jobs, monitoring and a second server weren't tried. The questions in the feature step were added on 2026-12-28 and are untested.\n",
+      "notes": "Self-hosted Supabase is one project per install, so each product needs its own (at least 4 GB of memory, 8 GB advised). Supabase has a built-in Keycloak sign-in. For Zitadel it means a custom OpenID Connect provider, and the self-hosted guide doesn't describe that setup, so try it first. After an outside sign-in, Supabase issues its own session token, so the organization id has to be added with a token hook or looked up in the membership table. Coolify backs up databases it knows, on a schedule and to other storage; check that it covers the one inside your backend. Mailflare was removed from this blueprint because it's a Google Workspace alternative, for people's mailboxes rather than an app's messages. Authorization, secrets management and audit log were added on 2026-12-29 and are untested. HashiCorp Vault and immudb were left out because their license limits selling them inside a competing product. The catalog has no general tool for recording actions inside an app: Audit.NET and PaperTrail do it, but only for .NET and Rails. App email tools were added on 2026-12-29 and are untested. They replace Stalwart here, which is mainly for people's mailboxes. Billing isn't covered here; quote-to-cash and the payment projects in the catalog can add it. Facts checked 2026-12-27. Supabase and restic were tried that day on one computer with two made-up tenants: attacks through the API, login, files and live updates all failed, and everything was restored from the backup alone. The setup is in stacks/self-hosted-saas-foundation. Coolify, Gitea, Appwrite, outside login, search, email, jobs, monitoring and a second server weren't tried. The questions in the feature step were added on 2026-12-28 and are untested.\n",
       "id": "self-hosted-saas-foundation"
     },
     {
