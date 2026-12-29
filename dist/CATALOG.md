@@ -326,7 +326,7 @@ _Generated from `data/` — do not edit._
 | [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Generate 3D models from images | using | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [Pixal3D](https://github.com/TencentARC/Pixal3D) | Generate 3D models that closely match an image | using | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [TripoSplat](https://github.com/VAST-AI-Research/TripoSplat) | Image to Gaussian splat and turntable video | using | [Local media generation studio](blueprints/local-media-studio.md) |
-| [Blender](https://github.com/blender/blender) | 3D scenes, animation and rendering, scriptable in Python | idea | [Game asset production](blueprints/game-asset-production.md) |
+| [Blender](https://github.com/blender/blender) | 3D scenes, animation and rendering, scriptable in Python | using | [Game asset production](blueprints/game-asset-production.md) |
 | [Sculta](https://github.com/wrong-nebula/sculta) | 3D and CAD modeling engine for AI agents | idea |  |
 | [SolidCraft](https://github.com/tangency-labs/solidcraft) | Autodesk Fusion | idea |  |
 | [Rea-video](https://github.com/JuneYaooo/rea-video) | Breaks a video down shot by shot and explains how to remake it | idea |  |
@@ -339,6 +339,8 @@ _Generated from `data/` — do not edit._
 | [LibreSprite](https://github.com/LibreSprite/LibreSprite) | Aseprite | idea | [Game asset production](blueprints/game-asset-production.md) |
 | [Tiled](https://github.com/mapeditor/tiled) | Tile map editor for 2D games | idea | [Game asset production](blueprints/game-asset-production.md) |
 | [LDtk](https://github.com/deepnight/ldtk) | Easy-to-use 2D level editor | idea | [Game asset production](blueprints/game-asset-production.md) |
+| [BiRefNet](https://github.com/ZhengPeng7/BiRefNet) | remove.bg | using | [Game asset production](blueprints/game-asset-production.md) |
+| [rembg](https://github.com/danielgatis/rembg) | remove.bg | idea | [Game asset production](blueprints/game-asset-production.md) |
 
 ## Agent Skills, Plugins, Prompts & Resources
 

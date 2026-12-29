@@ -4877,10 +4877,11 @@
             "animation",
             "rendering"
           ],
-          "status": "idea",
+          "status": "using",
+          "usage": "Runs in the local-stacks repo, to render 3D models as pictures and turntable videos",
           "found": "2026-12-27",
           "via": "manual: local-stacks toolkit review",
-          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Can render from the command line without its window. Not tested by us. This repo is a mirror",
+          "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Can render from the command line without its window. The local-stacks repo uses it that way to render generated 3D models as pictures and turntable videos; rigging and character animation not tested by us. This repo is a mirror",
           "url": "https://github.com/blender/blender",
           "category": "media"
         },
@@ -5129,6 +5130,55 @@
           "via": "manual: game asset production blueprint",
           "notes": "License: MIT, commercial use OK; its sample art has separate licenses (checked 2026-12-29). Last release is 1.5.3 from January 2024, built on Electron 24, which no longer gets security fixes, so open only projects you trust. Prefer Tiled for new work. Not tested by us",
           "url": "https://github.com/deepnight/ldtk",
+          "category": "media"
+        },
+        {
+          "name": "BiRefNet",
+          "repo": "ZhengPeng7/BiRefNet",
+          "capabilities": [
+            "background-removal"
+          ],
+          "replaces": [
+            "remove.bg"
+          ],
+          "purpose": "Model that cuts the subject out of a picture",
+          "tags": [
+            "image",
+            "background-removal",
+            "comfyui"
+          ],
+          "status": "using",
+          "found": "2026-12-29",
+          "via": "manual: local-stacks",
+          "usage": "Runs in the local-stacks repo, inside ComfyUI, to cut out products before making 3D models",
+          "notes": "License: MIT, code and weights; its author says commercial use is OK, though some training data was non-commercial (checked 2026-12-29). ComfyUI runs it natively from a 0.44 GB file. Needs about 3.5 GB of VRAM at 1024x1024 (README). Used by us on product pictures, not on game art",
+          "url": "https://github.com/ZhengPeng7/BiRefNet",
+          "category": "media"
+        },
+        {
+          "name": "rembg",
+          "repo": "danielgatis/rembg",
+          "capabilities": [
+            "background-removal"
+          ],
+          "limits": {
+            "commercial": "default model is non-commercial; choose another",
+            "internal": "default model is non-commercial; choose another"
+          },
+          "replaces": [
+            "remove.bg"
+          ],
+          "purpose": "Removes picture backgrounds from the command line, one file or a whole folder",
+          "tags": [
+            "image",
+            "background-removal",
+            "cli"
+          ],
+          "status": "idea",
+          "found": "2026-12-29",
+          "via": "manual: game asset production blueprint",
+          "notes": "License: MIT for the app; each model has its own. The default, bria-rmbg, is CC BY-NC 4.0, so for business work choose another, such as birefnet-general with -m (checked 2026-12-29). Works without a graphics card. Use 2.0.91 or later, which fixes known security problems, and keep its server mode off the internet. Its withoutbg and atlascloud options send pictures to a cloud service. Not tested by us",
+          "url": "https://github.com/danielgatis/rembg",
           "category": "media"
         }
       ]
@@ -6497,6 +6547,11 @@
       "id": "image-editor",
       "title": "Image editor",
       "description": "Hands-on photo and image editing."
+    },
+    {
+      "id": "background-removal",
+      "title": "Background removal",
+      "description": "Cuts the subject out of a picture and leaves the background transparent."
     },
     {
       "id": "game-art-editor",
@@ -8094,6 +8149,15 @@
           "required": true
         },
         {
+          "role": "background-removal",
+          "why": "Cuts characters, props and items out in bulk. BiRefNet runs inside ComfyUI; rembg does whole folders from the command line, but its default model is non-commercial.\n",
+          "candidates": [
+            "ZhengPeng7/BiRefNet",
+            "danielgatis/rembg"
+          ],
+          "required": true
+        },
+        {
           "role": "game-art-editor",
           "why": "Lines up animation frames, builds tile sets and maps, and exports them. Choose one sprite editor (Pixelorama or LibreSprite) and, for tile maps, one map editor (Tiled or LDtk).\n",
           "candidates": [
@@ -8318,7 +8382,7 @@
             "3d-editor",
             "agent-skills"
           ],
-          "does": "For characters marked 3D, turn the approved picture into a model. Fix its shape, back and colors, give it a skeleton and animate it. Render each movement from every needed direction with the same camera and light. Untested by us from the skeleton onward.\n",
+          "does": "For characters marked 3D, turn the approved picture into a model. Fix its shape and back, correct its colors against the approved picture, give it a skeleton and animate it. Render each movement from every needed direction with the same camera and light. Skeletons and movement are untested by us.\n",
           "in": [
             "approved characters",
             "asset list"
@@ -8333,10 +8397,11 @@
           "name": "Clean up",
           "executor": "human",
           "roles": [
+            "background-removal",
             "image-editor",
             "game-art-editor"
           ],
-          "does": "Remove backgrounds, match sizes, and give every frame of a character the same anchor point at the feet so it doesn't slide. Check that ground tiles repeat without visible seams.\n",
+          "does": "Remove backgrounds in bulk, then check thin parts, glows and see-through areas by eye and repair them by hand. Match sizes, and give every frame of a character the same anchor point at the feet so it doesn't slide. Check that ground tiles repeat without visible seams.\n",
           "in": [
             "world art",
             "item art",
@@ -8446,7 +8511,7 @@
       "related": [
         "local-media-studio"
       ],
-      "notes": "2D comes first because it suits the widest range of small games. 3D helps where 2D is weakest: a finished model can be rendered from any angle, while keeping a character the same across many separate pictures is hard. World, items and characters can be made in any order after the look is approved. Pixelorama and Tiled are the first choices for sprites and maps; LDtk's last release is from January 2024. Both sprite editors are made for pixel art, so painted frames are better repaired in the image editor. Gap: the catalog has no dedicated background remover. The four game art editors were reviewed from their documentation on 2026-12-29 and have not been run. Making 3D models from pictures was tested on 2026-12-27 on an RTX 4090 with two pictures. Rigging, rendering back to 2D and the whole flow have not been run. The advice on pixel art comes from Agent Sprite Forge's documentation, read 2026-12-29.\n",
+      "notes": "2D comes first because it suits the widest range of small games. 3D helps where 2D is weakest: a finished model can be rendered from any angle, while keeping a character the same across many separate pictures is hard. World, items and characters can be made in any order after the look is approved. Pixelorama and Tiled are the first choices for sprites and maps; LDtk's last release is from January 2024. Both sprite editors are made for pixel art, so painted frames are better repaired in the image editor. BiRefNet has been used on product pictures, not on game art; pixel art may need its background removed by color instead. The four game art editors were reviewed from their documentation on 2026-12-29 and have not been run. Making 3D models from pictures was tested on 2026-12-27 on an RTX 4090 with two pictures. The local-stacks repo also cuts out products, corrects model colors and renders still models with Blender. Rigging, rendering animations to frames and the whole flow have not been run. The advice on pixel art comes from Agent Sprite Forge's documentation, read 2026-12-29.\n",
       "id": "game-asset-production"
     },
     {

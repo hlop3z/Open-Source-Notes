@@ -30,6 +30,7 @@ Solo makers and small teams who need original art for a small or medium game and
 | `media-engine` | Runs the open image, 3D and audio models behind one local API. | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | yes |
 | `image-generation` | Makes the pictures for characters, world, items, effects and interface. | [FreeField](https://github.com/neuregex/freefield), [InvokeAI](https://github.com/invoke-ai/InvokeAI), [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | yes |
 | `image-editor` | Repairs hands, faces, edges and backgrounds that prompting can't fix reliably. | [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion), [InvokeAI](https://github.com/invoke-ai/InvokeAI), [PhotoCraft](https://github.com/storytold/photocraft) | yes |
+| `background-removal` | Cuts characters, props and items out in bulk. BiRefNet runs inside ComfyUI; rembg does whole folders from the command line, but its default model is non-commercial. | [BiRefNet](https://github.com/ZhengPeng7/BiRefNet), [rembg](https://github.com/danielgatis/rembg) | yes |
 | `game-art-editor` | Lines up animation frames, builds tile sets and maps, and exports them. Choose one sprite editor (Pixelorama or LibreSprite) and, for tile maps, one map editor (Tiled or LDtk). | [Pixelorama](https://github.com/Orama-Interactive/Pixelorama), [LibreSprite](https://github.com/LibreSprite/LibreSprite), [Tiled](https://github.com/mapeditor/tiled), [LDtk](https://github.com/deepnight/ldtk) | yes |
 | `agent-skills` | Optional. Sprite Forge guides an agent through sprites, animations and maps; Blender Skills does the same for 3D scenes. | [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge), [Blender Skills](https://github.com/EL4CTEO/blender-skills) | no |
 | `model-finetuning` | Optional. Trains a small add-on model (LoRA) on approved art when references alone don't hold the style or a character. | [AI Toolkit](https://github.com/ostris/ai-toolkit) | no |
@@ -43,6 +44,8 @@ Solo makers and small teams who need original art for a small or medium game and
 
 - [FreeField](https://github.com/neuregex/freefield) — commercial: model weights carry their own licenses, some non-commercial
 - [FreeField](https://github.com/neuregex/freefield) — internal: model weights carry their own licenses, some non-commercial
+- [rembg](https://github.com/danielgatis/rembg) — commercial: default model is non-commercial; choose another
+- [rembg](https://github.com/danielgatis/rembg) — internal: default model is non-commercial; choose another
 
 ## Flow
 
@@ -134,11 +137,11 @@ flowchart TD
    _approved characters, asset list → character frames_
 
 10. **Animate through 3D** · human · `media-engine`, `3d-generation`, `3d-editor`, `agent-skills`
-   For characters marked 3D, turn the approved picture into a model. Fix its shape, back and colors, give it a skeleton and animate it. Render each movement from every needed direction with the same camera and light. Untested by us from the skeleton onward.
+   For characters marked 3D, turn the approved picture into a model. Fix its shape and back, correct its colors against the approved picture, give it a skeleton and animate it. Render each movement from every needed direction with the same camera and light. Skeletons and movement are untested by us.
    _approved characters, asset list → character frames, 3D models_
 
-11. **Clean up** · human · `image-editor`, `game-art-editor`
-   Remove backgrounds, match sizes, and give every frame of a character the same anchor point at the feet so it doesn't slide. Check that ground tiles repeat without visible seams.
+11. **Clean up** · human · `background-removal`, `image-editor`, `game-art-editor`
+   Remove backgrounds in bulk, then check thin parts, glows and see-through areas by eye and repair them by hand. Match sizes, and give every frame of a character the same anchor point at the feet so it doesn't slide. Check that ground tiles repeat without visible seams.
    _world art, item art, interface art, effect art, character frames → clean assets_
 
 12. **Make sound** · tool · `music-generation`, `sound-effects`, `voice-generation`
@@ -185,5 +188,5 @@ The asset list already coordinates the work, and most steps need a person's eye.
 
 ## Notes
 
-2D comes first because it suits the widest range of small games. 3D helps where 2D is weakest: a finished model can be rendered from any angle, while keeping a character the same across many separate pictures is hard. World, items and characters can be made in any order after the look is approved. Pixelorama and Tiled are the first choices for sprites and maps; LDtk's last release is from January 2024. Both sprite editors are made for pixel art, so painted frames are better repaired in the image editor. Gap: the catalog has no dedicated background remover. The four game art editors were reviewed from their documentation on 2026-12-29 and have not been run. Making 3D models from pictures was tested on 2026-12-27 on an RTX 4090 with two pictures. Rigging, rendering back to 2D and the whole flow have not been run. The advice on pixel art comes from Agent Sprite Forge's documentation, read 2026-12-29.
+2D comes first because it suits the widest range of small games. 3D helps where 2D is weakest: a finished model can be rendered from any angle, while keeping a character the same across many separate pictures is hard. World, items and characters can be made in any order after the look is approved. Pixelorama and Tiled are the first choices for sprites and maps; LDtk's last release is from January 2024. Both sprite editors are made for pixel art, so painted frames are better repaired in the image editor. BiRefNet has been used on product pictures, not on game art; pixel art may need its background removed by color instead. The four game art editors were reviewed from their documentation on 2026-12-29 and have not been run. Making 3D models from pictures was tested on 2026-12-27 on an RTX 4090 with two pictures. The local-stacks repo also cuts out products, corrects model colors and renders still models with Blender. Rigging, rendering animations to frames and the whole flow have not been run. The advice on pixel art comes from Agent Sprite Forge's documentation, read 2026-12-29.
 

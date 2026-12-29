@@ -215,10 +215,11 @@ projects:
     capabilities: [3d-editor]
     purpose: "3D scenes, animation and rendering, scriptable in Python"
     tags: [3d, animation, rendering]
-    status: idea
+    status: using
+    usage: "Runs in the local-stacks repo, to render 3D models as pictures and turntable videos"
     found: 2026-12-27
     via: "manual: local-stacks toolkit review"
-    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Can render from the command line without its window. Not tested by us. This repo is a mirror"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Can render from the command line without its window. The local-stacks repo uses it that way to render generated 3D models as pictures and turntable videos; rigging and character animation not tested by us. This repo is a mirror"
   - name: "Sculta"
     repo: wrong-nebula/sculta
     capabilities: [3d-generation]
@@ -332,3 +333,25 @@ projects:
     found: 2026-12-29
     via: "manual: game asset production blueprint"
     notes: "License: MIT, commercial use OK; its sample art has separate licenses (checked 2026-12-29). Last release is 1.5.3 from January 2024, built on Electron 24, which no longer gets security fixes, so open only projects you trust. Prefer Tiled for new work. Not tested by us"
+  - name: BiRefNet
+    repo: ZhengPeng7/BiRefNet
+    capabilities: [background-removal]
+    replaces: [remove.bg]
+    purpose: "Model that cuts the subject out of a picture"
+    tags: [image, background-removal, comfyui]
+    status: using
+    found: 2026-12-29
+    via: "manual: local-stacks"
+    usage: "Runs in the local-stacks repo, inside ComfyUI, to cut out products before making 3D models"
+    notes: "License: MIT, code and weights; its author says commercial use is OK, though some training data was non-commercial (checked 2026-12-29). ComfyUI runs it natively from a 0.44 GB file. Needs about 3.5 GB of VRAM at 1024x1024 (README). Used by us on product pictures, not on game art"
+  - name: rembg
+    repo: danielgatis/rembg
+    capabilities: [background-removal]
+    limits: {commercial: "default model is non-commercial; choose another", internal: "default model is non-commercial; choose another"}
+    replaces: [remove.bg]
+    purpose: "Removes picture backgrounds from the command line, one file or a whole folder"
+    tags: [image, background-removal, cli]
+    status: idea
+    found: 2026-12-29
+    via: "manual: game asset production blueprint"
+    notes: "License: MIT for the app; each model has its own. The default, bria-rmbg, is CC BY-NC 4.0, so for business work choose another, such as birefnet-general with -m (checked 2026-12-29). Works without a graphics card. Use 2.0.91 or later, which fixes known security problems, and keep its server mode off the internet. Its withoutbg and atlascloud options send pictures to a cloud service. Not tested by us"

@@ -109,6 +109,9 @@ capabilities:
   - id: image-editor
     title: Image editor
     description: Hands-on photo and image editing.
+  - id: background-removal
+    title: Background removal
+    description: Cuts the subject out of a picture and leaves the background transparent.
   - id: game-art-editor
     title: Game art editor
     description: Edits sprites, animation frames and tile maps, and exports them for game engines.

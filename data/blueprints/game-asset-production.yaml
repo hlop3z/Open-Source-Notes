@@ -41,6 +41,12 @@ roles:
     why: Repairs hands, faces, edges and backgrounds that prompting can't fix reliably.
     candidates: [Acly/krita-ai-diffusion, invoke-ai/InvokeAI, storytold/photocraft]
     required: true
+  - role: background-removal
+    why: >
+      Cuts characters, props and items out in bulk. BiRefNet runs inside ComfyUI; rembg does
+      whole folders from the command line, but its default model is non-commercial.
+    candidates: [ZhengPeng7/BiRefNet, danielgatis/rembg]
+    required: true
   - role: game-art-editor
     why: >
       Lines up animation frames, builds tile sets and maps, and exports them. Choose one
@@ -160,18 +166,19 @@ steps:
     executor: human
     roles: [media-engine, 3d-generation, 3d-editor, agent-skills]
     does: >
-      For characters marked 3D, turn the approved picture into a model. Fix its shape,
-      back and colors, give it a skeleton and animate it. Render each movement from
-      every needed direction with the same camera and light. Untested by us from the
-      skeleton onward.
+      For characters marked 3D, turn the approved picture into a model. Fix its shape
+      and back, correct its colors against the approved picture, give it a skeleton and animate it. Render each movement from
+      every needed direction with the same camera and light. Skeletons and
+      movement are untested by us.
     in: [approved characters, asset list]
     out: [character frames, 3D models]
   - id: clean-up
     name: Clean up
     executor: human
-    roles: [image-editor, game-art-editor]
+    roles: [background-removal, image-editor, game-art-editor]
     does: >
-      Remove backgrounds, match sizes, and give every frame of a character the same
+      Remove backgrounds in bulk, then check thin parts, glows and see-through areas by eye
+      and repair them by hand. Match sizes, and give every frame of a character the same
       anchor point at the feet so it doesn't slide. Check that ground tiles repeat
       without visible seams.
     in: [world art, item art, interface art, effect art, character frames]
@@ -245,9 +252,11 @@ notes: >
   made in any order after the look is approved. Pixelorama
   and Tiled are the first choices for sprites and maps; LDtk's last release is from
   January 2024. Both sprite editors are made for pixel art, so painted frames are better
-  repaired in the image editor. Gap: the catalog has no dedicated background remover.
+  repaired in the image editor. BiRefNet has been used on product pictures, not on
+  game art; pixel art may need its background removed by color instead.
   The four game art editors were reviewed from their documentation on 2026-12-29 and
   have not been run. Making 3D models from pictures
-  was tested on 2026-12-27 on an RTX 4090 with two pictures. Rigging, rendering back to
-  2D and the whole flow have not been run. The advice on pixel art comes from Agent
+  was tested on 2026-12-27 on an RTX 4090 with two pictures. The local-stacks repo also
+  cuts out products, corrects model colors and renders still models with Blender. Rigging,
+  rendering animations to frames and the whole flow have not been run. The advice on pixel art comes from Agent
   Sprite Forge's documentation, read 2026-12-29.

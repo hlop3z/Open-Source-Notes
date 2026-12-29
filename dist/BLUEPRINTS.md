@@ -131,6 +131,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `speech-to-text` Speech to text | [Whisper](https://github.com/openai/whisper), [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | local-media-studio, meetings-to-actions |
 | `media-upscaler` Media upscaler | [FreeField](https://github.com/neuregex/freefield), [Upscayl](https://github.com/upscayl/upscayl) | local-media-studio |
 | `image-editor` Image editor | [PhotoCraft](https://github.com/storytold/photocraft), [InvokeAI](https://github.com/invoke-ai/InvokeAI), [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion), [Doory](https://github.com/shaongitbd/doory) | game-asset-production, local-media-studio |
+| `background-removal` Background removal | [BiRefNet](https://github.com/ZhengPeng7/BiRefNet), [rembg](https://github.com/danielgatis/rembg) | game-asset-production |
 | `game-art-editor` Game art editor | [Pixelorama](https://github.com/Orama-Interactive/Pixelorama), [LibreSprite](https://github.com/LibreSprite/LibreSprite), [Tiled](https://github.com/mapeditor/tiled), [LDtk](https://github.com/deepnight/ldtk) | game-asset-production |
 | `video-editor` Video editor | [OpenMontage](https://github.com/openmontageinc/openmontage), [OpenCut](https://github.com/OpenCut-app/OpenCut), [OpenFilm](https://github.com/openfilm/openfilm) | local-media-studio |
 | `media-library` Media library | [Immich](https://github.com/immich-app/immich) | local-media-studio, private-office |
