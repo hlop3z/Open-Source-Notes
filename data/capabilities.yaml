@@ -88,12 +88,18 @@ capabilities:
   - id: 3d-generation
     title: 3D generation
     description: Creates 3D models from images or prompts.
+  - id: 3d-editor
+    title: 3D editor
+    description: Models, rigs, animates and renders 3D scenes by hand or script.
   - id: voice-generation
     title: Voice generation
     description: Text-to-speech, voice cloning and dubbing.
   - id: music-generation
     title: Music generation
     description: Creates songs, instrumentals and background tracks.
+  - id: sound-effects
+    title: Sound effects
+    description: Creates short sounds such as hits, steps and interface clicks.
   - id: speech-to-text
     title: Speech to text
     description: Transcribes speech into text or timed subtitles.
@@ -103,6 +109,9 @@ capabilities:
   - id: image-editor
     title: Image editor
     description: Hands-on photo and image editing.
+  - id: game-art-editor
+    title: Game art editor
+    description: Edits sprites, animation frames and tile maps, and exports them for game engines.
   - id: video-editor
     title: Video editor
     description: Cuts and combines clips, audio and subtitles into a finished video.

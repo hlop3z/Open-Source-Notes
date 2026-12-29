@@ -212,6 +212,7 @@ projects:
     notes: "License: MIT; also uses DINOv3, which has its own license. Makes a splat for viewing, not a clean mesh. On an RTX 4090 about 1 minute and 6.4 GB at peak; best colors of the three 3D models (two pictures, tested 2026-12-27)"
   - name: Blender
     repo: blender/blender
+    capabilities: [3d-editor]
     purpose: "3D scenes, animation and rendering, scriptable in Python"
     tags: [3d, animation, rendering]
     status: idea

@@ -175,7 +175,7 @@ risks:
   - A coding agent runs commands with your permissions. Give it one project folder with copies, never your only originals or your home folder
   - OpenFilm run with npx keeps its service keys as plain text. The desktop app protects them better, though on Windows other programs you run can still read them
   - OpenFilm can add workbenches and skills made by strangers, and these can run code on your computer. Install only ones you have read
-related: [content-research-to-publish]
+related: [content-research-to-publish, game-asset-production]
 notes: >
   Freefield, Openjutsu and Krita AI Diffusion use ComfyUI, so they add
   convenience, not independence. Real fallbacks are InvokeAI for images, LocalAI

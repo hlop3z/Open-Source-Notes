@@ -137,6 +137,7 @@ ComfyUI already exposes an API that Freefield and Openjutsu both build on, and V
 ## Related
 
 - [content-research-to-publish](./content-research-to-publish.md)
+- [game-asset-production](./game-asset-production.md)
 
 ## Notes
 

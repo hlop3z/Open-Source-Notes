@@ -1469,6 +1469,9 @@
         {
           "name": "Earshot",
           "repo": "Leonxlnx/earshot",
+          "capabilities": [
+            "sound-effects"
+          ],
           "purpose": "Makes sound effects from a text description, without an audio model",
           "tags": [
             "audio",
@@ -4865,6 +4868,9 @@
         {
           "name": "Blender",
           "repo": "blender/blender",
+          "capabilities": [
+            "3d-editor"
+          ],
           "purpose": "3D scenes, animation and rendering, scriptable in Python",
           "tags": [
             "3d",
@@ -6374,6 +6380,11 @@
       "description": "Creates 3D models from images or prompts."
     },
     {
+      "id": "3d-editor",
+      "title": "3D editor",
+      "description": "Models, rigs, animates and renders 3D scenes by hand or script."
+    },
+    {
       "id": "voice-generation",
       "title": "Voice generation",
       "description": "Text-to-speech, voice cloning and dubbing."
@@ -6382,6 +6393,11 @@
       "id": "music-generation",
       "title": "Music generation",
       "description": "Creates songs, instrumentals and background tracks."
+    },
+    {
+      "id": "sound-effects",
+      "title": "Sound effects",
+      "description": "Creates short sounds such as hits, steps and interface clicks."
     },
     {
       "id": "speech-to-text",
@@ -6397,6 +6413,11 @@
       "id": "image-editor",
       "title": "Image editor",
       "description": "Hands-on photo and image editing."
+    },
+    {
+      "id": "game-art-editor",
+      "title": "Game art editor",
+      "description": "Edits sprites, animation frames and tile maps, and exports them for game engines."
     },
     {
       "id": "video-editor",
@@ -7912,6 +7933,434 @@
       "id": "customer-support-desk"
     },
     {
+      "title": "Game asset production",
+      "domain": "content",
+      "uses": [
+        "commercial",
+        "internal",
+        "personal"
+      ],
+      "status": "draft",
+      "summary": "Turn a game idea into a complete, consistent set of characters, worlds, items, effects, interface art and optional sound, ready to import into a game engine. A small test scene is approved before anything is made in bulk.\n",
+      "when_to_use": "Solo makers and small teams who need original art for a small or medium game and have an NVIDIA GPU. It covers content only, not game code, rules, level design or story. Not for one or two pictures, where the asset list and test scene cost more than they save.\n",
+      "parameters": [
+        {
+          "name": "art_style",
+          "description": "Look of the game, such as painted, cartoon or pixel art. Describe it in your own words, not by naming an artist or another game."
+        },
+        {
+          "name": "camera_view",
+          "description": "Side, top-down, angled or free 3D. This decides how many directions each character needs."
+        },
+        {
+          "name": "target_engine",
+          "description": "Engine, file formats, tile size and screen size the files must fit."
+        },
+        {
+          "name": "asset_scope",
+          "description": "How many characters, places and items the first playable version really needs."
+        },
+        {
+          "name": "sound_scope",
+          "description": "None, or any of music, effects and voices."
+        },
+        {
+          "name": "hardware",
+          "description": "GPU VRAM and free disk space. These decide which models fit."
+        },
+        {
+          "name": "intended_use",
+          "description": "Personal, internal or commercial. This decides which model weights are allowed."
+        }
+      ],
+      "inputs": [
+        "game idea"
+      ],
+      "outputs": [
+        "game-ready asset pack",
+        "asset records"
+      ],
+      "roles": [
+        {
+          "role": "media-engine",
+          "why": "Runs the open image, 3D and audio models behind one local API.",
+          "candidates": [
+            "Comfy-Org/ComfyUI"
+          ],
+          "required": true
+        },
+        {
+          "role": "image-generation",
+          "why": "Makes the pictures for characters, world, items, effects and interface.",
+          "candidates": [
+            "neuregex/freefield",
+            "invoke-ai/InvokeAI",
+            "Comfy-Org/ComfyUI"
+          ],
+          "required": true
+        },
+        {
+          "role": "image-editor",
+          "why": "Repairs hands, faces, edges and backgrounds that prompting can't fix reliably.",
+          "candidates": [
+            "Acly/krita-ai-diffusion",
+            "invoke-ai/InvokeAI",
+            "storytold/photocraft"
+          ],
+          "required": true
+        },
+        {
+          "role": "game-art-editor",
+          "why": "Lines up animation frames, builds tile sets and maps, and exports them for the engine.",
+          "candidates": [],
+          "required": true
+        },
+        {
+          "role": "agent-skills",
+          "why": "Optional. Sprite Forge guides an agent through sprites, animations and maps; Blender Skills does the same for 3D scenes.",
+          "candidates": [
+            "0x0funky/agent-sprite-forge",
+            "EL4CTEO/blender-skills"
+          ]
+        },
+        {
+          "role": "model-finetuning",
+          "why": "Optional. Trains a small add-on model (LoRA) on approved art when references alone don't hold the style or a character.",
+          "candidates": [
+            "ostris/ai-toolkit"
+          ]
+        },
+        {
+          "role": "3d-generation",
+          "why": "Turns an approved picture into a 3D model, for the 3D animation route or a full 3D game.",
+          "candidates": [
+            "TencentARC/Pixal3D",
+            "microsoft/TRELLIS.2"
+          ]
+        },
+        {
+          "role": "3d-editor",
+          "why": "Cleans up, rigs, animates and renders models. Needed whenever the 3D route is used.",
+          "candidates": [
+            "blender/blender"
+          ]
+        },
+        {
+          "role": "music-generation",
+          "why": "Themes and background loops.",
+          "candidates": [
+            "ACE-Music/ACE-Step-1.5"
+          ]
+        },
+        {
+          "role": "sound-effects",
+          "why": "Hits, steps, pickups and interface sounds.",
+          "candidates": [
+            "Leonxlnx/earshot"
+          ]
+        },
+        {
+          "role": "voice-generation",
+          "why": "Character lines and short shouts.",
+          "candidates": [
+            "jamiepine/voicebox",
+            "ysharma3501/LuxTTS",
+            "resemble-ai/chatterbox"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "style",
+          "name": "Set the style",
+          "executor": "human",
+          "does": "Write one page that fixes the colors, line, shading, light direction, camera angle and the size of everything next to a character. If sound is wanted, add a sound guide with mood, instruments and loudness. Choose models whose licenses allow the intended use.\n",
+          "in": [
+            "game idea"
+          ],
+          "out": [
+            "style guide",
+            "sound guide"
+          ]
+        },
+        {
+          "id": "list",
+          "name": "List the assets",
+          "executor": "human",
+          "does": "List every asset with its file name, size, animations, directions, sounds and priority. Mark each character as 2D when it has few movements, or 3D when it needs many angles or animations. Cut anything the first playable version doesn't need.\n",
+          "in": [
+            "game idea",
+            "style guide"
+          ],
+          "out": [
+            "asset list"
+          ]
+        },
+        {
+          "id": "test-scene",
+          "name": "Make a test scene",
+          "executor": "tool",
+          "roles": [
+            "media-engine",
+            "image-generation"
+          ],
+          "does": "Make one character, one background and three items from the list, then place them together at real game size. Keep the prompt, seed, model and workflow of each.\n",
+          "in": [
+            "style guide",
+            "asset list"
+          ],
+          "out": [
+            "test scene"
+          ]
+        },
+        {
+          "id": "approve-look",
+          "name": "Approve the look",
+          "executor": "human",
+          "roles": [
+            "image-editor",
+            "model-finetuning"
+          ],
+          "does": "Check that the pieces look like one game, that the character stands out from the background, and that sizes match. If not, change the style guide and make the scene again. Keep the approved pieces as references for everything that follows. Consider training a LoRA only if references don't hold the style.\n",
+          "in": [
+            "test scene",
+            "style guide"
+          ],
+          "out": [
+            "approved references"
+          ]
+        },
+        {
+          "id": "world",
+          "name": "Make the world",
+          "executor": "tool",
+          "roles": [
+            "media-engine",
+            "image-generation",
+            "agent-skills"
+          ],
+          "does": "Make ground tiles, background layers, buildings and props as separate pieces. Keep the ground empty and props on their own, so they can be reused and moved.\n",
+          "in": [
+            "approved references",
+            "asset list"
+          ],
+          "out": [
+            "world art"
+          ]
+        },
+        {
+          "id": "items-interface-effects",
+          "name": "Make items, interface and effects",
+          "executor": "tool",
+          "roles": [
+            "media-engine",
+            "image-generation",
+            "agent-skills"
+          ],
+          "does": "Make pickups, weapons, icons, buttons, frames, title art, hits, magic and weather. Make related items in groups so they match. Leave text out of the pictures and let the engine draw it, so it stays sharp and can be translated.\n",
+          "in": [
+            "approved references",
+            "asset list"
+          ],
+          "out": [
+            "item art",
+            "interface art",
+            "effect art"
+          ]
+        },
+        {
+          "id": "characters",
+          "name": "Make character pictures",
+          "executor": "tool",
+          "roles": [
+            "media-engine",
+            "image-generation"
+          ],
+          "does": "Make a few options per character in a plain standing pose, whole body visible, on a flat background. Make portraits from the chosen picture, not from a new prompt.\n",
+          "in": [
+            "approved references",
+            "asset list"
+          ],
+          "out": [
+            "character options"
+          ]
+        },
+        {
+          "id": "approve-characters",
+          "name": "Approve characters",
+          "executor": "human",
+          "roles": [
+            "image-editor"
+          ],
+          "does": "Choose one picture per character and repair it before any animation. Compare all characters side by side for size, style and outlines that are easy to tell apart.\n",
+          "in": [
+            "character options",
+            "approved references"
+          ],
+          "out": [
+            "approved characters"
+          ]
+        },
+        {
+          "id": "animate-2d",
+          "name": "Animate in 2D",
+          "executor": "tool",
+          "roles": [
+            "media-engine",
+            "image-generation",
+            "agent-skills"
+          ],
+          "does": "For characters marked 2D, make the key poses of each movement from the approved picture, then the frames between them. Redo single bad frames, not the whole movement.\n",
+          "in": [
+            "approved characters",
+            "asset list"
+          ],
+          "out": [
+            "character frames"
+          ]
+        },
+        {
+          "id": "animate-3d",
+          "name": "Animate through 3D",
+          "executor": "human",
+          "roles": [
+            "media-engine",
+            "3d-generation",
+            "3d-editor",
+            "agent-skills"
+          ],
+          "does": "For characters marked 3D, turn the approved picture into a model. Fix its shape, back and colors, give it a skeleton and animate it. Render each movement from every needed direction with the same camera and light. Untested by us from the skeleton onward.\n",
+          "in": [
+            "approved characters",
+            "asset list"
+          ],
+          "out": [
+            "character frames",
+            "3D models"
+          ]
+        },
+        {
+          "id": "clean-up",
+          "name": "Clean up",
+          "executor": "human",
+          "roles": [
+            "image-editor",
+            "game-art-editor"
+          ],
+          "does": "Remove backgrounds, match sizes, and give every frame of a character the same anchor point at the feet so it doesn't slide. Check that ground tiles repeat without visible seams.\n",
+          "in": [
+            "world art",
+            "item art",
+            "interface art",
+            "effect art",
+            "character frames"
+          ],
+          "out": [
+            "clean assets"
+          ]
+        },
+        {
+          "id": "sound",
+          "name": "Make sound",
+          "executor": "tool",
+          "roles": [
+            "music-generation",
+            "sound-effects",
+            "voice-generation"
+          ],
+          "does": "Optional. Make music loops, voices and effects from the sound guide. Match each effect to the finished animation, so a hit sounds on the frame where it lands. Make a few versions of sounds that repeat often.\n",
+          "in": [
+            "sound guide",
+            "asset list",
+            "clean assets"
+          ],
+          "out": [
+            "sound files"
+          ]
+        },
+        {
+          "id": "check-together",
+          "name": "Check everything together",
+          "executor": "human",
+          "roles": [
+            "image-editor",
+            "game-art-editor"
+          ],
+          "does": "Place the assets in one scene at real game size, play the animations and, if used, the sounds. Compare with the asset list for missing pieces and with the references for style. Fix problems, or send the asset back to the step that made it.\n",
+          "in": [
+            "clean assets",
+            "sound files",
+            "asset list",
+            "approved references"
+          ],
+          "out": [
+            "approved assets"
+          ]
+        },
+        {
+          "id": "export",
+          "name": "Export and record",
+          "executor": "tool",
+          "roles": [
+            "game-art-editor",
+            "3d-editor"
+          ],
+          "does": "Export in the engine's formats with the names from the asset list. Record the model, its license, the prompt, seed and edits for each asset. Open the files in the engine once to confirm size, timing and transparency.\n",
+          "in": [
+            "approved assets",
+            "asset list",
+            "3D models"
+          ],
+          "out": [
+            "game-ready asset pack",
+            "asset records"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "Pixel art",
+          "changes": "Fix the character height in pixels and the number of colors in the style guide. Redraw on that pixel grid instead of only shrinking a normal picture, which blurs edges and loses small details such as eyes.\n"
+        },
+        {
+          "name": "Full 3D game",
+          "changes": "Keep the 3D models with their skeletons and animations, and skip rendering to 2D frames. Make props through 3D too. Interface, icons and backdrops stay 2D.\n"
+        },
+        {
+          "name": "No sound",
+          "changes": "Leave out the sound guide, the sound step and the three sound roles."
+        },
+        {
+          "name": "Small set",
+          "changes": "Make only the test scene and first-priority assets. Enough for a prototype."
+        },
+        {
+          "name": "2D only",
+          "changes": "Mark every character 2D and leave out both 3D roles. Keep the number of directions and movements small."
+        }
+      ],
+      "wrapper": {
+        "fit": "none",
+        "sketch": "The asset list already coordinates the work, and most steps need a person's eye. ComfyUI has an API for anyone who wants to run the list in batches.\n"
+      },
+      "risks": [
+        "An open-source app does not mean open model weights; check the license of each model against the intended use",
+        "Pixal3D's Hugging Face page is flagged as not for the EU, and both 3D models also use DINOv3, which has its own license",
+        "Copying a living artist's or another game's look can bring legal trouble; describe the style in your own words and check results for familiar characters or logos",
+        "Purely AI-made art may not get copyright protection in some countries, and some game stores ask you to disclose it; check before selling",
+        "Cloned voices need the person's consent",
+        "Agent Sprite Forge needs Codex, Grok or Antigravity to draw, so prompts and pictures leave your computer and the provider's terms apply",
+        "Agents run commands with your permissions; give them one project folder with copies, never your only originals",
+        "ComfyUI custom nodes run code on your computer; install few, from known authors",
+        "Running two GPU apps at once can run out of VRAM; make the art in turns"
+      ],
+      "related": [
+        "local-media-studio"
+      ],
+      "notes": "2D comes first because it suits the widest range of small games. 3D helps where 2D is weakest: a finished model can be rendered from any angle, while keeping a character the same across many separate pictures is hard. World, items and characters can be made in any order after the look is approved. Gaps: the catalog has no sprite editor, tile map editor or dedicated background remover. Agent Sprite Forge covers parts of these jobs, but it isn't an editor for working by hand. Making 3D models from pictures was tested on 2026-12-27 on an RTX 4090 with two pictures. Rigging, rendering back to 2D and the whole flow have not been run. The advice on pixel art comes from Agent Sprite Forge's documentation, read 2026-12-29.\n",
+      "id": "game-asset-production"
+    },
+    {
       "title": "Outbound lead generation pipeline",
       "domain": "business",
       "uses": [
@@ -8559,7 +9008,8 @@
         "OpenFilm can add workbenches and skills made by strangers, and these can run code on your computer. Install only ones you have read"
       ],
       "related": [
-        "content-research-to-publish"
+        "content-research-to-publish",
+        "game-asset-production"
       ],
       "notes": "Freefield, Openjutsu and Krita AI Diffusion use ComfyUI, so they add convenience, not independence. Real fallbacks are InvokeAI for images, LocalAI for the engine, and the voice, music and code-rendered video tools. LoRA training and 3D are optional and happen outside the main flow. VibeVoice was left out because its authors advise against commercial or real-world use. Blender Skills and OpenFilm were added on 2026-12-29 from their own documentation and have not been run. Other facts checked 2026-12-27. The local-stacks repo runs Freefield with ComfyUI, llama.cpp, AI Toolkit and Voicebox; the 3D models and LuxTTS were tested there on 2026-12-27. The whole flow has not been run from start to finish.\n",
       "id": "local-media-studio"

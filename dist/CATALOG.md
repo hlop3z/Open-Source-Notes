@@ -100,17 +100,17 @@ _Generated from `data/` — do not edit._
 | --- | --- | --- | --- |
 | [VoiceStudio](https://github.com/debpalash/voicestudio) | ElevenLabs | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Handy](https://github.com/cjpais/handy) | Speech-to-text | idea |  |
-| [Chatterbox](https://github.com/resemble-ai/chatterbox) | Text-to-speech | idea | [Local media generation studio](blueprints/local-media-studio.md) |
+| [Chatterbox](https://github.com/resemble-ai/chatterbox) | Text-to-speech | idea | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [Whisper](https://github.com/openai/whisper) | Speech recognition model | idea | [Local media generation studio](blueprints/local-media-studio.md), [Meetings to actions](blueprints/meetings-to-actions.md) |
 | [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS) | Few-shot voice cloning TTS | idea | [Local media generation studio](blueprints/local-media-studio.md) |
-| [Voicebox](https://github.com/jamiepine/voicebox) | ElevenLabs | using | [Local media generation studio](blueprints/local-media-studio.md) |
+| [Voicebox](https://github.com/jamiepine/voicebox) | ElevenLabs | using | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | Frontier open voice AI | idea |  |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Whisper speech recognition in C/C++ | idea | [Local media generation studio](blueprints/local-media-studio.md), [Meetings to actions](blueprints/meetings-to-actions.md) |
-| [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Suno | idea | [Local media generation studio](blueprints/local-media-studio.md) |
-| [LuxTTS](https://github.com/ysharma3501/LuxTTS) | Fast voice cloning | using | [Local media generation studio](blueprints/local-media-studio.md) |
+| [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Suno | idea | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
+| [LuxTTS](https://github.com/ysharma3501/LuxTTS) | Fast voice cloning | using | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [Audio Separator](https://github.com/nomadkaraoke/python-audio-separator) | Split audio into vocals, drums and other stems | idea |  |
 | [Matchering](https://github.com/sergree/matchering) | Master a track to match a reference song | idea |  |
-| [Earshot](https://github.com/Leonxlnx/earshot) | Makes sound effects from a text description, without an audio model | idea |  |
+| [Earshot](https://github.com/Leonxlnx/earshot) | Makes sound effects from a text description, without an audio model | idea | [Game asset production](blueprints/game-asset-production.md) |
 
 ## Productivity & Business
 
@@ -301,18 +301,18 @@ _Generated from `data/` — do not edit._
 | --- | --- | --- | --- |
 | [Hyperframes](https://github.com/heygen-com/hyperframes) | Motion graphics and video editing from HTML, by command or with an AI agent | idea | [Content research to publish](blueprints/content-research-to-publish.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [OpenMontage](https://github.com/openmontageinc/openmontage) | AI video editor | idea | [Local media generation studio](blueprints/local-media-studio.md) |
-| [FreeField](https://github.com/neuregex/freefield) | Higgsfield | using | [Local media generation studio](blueprints/local-media-studio.md) |
+| [FreeField](https://github.com/neuregex/freefield) | Higgsfield | using | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [OpenJutsu](https://github.com/D3voz/openjutsu) | Character replacement | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Presenton](https://github.com/presenton/presenton) | Decktopus | idea |  |
 | [PPT-Master](https://github.com/hugohe3/ppt-master) | AI PowerPoint | idea |  |
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design) | Editorial diagrams | idea |  |
 | [Archify](https://github.com/tt-a1i/archify) | Interactive diagrams | idea |  |
-| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-based diffusion image and video generation | using | [Local media generation studio](blueprints/local-media-studio.md) |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Node-based diffusion image and video generation | using | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [Open Design](https://github.com/nexu-io/open-design) | Local-first AI design agent workspace | idea |  |
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generate short videos from a topic with AI | idea | [Content research to publish](blueprints/content-research-to-publish.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | CapCut | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Immich](https://github.com/immich-app/immich) | Google Photos | idea | [Local media generation studio](blueprints/local-media-studio.md), [Private office](blueprints/private-office.md) |
-| [PhotoCraft](https://github.com/storytold/photocraft) | Photoshop | idea | [Local media generation studio](blueprints/local-media-studio.md) |
+| [PhotoCraft](https://github.com/storytold/photocraft) | Photoshop | idea | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [Upscayl](https://github.com/upscayl/upscayl) | AI image upscaler | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [OBS Studio](https://github.com/obsproject/obs-studio) | Live streaming and screen recording | idea |  |
 | [Remotion](https://github.com/remotion-dev/remotion) | Programmatic video with React | idea | [Content research to publish](blueprints/content-research-to-publish.md) |
@@ -320,13 +320,13 @@ _Generated from `data/` — do not edit._
 | [Typst](https://github.com/typst/typst) | LaTeX | idea |  |
 | [reveal.js](https://github.com/hakimel/reveal.js) | PowerPoint | idea |  |
 | [Jellyfin](https://github.com/jellyfin/jellyfin) | Plex | idea |  |
-| [InvokeAI](https://github.com/invoke-ai/InvokeAI) | Creative studio for local image and video models | idea | [Local media generation studio](blueprints/local-media-studio.md) |
-| [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) | AI generation and inpainting inside Krita | idea | [Local media generation studio](blueprints/local-media-studio.md) |
-| [AI Toolkit](https://github.com/ostris/ai-toolkit) | Fine-tune diffusion models and train LoRAs | using | [Local media generation studio](blueprints/local-media-studio.md) |
-| [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Generate 3D models from images | using | [Local media generation studio](blueprints/local-media-studio.md) |
-| [Pixal3D](https://github.com/TencentARC/Pixal3D) | Generate 3D models that closely match an image | using | [Local media generation studio](blueprints/local-media-studio.md) |
+| [InvokeAI](https://github.com/invoke-ai/InvokeAI) | Creative studio for local image and video models | idea | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
+| [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) | AI generation and inpainting inside Krita | idea | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
+| [AI Toolkit](https://github.com/ostris/ai-toolkit) | Fine-tune diffusion models and train LoRAs | using | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
+| [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Generate 3D models from images | using | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
+| [Pixal3D](https://github.com/TencentARC/Pixal3D) | Generate 3D models that closely match an image | using | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [TripoSplat](https://github.com/VAST-AI-Research/TripoSplat) | Image to Gaussian splat and turntable video | using | [Local media generation studio](blueprints/local-media-studio.md) |
-| [Blender](https://github.com/blender/blender) | 3D scenes, animation and rendering, scriptable in Python | idea |  |
+| [Blender](https://github.com/blender/blender) | 3D scenes, animation and rendering, scriptable in Python | idea | [Game asset production](blueprints/game-asset-production.md) |
 | [Sculta](https://github.com/wrong-nebula/sculta) | 3D and CAD modeling engine for AI agents | idea |  |
 | [SolidCraft](https://github.com/tangency-labs/solidcraft) | Autodesk Fusion | idea |  |
 | [Rea-video](https://github.com/JuneYaooo/rea-video) | Breaks a video down shot by shot and explains how to remake it | idea |  |
@@ -376,11 +376,11 @@ _Generated from `data/` — do not edit._
 | [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | OpenAI API recipes | idea |  |
 | [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | SEO audit skills for Claude Code | idea | [Marketing engine](blueprints/marketing-engine.md) |
 | [Cinetic Studio](https://github.com/Leonxlnx/cinetic) | Motion design skill for launch films, demos and explainers made from code | idea | [Marketing engine](blueprints/marketing-engine.md) |
-| [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) | Skills that make 2D game characters, maps and browser games | idea |  |
+| [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) | Skills that make 2D game characters, maps and browser games | idea | [Game asset production](blueprints/game-asset-production.md) |
 | [Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion) | Skill for animated art styles and explainer animations | idea |  |
 | [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills) | Skills that draft LinkedIn posts, comments and replies in your voice | idea | [Marketing engine](blueprints/marketing-engine.md) |
 | [Transitions.dev](https://github.com/Jakubantalik/transitions.dev) | UI transitions and motion skills for coding agents | idea |  |
-| [Blender Skills](https://github.com/EL4CTEO/blender-skills) | Blender skills and tools for modeling, animation, rendering and export | idea | [Local media generation studio](blueprints/local-media-studio.md) |
+| [Blender Skills](https://github.com/EL4CTEO/blender-skills) | Blender skills and tools for modeling, animation, rendering and export | idea | [Game asset production](blueprints/game-asset-production.md), [Local media generation studio](blueprints/local-media-studio.md) |
 | [Answer Me with HTML](https://github.com/QingYunA/answer-me-with-html) | Skill that answers hard questions with a readable one-page HTML | idea |  |
 
 ## Utilities & Desktop Tools
