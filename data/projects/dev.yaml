@@ -427,21 +427,23 @@ projects:
     repo: erkamyaman/rust-anything
     purpose: "Checks a Rust port against the original program"
     tags: [rust, migration, testing]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:mcp created:>{since} stars:>300"
-    notes: "There is also a paid Pro version"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). Use 6.4.1 or later; older versions could delete folders outside the project. There is also a paid Pro version"
   - name: "Fast Anything"
     repo: EL4CTEO/fast-anything
     purpose: "Finds slow code, tests a fix in a private copy and measures the gain"
     tags: [performance, agents, mcp]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:ai-agents created:>{since} stars:>300"
+    notes: "License: MIT or Apache-2.0, your choice, commercial use OK (checked 2026-12-29). Runs your code with your permissions, so use it only on code you trust. The look-alike site fast-anything.com spreads malware"
   - name: "BLA"
     repo: qybaihe/bla
     purpose: "Protects your software releases against AI reverse engineering"
     tags: [security, mcp]
-    status: candidate
+    status: dropped
     found: 2026-12-28
     via: "search: topic:mcp created:>{since} stars:>300"
+    notes: "Its own tests show a determined attacker can still strip 97.6-99.98% of the protection (checked 2026-12-29). Keep secrets on a server instead, as its docs also recommend"

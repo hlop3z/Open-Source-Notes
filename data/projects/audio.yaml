@@ -98,6 +98,7 @@ projects:
     repo: Leonxlnx/earshot
     purpose: "Makes sound effects from a text description, without an audio model"
     tags: [audio, sound-effects, agents]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:ai-agents created:>{since} stars:>300"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). The sounds it makes are free for any use, without credit; sounds fitted to your own recording keep that recording's license"

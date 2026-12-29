@@ -110,7 +110,7 @@ _Generated from `data/` — do not edit._
 | [LuxTTS](https://github.com/ysharma3501/LuxTTS) | Fast voice cloning | using | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Audio Separator](https://github.com/nomadkaraoke/python-audio-separator) | Split audio into vocals, drums and other stems | idea |  |
 | [Matchering](https://github.com/sergree/matchering) | Master a track to match a reference song | idea |  |
-| [Earshot](https://github.com/Leonxlnx/earshot) | Makes sound effects from a text description, without an audio model | candidate |  |
+| [Earshot](https://github.com/Leonxlnx/earshot) | Makes sound effects from a text description, without an audio model | idea |  |
 
 ## Productivity & Business
 
@@ -201,9 +201,9 @@ _Generated from `data/` — do not edit._
 | [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | Agile AI-driven development method | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [OpenQodex](https://github.com/openqodex/openqodex) | CodeRabbit, Greptile | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [Zeroshot](https://github.com/the-open-engine/zeroshot) | Runs coding agents through enforced write, review and repair steps | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
-| [Freehand](https://github.com/microsoft/FreeHand) | Minimal coding agent harness for frontier models | candidate |  |
-| [Agent Autoloop](https://github.com/KKKKhazix/agent-autoloop) | Runs command-line agents in the background and asks you only when unsure | candidate |  |
-| [OpenGame](https://github.com/nexu-io/opengame) | Turns coding agents into a game studio, from idea to published game | candidate |  |
+| [Freehand](https://github.com/microsoft/FreeHand) | Minimal coding agent harness for frontier models | idea |  |
+| [Agent Autoloop](https://github.com/KKKKhazix/agent-autoloop) | Runs command-line agents in the background and asks you only when unsure | idea |  |
+| [OpenGame](https://github.com/nexu-io/opengame) | Turns coding agents into a game studio, from idea to published game | dropped |  |
 
 ## Development, Data & Automation
 
@@ -259,9 +259,9 @@ _Generated from `data/` — do not edit._
 | [Trivy](https://github.com/aquasecurity/trivy) | Snyk | idea | [App security check](blueprints/app-security-check.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [Gitleaks](https://github.com/gitleaks/gitleaks) | Finds passwords and keys in code and its git history | idea | [App security check](blueprints/app-security-check.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [Betterleaks](https://github.com/betterleaks/betterleaks) | Finds leaked secrets; from the author of Gitleaks | idea | [App security check](blueprints/app-security-check.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
-| [Rust Anything](https://github.com/erkamyaman/rust-anything) | Checks a Rust port against the original program | candidate |  |
-| [Fast Anything](https://github.com/EL4CTEO/fast-anything) | Finds slow code, tests a fix in a private copy and measures the gain | candidate |  |
-| [BLA](https://github.com/qybaihe/bla) | Protects your software releases against AI reverse engineering | candidate |  |
+| [Rust Anything](https://github.com/erkamyaman/rust-anything) | Checks a Rust port against the original program | idea |  |
+| [Fast Anything](https://github.com/EL4CTEO/fast-anything) | Finds slow code, tests a fix in a private copy and measures the gain | idea |  |
+| [BLA](https://github.com/qybaihe/bla) | Protects your software releases against AI reverse engineering | dropped |  |
 
 ## LLMs: Local Models, Inference, Gateways & Chat UIs
 
@@ -292,8 +292,8 @@ _Generated from `data/` — do not edit._
 | [LlamaFactory](https://github.com/hiyouga/LlamaFactory) | Fine-tune 100+ LLMs and VLMs | idea | [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
 | [nanochat](https://github.com/karpathy/nanochat) | Train a small ChatGPT for about $100 | idea |  |
 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | ChatGPT | idea |  |
-| [PolyStrata](https://github.com/simplexai-labs/PolyStrata) | Runs large AI models on a normal PC | candidate |  |
-| [All Uncensored AI](https://github.com/51bodila/all-uncensored-ai) | Picks, installs and tunes the best uncensored local model for your device | candidate |  |
+| [PolyStrata](https://github.com/simplexai-labs/PolyStrata) | Runs large AI models on a normal PC | idea |  |
+| [All Uncensored AI](https://github.com/51bodila/all-uncensored-ai) | Picks, installs and tunes the best uncensored local model for your device | idea |  |
 
 ## Video, Images & Presentations
 
@@ -411,12 +411,12 @@ _Generated from `data/` — do not edit._
 | [Mole](https://github.com/tw93/Mole) | CleanMyMac | idea |  |
 | [Pake](https://github.com/tw93/Pake) | Turn websites into desktop apps | idea |  |
 | [CleanYourTV](https://github.com/Gathin23/cleanyourtv) | Debloat Android and Google TV | idea |  |
-| [TailRemote](https://github.com/LewisOrton/tailremote) | TeamViewer | candidate |  |
-| [Motty](https://github.com/t8y2/motty) | Termius | candidate |  |
-| [PhoneBox](https://github.com/ersinkoc/phonebox) | Stream Deck | candidate |  |
-| [F*ck Data Brokers](https://github.com/gary23w/f-ck_data_brokers) | DeleteMe, Incogni | candidate |  |
-| [Homelab Diagram](https://github.com/Goblinmine/homelab-diagram) | Network diagram editor that understands ports, VLANs and servers | candidate |  |
-| [TubeHaus](https://github.com/biolend83/tubehaus) | Private YouTube client without an account, ads or tracking | candidate |  |
+| [TailRemote](https://github.com/LewisOrton/tailremote) | TeamViewer | idea |  |
+| [Motty](https://github.com/t8y2/motty) | Termius | idea |  |
+| [PhoneBox](https://github.com/ersinkoc/phonebox) | Stream Deck | idea |  |
+| [F*ck Data Brokers](https://github.com/gary23w/f-ck_data_brokers) | DeleteMe, Incogni | idea |  |
+| [Homelab Diagram](https://github.com/Goblinmine/homelab-diagram) | Network diagram editor that understands ports, VLANs and servers | idea |  |
+| [TubeHaus](https://github.com/biolend83/tubehaus) | Private YouTube client without an account, ads or tracking | idea |  |
 
 ## Discovery Sources
 

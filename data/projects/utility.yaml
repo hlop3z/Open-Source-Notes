@@ -178,49 +178,55 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-26)"
   - name: "TailRemote"
     repo: LewisOrton/tailremote
+    capabilities: [remote-access]
     replaces: [TeamViewer]
     purpose: "Fast, lightweight remote desktop over Tailscale or a local network"
     tags: [remote-desktop, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:self-hosted created:>{since} stars:>300"
+    notes: "License: AGPL-3.0, commercial use OK; if you offer a modified version to others, even as a service, you must share its source (checked 2026-12-29). Use 2.3.0 or later, which fixes a security problem. Anyone your Tailscale network allows can connect without approval on the computer. Direct mode doesn't encrypt the login, so use it only on trusted networks"
   - name: "Motty"
     repo: t8y2/motty
+    capabilities: [remote-access]
     replaces: [Termius]
     purpose: "SSH, file transfer and remote desktop client with an AI assistant"
     tags: [ssh, remote-desktop, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:self-hosted created:>{since} stars:>300"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-29). Checks server identity, encrypts saved passwords and has no analytics. Its MCP server is off by default; leave it off so AI agents can't use your servers"
   - name: "PhoneBox"
     repo: ersinkoc/phonebox
     replaces: [Stream Deck]
     purpose: "Turns an old Android phone into a desk panel and control deck for your PC"
     tags: [android, desktop, dashboard]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:self-hosted created:>{since} stars:>300"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). Use 0.13.4 or later, which fixes known security problems. Download only from its GitHub Releases page: the project says phoneboxpc.com is fake and reportedly spreads malware"
   - name: "F*ck Data Brokers"
     repo: gary23w/f-ck_data_brokers
     replaces: [DeleteMe, Incogni]
     purpose: "Sends opt-out and deletion requests to data brokers for you"
     tags: [privacy, automation]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:mcp created:>{since} stars:>300"
-    notes: "You are responsible for the letters it sends in your name"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). You are responsible for the letters sent in your name, so review them first. Never send a photo of your ID"
   - name: "Homelab Diagram"
     repo: Goblinmine/homelab-diagram
     purpose: "Network diagram editor that understands ports, VLANs and servers"
     tags: [diagrams, network, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:self-hosted created:>{since} stars:>300"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29). If you host it, use 0.6.1 or later, which fixes known security problems. Diagrams stay in your browser by default"
   - name: "TubeHaus"
     repo: biolend83/tubehaus
     purpose: "Private YouTube client without an account, ads or tracking"
     tags: [video, privacy, self-hosted]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:self-hosted created:>{since} stars:>300"
-    notes: "Not affiliated with YouTube: check its terms"
+    notes: "License: AGPL-3.0 (checked 2026-12-29). Personal use only, and it may break YouTube's terms. Use 3.1.1 or later, which fixes several ways around its login"

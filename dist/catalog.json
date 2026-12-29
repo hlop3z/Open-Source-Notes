@@ -1475,9 +1475,10 @@
             "sound-effects",
             "agents"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). The sounds it makes are free for any use, without credit; sounds fitted to your own recording keep that recording's license",
           "url": "https://github.com/Leonxlnx/earshot",
           "category": "audio"
         }
@@ -2951,31 +2952,37 @@
         {
           "name": "Freehand",
           "repo": "microsoft/FreeHand",
+          "capabilities": [
+            "coding-agent"
+          ],
           "purpose": "Minimal coding agent harness for frontier models",
           "tags": [
             "agents",
             "coding"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:ai-agents created:>{since} stars:>300",
-          "notes": "Its authors say weaker models do better with traditional harnesses",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). Alpha. Runs commands without asking and has no sandbox, so use a container. Its authors say weaker models do better with traditional harnesses",
           "url": "https://github.com/microsoft/FreeHand",
           "category": "coding-agents"
         },
         {
           "name": "Agent Autoloop",
           "repo": "KKKKhazix/agent-autoloop",
+          "capabilities": [
+            "agent-orchestration"
+          ],
           "purpose": "Runs command-line agents in the background and asks you only when unsure",
           "tags": [
             "agents",
             "coding",
             "automation"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:ai-agents created:>{since} stars:>300",
-          "notes": "Main documentation is in Chinese, with an English version",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). Keeps outside text out of its prompts, but doesn't isolate agents from your files. Main documentation is in Chinese, with an English version",
           "url": "https://github.com/KKKKhazix/agent-autoloop",
           "category": "coding-agents"
         },
@@ -2988,10 +2995,10 @@
             "games",
             "coding"
           ],
-          "status": "candidate",
+          "status": "dropped",
           "found": "2026-12-28",
           "via": "search: topic:ai-agents created:>{since} stars:>300",
-          "notes": "Earnings and AAA-quality claims in the README are marketing",
+          "notes": "WeChat rejected a user's game made from one of its templates for suspected copyright infringement, and the project hasn't confirmed that its license covers every template asset. No confirmed private way to report security problems (checked 2026-12-29)",
           "url": "https://github.com/nexu-io/opengame",
           "category": "coding-agents"
         }
@@ -3881,10 +3888,10 @@
             "migration",
             "testing"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:mcp created:>{since} stars:>300",
-          "notes": "There is also a paid Pro version",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). Use 6.4.1 or later; older versions could delete folders outside the project. There is also a paid Pro version",
           "url": "https://github.com/erkamyaman/rust-anything",
           "category": "dev"
         },
@@ -3897,9 +3904,10 @@
             "agents",
             "mcp"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "notes": "License: MIT or Apache-2.0, your choice, commercial use OK (checked 2026-12-29). Runs your code with your permissions, so use it only on code you trust. The look-alike site fast-anything.com spreads malware",
           "url": "https://github.com/EL4CTEO/fast-anything",
           "category": "dev"
         },
@@ -3911,9 +3919,10 @@
             "security",
             "mcp"
           ],
-          "status": "candidate",
+          "status": "dropped",
           "found": "2026-12-28",
           "via": "search: topic:mcp created:>{since} stars:>300",
+          "notes": "Its own tests show a determined attacker can still strip 97.6-99.98% of the protection (checked 2026-12-29). Keep secrets on a server instead, as its docs also recommend",
           "url": "https://github.com/qybaihe/bla",
           "category": "dev"
         }
@@ -4366,15 +4375,19 @@
         {
           "name": "PolyStrata",
           "repo": "simplexai-labs/PolyStrata",
+          "capabilities": [
+            "local-llm-runtime"
+          ],
           "purpose": "Runs large AI models on a normal PC",
           "tags": [
             "llm",
             "local",
             "inference"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29); each model has its own license. Mostly for NVIDIA cards. Some models need 64 GB of memory or more",
           "url": "https://github.com/simplexai-labs/PolyStrata",
           "category": "llm"
         },
@@ -4387,10 +4400,10 @@
             "local",
             "uncensored"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:llm created:>{since} stars:>500",
-          "notes": "Each model it installs has its own license",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29); each model has its own license. Installs from the latest code, with no fixed releases. Its models refuse less, so don't put them in front of customers",
           "url": "https://github.com/51bodila/all-uncensored-ai",
           "category": "llm"
         }
@@ -6111,6 +6124,9 @@
         {
           "name": "TailRemote",
           "repo": "LewisOrton/tailremote",
+          "capabilities": [
+            "remote-access"
+          ],
           "replaces": [
             "TeamViewer"
           ],
@@ -6119,15 +6135,19 @@
             "remote-desktop",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "notes": "License: AGPL-3.0, commercial use OK; if you offer a modified version to others, even as a service, you must share its source (checked 2026-12-29). Use 2.3.0 or later, which fixes a security problem. Anyone your Tailscale network allows can connect without approval on the computer. Direct mode doesn't encrypt the login, so use it only on trusted networks",
           "url": "https://github.com/LewisOrton/tailremote",
           "category": "utility"
         },
         {
           "name": "Motty",
           "repo": "t8y2/motty",
+          "capabilities": [
+            "remote-access"
+          ],
           "replaces": [
             "Termius"
           ],
@@ -6137,9 +6157,10 @@
             "remote-desktop",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-29). Checks server identity, encrypts saved passwords and has no analytics. Its MCP server is off by default; leave it off so AI agents can't use your servers",
           "url": "https://github.com/t8y2/motty",
           "category": "utility"
         },
@@ -6155,9 +6176,10 @@
             "desktop",
             "dashboard"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). Use 0.13.4 or later, which fixes known security problems. Download only from its GitHub Releases page: the project says phoneboxpc.com is fake and reportedly spreads malware",
           "url": "https://github.com/ersinkoc/phonebox",
           "category": "utility"
         },
@@ -6173,10 +6195,10 @@
             "privacy",
             "automation"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:mcp created:>{since} stars:>300",
-          "notes": "You are responsible for the letters it sends in your name",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). You are responsible for the letters sent in your name, so review them first. Never send a photo of your ID",
           "url": "https://github.com/gary23w/f-ck_data_brokers",
           "category": "utility"
         },
@@ -6189,9 +6211,10 @@
             "network",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). If you host it, use 0.6.1 or later, which fixes known security problems. Diagrams stay in your browser by default",
           "url": "https://github.com/Goblinmine/homelab-diagram",
           "category": "utility"
         },
@@ -6204,10 +6227,10 @@
             "privacy",
             "self-hosted"
           ],
-          "status": "candidate",
+          "status": "idea",
           "found": "2026-12-28",
           "via": "search: topic:self-hosted created:>{since} stars:>300",
-          "notes": "Not affiliated with YouTube: check its terms",
+          "notes": "License: AGPL-3.0 (checked 2026-12-29). Personal use only, and it may break YouTube's terms. Use 3.1.1 or later, which fixes several ways around its login",
           "url": "https://github.com/biolend83/tubehaus",
           "category": "utility"
         }

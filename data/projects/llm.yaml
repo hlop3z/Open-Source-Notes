@@ -211,16 +211,18 @@ projects:
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: "PolyStrata"
     repo: simplexai-labs/PolyStrata
+    capabilities: [local-llm-runtime]
     purpose: "Runs large AI models on a normal PC"
     tags: [llm, local, inference]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:self-hosted created:>{since} stars:>300"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29); each model has its own license. Mostly for NVIDIA cards. Some models need 64 GB of memory or more"
   - name: "All Uncensored AI"
     repo: 51bodila/all-uncensored-ai
     purpose: "Picks, installs and tunes the best uncensored local model for your device"
     tags: [llm, local, uncensored]
-    status: candidate
+    status: idea
     found: 2026-12-28
     via: "search: topic:llm created:>{since} stars:>500"
-    notes: "Each model it installs has its own license"
+    notes: "License: MIT, commercial use OK (checked 2026-12-29); each model has its own license. Installs from the latest code, with no fixed releases. Its models refuse less, so don't put them in front of customers"
