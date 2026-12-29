@@ -30,7 +30,7 @@ Small teams or homes that want control of their data and have someone to look af
 | `team-wiki` | Shared documents and notes. | [Docmost](https://github.com/docmost/docmost), [AFFiNE](https://github.com/toeverything/AFFiNE), [Memos](https://github.com/usememos/memos) | no |
 | `project-management` | Shared tasks. | [Plane](https://github.com/makeplane/plane) | no |
 | `media-library` | Photos and videos. | [Immich](https://github.com/immich-app/immich) | no |
-| `remote-access` | Helps people with their computers from anywhere. | [RustDesk](https://github.com/rustdesk/rustdesk) | no |
+| `remote-access` | Three different jobs. RustDesk helps other people with their computers, TailRemote reaches your own computers when nobody is there, and Motty manages servers. Install only what you need. | [RustDesk](https://github.com/rustdesk/rustdesk), [TailRemote](https://github.com/LewisOrton/tailremote), [Motty](https://github.com/t8y2/motty) | no |
 | `uptime-monitoring` | Warns you when a service stops. | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | yes |
 
 ## Flow
@@ -67,7 +67,7 @@ flowchart TD
    _server, move plan → prepared server_
 
 3. **Install the tools** · tool · `password-manager`, `file-sync`, `team-wiki`, `project-management`, `media-library`, `remote-access`
-   Install only the chosen services at fixed versions and turn off open sign-up. Use test data only.
+   Install only the chosen services at fixed versions and turn off open sign-up. Use test data only. For remote access, list who may connect to which computer before you install it, and check that someone not on the list can't.
    _prepared server, move plan → installed tools_
 
 4. **Set up backups** · tool · `backup`
@@ -106,6 +106,9 @@ Coolify already manages the services.
 - Coolify controls the whole server and had critical problems in 2026; keep its page on the private network
 - You become responsible for updates and outages
 - Remote access tools are a target for attackers; limit who can connect. RustDesk uses its makers' public server unless you run your own
+- TailRemote never asks the person at the computer to approve a connection. Anyone your Tailscale network lets reach it can take control, so allow only named people and devices, and don't put it on other people's computers without their clear agreement
+- TailRemote's Direct mode doesn't encrypt the login. Use its Tailscale mode, never open Direct mode to the internet, and use 2.3.0 or later
+- Motty can hold the logins to all your servers, so protect the computer it runs on. Leave its MCP server off, and don't let its AI assistant run commands on servers that hold real data
 - Docmost and AFFiNE have paid parts with separate licenses
 
 ## Related
@@ -114,5 +117,5 @@ Coolify already manages the services.
 
 ## Notes
 
-Email is left out on purpose because running a mail server is much harder. Vaultwarden is unofficial but works with Bitwarden apps. RustDesk's own server program isn't in the catalog. The Personal variant is the easiest first try. Facts checked 2026-12-27. Vaultwarden, Docmost and restic were tried that day on one computer: all data was deleted, then restored from the backup alone. The other tools and a second machine weren't tried. The setup is in stacks/private-office.
+Email is left out on purpose because running a mail server is much harder. Vaultwarden is unofficial but works with Bitwarden apps. RustDesk's own server program isn't in the catalog. The Personal variant is the easiest first try. Facts checked 2026-12-27. Vaultwarden, Docmost and restic were tried that day on one computer: all data was deleted, then restored from the backup alone. The other tools and a second machine weren't tried. TailRemote and Motty were added on 2026-12-29 from their own documentation and have not been run. TailRemote's default mode needs Tailscale, an outside service that isn't in the catalog. The setup is in stacks/private-office.
 

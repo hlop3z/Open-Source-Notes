@@ -28,12 +28,13 @@ Creators and small teams with an NVIDIA GPU (24 GB of VRAM is comfortable) who w
 | `image-generation` | Ready-made image apps for daily use, with raw ComfyUI graphs when an app isn't enough. | [FreeField](https://github.com/neuregex/freefield), [InvokeAI](https://github.com/invoke-ai/InvokeAI), [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | yes |
 | `video-generation` | Generated clips, character swaps, stock-based shorts and code-rendered motion graphics are different jobs. | [FreeField](https://github.com/neuregex/freefield), [OpenJutsu](https://github.com/D3voz/openjutsu), [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo), [Hyperframes](https://github.com/heygen-com/hyperframes) | no |
 | `3d-generation` | Turn an approved still into a 3D model for renders, games or printing, or into a turntable video. | [Pixal3D](https://github.com/TencentARC/Pixal3D), [TRELLIS.2](https://github.com/microsoft/TRELLIS.2), [TripoSplat](https://github.com/VAST-AI-Research/TripoSplat) | no |
+| `agent-skills` | Optional. Helps a coding agent build, light, animate and check scenes in Blender, which you install separately. | [Blender Skills](https://github.com/EL4CTEO/blender-skills) | no |
 | `voice-generation` | Narration, voice cloning and dubbing. | [Voicebox](https://github.com/jamiepine/voicebox), [LuxTTS](https://github.com/ysharma3501/LuxTTS), [VoiceStudio](https://github.com/debpalash/voicestudio), [GPT-SoVITS](https://github.com/bilibili/GPT-SoVITS), [Chatterbox](https://github.com/resemble-ai/chatterbox) | no |
 | `music-generation` | Background tracks and songs. ACE-Step is a dedicated tool; the others bundle a music model. | [ACE-Step 1.5](https://github.com/ACE-Music/ACE-Step-1.5), [FreeField](https://github.com/neuregex/freefield), [VoiceStudio](https://github.com/debpalash/voicestudio) | no |
 | `speech-to-text` | Subtitles and transcripts from the finished narration. | [whisper.cpp](https://github.com/ggml-org/whisper.cpp), [Whisper](https://github.com/openai/whisper) | no |
 | `media-upscaler` | Raise resolution only on the takes you keep. | [Upscayl](https://github.com/upscayl/upscayl), [FreeField](https://github.com/neuregex/freefield) | no |
 | `image-editor` | Exact fixes that prompting can't do reliably. PhotoCraft can also run by command, without a person. | [PhotoCraft](https://github.com/storytold/photocraft), [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion), [InvokeAI](https://github.com/invoke-ai/InvokeAI) | no |
-| `video-editor` | Assemble clips, voice, music and subtitles. | [OpenCut](https://github.com/OpenCut-app/OpenCut), [OpenMontage](https://github.com/openmontageinc/openmontage) | yes |
+| `video-editor` | Assemble clips, voice, music and subtitles. In OpenFilm a coding agent and a person edit the same project. | [OpenCut](https://github.com/OpenCut-app/OpenCut), [OpenMontage](https://github.com/openmontageinc/openmontage), [OpenFilm](https://github.com/openfilm/openfilm) | yes |
 | `local-llm-runtime` | Write scripts and expand prompts without a cloud API. | [Ollama](https://github.com/ollama/ollama), [llama.cpp](https://github.com/ggml-org/llama.cpp) | no |
 | `media-library` | Browse and search what you've made. | [Immich](https://github.com/immich-app/immich) | no |
 | `model-finetuning` | Train LoRAs so characters, products and styles stay consistent. | [AI Toolkit](https://github.com/ostris/ai-toolkit) | no |
@@ -111,6 +112,8 @@ flowchart TD
 - **Rented GPU for heavy apps:** Run Freefield's few apps that exceed 24 GB on a rented GPU and keep everything else local.
 - **Docker on Windows:** Run the server-style tools as containers through Docker Desktop and WSL2, one GPU tool at a time, and keep hands-on editors as desktop apps.
 - **3D assets:** Feed approved stills to Pixal3D, or to TRELLIS.2 when the back looks wrong, instead of animating them. Use TripoSplat for turntable videos. All three run inside ComfyUI and used at most 15.5 GB of VRAM on an RTX 4090.
+- **Blender scenes with an agent:** Use Blender Skills to build or finish a 3D scene, then render it as a clip. Let the agent work on copies of your files, and check the render yourself.
+- **Agent-assisted editing:** Use OpenFilm for the assemble step. A person still makes the last cut. Export the timeline too, so you can finish it in another editor.
 
 ## Wrapper
 
@@ -126,6 +129,10 @@ ComfyUI already exposes an API that Freefield and Openjutsu both build on, and V
 - ComfyUI custom nodes run arbitrary code; install few, from known authors, and keep the API off the public internet
 - Running two GPU apps at once can exhaust VRAM; large video models also need plenty of system RAM
 - ACE-Step is the preferred music option for client work (its repo is MIT), but confirm the license of the weights you download
+- Blender Skills and OpenFilm need a coding agent. With a hosted one, your prompts, scripts and preview frames can leave your computer, so check this before client work
+- A coding agent runs commands with your permissions. Give it one project folder with copies, never your only originals or your home folder
+- OpenFilm run with npx keeps its service keys as plain text. The desktop app protects them better, though on Windows other programs you run can still read them
+- OpenFilm can add workbenches and skills made by strangers, and these can run code on your computer. Install only ones you have read
 
 ## Related
 
@@ -133,5 +140,5 @@ ComfyUI already exposes an API that Freefield and Openjutsu both build on, and V
 
 ## Notes
 
-Freefield, Openjutsu and Krita AI Diffusion use ComfyUI, so they add convenience, not independence. Real fallbacks are InvokeAI for images, LocalAI for the engine, and the voice, music and code-rendered video tools. LoRA training and 3D are optional and happen outside the main flow. VibeVoice was left out because its authors advise against commercial or real-world use. Facts checked 2026-12-27. The local-stacks repo runs Freefield with ComfyUI, llama.cpp, AI Toolkit and Voicebox; the 3D models and LuxTTS were tested there on 2026-12-27. The whole flow has not been run from start to finish.
+Freefield, Openjutsu and Krita AI Diffusion use ComfyUI, so they add convenience, not independence. Real fallbacks are InvokeAI for images, LocalAI for the engine, and the voice, music and code-rendered video tools. LoRA training and 3D are optional and happen outside the main flow. VibeVoice was left out because its authors advise against commercial or real-world use. Blender Skills and OpenFilm were added on 2026-12-29 from their own documentation and have not been run. Other facts checked 2026-12-27. The local-stacks repo runs Freefield with ComfyUI, llama.cpp, AI Toolkit and Voicebox; the 3D models and LuxTTS were tested there on 2026-12-27. The whole flow has not been run from start to finish.
 

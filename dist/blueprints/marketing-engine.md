@@ -28,7 +28,7 @@ Small teams with an offer that people already buy and time to answer replies. No
 | `web-analytics` | Shows which channel led to the goal. | [Umami](https://github.com/umami-software/umami) | yes |
 | `cms` | Publishes the page. Any website you can already edit works too. | [Ghost](https://github.com/TryGhost/Ghost), [Strapi](https://github.com/strapi/strapi) | no |
 | `seo-research` | Finds what people search for and what is wrong with the site. Claude SEO needs Claude Code; OpenSEO needs paid search data. | [Claude SEO](https://github.com/AgriciDaniel/claude-seo), [Open SEO](https://github.com/every-app/open-seo) | no |
-| `agent-skills` | Adds marketing know-how to the drafting agent. | [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | no |
+| `agent-skills` | Adds know-how to the drafting agent. Marketing Skills is general, LinkedIn Skills is for LinkedIn posts, and Cinetic Studio is for short launch and demo videos. | [Marketing Skills](https://github.com/coreyhaines31/marketingskills), [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills), [Cinetic Studio](https://github.com/Leonxlnx/cinetic) | no |
 | `local-llm-runtime` | Drafts on your own computer at no cost per text. | [Ollama](https://github.com/ollama/ollama) | no |
 | `writing-assistant` | Cleans up drafts before the check. Both work in English only. | [Harper](https://github.com/automattic/harper), [Humanizer](https://github.com/blader/humanizer) | no |
 | `marketing-automation` | Sends email series to people who signed up. For a simple newsletter, Ghost is enough. | [Mautic](https://github.com/mautic/mautic) | no |
@@ -77,11 +77,11 @@ flowchart TD
    _topic list, baseline results → campaign brief_
 
 4. **Draft everything** · agent · `agent-skills`, `local-llm-runtime`, `writing-assistant`
-   Draft the page, emails and posts from the same brief, and clean up the language. Use only claims from the brand rules and show the proof next to each. Never write reviews, customer quotes or results. The agent can't publish or send.
+   Draft the page, emails and posts from the same brief, and clean up the language. Use only claims from the brand rules and show the proof next to each. Never write reviews, customer quotes or results. The agent can't publish or send, so leave the publishing keys out of LinkedIn Skills.
    _campaign brief, brand rules → campaign drafts_
 
 5. **Check and approve** · human
-   Check the final versions, after the last tool has changed them: facts, prices, links, image rights and AI labels. Remove what you can't prove. Any later change needs a new check.
+   Check the final versions, after the last tool has changed them: facts, prices, links, image and sound rights, and AI labels. Remove what you can't prove. Any later change needs a new check.
    _campaign drafts, brand rules → approved campaign_
 
 6. **Check the mailing list** · human · `marketing-automation`
@@ -104,6 +104,8 @@ flowchart TD
 
 - **Start small:** One page, one channel you already use and Umami. No email tool or scheduler.
 - **Search only:** Use SEO research, a website and analytics. Results can take months.
+- **LinkedIn only:** Use LinkedIn Skills for drafts only, then paste the approved posts into LinkedIn yourself. No publishing account needed.
+- **Launch video:** Add one short video made with Cinetic Studio. It needs a coding agent and some setup, so try it only after the page works.
 - **Agency:** Keep each client's accounts and data apart. The client approves the final versions and is named as responsible.
 
 ## Wrapper
@@ -123,6 +125,10 @@ TryPost and OpenSEO already offer MCP, so an agent can use them directly. The ca
 - An agent connected to TryPost can do everything its account can. Give it a member account whose posts need approval, never an admin account
 - TryPost can copy videos you post elsewhere to your other networks by itself. Leave that off, or they skip the check
 - Many pages made only to rank can lower your place in Google or remove you from it
+- LinkedIn Skills can post through Publora, an outside service, if you add its key. Without the key it only drafts, which keeps the approval step in charge
+- LinkedIn Skills can also read LinkedIn through paid Apify scrapers. That may break LinkedIn's rules and risk your account, so leave the Apify key out and paste the text yourself
+- Don't use LinkedIn Skills to comment or reply in bulk. A person writes or approves each one
+- The sounds Cinetic Studio links to have their own licenses. Check each one and add the credits it asks for
 - Humanizer says it can add facts that weren't in the draft, so the check comes after it
 - TryPost started in January 2026 and is still small. Keep your texts somewhere else too
 
@@ -135,5 +141,5 @@ TryPost and OpenSEO already offer MCP, so an agent can use them directly. The ca
 
 ## Notes
 
-content-research-to-publish covers making one good article; this covers running and measuring a campaign. The first version had an approval step, but no check of the mailing list, nobody answering replies and no rule for stopping. SEO research is no longer required, because a small team can start from customer questions. Numbers such as 4 weeks are starting points. Tool facts were checked on 2026-12-28 in each project's own pages, code and security notices; legal and email rules through search results only. Nothing was installed, sent or published.
+content-research-to-publish covers making one good article; this covers running and measuring a campaign. The first version had an approval step, but no check of the mailing list, nobody answering replies and no rule for stopping. SEO research is no longer required, because a small team can start from customer questions. Numbers such as 4 weeks are starting points. Tool facts were checked on 2026-12-28 in each project's own pages, code and security notices; legal and email rules through search results only. LinkedIn Skills and Cinetic Studio were added on 2026-12-29 from their own documentation. Nothing was installed, sent or published.
 

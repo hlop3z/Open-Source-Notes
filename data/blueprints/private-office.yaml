@@ -46,8 +46,11 @@ roles:
     why: Photos and videos.
     candidates: [immich-app/immich]
   - role: remote-access
-    why: Helps people with their computers from anywhere.
-    candidates: [rustdesk/rustdesk]
+    why: >
+      Three different jobs. RustDesk helps other people with their computers,
+      TailRemote reaches your own computers when nobody is there, and Motty
+      manages servers. Install only what you need.
+    candidates: [rustdesk/rustdesk, LewisOrton/tailremote, t8y2/motty]
   - role: uptime-monitoring
     why: Warns you when a service stops.
     candidates: [louislam/uptime-kuma]
@@ -75,7 +78,10 @@ steps:
     name: Install the tools
     executor: tool
     roles: [password-manager, file-sync, team-wiki, project-management, media-library, remote-access]
-    does: Install only the chosen services at fixed versions and turn off open sign-up. Use test data only.
+    does: >
+      Install only the chosen services at fixed versions and turn off open sign-up.
+      Use test data only. For remote access, list who may connect to which computer
+      before you install it, and check that someone not on the list can't.
     in: [prepared server, move plan]
     out: [installed tools]
   - id: backup
@@ -134,6 +140,9 @@ risks:
   - Coolify controls the whole server and had critical problems in 2026; keep its page on the private network
   - You become responsible for updates and outages
   - Remote access tools are a target for attackers; limit who can connect. RustDesk uses its makers' public server unless you run your own
+  - TailRemote never asks the person at the computer to approve a connection. Anyone your Tailscale network lets reach it can take control, so allow only named people and devices, and don't put it on other people's computers without their clear agreement
+  - TailRemote's Direct mode doesn't encrypt the login. Use its Tailscale mode, never open Direct mode to the internet, and use 2.3.0 or later
+  - Motty can hold the logins to all your servers, so protect the computer it runs on. Leave its MCP server off, and don't let its AI assistant run commands on servers that hold real data
   - Docmost and AFFiNE have paid parts with separate licenses
 related: [self-hosted-saas-foundation]
 notes: >
@@ -143,5 +152,7 @@ notes: >
   Personal variant is the easiest first try. Facts checked
   2026-12-27. Vaultwarden, Docmost and restic were tried that day on one
   computer: all data was deleted, then restored from the backup alone. The
-  other tools and a second machine weren't tried. The setup is in
+  other tools and a second machine weren't tried. TailRemote and Motty were added
+  on 2026-12-29 from their own documentation and have not been run. TailRemote's
+  default mode needs Tailscale, an outside service that isn't in the catalog. The setup is in
   stacks/private-office.

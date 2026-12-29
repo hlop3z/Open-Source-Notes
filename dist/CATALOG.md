@@ -71,7 +71,7 @@ _Generated from `data/` — do not edit._
 | [Freefall](https://github.com/walidboulanouar/freefall) | OpenAI Skydive | idea |  |
 | [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Trading research agent with backtesting and portfolio review | idea |  |
 | [Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous red team agent | dropped |  |
-| [OpenHack](https://github.com/openhackai/OpenHack) | Local AI scanner that reviews source code and tests web apps for security holes | idea |  |
+| [OpenHack](https://github.com/openhackai/OpenHack) | Local AI scanner that reviews source code and tests web apps for security holes | idea | [App security check](blueprints/app-security-check.md) |
 | [Mika](https://github.com/wangzan101/Mika) | AI assistant that operates Android apps in the background | idea |  |
 | [OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | Voice assistant that can operate a Windows PC or Android phone | idea |  |
 | [Suparagent](https://github.com/Anil-matcha/suparagent) | Grok Bot | dropped |  |
@@ -331,7 +331,7 @@ _Generated from `data/` — do not edit._
 | [SolidCraft](https://github.com/tangency-labs/solidcraft) | Autodesk Fusion | idea |  |
 | [Rea-video](https://github.com/JuneYaooo/rea-video) | Breaks a video down shot by shot and explains how to remake it | idea |  |
 | [Popost](https://github.com/PopostAI/popost) | Higgsfield, Canva, CapCut | idea |  |
-| [OpenFilm](https://github.com/openfilm/openfilm) | Turns a coding agent into a video agent with a live editor | idea |  |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Turns a coding agent into a video agent with a live editor | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [raea](https://github.com/shinyobjectz/raea) | Renders video, motion graphics, 3D and games from React code | idea |  |
 | [Doory](https://github.com/shaongitbd/doory) | Canva | idea |  |
 | [HolyArrs](https://github.com/HolyArrs/HolyArrs) | One app to manage, request and download shows, movies and music | dropped |  |
@@ -375,12 +375,12 @@ _Generated from `data/` — do not edit._
 | [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) | Claude API recipes | idea |  |
 | [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | OpenAI API recipes | idea |  |
 | [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | SEO audit skills for Claude Code | idea | [Marketing engine](blueprints/marketing-engine.md) |
-| [Cinetic Studio](https://github.com/Leonxlnx/cinetic) | Motion design skill for launch films, demos and explainers made from code | idea |  |
+| [Cinetic Studio](https://github.com/Leonxlnx/cinetic) | Motion design skill for launch films, demos and explainers made from code | idea | [Marketing engine](blueprints/marketing-engine.md) |
 | [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) | Skills that make 2D game characters, maps and browser games | idea |  |
 | [Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion) | Skill for animated art styles and explainer animations | idea |  |
-| [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills) | Skills that draft LinkedIn posts, comments and replies in your voice | idea |  |
+| [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills) | Skills that draft LinkedIn posts, comments and replies in your voice | idea | [Marketing engine](blueprints/marketing-engine.md) |
 | [Transitions.dev](https://github.com/Jakubantalik/transitions.dev) | UI transitions and motion skills for coding agents | idea |  |
-| [Blender Skills](https://github.com/EL4CTEO/blender-skills) | Blender skills and tools for modeling, animation, rendering and export | idea |  |
+| [Blender Skills](https://github.com/EL4CTEO/blender-skills) | Blender skills and tools for modeling, animation, rendering and export | idea | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Answer Me with HTML](https://github.com/QingYunA/answer-me-with-html) | Skill that answers hard questions with a readable one-page HTML | idea |  |
 
 ## Utilities & Desktop Tools
@@ -411,8 +411,8 @@ _Generated from `data/` — do not edit._
 | [Mole](https://github.com/tw93/Mole) | CleanMyMac | idea |  |
 | [Pake](https://github.com/tw93/Pake) | Turn websites into desktop apps | idea |  |
 | [CleanYourTV](https://github.com/Gathin23/cleanyourtv) | Debloat Android and Google TV | idea |  |
-| [TailRemote](https://github.com/LewisOrton/tailremote) | TeamViewer | idea |  |
-| [Motty](https://github.com/t8y2/motty) | Termius | idea |  |
+| [TailRemote](https://github.com/LewisOrton/tailremote) | TeamViewer | idea | [Private office](blueprints/private-office.md) |
+| [Motty](https://github.com/t8y2/motty) | Termius | idea | [Private office](blueprints/private-office.md) |
 | [PhoneBox](https://github.com/ersinkoc/phonebox) | Stream Deck | idea |  |
 | [F*ck Data Brokers](https://github.com/gary23w/f-ck_data_brokers) | DeleteMe, Incogni | idea |  |
 | [Homelab Diagram](https://github.com/Goblinmine/homelab-diagram) | Network diagram editor that understands ports, VLANs and servers | idea |  |

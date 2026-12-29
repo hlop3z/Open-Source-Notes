@@ -25,7 +25,7 @@ roles:
     required: true
   - role: security-testing
     why: Second stage. Finds and proves weaknesses in the running app.
-    candidates: [usestrix/strix, KeygraphHQ/shannon]
+    candidates: [usestrix/strix, KeygraphHQ/shannon, openhackai/OpenHack]
   - role: agent-skills
     why: Gives a coding agent a structured way to audit the code.
     candidates: [cloudflare/security-audit-skill]
@@ -138,14 +138,19 @@ risks:
   - For client work, check your insurance and contract terms before testing
   - Fewer findings can mean the scanner saw less, not that the app is safer; check how old each part is too
   - Security tools get attacked too; Trivy releases carried malware for a few hours in March 2026, so pin versions
-  - Shannon and Strix run real attacks; use staging and never production
+  - Shannon, Strix and OpenHack run real attacks; use staging and never production
+  - OpenHack's docs say its test sandbox can only reach the hosts you allow. We haven't tested that, so block access to other networks yourself, as in the prepare step
+  - OpenHack stores AI keys as plain text on your computer. Use a separate key with a spending limit, and delete it afterwards
   - A clean result doesn't prove the app is secure; scanners miss flaws such as a missing login check, and packages without exact versions may be skipped
   - Findings and source code are sensitive; choose carefully which model sees them
 related: [software-delivery-with-agents, self-hosted-saas-foundation]
 notes: >
   Shannon needs the source code. Strix needs Docker and can use a local model.
   The severity rules are a suggested start, not a standard. High-risk apps
-  still need a professional test. Facts checked 2026-12-27, when
+  still need a professional test. OpenHack was added on 2026-12-29 from its own
+  documentation and has not been run. Its live tests need Docker and a paid AI account
+  or your own model server; a Codex or Claude Code subscription only works for its code scans.
+  Other facts checked 2026-12-27, when
   the scan step was run with Trivy and Gitleaks on a small app with planted
   problems, using stacks/app-security-check. Live attacks, AI
   feature tests and Betterleaks have not been run. The code review

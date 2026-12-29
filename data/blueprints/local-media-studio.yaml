@@ -36,6 +36,9 @@ roles:
   - role: 3d-generation
     why: Turn an approved still into a 3D model for renders, games or printing, or into a turntable video.
     candidates: [TencentARC/Pixal3D, microsoft/TRELLIS.2, VAST-AI-Research/TripoSplat]
+  - role: agent-skills
+    why: Optional. Helps a coding agent build, light, animate and check scenes in Blender, which you install separately.
+    candidates: [EL4CTEO/blender-skills]
   - role: voice-generation
     why: Narration, voice cloning and dubbing.
     candidates: [jamiepine/voicebox, ysharma3501/LuxTTS, debpalash/voicestudio, bilibili/GPT-SoVITS, resemble-ai/chatterbox]
@@ -52,8 +55,8 @@ roles:
     why: Exact fixes that prompting can't do reliably. PhotoCraft can also run by command, without a person.
     candidates: [storytold/photocraft, Acly/krita-ai-diffusion, invoke-ai/InvokeAI]
   - role: video-editor
-    why: Assemble clips, voice, music and subtitles.
-    candidates: [OpenCut-app/OpenCut, openmontageinc/openmontage]
+    why: Assemble clips, voice, music and subtitles. In OpenFilm a coding agent and a person edit the same project.
+    candidates: [OpenCut-app/OpenCut, openmontageinc/openmontage, openfilm/openfilm]
     required: true
   - role: local-llm-runtime
     why: Write scripts and expand prompts without a cloud API.
@@ -148,6 +151,14 @@ variants:
       Feed approved stills to Pixal3D, or to TRELLIS.2 when the back looks wrong, instead
       of animating them. Use TripoSplat for turntable videos. All three run inside ComfyUI
       and used at most 15.5 GB of VRAM on an RTX 4090.
+  - name: Blender scenes with an agent
+    changes: >
+      Use Blender Skills to build or finish a 3D scene, then render it as a clip.
+      Let the agent work on copies of your files, and check the render yourself.
+  - name: Agent-assisted editing
+    changes: >
+      Use OpenFilm for the assemble step. A person still makes the last cut.
+      Export the timeline too, so you can finish it in another editor.
 wrapper:
   fit: none
   sketch: >
@@ -160,13 +171,19 @@ risks:
   - ComfyUI custom nodes run arbitrary code; install few, from known authors, and keep the API off the public internet
   - Running two GPU apps at once can exhaust VRAM; large video models also need plenty of system RAM
   - ACE-Step is the preferred music option for client work (its repo is MIT), but confirm the license of the weights you download
+  - Blender Skills and OpenFilm need a coding agent. With a hosted one, your prompts, scripts and preview frames can leave your computer, so check this before client work
+  - A coding agent runs commands with your permissions. Give it one project folder with copies, never your only originals or your home folder
+  - OpenFilm run with npx keeps its service keys as plain text. The desktop app protects them better, though on Windows other programs you run can still read them
+  - OpenFilm can add workbenches and skills made by strangers, and these can run code on your computer. Install only ones you have read
 related: [content-research-to-publish]
 notes: >
   Freefield, Openjutsu and Krita AI Diffusion use ComfyUI, so they add
   convenience, not independence. Real fallbacks are InvokeAI for images, LocalAI
   for the engine, and the voice, music and code-rendered video tools. LoRA
   training and 3D are optional and happen outside the main flow. VibeVoice was left out
-  because its authors advise against commercial or real-world use. Facts checked
+  because its authors advise against commercial or real-world use. Blender Skills and
+  OpenFilm were added on 2026-12-29 from their own documentation and have not been run.
+  Other facts checked
   2026-12-27. The local-stacks repo runs Freefield with ComfyUI, llama.cpp, AI Toolkit
   and Voicebox; the 3D models and LuxTTS were tested there on 2026-12-27. The whole
   flow has not been run from start to finish.

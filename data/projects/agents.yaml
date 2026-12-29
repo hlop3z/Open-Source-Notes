@@ -234,7 +234,7 @@ projects:
     status: idea
     found: 2026-12-28
     via: "GitHub Trending (weekly)"
-    notes: "License: AGPL-3.0, commercial use OK; if you offer a modified version to others, even as a service, you must share its source (checked 2026-12-29). Test only apps you have permission to test, and isolate the network yourself: a request for hard limits on its targets is still open. Stores AI keys as plain text"
+    notes: "License: AGPL-3.0, commercial use OK; if you offer a modified version to others, even as a service, you must share its source (checked 2026-12-29). Test only apps you have permission to test. Its docs say the test sandbox can only reach the hosts you allow; not tested by us, so also block other networks yourself. Stores AI keys as plain text"
   - name: "Mika"
     repo: wangzan101/Mika
     purpose: "AI assistant that operates Android apps in the background"

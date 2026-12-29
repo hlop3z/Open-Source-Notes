@@ -1025,7 +1025,7 @@
           "status": "idea",
           "found": "2026-12-28",
           "via": "GitHub Trending (weekly)",
-          "notes": "License: AGPL-3.0, commercial use OK; if you offer a modified version to others, even as a service, you must share its source (checked 2026-12-29). Test only apps you have permission to test, and isolate the network yourself: a request for hard limits on its targets is still open. Stores AI keys as plain text",
+          "notes": "License: AGPL-3.0, commercial use OK; if you offer a modified version to others, even as a service, you must share its source (checked 2026-12-29). Test only apps you have permission to test. Its docs say the test sandbox can only reach the hosts you allow; not tested by us, so also block other networks yourself. Stores AI keys as plain text",
           "url": "https://github.com/openhackai/OpenHack",
           "category": "agents"
         },
@@ -6871,7 +6871,8 @@
           "why": "Second stage. Finds and proves weaknesses in the running app.",
           "candidates": [
             "usestrix/strix",
-            "KeygraphHQ/shannon"
+            "KeygraphHQ/shannon",
+            "openhackai/OpenHack"
           ]
         },
         {
@@ -7104,7 +7105,9 @@
         "For client work, check your insurance and contract terms before testing",
         "Fewer findings can mean the scanner saw less, not that the app is safer; check how old each part is too",
         "Security tools get attacked too; Trivy releases carried malware for a few hours in March 2026, so pin versions",
-        "Shannon and Strix run real attacks; use staging and never production",
+        "Shannon, Strix and OpenHack run real attacks; use staging and never production",
+        "OpenHack's docs say its test sandbox can only reach the hosts you allow. We haven't tested that, so block access to other networks yourself, as in the prepare step",
+        "OpenHack stores AI keys as plain text on your computer. Use a separate key with a spending limit, and delete it afterwards",
         "A clean result doesn't prove the app is secure; scanners miss flaws such as a missing login check, and packages without exact versions may be skipped",
         "Findings and source code are sensitive; choose carefully which model sees them"
       ],
@@ -7112,7 +7115,7 @@
         "software-delivery-with-agents",
         "self-hosted-saas-foundation"
       ],
-      "notes": "Shannon needs the source code. Strix needs Docker and can use a local model. The severity rules are a suggested start, not a standard. High-risk apps still need a professional test. Facts checked 2026-12-27, when the scan step was run with Trivy and Gitleaks on a small app with planted problems, using stacks/app-security-check. Live attacks, AI feature tests and Betterleaks have not been run. The code review questions were tested on 2026-12-28 with gpt-oss 20B, without the listed review tools. Five small made-up apps had 20 planted holes, and each was reviewed three times. The questions found 52 of 60 and the shorter old instruction 50 of 60, too close to call one better. Both always missed the same two holes. On two safe apps, 10 of 12 reviews still raised false alarms, 17 in total with the questions and 13 without, mostly about forged requests that the prompt had said were already handled. A second session then checked all 156 saved findings, twice. It dropped 18 and 22 of the 30 false alarms on the safe apps, and 1 and 2 of the 102 real finds, including a serious database attack. It still kept some false alarms about forged requests and guessing long random links. Its instructions were written after reading those findings, so expect less on new code. Real apps are larger, so expect worse results. The same AI assistant wrote the apps, the questions and the grades.\n",
+      "notes": "Shannon needs the source code. Strix needs Docker and can use a local model. The severity rules are a suggested start, not a standard. High-risk apps still need a professional test. OpenHack was added on 2026-12-29 from its own documentation and has not been run. Its live tests need Docker and a paid AI account or your own model server; a Codex or Claude Code subscription only works for its code scans. Other facts checked 2026-12-27, when the scan step was run with Trivy and Gitleaks on a small app with planted problems, using stacks/app-security-check. Live attacks, AI feature tests and Betterleaks have not been run. The code review questions were tested on 2026-12-28 with gpt-oss 20B, without the listed review tools. Five small made-up apps had 20 planted holes, and each was reviewed three times. The questions found 52 of 60 and the shorter old instruction 50 of 60, too close to call one better. Both always missed the same two holes. On two safe apps, 10 of 12 reviews still raised false alarms, 17 in total with the questions and 13 without, mostly about forged requests that the prompt had said were already handled. A second session then checked all 156 saved findings, twice. It dropped 18 and 22 of the 30 false alarms on the safe apps, and 1 and 2 of the 102 real finds, including a serious database attack. It still kept some false alarms about forged requests and guessing long random links. Its instructions were written after reading those findings, so expect less on new code. Real apps are larger, so expect worse results. The same AI assistant wrote the apps, the questions and the grades.\n",
       "id": "app-security-check"
     },
     {
@@ -8283,6 +8286,13 @@
           ]
         },
         {
+          "role": "agent-skills",
+          "why": "Optional. Helps a coding agent build, light, animate and check scenes in Blender, which you install separately.",
+          "candidates": [
+            "EL4CTEO/blender-skills"
+          ]
+        },
+        {
           "role": "voice-generation",
           "why": "Narration, voice cloning and dubbing.",
           "candidates": [
@@ -8329,10 +8339,11 @@
         },
         {
           "role": "video-editor",
-          "why": "Assemble clips, voice, music and subtitles.",
+          "why": "Assemble clips, voice, music and subtitles. In OpenFilm a coding agent and a person edit the same project.",
           "candidates": [
             "OpenCut-app/OpenCut",
-            "openmontageinc/openmontage"
+            "openmontageinc/openmontage",
+            "openfilm/openfilm"
           ],
           "required": true
         },
@@ -8521,6 +8532,14 @@
         {
           "name": "3D assets",
           "changes": "Feed approved stills to Pixal3D, or to TRELLIS.2 when the back looks wrong, instead of animating them. Use TripoSplat for turntable videos. All three run inside ComfyUI and used at most 15.5 GB of VRAM on an RTX 4090.\n"
+        },
+        {
+          "name": "Blender scenes with an agent",
+          "changes": "Use Blender Skills to build or finish a 3D scene, then render it as a clip. Let the agent work on copies of your files, and check the render yourself.\n"
+        },
+        {
+          "name": "Agent-assisted editing",
+          "changes": "Use OpenFilm for the assemble step. A person still makes the last cut. Export the timeline too, so you can finish it in another editor.\n"
         }
       ],
       "wrapper": {
@@ -8533,12 +8552,16 @@
         "Cloned voices and swapped faces need the person's consent",
         "ComfyUI custom nodes run arbitrary code; install few, from known authors, and keep the API off the public internet",
         "Running two GPU apps at once can exhaust VRAM; large video models also need plenty of system RAM",
-        "ACE-Step is the preferred music option for client work (its repo is MIT), but confirm the license of the weights you download"
+        "ACE-Step is the preferred music option for client work (its repo is MIT), but confirm the license of the weights you download",
+        "Blender Skills and OpenFilm need a coding agent. With a hosted one, your prompts, scripts and preview frames can leave your computer, so check this before client work",
+        "A coding agent runs commands with your permissions. Give it one project folder with copies, never your only originals or your home folder",
+        "OpenFilm run with npx keeps its service keys as plain text. The desktop app protects them better, though on Windows other programs you run can still read them",
+        "OpenFilm can add workbenches and skills made by strangers, and these can run code on your computer. Install only ones you have read"
       ],
       "related": [
         "content-research-to-publish"
       ],
-      "notes": "Freefield, Openjutsu and Krita AI Diffusion use ComfyUI, so they add convenience, not independence. Real fallbacks are InvokeAI for images, LocalAI for the engine, and the voice, music and code-rendered video tools. LoRA training and 3D are optional and happen outside the main flow. VibeVoice was left out because its authors advise against commercial or real-world use. Facts checked 2026-12-27. The local-stacks repo runs Freefield with ComfyUI, llama.cpp, AI Toolkit and Voicebox; the 3D models and LuxTTS were tested there on 2026-12-27. The whole flow has not been run from start to finish.\n",
+      "notes": "Freefield, Openjutsu and Krita AI Diffusion use ComfyUI, so they add convenience, not independence. Real fallbacks are InvokeAI for images, LocalAI for the engine, and the voice, music and code-rendered video tools. LoRA training and 3D are optional and happen outside the main flow. VibeVoice was left out because its authors advise against commercial or real-world use. Blender Skills and OpenFilm were added on 2026-12-29 from their own documentation and have not been run. Other facts checked 2026-12-27. The local-stacks repo runs Freefield with ComfyUI, llama.cpp, AI Toolkit and Voicebox; the 3D models and LuxTTS were tested there on 2026-12-27. The whole flow has not been run from start to finish.\n",
       "id": "local-media-studio"
     },
     {
@@ -8609,9 +8632,11 @@
         },
         {
           "role": "agent-skills",
-          "why": "Adds marketing know-how to the drafting agent.",
+          "why": "Adds know-how to the drafting agent. Marketing Skills is general, LinkedIn Skills is for LinkedIn posts, and Cinetic Studio is for short launch and demo videos.",
           "candidates": [
-            "coreyhaines31/marketingskills"
+            "coreyhaines31/marketingskills",
+            "sergebulaev/linkedin-skills",
+            "Leonxlnx/cinetic"
           ]
         },
         {
@@ -8698,7 +8723,7 @@
             "local-llm-runtime",
             "writing-assistant"
           ],
-          "does": "Draft the page, emails and posts from the same brief, and clean up the language. Use only claims from the brand rules and show the proof next to each. Never write reviews, customer quotes or results. The agent can't publish or send.\n",
+          "does": "Draft the page, emails and posts from the same brief, and clean up the language. Use only claims from the brand rules and show the proof next to each. Never write reviews, customer quotes or results. The agent can't publish or send, so leave the publishing keys out of LinkedIn Skills.\n",
           "in": [
             "campaign brief",
             "brand rules"
@@ -8711,7 +8736,7 @@
           "id": "approve",
           "name": "Check and approve",
           "executor": "human",
-          "does": "Check the final versions, after the last tool has changed them: facts, prices, links, image rights and AI labels. Remove what you can't prove. Any later change needs a new check.\n",
+          "does": "Check the final versions, after the last tool has changed them: facts, prices, links, image and sound rights, and AI labels. Remove what you can't prove. Any later change needs a new check.\n",
           "in": [
             "campaign drafts",
             "brand rules"
@@ -8795,6 +8820,14 @@
           "changes": "Use SEO research, a website and analytics. Results can take months."
         },
         {
+          "name": "LinkedIn only",
+          "changes": "Use LinkedIn Skills for drafts only, then paste the approved posts into LinkedIn yourself. No publishing account needed."
+        },
+        {
+          "name": "Launch video",
+          "changes": "Add one short video made with Cinetic Studio. It needs a coding agent and some setup, so try it only after the page works."
+        },
+        {
           "name": "Agency",
           "changes": "Keep each client's accounts and data apart. The client approves the final versions and is named as responsible."
         }
@@ -8813,6 +8846,10 @@
         "An agent connected to TryPost can do everything its account can. Give it a member account whose posts need approval, never an admin account",
         "TryPost can copy videos you post elsewhere to your other networks by itself. Leave that off, or they skip the check",
         "Many pages made only to rank can lower your place in Google or remove you from it",
+        "LinkedIn Skills can post through Publora, an outside service, if you add its key. Without the key it only drafts, which keeps the approval step in charge",
+        "LinkedIn Skills can also read LinkedIn through paid Apify scrapers. That may break LinkedIn's rules and risk your account, so leave the Apify key out and paste the text yourself",
+        "Don't use LinkedIn Skills to comment or reply in bulk. A person writes or approves each one",
+        "The sounds Cinetic Studio links to have their own licenses. Check each one and add the credits it asks for",
         "Humanizer says it can add facts that weren't in the draft, so the check comes after it",
         "TryPost started in January 2026 and is still small. Keep your texts somewhere else too"
       ],
@@ -8822,7 +8859,7 @@
         "lead-generation-pipeline",
         "business-reporting"
       ],
-      "notes": "content-research-to-publish covers making one good article; this covers running and measuring a campaign. The first version had an approval step, but no check of the mailing list, nobody answering replies and no rule for stopping. SEO research is no longer required, because a small team can start from customer questions. Numbers such as 4 weeks are starting points. Tool facts were checked on 2026-12-28 in each project's own pages, code and security notices; legal and email rules through search results only. Nothing was installed, sent or published.\n",
+      "notes": "content-research-to-publish covers making one good article; this covers running and measuring a campaign. The first version had an approval step, but no check of the mailing list, nobody answering replies and no rule for stopping. SEO research is no longer required, because a small team can start from customer questions. Numbers such as 4 weeks are starting points. Tool facts were checked on 2026-12-28 in each project's own pages, code and security notices; legal and email rules through search results only. LinkedIn Skills and Cinetic Studio were added on 2026-12-29 from their own documentation. Nothing was installed, sent or published.\n",
       "id": "marketing-engine"
     },
     {
@@ -9961,9 +9998,11 @@
         },
         {
           "role": "remote-access",
-          "why": "Helps people with their computers from anywhere.",
+          "why": "Three different jobs. RustDesk helps other people with their computers, TailRemote reaches your own computers when nobody is there, and Motty manages servers. Install only what you need.\n",
           "candidates": [
-            "rustdesk/rustdesk"
+            "rustdesk/rustdesk",
+            "LewisOrton/tailremote",
+            "t8y2/motty"
           ]
         },
         {
@@ -10016,7 +10055,7 @@
             "media-library",
             "remote-access"
           ],
-          "does": "Install only the chosen services at fixed versions and turn off open sign-up. Use test data only.",
+          "does": "Install only the chosen services at fixed versions and turn off open sign-up. Use test data only. For remote access, list who may connect to which computer before you install it, and check that someone not on the list can't.\n",
           "in": [
             "prepared server",
             "move plan"
@@ -10105,12 +10144,15 @@
         "Coolify controls the whole server and had critical problems in 2026; keep its page on the private network",
         "You become responsible for updates and outages",
         "Remote access tools are a target for attackers; limit who can connect. RustDesk uses its makers' public server unless you run your own",
+        "TailRemote never asks the person at the computer to approve a connection. Anyone your Tailscale network lets reach it can take control, so allow only named people and devices, and don't put it on other people's computers without their clear agreement",
+        "TailRemote's Direct mode doesn't encrypt the login. Use its Tailscale mode, never open Direct mode to the internet, and use 2.3.0 or later",
+        "Motty can hold the logins to all your servers, so protect the computer it runs on. Leave its MCP server off, and don't let its AI assistant run commands on servers that hold real data",
         "Docmost and AFFiNE have paid parts with separate licenses"
       ],
       "related": [
         "self-hosted-saas-foundation"
       ],
-      "notes": "Email is left out on purpose because running a mail server is much harder. Vaultwarden is unofficial but works with Bitwarden apps. RustDesk's own server program isn't in the catalog. The Personal variant is the easiest first try. Facts checked 2026-12-27. Vaultwarden, Docmost and restic were tried that day on one computer: all data was deleted, then restored from the backup alone. The other tools and a second machine weren't tried. The setup is in stacks/private-office.\n",
+      "notes": "Email is left out on purpose because running a mail server is much harder. Vaultwarden is unofficial but works with Bitwarden apps. RustDesk's own server program isn't in the catalog. The Personal variant is the easiest first try. Facts checked 2026-12-27. Vaultwarden, Docmost and restic were tried that day on one computer: all data was deleted, then restored from the backup alone. The other tools and a second machine weren't tried. TailRemote and Motty were added on 2026-12-29 from their own documentation and have not been run. TailRemote's default mode needs Tailscale, an outside service that isn't in the catalog. The setup is in stacks/private-office.\n",
       "id": "private-office"
     },
     {

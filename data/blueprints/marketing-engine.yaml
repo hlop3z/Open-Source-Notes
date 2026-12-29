@@ -36,8 +36,8 @@ roles:
     why: Finds what people search for and what is wrong with the site. Claude SEO needs Claude Code; OpenSEO needs paid search data.
     candidates: [AgriciDaniel/claude-seo, every-app/open-seo]
   - role: agent-skills
-    why: Adds marketing know-how to the drafting agent.
-    candidates: [coreyhaines31/marketingskills]
+    why: Adds know-how to the drafting agent. Marketing Skills is general, LinkedIn Skills is for LinkedIn posts, and Cinetic Studio is for short launch and demo videos.
+    candidates: [coreyhaines31/marketingskills, sergebulaev/linkedin-skills, Leonxlnx/cinetic]
   - role: local-llm-runtime
     why: Drafts on your own computer at no cost per text.
     candidates: [ollama/ollama]
@@ -84,7 +84,8 @@ steps:
     does: >
       Draft the page, emails and posts from the same brief, and clean up the
       language. Use only claims from the brand rules and show the proof next to each. Never
-      write reviews, customer quotes or results. The agent can't publish or send.
+      write reviews, customer quotes or results. The agent can't publish or send, so
+      leave the publishing keys out of LinkedIn Skills.
     in: [campaign brief, brand rules]
     out: [campaign drafts]
   - id: approve
@@ -92,7 +93,7 @@ steps:
     executor: human
     does: >
       Check the final versions, after the last tool has changed them: facts,
-      prices, links, image rights and AI labels. Remove what you can't prove. Any
+      prices, links, image and sound rights, and AI labels. Remove what you can't prove. Any
       later change needs a new check.
     in: [campaign drafts, brand rules]
     out: [approved campaign]
@@ -140,6 +141,10 @@ variants:
     changes: One page, one channel you already use and Umami. No email tool or scheduler.
   - name: Search only
     changes: Use SEO research, a website and analytics. Results can take months.
+  - name: LinkedIn only
+    changes: Use LinkedIn Skills for drafts only, then paste the approved posts into LinkedIn yourself. No publishing account needed.
+  - name: Launch video
+    changes: Add one short video made with Cinetic Studio. It needs a coding agent and some setup, so try it only after the page works.
   - name: Agency
     changes: Keep each client's accounts and data apart. The client approves the final versions and is named as responsible.
 wrapper:
@@ -155,6 +160,10 @@ risks:
   - An agent connected to TryPost can do everything its account can. Give it a member account whose posts need approval, never an admin account
   - TryPost can copy videos you post elsewhere to your other networks by itself. Leave that off, or they skip the check
   - Many pages made only to rank can lower your place in Google or remove you from it
+  - LinkedIn Skills can post through Publora, an outside service, if you add its key. Without the key it only drafts, which keeps the approval step in charge
+  - LinkedIn Skills can also read LinkedIn through paid Apify scrapers. That may break LinkedIn's rules and risk your account, so leave the Apify key out and paste the text yourself
+  - Don't use LinkedIn Skills to comment or reply in bulk. A person writes or approves each one
+  - The sounds Cinetic Studio links to have their own licenses. Check each one and add the credits it asks for
   - Humanizer says it can add facts that weren't in the draft, so the check comes after it
   - TryPost started in January 2026 and is still small. Keep your texts somewhere else too
 related: [opportunity-scan-and-validation, content-research-to-publish, lead-generation-pipeline, business-reporting]
@@ -165,5 +174,6 @@ notes: >
   longer required, because a small team can start from customer questions.
   Numbers such as 4 weeks are starting points. Tool facts were checked on
   2026-12-28 in each project's own pages, code and security notices; legal and
-  email rules through search results only. Nothing was installed, sent
+  email rules through search results only. LinkedIn Skills and Cinetic Studio were
+  added on 2026-12-29 from their own documentation. Nothing was installed, sent
   or published.
