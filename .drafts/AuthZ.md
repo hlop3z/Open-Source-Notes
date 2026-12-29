@@ -1,6 +1,6 @@
 # Authorization & Policy Infrastructure
 
-A collection of technologies, frameworks, languages, and engines for defining, evaluating, and enforcing authorization policies and access control decisions.
+Concepts, distinctions, and references for defining, evaluating, and enforcing authorization policies and access control decisions.
 
 This category covers fine-grained authorization, policy-as-code, declarative policy evaluation, and access control models across distributed systems and applications.
 
@@ -17,47 +17,13 @@ This category covers fine-grained authorization, policy-as-code, declarative pol
 - **PAP** — Policy Administration Point
 - **PIP** — Policy Information Point
 
-## Technologies
+## Tools
 
-### Authorization Policy Languages & Engines
+The tools are in the [catalog](../dist/CATALOG.md) under Enterprise Foundations, with licenses and version advice. This draft keeps only what the catalog doesn't cover.
 
-Tools designed to define, validate, and evaluate authorization policies.
+## Expression Languages
 
-| Technology                                                  | Description                                                                   |
-| ----------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| [Cedar](https://www.cedarpolicy.com/)                       | Declarative authorization policy language with a dedicated evaluation engine. |
-| [Open Policy Agent (OPA)](https://www.openpolicyagent.org/) | General-purpose policy engine using the Rego policy language.                 |
-| [Cerbos](https://www.cerbos.dev/)                           | Policy-based authorization engine for application access control.             |
-| [Oso](https://www.osohq.com/)                               | Authorization framework for implementing application-level access control.    |
-
-### Relationship-Based Authorization (ReBAC)
-
-Systems focused on fine-grained permissions through relationships between users, resources, and other entities.
-
-| Technology                             | Description                                                                     |
-| -------------------------------------- | ------------------------------------------------------------------------------- |
-| [OpenFGA](https://openfga.dev/)        | Fine-grained authorization system inspired by Google's Zanzibar architecture.   |
-| [SpiceDB](https://authzed.com/spicedb) | Relationship-based authorization database inspired by Zanzibar.                 |
-| [Permify](https://permify.co/)         | Fine-grained authorization system supporting relationship-based access control. |
-| [Ory Keto](https://www.ory.sh/keto/)   | Relationship-based access control system inspired by Zanzibar.                  |
-
-### Authorization Frameworks & Libraries
-
-Libraries and frameworks providing authorization primitives and access control abstractions.
-
-| Technology                    | Description                                                                        |
-| ----------------------------- | ---------------------------------------------------------------------------------- |
-| [Casbin](https://casbin.org/) | Authorization library supporting ACL, RBAC, ABAC, and other access control models. |
-| [CASL](https://casl.js.org/)  | JavaScript authorization library for defining and managing access permissions.     |
-
-### Expression & Policy Languages
-
-Languages and evaluation frameworks that can serve as building blocks for policy and authorization systems.
-
-| Technology                                                   | Description                                                                            |
-| ------------------------------------------------------------ | -------------------------------------------------------------------------------------- |
-| [Common Expression Language (CEL)](https://cel.dev/)         | Portable, non-Turing-complete expression language for evaluating conditions and rules. |
-| [Rego](https://www.openpolicyagent.org/docs/policy-language) | Declarative policy language used by Open Policy Agent.                                 |
+- [Common Expression Language (CEL)](https://cel.dev/) — Portable, non-Turing-complete expression language for evaluating conditions and rules. A building block for policy systems, not an authorization system.
 
 ## Architectural References
 
