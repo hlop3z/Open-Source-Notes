@@ -68,16 +68,16 @@ _Generated from `data/` — do not edit._
 | [Strix](https://github.com/usestrix/strix) | AI penetration testing | idea | [App security check](blueprints/app-security-check.md) |
 | [Shannon](https://github.com/KeygraphHQ/shannon) | AI pentester for web apps and APIs | idea | [App security check](blueprints/app-security-check.md) |
 | [Kortix CompanyOS](https://github.com/kortix-ai/CompanyOS) | Claude Cowork, ChatGPT Work | idea |  |
-| [Freefall](https://github.com/walidboulanouar/freefall) | OpenAI Skydive | candidate |  |
-| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Trading research agent with backtesting and portfolio review | candidate |  |
-| [Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous red team agent | candidate |  |
-| [OpenHack](https://github.com/openhackai/OpenHack) | Local AI scanner that reviews source code and tests web apps for security holes | candidate |  |
-| [Mika](https://github.com/wangzan101/Mika) | AI assistant that operates Android apps in the background | candidate |  |
-| [OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | Voice assistant that can operate a Windows PC or Android phone | candidate |  |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | Grok Bot | candidate |  |
-| [Linger](https://github.com/simplexai-labs/linger) | Grok Bot | candidate |  |
-| [Omega](https://github.com/future-agi/omega) | TypeScript framework for long-running agents and agent teams | candidate |  |
-| [Game-Anything](https://github.com/HKUDS/Game-Anything) | Turns a topic into a playable learning game | candidate |  |
+| [Freefall](https://github.com/walidboulanouar/freefall) | OpenAI Skydive | idea |  |
+| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Trading research agent with backtesting and portfolio review | idea |  |
+| [Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous red team agent | dropped |  |
+| [OpenHack](https://github.com/openhackai/OpenHack) | Local AI scanner that reviews source code and tests web apps for security holes | idea |  |
+| [Mika](https://github.com/wangzan101/Mika) | AI assistant that operates Android apps in the background | idea |  |
+| [OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | Voice assistant that can operate a Windows PC or Android phone | idea |  |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | Grok Bot | dropped |  |
+| [Linger](https://github.com/simplexai-labs/linger) | Grok Bot | idea |  |
+| [Omega](https://github.com/future-agi/omega) | TypeScript framework for long-running agents and agent teams | idea |  |
+| [Game-Anything](https://github.com/HKUDS/Game-Anything) | Turns a topic into a playable learning game | idea |  |
 
 ## AI Animation, Motion Capture & Digital Humans
 
