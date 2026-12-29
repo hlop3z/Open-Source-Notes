@@ -16,6 +16,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 - [Local media generation studio](blueprints/local-media-studio.md)
 - [Marketing engine](blueprints/marketing-engine.md)
 - [Meetings to actions](blueprints/meetings-to-actions.md)
+- [Mobile app testing](blueprints/mobile-app-testing.md)
 - [Private document AI service](blueprints/private-document-ai-service.md)
 - [Private office](blueprints/private-office.md)
 - [Quote to cash](blueprints/quote-to-cash.md)
@@ -33,6 +34,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 - [Local media generation studio](blueprints/local-media-studio.md)
 - [Marketing engine](blueprints/marketing-engine.md)
 - [Meetings to actions](blueprints/meetings-to-actions.md)
+- [Mobile app testing](blueprints/mobile-app-testing.md)
 - [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md)
 - [Private document AI service](blueprints/private-document-ai-service.md)
 - [Private office](blueprints/private-office.md)
@@ -46,6 +48,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 - [Content research to publish](blueprints/content-research-to-publish.md)
 - [Local media generation studio](blueprints/local-media-studio.md)
 - [Meetings to actions](blueprints/meetings-to-actions.md)
+- [Mobile app testing](blueprints/mobile-app-testing.md)
 - [Opportunity scan and validation](blueprints/opportunity-scan-and-validation.md)
 - [Private office](blueprints/private-office.md)
 - [Repo scout mini-bot](blueprints/repo-scout-minibot.md)
@@ -70,6 +73,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 ## Software
 
 - [App security check](blueprints/app-security-check.md) — tried — Check an app you own, or have written permission to test, before launch: scan and review the code, confirm each problem by hand and verify the fixes.
+- [Mobile app testing](blueprints/mobile-app-testing.md) — draft — Let AI testers use a mobile app like new users on many simulated phones, check the important findings on real phones, and have a person confirm each one before it becomes a bug report.
 - [Self-hosted SaaS foundation](blueprints/self-hosted-saas-foundation.md) — tried — The reusable base for a multi-tenant SaaS on your own servers: deploy platform, git and CI, backend, tenant-aware login, search, email, backups and monitoring, so each new product starts from features instead of plumbing.
 - [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) — tried — Move a change from idea to release with coding agents: agree a short spec, build it in a container or virtual machine, test it outside the agent, have a separate agent review it, and let a person approve the merge and release.
 
@@ -133,7 +137,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `uptime-monitoring` Uptime monitoring | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | private-office, self-hosted-saas-foundation |
 | `observability` Observability | [MLflow](https://github.com/mlflow/mlflow), [Grafana](https://github.com/grafana/grafana), [Netdata](https://github.com/netdata/netdata) | self-hosted-saas-foundation |
 | `helpdesk` Helpdesk | [Chatwoot](https://github.com/chatwoot/chatwoot), [Libredesk](https://github.com/abhinavxd/libredesk), [Zammad](https://github.com/zammad/zammad), [FreeScout](https://github.com/freescout-help-desk/freescout) | customer-support-desk |
-| `project-management` Project management | [Plane](https://github.com/makeplane/plane) | meetings-to-actions, private-office |
+| `project-management` Project management | [Plane](https://github.com/makeplane/plane) | meetings-to-actions, mobile-app-testing, private-office |
 | `team-wiki` Team wiki | [Open Notebook](https://github.com/lfnovo/open-notebook), [AFFiNE](https://github.com/toeverything/AFFiNE), [Memos](https://github.com/usememos/memos), [Docmost](https://github.com/docmost/docmost) | customer-support-desk, meetings-to-actions, private-office |
 | `meeting-recorder` Meeting recorder | [Meetily](https://github.com/Zackriya-Solutions/meetily), [anarlog](https://github.com/fastrepl/anarlog), [Vexa](https://github.com/Vexa-ai/vexa) | meetings-to-actions |
 | `accounting` Accounting | [Odoo](https://github.com/odoo/odoo), [ERPNext](https://github.com/frappe/erpnext), [Bigcapital](https://github.com/bigcapitalhq/bigcapital) | quote-to-cash |
@@ -149,7 +153,7 @@ _Blueprint pages list known license limits. No limit listed means none is known,
 | `spec-planning` Spec planning | [Spec Kit](https://github.com/github/spec-kit), [OpenSpec](https://github.com/Fission-AI/OpenSpec), [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | software-delivery-with-agents |
 | `agent-orchestration` Agent orchestration | [Paperclip](https://github.com/paperclipai/paperclip), [agentes.chat](https://github.com/agentes-chat/agentes-chat), [Orca](https://github.com/stablyai/orca), [Multica](https://github.com/multica-ai/multica), [Zeroshot](https://github.com/the-open-engine/zeroshot) | software-delivery-with-agents |
 | `code-review` Code review | [Open Code Review](https://github.com/alibaba/open-code-review), [OpenQodex](https://github.com/openqodex/openqodex) | software-delivery-with-agents |
-| `browser-automation` Browser automation | [Browser Use](https://github.com/browser-use/browser-use), [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp), [Agent Browser](https://github.com/vercel-labs/agent-browser), [ESP32 iPhone Agent](https://github.com/onehumanbeing/esp32-iphone-agent), [Lusor](https://github.com/lusor-ai/lusor), [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers), [Playwright](https://github.com/microsoft/playwright) | software-delivery-with-agents |
+| `browser-automation` Browser automation | [Browser Use](https://github.com/browser-use/browser-use), [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp), [Agent Browser](https://github.com/vercel-labs/agent-browser), [ESP32 iPhone Agent](https://github.com/onehumanbeing/esp32-iphone-agent), [Lusor](https://github.com/lusor-ai/lusor), [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers), [Playwright](https://github.com/microsoft/playwright) | mobile-app-testing, software-delivery-with-agents |
 | `security-scanning` Security scanning | [Trivy](https://github.com/aquasecurity/trivy), [Gitleaks](https://github.com/gitleaks/gitleaks), [Betterleaks](https://github.com/betterleaks/betterleaks) | app-security-check, software-delivery-with-agents |
 | `security-testing` Security testing | [Strix](https://github.com/usestrix/strix), [Shannon](https://github.com/KeygraphHQ/shannon) | app-security-check |
 | `ai-red-teaming` AI red teaming | [garak](https://github.com/NVIDIA/garak) | app-security-check |

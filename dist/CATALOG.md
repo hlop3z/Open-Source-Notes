@@ -34,8 +34,8 @@ _Generated from `data/` — do not edit._
 | [TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | Cuts coding agent costs by learning from past sessions in a repo | idea |  |
 | [Floorplan](https://github.com/haydenschmitty/floorplan) | Interactive plain-English map of a codebase, drawn by a coding agent | dropped |  |
 | [ESP32 iPhone Agent](https://github.com/onehumanbeing/esp32-iphone-agent) | Lets an AI model use a real iPhone through a $7 board | idea |  |
-| [Lusor](https://github.com/lusor-ai/lusor) | Lets agents and scripts drive real iPhone and Android apps | idea |  |
-| [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) | Claude Code agents that test a mobile app on many simulated phones | idea |  |
+| [Lusor](https://github.com/lusor-ai/lusor) | Lets agents and scripts drive real iPhone and Android apps | idea | [Mobile app testing](blueprints/mobile-app-testing.md) |
+| [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) | Claude Code agents that test a mobile app on many simulated phones | idea | [Mobile app testing](blueprints/mobile-app-testing.md) |
 | [Agent WeChat](https://github.com/thisnick/agent-wechat) | WeChat client for desktop, command line, API and agents | dropped |  |
 
 ## AI Agents & Frameworks
@@ -130,7 +130,7 @@ _Generated from `data/` — do not edit._
 | [Awesome Self-Hosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Directory of self-hostable software | idea |  |
 | [Free for Dev](https://github.com/ripienaar/free-for-dev) | SaaS/PaaS/IaaS services with free tiers | idea |  |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | Notion, Miro | idea | [Customer support desk](blueprints/customer-support-desk.md), [Meetings to actions](blueprints/meetings-to-actions.md), [Private office](blueprints/private-office.md) |
-| [Plane](https://github.com/makeplane/plane) | Jira, Linear | idea | [Meetings to actions](blueprints/meetings-to-actions.md), [Private office](blueprints/private-office.md) |
+| [Plane](https://github.com/makeplane/plane) | Jira, Linear | idea | [Meetings to actions](blueprints/meetings-to-actions.md), [Mobile app testing](blueprints/mobile-app-testing.md), [Private office](blueprints/private-office.md) |
 | [Twenty](https://github.com/twentyhq/twenty) | Salesforce | idea | [Outbound lead generation pipeline](blueprints/lead-generation-pipeline.md), [Quote to cash](blueprints/quote-to-cash.md) |
 | [Odoo](https://github.com/odoo/odoo) | SAP, NetSuite | idea | [Quote to cash](blueprints/quote-to-cash.md) |
 | [NocoDB](https://github.com/nocodb/nocodb) | Airtable | idea |  |

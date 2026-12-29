@@ -8981,6 +8981,230 @@
       "id": "meetings-to-actions"
     },
     {
+      "title": "Mobile app testing",
+      "domain": "software",
+      "uses": [
+        "commercial",
+        "internal",
+        "personal"
+      ],
+      "status": "draft",
+      "summary": "Let AI testers use a mobile app like new users on many simulated phones, check the important findings on real phones, and have a person confirm each one before it becomes a bug report.\n",
+      "when_to_use": "Before a release, or after a large change to screens, languages or layout, for an app you own or have permission to test. It looks for problems nobody wrote a test for. Not a replacement for fixed tests of login, payments or saved data, and not a security or speed test.\n",
+      "parameters": [
+        {
+          "name": "app_builds",
+          "description": "The Android and iPhone builds to test, and the version number of each."
+        },
+        {
+          "name": "test_profiles",
+          "description": "Phone models, system versions, languages and text sizes to cover. Start with those your users have most."
+        },
+        {
+          "name": "key_tasks",
+          "description": "The three to five things a user must be able to do, and what a correct result looks like."
+        },
+        {
+          "name": "off_limits",
+          "description": "What a tester must never do, such as pay, message real people or delete shared data."
+        },
+        {
+          "name": "severity_rules",
+          "description": "What counts as a blocker, major or minor problem. Suggested blocker is a key task that a user can't finish."
+        },
+        {
+          "name": "budget",
+          "description": "Spending limit per tester and per run. Suggested start is four testers."
+        }
+      ],
+      "inputs": [
+        "app builds",
+        "key tasks"
+      ],
+      "outputs": [
+        "bug reports",
+        "test record"
+      ],
+      "roles": [
+        {
+          "role": "browser-automation",
+          "why": "Operates the app on simulated phones, then on real ones. These are two different jobs, so the two tools don't replace each other.",
+          "candidates": [
+            "pierridotite/mobile-agent-testers",
+            "lusor-ai/lusor"
+          ],
+          "required": true
+        },
+        {
+          "role": "project-management",
+          "why": "Holds the bug reports, owners and status. An existing issue tracker also works.",
+          "candidates": [
+            "makeplane/plane"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "id": "plan",
+          "name": "Plan the test",
+          "executor": "human",
+          "does": "Choose the test profiles and write a short brief for each key task, with its expected result and what is off limits.\n",
+          "in": [
+            "app builds",
+            "key tasks"
+          ],
+          "out": [
+            "test plan"
+          ]
+        },
+        {
+          "id": "prepare",
+          "name": "Prepare safe builds and accounts",
+          "executor": "human",
+          "does": "Connect the builds to a test server with made-up data. Create test accounts, and use only short-lived or test keys in the builds. Turn off real payments, messages and notifications.\n",
+          "in": [
+            "app builds",
+            "test plan"
+          ],
+          "out": [
+            "test builds",
+            "test accounts"
+          ]
+        },
+        {
+          "id": "explore",
+          "name": "Explore on simulated phones",
+          "executor": "agent",
+          "roles": [
+            "browser-automation"
+          ],
+          "does": "Mobile Agent Testers gives each tester its own simulated phone and profile. Each one tries the key tasks like a new user and reports what got in the way, with screenshots. Check that every tester really ran: one that got stuck or saw a blank screen tested nothing.\n",
+          "in": [
+            "test plan",
+            "test builds",
+            "test accounts"
+          ],
+          "out": [
+            "raw findings"
+          ]
+        },
+        {
+          "id": "triage",
+          "name": "Sort the findings",
+          "executor": "human",
+          "does": "Look at the screenshots, not only the text. Merge duplicates, drop findings without evidence and those caused by the test setup, and set a first severity.\n",
+          "in": [
+            "raw findings",
+            "test plan"
+          ],
+          "out": [
+            "likely bugs"
+          ]
+        },
+        {
+          "id": "real-phones",
+          "name": "Check on real phones",
+          "executor": "agent",
+          "roles": [
+            "browser-automation"
+          ],
+          "does": "Use Lusor to repeat the steps of each blocker and major finding on a real phone, and record the run. Also go through the key tasks once, because camera, notifications, keyboards and slow networks behave differently on real phones. A person watches and stops it before anything off limits.\n",
+          "in": [
+            "likely bugs",
+            "test plan",
+            "test builds",
+            "test accounts"
+          ],
+          "out": [
+            "real phone results"
+          ]
+        },
+        {
+          "id": "confirm",
+          "name": "Confirm by hand",
+          "executor": "human",
+          "does": "Reproduce each finding yourself. If it only happens on a simulated phone, say so instead of dropping it, because it may depend on the phone model or system version. Set the final severity.\n",
+          "in": [
+            "likely bugs",
+            "real phone results"
+          ],
+          "out": [
+            "confirmed bugs"
+          ]
+        },
+        {
+          "id": "report",
+          "name": "Report the bugs",
+          "executor": "human",
+          "roles": [
+            "project-management"
+          ],
+          "does": "Write one report per bug with the app version, phone, system version, language, steps, expected and actual result, and a screenshot without personal data. Record what was tested, what wasn't, the cost and how many findings were wrong.\n",
+          "in": [
+            "confirmed bugs"
+          ],
+          "out": [
+            "bug reports",
+            "test record"
+          ]
+        },
+        {
+          "id": "retest",
+          "name": "Check the fixes",
+          "executor": "human",
+          "roles": [
+            "browser-automation"
+          ],
+          "does": "Repeat the exact steps on the fixed build, on the same phone and settings. Turn bugs that must never return into fixed tests. Then remove the test accounts and keys.\n",
+          "in": [
+            "bug reports",
+            "test accounts"
+          ],
+          "out": [
+            "checked fixes"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "name": "Android, simulated phones only (start here)",
+          "changes": "Four Android testers and no real phones. Cheapest start, with no Mac needed, but misses problems that only show on real phones. The confirm step still applies."
+        },
+        {
+          "name": "Both systems with real phones",
+          "changes": "Add iPhone testers and the real phone step. Using a local iPhone with Lusor generally needs a Mac with Xcode."
+        },
+        {
+          "name": "No phones of your own",
+          "changes": "Rent Android phones from Lusor's hosted service, $40 a month each. The app and test data then leave your computers."
+        },
+        {
+          "name": "One feature",
+          "changes": "Send every tester through one new feature instead of the whole app. Quicker, and easier to compare between versions."
+        }
+      ],
+      "wrapper": {
+        "fit": "none",
+        "sketch": "Mobile Agent Testers already starts the runs and collects the reports, and a person decides what moves on. A wrapper would mostly hide that check."
+      },
+      "risks": [
+        "AI testers report problems that aren't there. In the project's own runs, 4 of 103 and 17 of 83 reports came from the test setup, not the app",
+        "Results vary between runs, and a clean run doesn't prove the app works. Don't let a run block or approve a release by itself",
+        "Never use real customer accounts, payment cards or personal phones; an agent can tap the wrong button",
+        "Text inside the app can mislead an agent, so keep it away from other accounts and files",
+        "The app's build code can read BUILD_ARGS in Mobile Agent Testers, so put only short-lived or test keys there. Use 0.3.1 or later; older versions don't get security fixes",
+        "Screenshots go to the AI model you choose. For client apps, get permission first",
+        "Mobile Agent Testers runs on GitHub. Its quick start creates a public repository; reports are encrypted, but anyone can see that the runs happened. In a private repository, iPhone runs use paid minutes ten times faster",
+        "Mobile Agent Testers has one maintainer and is on version 0.3, so expect changes"
+      ],
+      "related": [
+        "software-delivery-with-agents",
+        "app-security-check"
+      ],
+      "notes": "Untested by us. Facts come from each project's own documentation, checked 2026-12-28. Mobile Agent Testers doesn't support real phones, which is why Lusor has its own step. Its published runs cost about $0.27 of model use per phone, and it stops each tester at $3 by default. Its saved-path replays are Android only and experimental: 4 of 10 worked the first time on one app and none of 10 on another, so don't count on them for the retest. Lusor's published benchmark score is for its hosted version, not the free local tool. ESP32 iPhone Agent is another way to use a real iPhone without a Mac, but it needs a small board and suits experiments better. Fixing the bugs is a separate job: see the software delivery blueprint.\n",
+      "id": "mobile-app-testing"
+    },
+    {
       "title": "Opportunity scan and validation",
       "domain": "research",
       "uses": [
