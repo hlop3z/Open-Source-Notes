@@ -201,3 +201,83 @@ projects:
     found: 2026-12-27
     via: "search: topic:open-source-alternative"
     notes: "License: Elastic License 2.0, not OSI. You can't offer it to others as a hosted or managed service (checked 2026-12-27)"
+  - name: "Freefall"
+    repo: walidboulanouar/freefall
+    replaces: [OpenAI Skydive]
+    purpose: "Voice and screen agent that operates your computer with any model"
+    tags: [agents, computer-use, voice]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:llm created:>{since} stars:>500"
+    notes: "Windows and Linux are in preview. README warns of look-alike sites and repos: download only from its Releases page"
+  - name: "Vibe-Trading"
+    repo: HKUDS/Vibe-Trading
+    purpose: "Trading research agent with backtesting and portfolio review"
+    tags: [agents, finance, trading]
+    status: candidate
+    found: 2026-12-28
+    via: "GitHub Trending (weekly)"
+  - name: "Decepticon"
+    repo: BitterSecurity/Decepticon
+    purpose: "Autonomous red team agent"
+    tags: [agents, security, pentest]
+    status: candidate
+    found: 2026-12-28
+    via: "GitHub Trending (daily)"
+    notes: "Use only on systems you are authorized to test. The desktop app is not released yet, only the terminal version"
+  - name: "OpenHack"
+    repo: openhackai/OpenHack
+    purpose: "Local AI scanner that reviews source code and tests web apps for security holes"
+    tags: [agents, security, pentest]
+    status: candidate
+    found: 2026-12-28
+    via: "GitHub Trending (weekly)"
+    notes: "Use pentests only on apps you are authorized to test"
+  - name: "Mika"
+    repo: wangzan101/Mika
+    purpose: "AI assistant that operates Android apps in the background"
+    tags: [agents, android, mobile]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:llm created:>{since} stars:>500"
+  - name: "OpenUltron"
+    repo: codeWithNitish01/OpenUltron
+    purpose: "Voice assistant that can operate a Windows PC or Android phone"
+    tags: [agents, voice, computer-use]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:llm created:>{since} stars:>500"
+    notes: "The Android app is a test version"
+  - name: "Suparagent"
+    repo: Anil-matcha/suparagent
+    replaces: [Grok Bot]
+    purpose: "Workspace for named AI coworkers with memory, routines and approvals"
+    tags: [agents, automation, self-hosted]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:open-source-alternative stars:>500 pushed:>{since}"
+    notes: "In active development; its README lists known limitations"
+  - name: "Linger"
+    repo: simplexai-labs/linger
+    limits: {commercial: "hosting it for others needs a license; logo must stay"}
+    replaces: [Grok Bot]
+    purpose: "Personal agent that runs on local models on your own PC"
+    tags: [agents, local, self-hosted]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:self-hosted created:>{since} stars:>300"
+    notes: "License: modified Apache-2.0, not OSI. Hosting it for others needs a commercial license, and its logo must stay"
+  - name: "Omega"
+    repo: future-agi/omega
+    purpose: "TypeScript framework for long-running agents and agent teams"
+    tags: [agents, framework]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:ai-agents created:>{since} stars:>300"
+  - name: "Game-Anything"
+    repo: HKUDS/Game-Anything
+    purpose: "Turns a topic into a playable learning game"
+    tags: [agents, learning, games]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:ai-agents created:>{since} stars:>300"

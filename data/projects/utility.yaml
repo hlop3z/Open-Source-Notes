@@ -176,3 +176,51 @@ projects:
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: MIT, commercial use OK (checked 2026-12-26)"
+  - name: "TailRemote"
+    repo: LewisOrton/tailremote
+    replaces: [TeamViewer]
+    purpose: "Fast, lightweight remote desktop over Tailscale or a local network"
+    tags: [remote-desktop, self-hosted]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:self-hosted created:>{since} stars:>300"
+  - name: "Motty"
+    repo: t8y2/motty
+    replaces: [Termius]
+    purpose: "SSH, file transfer and remote desktop client with an AI assistant"
+    tags: [ssh, remote-desktop, self-hosted]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:self-hosted created:>{since} stars:>300"
+  - name: "PhoneBox"
+    repo: ersinkoc/phonebox
+    replaces: [Stream Deck]
+    purpose: "Turns an old Android phone into a desk panel and control deck for your PC"
+    tags: [android, desktop, dashboard]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:self-hosted created:>{since} stars:>300"
+  - name: "F*ck Data Brokers"
+    repo: gary23w/f-ck_data_brokers
+    replaces: [DeleteMe, Incogni]
+    purpose: "Sends opt-out and deletion requests to data brokers for you"
+    tags: [privacy, automation]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:mcp created:>{since} stars:>300"
+    notes: "You are responsible for the letters it sends in your name"
+  - name: "Homelab Diagram"
+    repo: Goblinmine/homelab-diagram
+    purpose: "Network diagram editor that understands ports, VLANs and servers"
+    tags: [diagrams, network, self-hosted]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:self-hosted created:>{since} stars:>300"
+  - name: "TubeHaus"
+    repo: biolend83/tubehaus
+    purpose: "Private YouTube client without an account, ads or tracking"
+    tags: [video, privacy, self-hosted]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:self-hosted created:>{since} stars:>300"
+    notes: "Not affiliated with YouTube: check its terms"

@@ -279,3 +279,57 @@ projects:
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
+  - name: "Cinetic Studio"
+    repo: Leonxlnx/cinetic
+    purpose: "Motion design skill for launch films, demos and explainers made from code"
+    tags: [skills, video, marketing]
+    status: candidate
+    found: 2026-12-28
+    via: "GitHub Trending (weekly)"
+  - name: "Agent Sprite Forge"
+    repo: 0x0funky/agent-sprite-forge
+    purpose: "Skills that make 2D game characters, maps and browser games"
+    tags: [skills, games, image]
+    status: candidate
+    found: 2026-12-28
+    via: "GitHub Trending (daily)"
+    notes: "Claude Code can't draw the art itself; it needs Codex, Grok or Antigravity too"
+  - name: "Huashu Art Motion"
+    repo: alchaincyf/huashu-art-motion
+    purpose: "Skill for animated art styles and explainer animations"
+    tags: [skills, animation]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:claude-code created:>{since} stars:>200"
+    notes: "The skill's instructions are mostly in Chinese"
+  - name: "LinkedIn Skills"
+    repo: sergebulaev/linkedin-skills
+    purpose: "Skills that draft LinkedIn posts, comments and replies in your voice"
+    tags: [skills, marketing, social]
+    status: candidate
+    found: 2026-12-28
+    via: "GitHub Trending (daily)"
+    notes: "Asks for approval before anything is published"
+  - name: "Transitions.dev"
+    repo: Jakubantalik/transitions.dev
+    limits: {commercial: "can't be redistributed as a competing library"}
+    purpose: "UI transitions and motion skills for coding agents"
+    tags: [skills, ui, animation]
+    status: candidate
+    found: 2026-12-28
+    via: "GitHub Trending (weekly)"
+    notes: "License: custom. Commercial use in your own products is OK, but you can't redistribute the library as a competing one. Tooling is MIT; 15 of 66 transitions are paid"
+  - name: "Blender Skills"
+    repo: EL4CTEO/blender-skills
+    purpose: "Blender skills and tools for modeling, animation, rendering and export"
+    tags: [skills, 3d, animation]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:ai-agents created:>{since} stars:>300"
+  - name: "Answer Me with HTML"
+    repo: QingYunA/answer-me-with-html
+    purpose: "Skill that answers hard questions with a readable one-page HTML"
+    tags: [skills, writing]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:llm created:>{since} stars:>500"

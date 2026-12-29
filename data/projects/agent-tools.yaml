@@ -200,3 +200,65 @@ projects:
     found: 2026-12-27
     via: "GitHub Trending (weekly)"
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
+  - name: "MLflow"
+    repo: mlflow/mlflow
+    replaces: [LangSmith]
+    purpose: "Tracing, evaluation and prompt management for agents and LLM apps"
+    tags: [agents, observability, evaluation, self-hosted]
+    status: candidate
+    found: 2026-12-28
+    via: "GitHub Trending (weekly)"
+  - name: "Reverse API Engineer"
+    repo: kalil0321/reverse-api-engineer
+    purpose: "Turns a website without an API into a typed API client"
+    tags: [agents, api, reverse-engineering]
+    status: candidate
+    found: 2026-12-28
+    via: "GitHub Trending (weekly)"
+    notes: "Check a site's terms before automating it"
+  - name: "TokenEconomizer"
+    repo: microsoft/TokenEconomizer
+    purpose: "Cuts coding agent costs by learning from past sessions in a repo"
+    tags: [agents, coding, cost]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:llm created:>{since} stars:>500"
+    notes: "Research project"
+  - name: "Floorplan"
+    repo: haydenschmitty/floorplan
+    purpose: "Interactive plain-English map of a codebase, drawn by a coding agent"
+    tags: [agents, coding, diagrams]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:claude-code created:>{since} stars:>200"
+  - name: "ESP32 iPhone Agent"
+    repo: onehumanbeing/esp32-iphone-agent
+    purpose: "Lets an AI model use a real iPhone through a $7 board"
+    tags: [agents, mobile, hardware]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:llm created:>{since} stars:>500"
+    notes: "Needs an ESP32-S3 board for normal use"
+  - name: "Lusor"
+    repo: lusor-ai/lusor
+    purpose: "Lets agents and scripts drive real iPhone and Android apps"
+    tags: [agents, mobile, automation, mcp]
+    status: candidate
+    found: 2026-12-28
+    via: "GitHub Trending (daily)"
+    notes: "Cloud phones are a hosted service; your own phone works too"
+  - name: "Mobile Agent Testers"
+    repo: pierridotite/mobile-agent-testers
+    purpose: "Claude Code agents that test a mobile app on many simulated phones"
+    tags: [agents, testing, mobile]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:llm created:>{since} stars:>500"
+  - name: "Agent WeChat"
+    repo: thisnick/agent-wechat
+    purpose: "WeChat client for desktop, command line, API and agents"
+    tags: [agents, messaging, api]
+    status: candidate
+    found: 2026-12-28
+    via: "GitHub Trending (daily)"
+    notes: "Unofficial client: check WeChat's terms and the risk to your account"

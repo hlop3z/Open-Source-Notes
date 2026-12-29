@@ -450,3 +450,35 @@ projects:
     limits:
       commercial: Cannot be offered to others as a hosted or managed service (Elastic License 2.0)
     notes: "License: Elastic License 2.0, commercial use OK except hosting it for others (checked 2026-12-27)"
+  - name: "agentes.chat"
+    repo: agentes-chat/agentes-chat
+    replaces: [Slack]
+    purpose: "Team chat where people and AI agents work together"
+    tags: [chat, agents, self-hosted]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:self-hosted created:>{since} stars:>300"
+  - name: "Hatamoto"
+    repo: Zen-Labs-Corp/hatamoto
+    replaces: [WordPress]
+    purpose: "Website CMS with a page builder, SEO, forms and analytics in one program"
+    tags: [cms, website, self-hosted]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:self-hosted created:>{since} stars:>300"
+    notes: "Sends install statistics by default; one switch turns it off"
+  - name: "Openship"
+    repo: openshiporg/openship
+    purpose: "Routes orders from sales channels to fulfillment partners"
+    tags: [ecommerce, orders, self-hosted]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:open-source-alternative stars:>500 pushed:>{since}"
+  - name: "Dossier"
+    repo: AienTech/dossier
+    purpose: "Job search tracker that writes tailored resumes and cover letters"
+    tags: [career, documents, self-hosted]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:llm created:>{since} stars:>500"
+    notes: "Made for one person"

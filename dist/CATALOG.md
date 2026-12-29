@@ -29,6 +29,14 @@ _Generated from `data/` — do not edit._
 | [RTK](https://github.com/rtk-ai/rtk) | CLI proxy that cuts LLM tokens on dev commands | idea |  |
 | [Headroom](https://github.com/headroomlabs-ai/headroom) | Compress tool output and context before the LLM | idea |  |
 | [garak](https://github.com/NVIDIA/garak) | Tests AI apps for prompt injection, data leaks and other weaknesses | idea | [App security check](blueprints/app-security-check.md) |
+| [MLflow](https://github.com/mlflow/mlflow) | LangSmith | candidate |  |
+| [Reverse API Engineer](https://github.com/kalil0321/reverse-api-engineer) | Turns a website without an API into a typed API client | candidate |  |
+| [TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | Cuts coding agent costs by learning from past sessions in a repo | candidate |  |
+| [Floorplan](https://github.com/haydenschmitty/floorplan) | Interactive plain-English map of a codebase, drawn by a coding agent | candidate |  |
+| [ESP32 iPhone Agent](https://github.com/onehumanbeing/esp32-iphone-agent) | Lets an AI model use a real iPhone through a $7 board | candidate |  |
+| [Lusor](https://github.com/lusor-ai/lusor) | Lets agents and scripts drive real iPhone and Android apps | candidate |  |
+| [Mobile Agent Testers](https://github.com/pierridotite/mobile-agent-testers) | Claude Code agents that test a mobile app on many simulated phones | candidate |  |
+| [Agent WeChat](https://github.com/thisnick/agent-wechat) | WeChat client for desktop, command line, API and agents | candidate |  |
 
 ## AI Agents & Frameworks
 
@@ -60,6 +68,16 @@ _Generated from `data/` — do not edit._
 | [Strix](https://github.com/usestrix/strix) | AI penetration testing | idea | [App security check](blueprints/app-security-check.md) |
 | [Shannon](https://github.com/KeygraphHQ/shannon) | AI pentester for web apps and APIs | idea | [App security check](blueprints/app-security-check.md) |
 | [Kortix CompanyOS](https://github.com/kortix-ai/CompanyOS) | Claude Cowork, ChatGPT Work | idea |  |
+| [Freefall](https://github.com/walidboulanouar/freefall) | OpenAI Skydive | candidate |  |
+| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Trading research agent with backtesting and portfolio review | candidate |  |
+| [Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous red team agent | candidate |  |
+| [OpenHack](https://github.com/openhackai/OpenHack) | Local AI scanner that reviews source code and tests web apps for security holes | candidate |  |
+| [Mika](https://github.com/wangzan101/Mika) | AI assistant that operates Android apps in the background | candidate |  |
+| [OpenUltron](https://github.com/codeWithNitish01/OpenUltron) | Voice assistant that can operate a Windows PC or Android phone | candidate |  |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | Grok Bot | candidate |  |
+| [Linger](https://github.com/simplexai-labs/linger) | Grok Bot | candidate |  |
+| [Omega](https://github.com/future-agi/omega) | TypeScript framework for long-running agents and agent teams | candidate |  |
+| [Game-Anything](https://github.com/HKUDS/Game-Anything) | Turns a topic into a playable learning game | candidate |  |
 
 ## AI Animation, Motion Capture & Digital Humans
 
@@ -92,6 +110,7 @@ _Generated from `data/` — do not edit._
 | [LuxTTS](https://github.com/ysharma3501/LuxTTS) | Fast voice cloning | using | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Audio Separator](https://github.com/nomadkaraoke/python-audio-separator) | Split audio into vocals, drums and other stems | idea |  |
 | [Matchering](https://github.com/sergree/matchering) | Master a track to match a reference song | idea |  |
+| [Earshot](https://github.com/Leonxlnx/earshot) | Makes sound effects from a text description, without an audio model | candidate |  |
 
 ## Productivity & Business
 
@@ -150,6 +169,10 @@ _Generated from `data/` — do not edit._
 | [dlt](https://github.com/dlt-hub/dlt) | Python library that loads data from APIs and databases | idea | [Business reporting](blueprints/business-reporting.md) |
 | [Meltano](https://github.com/meltano/meltano) | Fivetran | idea | [Business reporting](blueprints/business-reporting.md) |
 | [Airbyte](https://github.com/airbytehq/airbyte) | Fivetran | idea | [Business reporting](blueprints/business-reporting.md) |
+| [agentes.chat](https://github.com/agentes-chat/agentes-chat) | Slack | candidate |  |
+| [Hatamoto](https://github.com/Zen-Labs-Corp/hatamoto) | WordPress | candidate |  |
+| [Openship](https://github.com/openshiporg/openship) | Routes orders from sales channels to fulfillment partners | candidate |  |
+| [Dossier](https://github.com/AienTech/dossier) | Job search tracker that writes tailored resumes and cover letters | candidate |  |
 
 ## Coding Agents & Agentic Dev Workflow
 
@@ -178,6 +201,9 @@ _Generated from `data/` — do not edit._
 | [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) | Agile AI-driven development method | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [OpenQodex](https://github.com/openqodex/openqodex) | CodeRabbit, Greptile | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [Zeroshot](https://github.com/the-open-engine/zeroshot) | Runs coding agents through enforced write, review and repair steps | idea | [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [Freehand](https://github.com/microsoft/FreeHand) | Minimal coding agent harness for frontier models | candidate |  |
+| [Agent Autoloop](https://github.com/KKKKhazix/agent-autoloop) | Runs command-line agents in the background and asks you only when unsure | candidate |  |
+| [OpenGame](https://github.com/nexu-io/opengame) | Turns coding agents into a game studio, from idea to published game | candidate |  |
 
 ## Development, Data & Automation
 
@@ -233,6 +259,9 @@ _Generated from `data/` — do not edit._
 | [Trivy](https://github.com/aquasecurity/trivy) | Snyk | idea | [App security check](blueprints/app-security-check.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [Gitleaks](https://github.com/gitleaks/gitleaks) | Finds passwords and keys in code and its git history | idea | [App security check](blueprints/app-security-check.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [Betterleaks](https://github.com/betterleaks/betterleaks) | Finds leaked secrets; from the author of Gitleaks | idea | [App security check](blueprints/app-security-check.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
+| [Rust Anything](https://github.com/erkamyaman/rust-anything) | Checks a Rust port against the original program | candidate |  |
+| [Fast Anything](https://github.com/EL4CTEO/fast-anything) | Finds slow code, tests a fix in a private copy and measures the gain | candidate |  |
+| [BLA](https://github.com/qybaihe/bla) | Protects your software releases against AI reverse engineering | candidate |  |
 
 ## LLMs: Local Models, Inference, Gateways & Chat UIs
 
@@ -263,6 +292,8 @@ _Generated from `data/` — do not edit._
 | [LlamaFactory](https://github.com/hiyouga/LlamaFactory) | Fine-tune 100+ LLMs and VLMs | idea | [Repo scout mini-bot](blueprints/repo-scout-minibot.md) |
 | [nanochat](https://github.com/karpathy/nanochat) | Train a small ChatGPT for about $100 | idea |  |
 | [NextChat](https://github.com/ChatGPTNextWeb/NextChat) | ChatGPT | idea |  |
+| [PolyStrata](https://github.com/simplexai-labs/PolyStrata) | Runs large AI models on a normal PC | candidate |  |
+| [All Uncensored AI](https://github.com/51bodila/all-uncensored-ai) | Picks, installs and tunes the best uncensored local model for your device | candidate |  |
 
 ## Video, Images & Presentations
 
@@ -296,6 +327,14 @@ _Generated from `data/` — do not edit._
 | [Pixal3D](https://github.com/TencentARC/Pixal3D) | Generate 3D models that closely match an image | using | [Local media generation studio](blueprints/local-media-studio.md) |
 | [TripoSplat](https://github.com/VAST-AI-Research/TripoSplat) | Image to Gaussian splat and turntable video | using | [Local media generation studio](blueprints/local-media-studio.md) |
 | [Blender](https://github.com/blender/blender) | 3D scenes, animation and rendering, scriptable in Python | idea |  |
+| [Sculta](https://github.com/wrong-nebula/sculta) | 3D and CAD modeling engine for AI agents | candidate |  |
+| [SolidCraft](https://github.com/tangency-labs/solidcraft) | Autodesk Fusion | candidate |  |
+| [Rea-video](https://github.com/JuneYaooo/rea-video) | Breaks a video down shot by shot and explains how to remake it | candidate |  |
+| [Popost](https://github.com/PopostAI/popost) | Higgsfield, Canva, CapCut | candidate |  |
+| [OpenFilm](https://github.com/openfilm/openfilm) | Turns a coding agent into a video agent with a live editor | candidate |  |
+| [raea](https://github.com/shinyobjectz/raea) | Renders video, motion graphics, 3D and games from React code | candidate |  |
+| [Doory](https://github.com/shaongitbd/doory) | Canva | candidate |  |
+| [HolyArrs](https://github.com/HolyArrs/HolyArrs) | One app to manage, request and download shows, movies and music | candidate |  |
 
 ## Agent Skills, Plugins, Prompts & Resources
 
@@ -336,6 +375,13 @@ _Generated from `data/` — do not edit._
 | [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) | Claude API recipes | idea |  |
 | [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | OpenAI API recipes | idea |  |
 | [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | SEO audit skills for Claude Code | idea | [Marketing engine](blueprints/marketing-engine.md) |
+| [Cinetic Studio](https://github.com/Leonxlnx/cinetic) | Motion design skill for launch films, demos and explainers made from code | candidate |  |
+| [Agent Sprite Forge](https://github.com/0x0funky/agent-sprite-forge) | Skills that make 2D game characters, maps and browser games | candidate |  |
+| [Huashu Art Motion](https://github.com/alchaincyf/huashu-art-motion) | Skill for animated art styles and explainer animations | candidate |  |
+| [LinkedIn Skills](https://github.com/sergebulaev/linkedin-skills) | Skills that draft LinkedIn posts, comments and replies in your voice | candidate |  |
+| [Transitions.dev](https://github.com/Jakubantalik/transitions.dev) | UI transitions and motion skills for coding agents | candidate |  |
+| [Blender Skills](https://github.com/EL4CTEO/blender-skills) | Blender skills and tools for modeling, animation, rendering and export | candidate |  |
+| [Answer Me with HTML](https://github.com/QingYunA/answer-me-with-html) | Skill that answers hard questions with a readable one-page HTML | candidate |  |
 
 ## Utilities & Desktop Tools
 
@@ -365,6 +411,12 @@ _Generated from `data/` — do not edit._
 | [Mole](https://github.com/tw93/Mole) | CleanMyMac | idea |  |
 | [Pake](https://github.com/tw93/Pake) | Turn websites into desktop apps | idea |  |
 | [CleanYourTV](https://github.com/Gathin23/cleanyourtv) | Debloat Android and Google TV | idea |  |
+| [TailRemote](https://github.com/LewisOrton/tailremote) | TeamViewer | candidate |  |
+| [Motty](https://github.com/t8y2/motty) | Termius | candidate |  |
+| [PhoneBox](https://github.com/ersinkoc/phonebox) | Stream Deck | candidate |  |
+| [F*ck Data Brokers](https://github.com/gary23w/f-ck_data_brokers) | DeleteMe, Incogni | candidate |  |
+| [Homelab Diagram](https://github.com/Goblinmine/homelab-diagram) | Network diagram editor that understands ports, VLANs and servers | candidate |  |
+| [TubeHaus](https://github.com/biolend83/tubehaus) | Private YouTube client without an account, ads or tracking | candidate |  |
 
 ## Discovery Sources
 

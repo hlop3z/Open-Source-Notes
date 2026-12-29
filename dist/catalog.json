@@ -404,6 +404,136 @@
           "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/NVIDIA/garak",
           "category": "agent-tools"
+        },
+        {
+          "name": "MLflow",
+          "repo": "mlflow/mlflow",
+          "replaces": [
+            "LangSmith"
+          ],
+          "purpose": "Tracing, evaluation and prompt management for agents and LLM apps",
+          "tags": [
+            "agents",
+            "observability",
+            "evaluation",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "GitHub Trending (weekly)",
+          "url": "https://github.com/mlflow/mlflow",
+          "category": "agent-tools"
+        },
+        {
+          "name": "Reverse API Engineer",
+          "repo": "kalil0321/reverse-api-engineer",
+          "purpose": "Turns a website without an API into a typed API client",
+          "tags": [
+            "agents",
+            "api",
+            "reverse-engineering"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "GitHub Trending (weekly)",
+          "notes": "Check a site's terms before automating it",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "category": "agent-tools"
+        },
+        {
+          "name": "TokenEconomizer",
+          "repo": "microsoft/TokenEconomizer",
+          "purpose": "Cuts coding agent costs by learning from past sessions in a repo",
+          "tags": [
+            "agents",
+            "coding",
+            "cost"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:llm created:>{since} stars:>500",
+          "notes": "Research project",
+          "url": "https://github.com/microsoft/TokenEconomizer",
+          "category": "agent-tools"
+        },
+        {
+          "name": "Floorplan",
+          "repo": "haydenschmitty/floorplan",
+          "purpose": "Interactive plain-English map of a codebase, drawn by a coding agent",
+          "tags": [
+            "agents",
+            "coding",
+            "diagrams"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:claude-code created:>{since} stars:>200",
+          "url": "https://github.com/haydenschmitty/floorplan",
+          "category": "agent-tools"
+        },
+        {
+          "name": "ESP32 iPhone Agent",
+          "repo": "onehumanbeing/esp32-iphone-agent",
+          "purpose": "Lets an AI model use a real iPhone through a $7 board",
+          "tags": [
+            "agents",
+            "mobile",
+            "hardware"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:llm created:>{since} stars:>500",
+          "notes": "Needs an ESP32-S3 board for normal use",
+          "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
+          "category": "agent-tools"
+        },
+        {
+          "name": "Lusor",
+          "repo": "lusor-ai/lusor",
+          "purpose": "Lets agents and scripts drive real iPhone and Android apps",
+          "tags": [
+            "agents",
+            "mobile",
+            "automation",
+            "mcp"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "GitHub Trending (daily)",
+          "notes": "Cloud phones are a hosted service; your own phone works too",
+          "url": "https://github.com/lusor-ai/lusor",
+          "category": "agent-tools"
+        },
+        {
+          "name": "Mobile Agent Testers",
+          "repo": "pierridotite/mobile-agent-testers",
+          "purpose": "Claude Code agents that test a mobile app on many simulated phones",
+          "tags": [
+            "agents",
+            "testing",
+            "mobile"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:llm created:>{since} stars:>500",
+          "url": "https://github.com/pierridotite/mobile-agent-testers",
+          "category": "agent-tools"
+        },
+        {
+          "name": "Agent WeChat",
+          "repo": "thisnick/agent-wechat",
+          "purpose": "WeChat client for desktop, command line, API and agents",
+          "tags": [
+            "agents",
+            "messaging",
+            "api"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "GitHub Trending (daily)",
+          "notes": "Unofficial client: check WeChat's terms and the risk to your account",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "category": "agent-tools"
         }
       ]
     },
@@ -812,6 +942,173 @@
           "notes": "License: Elastic License 2.0, not OSI. You can't offer it to others as a hosted or managed service (checked 2026-12-27)",
           "url": "https://github.com/kortix-ai/CompanyOS",
           "category": "agents"
+        },
+        {
+          "name": "Freefall",
+          "repo": "walidboulanouar/freefall",
+          "replaces": [
+            "OpenAI Skydive"
+          ],
+          "purpose": "Voice and screen agent that operates your computer with any model",
+          "tags": [
+            "agents",
+            "computer-use",
+            "voice"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:llm created:>{since} stars:>500",
+          "notes": "Windows and Linux are in preview. README warns of look-alike sites and repos: download only from its Releases page",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "category": "agents"
+        },
+        {
+          "name": "Vibe-Trading",
+          "repo": "HKUDS/Vibe-Trading",
+          "purpose": "Trading research agent with backtesting and portfolio review",
+          "tags": [
+            "agents",
+            "finance",
+            "trading"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "GitHub Trending (weekly)",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "category": "agents"
+        },
+        {
+          "name": "Decepticon",
+          "repo": "BitterSecurity/Decepticon",
+          "purpose": "Autonomous red team agent",
+          "tags": [
+            "agents",
+            "security",
+            "pentest"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "GitHub Trending (daily)",
+          "notes": "Use only on systems you are authorized to test. The desktop app is not released yet, only the terminal version",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "category": "agents"
+        },
+        {
+          "name": "OpenHack",
+          "repo": "openhackai/OpenHack",
+          "purpose": "Local AI scanner that reviews source code and tests web apps for security holes",
+          "tags": [
+            "agents",
+            "security",
+            "pentest"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "GitHub Trending (weekly)",
+          "notes": "Use pentests only on apps you are authorized to test",
+          "url": "https://github.com/openhackai/OpenHack",
+          "category": "agents"
+        },
+        {
+          "name": "Mika",
+          "repo": "wangzan101/Mika",
+          "purpose": "AI assistant that operates Android apps in the background",
+          "tags": [
+            "agents",
+            "android",
+            "mobile"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:llm created:>{since} stars:>500",
+          "url": "https://github.com/wangzan101/Mika",
+          "category": "agents"
+        },
+        {
+          "name": "OpenUltron",
+          "repo": "codeWithNitish01/OpenUltron",
+          "purpose": "Voice assistant that can operate a Windows PC or Android phone",
+          "tags": [
+            "agents",
+            "voice",
+            "computer-use"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:llm created:>{since} stars:>500",
+          "notes": "The Android app is a test version",
+          "url": "https://github.com/codeWithNitish01/OpenUltron",
+          "category": "agents"
+        },
+        {
+          "name": "Suparagent",
+          "repo": "Anil-matcha/suparagent",
+          "replaces": [
+            "Grok Bot"
+          ],
+          "purpose": "Workspace for named AI coworkers with memory, routines and approvals",
+          "tags": [
+            "agents",
+            "automation",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:open-source-alternative stars:>500 pushed:>{since}",
+          "notes": "In active development; its README lists known limitations",
+          "url": "https://github.com/Anil-matcha/suparagent",
+          "category": "agents"
+        },
+        {
+          "name": "Linger",
+          "repo": "simplexai-labs/linger",
+          "limits": {
+            "commercial": "hosting it for others needs a license; logo must stay"
+          },
+          "replaces": [
+            "Grok Bot"
+          ],
+          "purpose": "Personal agent that runs on local models on your own PC",
+          "tags": [
+            "agents",
+            "local",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "notes": "License: modified Apache-2.0, not OSI. Hosting it for others needs a commercial license, and its logo must stay",
+          "url": "https://github.com/simplexai-labs/linger",
+          "category": "agents"
+        },
+        {
+          "name": "Omega",
+          "repo": "future-agi/omega",
+          "purpose": "TypeScript framework for long-running agents and agent teams",
+          "tags": [
+            "agents",
+            "framework"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "url": "https://github.com/future-agi/omega",
+          "category": "agents"
+        },
+        {
+          "name": "Game-Anything",
+          "repo": "HKUDS/Game-Anything",
+          "purpose": "Turns a topic into a playable learning game",
+          "tags": [
+            "agents",
+            "learning",
+            "games"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "url": "https://github.com/HKUDS/Game-Anything",
+          "category": "agents"
         }
       ]
     },
@@ -1141,6 +1438,21 @@
           "via": "manual: local-stacks toolkit review",
           "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Has a CLI and a Python API. Not tested by us",
           "url": "https://github.com/sergree/matchering",
+          "category": "audio"
+        },
+        {
+          "name": "Earshot",
+          "repo": "Leonxlnx/earshot",
+          "purpose": "Makes sound effects from a text description, without an audio model",
+          "tags": [
+            "audio",
+            "sound-effects",
+            "agents"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "url": "https://github.com/Leonxlnx/earshot",
           "category": "audio"
         }
       ]
@@ -2114,6 +2426,74 @@
           "notes": "License: Elastic License 2.0, commercial use OK except hosting it for others (checked 2026-12-27)",
           "url": "https://github.com/airbytehq/airbyte",
           "category": "business"
+        },
+        {
+          "name": "agentes.chat",
+          "repo": "agentes-chat/agentes-chat",
+          "replaces": [
+            "Slack"
+          ],
+          "purpose": "Team chat where people and AI agents work together",
+          "tags": [
+            "chat",
+            "agents",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "url": "https://github.com/agentes-chat/agentes-chat",
+          "category": "business"
+        },
+        {
+          "name": "Hatamoto",
+          "repo": "Zen-Labs-Corp/hatamoto",
+          "replaces": [
+            "WordPress"
+          ],
+          "purpose": "Website CMS with a page builder, SEO, forms and analytics in one program",
+          "tags": [
+            "cms",
+            "website",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "notes": "Sends install statistics by default; one switch turns it off",
+          "url": "https://github.com/Zen-Labs-Corp/hatamoto",
+          "category": "business"
+        },
+        {
+          "name": "Openship",
+          "repo": "openshiporg/openship",
+          "purpose": "Routes orders from sales channels to fulfillment partners",
+          "tags": [
+            "ecommerce",
+            "orders",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:open-source-alternative stars:>500 pushed:>{since}",
+          "url": "https://github.com/openshiporg/openship",
+          "category": "business"
+        },
+        {
+          "name": "Dossier",
+          "repo": "AienTech/dossier",
+          "purpose": "Job search tracker that writes tailored resumes and cover letters",
+          "tags": [
+            "career",
+            "documents",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:llm created:>{since} stars:>500",
+          "notes": "Made for one person",
+          "url": "https://github.com/AienTech/dossier",
+          "category": "business"
         }
       ]
     },
@@ -2531,6 +2911,53 @@
           "via": "search: blueprint gaps (one-off)",
           "notes": "License: MIT, commercial use OK (checked 2026-12-27). Works with OpenCode, Claude Code and Codex",
           "url": "https://github.com/the-open-engine/zeroshot",
+          "category": "coding-agents"
+        },
+        {
+          "name": "Freehand",
+          "repo": "microsoft/FreeHand",
+          "purpose": "Minimal coding agent harness for frontier models",
+          "tags": [
+            "agents",
+            "coding"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "notes": "Its authors say weaker models do better with traditional harnesses",
+          "url": "https://github.com/microsoft/FreeHand",
+          "category": "coding-agents"
+        },
+        {
+          "name": "Agent Autoloop",
+          "repo": "KKKKhazix/agent-autoloop",
+          "purpose": "Runs command-line agents in the background and asks you only when unsure",
+          "tags": [
+            "agents",
+            "coding",
+            "automation"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "notes": "Main documentation is in Chinese, with an English version",
+          "url": "https://github.com/KKKKhazix/agent-autoloop",
+          "category": "coding-agents"
+        },
+        {
+          "name": "OpenGame",
+          "repo": "nexu-io/opengame",
+          "purpose": "Turns coding agents into a game studio, from idea to published game",
+          "tags": [
+            "agents",
+            "games",
+            "coding"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "notes": "Earnings and AAA-quality claims in the README are marketing",
+          "url": "https://github.com/nexu-io/opengame",
           "category": "coding-agents"
         }
       ]
@@ -3409,6 +3836,51 @@
           "notes": "License: MIT, commercial use OK (checked 2026-12-27). Newer project; can also test and revoke some keys, so read the options before using it on client keys",
           "url": "https://github.com/betterleaks/betterleaks",
           "category": "dev"
+        },
+        {
+          "name": "Rust Anything",
+          "repo": "erkamyaman/rust-anything",
+          "purpose": "Checks a Rust port against the original program",
+          "tags": [
+            "rust",
+            "migration",
+            "testing"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:mcp created:>{since} stars:>300",
+          "notes": "There is also a paid Pro version",
+          "url": "https://github.com/erkamyaman/rust-anything",
+          "category": "dev"
+        },
+        {
+          "name": "Fast Anything",
+          "repo": "EL4CTEO/fast-anything",
+          "purpose": "Finds slow code, tests a fix in a private copy and measures the gain",
+          "tags": [
+            "performance",
+            "agents",
+            "mcp"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "category": "dev"
+        },
+        {
+          "name": "BLA",
+          "repo": "qybaihe/bla",
+          "purpose": "Protects your software releases against AI reverse engineering",
+          "tags": [
+            "security",
+            "mcp"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:mcp created:>{since} stars:>300",
+          "url": "https://github.com/qybaihe/bla",
+          "category": "dev"
         }
       ]
     },
@@ -3854,6 +4326,37 @@
           "via": "search: stars:50000..100000",
           "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/ChatGPTNextWeb/NextChat",
+          "category": "llm"
+        },
+        {
+          "name": "PolyStrata",
+          "repo": "simplexai-labs/PolyStrata",
+          "purpose": "Runs large AI models on a normal PC",
+          "tags": [
+            "llm",
+            "local",
+            "inference"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "url": "https://github.com/simplexai-labs/PolyStrata",
+          "category": "llm"
+        },
+        {
+          "name": "All Uncensored AI",
+          "repo": "51bodila/all-uncensored-ai",
+          "purpose": "Picks, installs and tunes the best uncensored local model for your device",
+          "tags": [
+            "llm",
+            "local",
+            "uncensored"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:llm created:>{since} stars:>500",
+          "notes": "Each model it installs has its own license",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
           "category": "llm"
         }
       ]
@@ -4325,6 +4828,148 @@
           "via": "manual: local-stacks toolkit review",
           "notes": "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Can render from the command line without its window. Not tested by us. This repo is a mirror",
           "url": "https://github.com/blender/blender",
+          "category": "media"
+        },
+        {
+          "name": "Sculta",
+          "repo": "wrong-nebula/sculta",
+          "purpose": "3D and CAD modeling engine for AI agents",
+          "tags": [
+            "3d",
+            "cad",
+            "agents",
+            "mcp"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "category": "media"
+        },
+        {
+          "name": "SolidCraft",
+          "repo": "tangency-labs/solidcraft",
+          "replaces": [
+            "Autodesk Fusion"
+          ],
+          "purpose": "Parametric 3D CAD for desktop and web",
+          "tags": [
+            "3d",
+            "cad",
+            "mcp"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:mcp created:>{since} stars:>300",
+          "url": "https://github.com/tangency-labs/solidcraft",
+          "category": "media"
+        },
+        {
+          "name": "Rea-video",
+          "repo": "JuneYaooo/rea-video",
+          "purpose": "Breaks a video down shot by shot and explains how to remake it",
+          "tags": [
+            "video",
+            "agents"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:claude-code created:>{since} stars:>200",
+          "url": "https://github.com/JuneYaooo/rea-video",
+          "category": "media"
+        },
+        {
+          "name": "Popost",
+          "repo": "PopostAI/popost",
+          "limits": {
+            "commercial": "hosting it for others or selling it needs a license"
+          },
+          "replaces": [
+            "Higgsfield",
+            "Canva",
+            "CapCut"
+          ],
+          "purpose": "Remakes social videos and image posts from a link",
+          "tags": [
+            "video",
+            "social",
+            "marketing"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "notes": "License: Apache-2.0 with extra terms, not OSI. Client work is OK; hosting it for others or selling it needs a commercial license. You need rights to the reference material",
+          "url": "https://github.com/PopostAI/popost",
+          "category": "media"
+        },
+        {
+          "name": "OpenFilm",
+          "repo": "openfilm/openfilm",
+          "purpose": "Turns a coding agent into a video agent with a live editor",
+          "tags": [
+            "video",
+            "agents",
+            "editor"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:claude-code created:>{since} stars:>200",
+          "url": "https://github.com/openfilm/openfilm",
+          "category": "media"
+        },
+        {
+          "name": "raea",
+          "repo": "shinyobjectz/raea",
+          "limits": {
+            "commercial": "can't be used in a competing product"
+          },
+          "purpose": "Renders video, motion graphics, 3D and games from React code",
+          "tags": [
+            "video",
+            "3d",
+            "agents"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "notes": "License: FSL-1.1-ALv2, not OSI. No competing commercial product. The app is unstable for now, especially on Linux and Windows",
+          "url": "https://github.com/shinyobjectz/raea",
+          "category": "media"
+        },
+        {
+          "name": "Doory",
+          "repo": "shaongitbd/doory",
+          "limits": {
+            "commercial": "redistributed copies must show the author's credit"
+          },
+          "replaces": [
+            "Canva"
+          ],
+          "purpose": "Browser design editor for posts, slides, posters and cards",
+          "tags": [
+            "design",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "notes": "License: Attribution Assurance License. Redistributed copies must show the author's credit at each launch. Young project with ten starter templates",
+          "url": "https://github.com/shaongitbd/doory",
+          "category": "media"
+        },
+        {
+          "name": "HolyArrs",
+          "repo": "HolyArrs/HolyArrs",
+          "purpose": "One app to manage, request and download shows, movies and music",
+          "tags": [
+            "media",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "notes": "Use only with content you have the rights to",
+          "url": "https://github.com/HolyArrs/HolyArrs",
           "category": "media"
         }
       ]
@@ -4913,6 +5558,116 @@
           "notes": "License: MIT, commercial use OK (checked 2026-12-27)",
           "url": "https://github.com/AgriciDaniel/claude-seo",
           "category": "skills"
+        },
+        {
+          "name": "Cinetic Studio",
+          "repo": "Leonxlnx/cinetic",
+          "purpose": "Motion design skill for launch films, demos and explainers made from code",
+          "tags": [
+            "skills",
+            "video",
+            "marketing"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "GitHub Trending (weekly)",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "category": "skills"
+        },
+        {
+          "name": "Agent Sprite Forge",
+          "repo": "0x0funky/agent-sprite-forge",
+          "purpose": "Skills that make 2D game characters, maps and browser games",
+          "tags": [
+            "skills",
+            "games",
+            "image"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "GitHub Trending (daily)",
+          "notes": "Claude Code can't draw the art itself; it needs Codex, Grok or Antigravity too",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "category": "skills"
+        },
+        {
+          "name": "Huashu Art Motion",
+          "repo": "alchaincyf/huashu-art-motion",
+          "purpose": "Skill for animated art styles and explainer animations",
+          "tags": [
+            "skills",
+            "animation"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:claude-code created:>{since} stars:>200",
+          "notes": "The skill's instructions are mostly in Chinese",
+          "url": "https://github.com/alchaincyf/huashu-art-motion",
+          "category": "skills"
+        },
+        {
+          "name": "LinkedIn Skills",
+          "repo": "sergebulaev/linkedin-skills",
+          "purpose": "Skills that draft LinkedIn posts, comments and replies in your voice",
+          "tags": [
+            "skills",
+            "marketing",
+            "social"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "GitHub Trending (daily)",
+          "notes": "Asks for approval before anything is published",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "category": "skills"
+        },
+        {
+          "name": "Transitions.dev",
+          "repo": "Jakubantalik/transitions.dev",
+          "limits": {
+            "commercial": "can't be redistributed as a competing library"
+          },
+          "purpose": "UI transitions and motion skills for coding agents",
+          "tags": [
+            "skills",
+            "ui",
+            "animation"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "GitHub Trending (weekly)",
+          "notes": "License: custom. Commercial use in your own products is OK, but you can't redistribute the library as a competing one. Tooling is MIT; 15 of 66 transitions are paid",
+          "url": "https://github.com/Jakubantalik/transitions.dev",
+          "category": "skills"
+        },
+        {
+          "name": "Blender Skills",
+          "repo": "EL4CTEO/blender-skills",
+          "purpose": "Blender skills and tools for modeling, animation, rendering and export",
+          "tags": [
+            "skills",
+            "3d",
+            "animation"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:ai-agents created:>{since} stars:>300",
+          "url": "https://github.com/EL4CTEO/blender-skills",
+          "category": "skills"
+        },
+        {
+          "name": "Answer Me with HTML",
+          "repo": "QingYunA/answer-me-with-html",
+          "purpose": "Skill that answers hard questions with a readable one-page HTML",
+          "tags": [
+            "skills",
+            "writing"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:llm created:>{since} stars:>500",
+          "url": "https://github.com/QingYunA/answer-me-with-html",
+          "category": "skills"
         }
       ]
     },
@@ -5270,6 +6025,109 @@
           "via": "search: stars:50000..100000",
           "notes": "License: MIT, commercial use OK (checked 2026-12-26)",
           "url": "https://github.com/Gathin23/cleanyourtv",
+          "category": "utility"
+        },
+        {
+          "name": "TailRemote",
+          "repo": "LewisOrton/tailremote",
+          "replaces": [
+            "TeamViewer"
+          ],
+          "purpose": "Fast, lightweight remote desktop over Tailscale or a local network",
+          "tags": [
+            "remote-desktop",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "url": "https://github.com/LewisOrton/tailremote",
+          "category": "utility"
+        },
+        {
+          "name": "Motty",
+          "repo": "t8y2/motty",
+          "replaces": [
+            "Termius"
+          ],
+          "purpose": "SSH, file transfer and remote desktop client with an AI assistant",
+          "tags": [
+            "ssh",
+            "remote-desktop",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "url": "https://github.com/t8y2/motty",
+          "category": "utility"
+        },
+        {
+          "name": "PhoneBox",
+          "repo": "ersinkoc/phonebox",
+          "replaces": [
+            "Stream Deck"
+          ],
+          "purpose": "Turns an old Android phone into a desk panel and control deck for your PC",
+          "tags": [
+            "android",
+            "desktop",
+            "dashboard"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "url": "https://github.com/ersinkoc/phonebox",
+          "category": "utility"
+        },
+        {
+          "name": "F*ck Data Brokers",
+          "repo": "gary23w/f-ck_data_brokers",
+          "replaces": [
+            "DeleteMe",
+            "Incogni"
+          ],
+          "purpose": "Sends opt-out and deletion requests to data brokers for you",
+          "tags": [
+            "privacy",
+            "automation"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:mcp created:>{since} stars:>300",
+          "notes": "You are responsible for the letters it sends in your name",
+          "url": "https://github.com/gary23w/f-ck_data_brokers",
+          "category": "utility"
+        },
+        {
+          "name": "Homelab Diagram",
+          "repo": "Goblinmine/homelab-diagram",
+          "purpose": "Network diagram editor that understands ports, VLANs and servers",
+          "tags": [
+            "diagrams",
+            "network",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "url": "https://github.com/Goblinmine/homelab-diagram",
+          "category": "utility"
+        },
+        {
+          "name": "TubeHaus",
+          "repo": "biolend83/tubehaus",
+          "purpose": "Private YouTube client without an account, ads or tracking",
+          "tags": [
+            "video",
+            "privacy",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-28",
+          "via": "search: topic:self-hosted created:>{since} stars:>300",
+          "notes": "Not affiliated with YouTube: check its terms",
+          "url": "https://github.com/biolend83/tubehaus",
           "category": "utility"
         }
       ]

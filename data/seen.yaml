@@ -763,3 +763,27 @@ seen:
   - repo: vAPI-Network/vapi-network
     reason: narrow crypto payment client, off theme
     date: '2026-12-27'
+  - repo: Jakeschincariol/replica-skill
+    reason: "single commit and little code for its stars, no push since launch"
+    date: '2026-12-28'
+  - repo: rehan-remade/universal-modder
+    reason: "PC game modding, off theme"
+    date: '2026-12-28'
+  - repo: vercel-labs/ui
+    reason: "generic dev infrastructure (UI library)"
+    date: '2026-12-28'
+  - repo: expo/exact
+    reason: "generic dev infrastructure (app framework)"
+    date: '2026-12-28'
+  - repo: jiwoochris/artex-global
+    reason: "edition of Artex, which is already in the catalog"
+    date: '2026-12-28'
+  - repo: Gamer92000/echo-dot-assist
+    reason: "unaudited device firmware mod that can brick the hardware, off theme"
+    date: '2026-12-28'
+  - repo: fengyiqicoder/awesome-fable-5.2
+    reason: "demo gallery, not a tool or resource list"
+    date: '2026-12-28'
+  - repo: mdiri-ai/SoduWork
+    reason: license excludes Claude; similar tools already in the catalog
+    date: '2026-12-28'

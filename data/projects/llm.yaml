@@ -209,3 +209,18 @@ projects:
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
+  - name: "PolyStrata"
+    repo: simplexai-labs/PolyStrata
+    purpose: "Runs large AI models on a normal PC"
+    tags: [llm, local, inference]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:self-hosted created:>{since} stars:>300"
+  - name: "All Uncensored AI"
+    repo: 51bodila/all-uncensored-ai
+    purpose: "Picks, installs and tunes the best uncensored local model for your device"
+    tags: [llm, local, uncensored]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:llm created:>{since} stars:>500"
+    notes: "Each model it installs has its own license"

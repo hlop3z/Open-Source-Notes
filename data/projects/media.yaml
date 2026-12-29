@@ -218,3 +218,69 @@ projects:
     found: 2026-12-27
     via: "manual: local-stacks toolkit review"
     notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Can render from the command line without its window. Not tested by us. This repo is a mirror"
+  - name: "Sculta"
+    repo: wrong-nebula/sculta
+    purpose: "3D and CAD modeling engine for AI agents"
+    tags: [3d, cad, agents, mcp]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:ai-agents created:>{since} stars:>300"
+  - name: "SolidCraft"
+    repo: tangency-labs/solidcraft
+    replaces: [Autodesk Fusion]
+    purpose: "Parametric 3D CAD for desktop and web"
+    tags: [3d, cad, mcp]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:mcp created:>{since} stars:>300"
+  - name: "Rea-video"
+    repo: JuneYaooo/rea-video
+    purpose: "Breaks a video down shot by shot and explains how to remake it"
+    tags: [video, agents]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:claude-code created:>{since} stars:>200"
+  - name: "Popost"
+    repo: PopostAI/popost
+    limits: {commercial: "hosting it for others or selling it needs a license"}
+    replaces: [Higgsfield, Canva, CapCut]
+    purpose: "Remakes social videos and image posts from a link"
+    tags: [video, social, marketing]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:ai-agents created:>{since} stars:>300"
+    notes: "License: Apache-2.0 with extra terms, not OSI. Client work is OK; hosting it for others or selling it needs a commercial license. You need rights to the reference material"
+  - name: "OpenFilm"
+    repo: openfilm/openfilm
+    purpose: "Turns a coding agent into a video agent with a live editor"
+    tags: [video, agents, editor]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:claude-code created:>{since} stars:>200"
+  - name: "raea"
+    repo: shinyobjectz/raea
+    limits: {commercial: "can't be used in a competing product"}
+    purpose: "Renders video, motion graphics, 3D and games from React code"
+    tags: [video, 3d, agents]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:ai-agents created:>{since} stars:>300"
+    notes: "License: FSL-1.1-ALv2, not OSI. No competing commercial product. The app is unstable for now, especially on Linux and Windows"
+  - name: "Doory"
+    repo: shaongitbd/doory
+    limits: {commercial: "redistributed copies must show the author's credit"}
+    replaces: [Canva]
+    purpose: "Browser design editor for posts, slides, posters and cards"
+    tags: [design, self-hosted]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:self-hosted created:>{since} stars:>300"
+    notes: "License: Attribution Assurance License. Redistributed copies must show the author's credit at each launch. Young project with ten starter templates"
+  - name: "HolyArrs"
+    repo: HolyArrs/HolyArrs
+    purpose: "One app to manage, request and download shows, movies and music"
+    tags: [media, self-hosted]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:self-hosted created:>{since} stars:>300"
+    notes: "Use only with content you have the rights to"

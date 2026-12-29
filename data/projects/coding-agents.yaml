@@ -204,3 +204,27 @@ projects:
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: MIT, commercial use OK (checked 2026-12-27). Works with OpenCode, Claude Code and Codex"
+  - name: "Freehand"
+    repo: microsoft/FreeHand
+    purpose: "Minimal coding agent harness for frontier models"
+    tags: [agents, coding]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:ai-agents created:>{since} stars:>300"
+    notes: "Its authors say weaker models do better with traditional harnesses"
+  - name: "Agent Autoloop"
+    repo: KKKKhazix/agent-autoloop
+    purpose: "Runs command-line agents in the background and asks you only when unsure"
+    tags: [agents, coding, automation]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:ai-agents created:>{since} stars:>300"
+    notes: "Main documentation is in Chinese, with an English version"
+  - name: "OpenGame"
+    repo: nexu-io/opengame
+    purpose: "Turns coding agents into a game studio, from idea to published game"
+    tags: [agents, games, coding]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:ai-agents created:>{since} stars:>300"
+    notes: "Earnings and AAA-quality claims in the README are marketing"

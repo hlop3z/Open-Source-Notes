@@ -423,3 +423,25 @@ projects:
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: MIT, commercial use OK (checked 2026-12-27). Newer project; can also test and revoke some keys, so read the options before using it on client keys"
+  - name: "Rust Anything"
+    repo: erkamyaman/rust-anything
+    purpose: "Checks a Rust port against the original program"
+    tags: [rust, migration, testing]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:mcp created:>{since} stars:>300"
+    notes: "There is also a paid Pro version"
+  - name: "Fast Anything"
+    repo: EL4CTEO/fast-anything
+    purpose: "Finds slow code, tests a fix in a private copy and measures the gain"
+    tags: [performance, agents, mcp]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:ai-agents created:>{since} stars:>300"
+  - name: "BLA"
+    repo: qybaihe/bla
+    purpose: "Protects your software releases against AI reverse engineering"
+    tags: [security, mcp]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:mcp created:>{since} stars:>300"

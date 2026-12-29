@@ -94,3 +94,10 @@ projects:
     found: 2026-12-27
     via: "manual: local-stacks toolkit review"
     notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). Has a CLI and a Python API. Not tested by us"
+  - name: "Earshot"
+    repo: Leonxlnx/earshot
+    purpose: "Makes sound effects from a text description, without an audio model"
+    tags: [audio, sound-effects, agents]
+    status: candidate
+    found: 2026-12-28
+    via: "search: topic:ai-agents created:>{since} stars:>300"
