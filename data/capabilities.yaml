@@ -137,6 +137,12 @@ capabilities:
   - id: authorization
     title: Authorization
     description: Decides what a signed-in user or service may do, from roles, attributes, relationships or policies.
+  - id: secrets-management
+    title: Secrets management
+    description: Stores, encrypts and hands out the passwords, keys and certificates that apps and servers use.
+  - id: audit-log
+    title: Audit log
+    description: Keeps a record of who did what and when, for security reviews and compliance.
   - id: deploy-platform
     title: Deploy platform
     description: Self-hosted PaaS that builds and runs apps and databases on your servers.

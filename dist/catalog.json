@@ -4115,6 +4115,210 @@
           "notes": "License: MIT, commercial use OK (checked 2026-12-29). JavaScript and TypeScript only. Checks in the browser only hide buttons; always check on the server too. Use @casl/ability 7.1.3 or later, which fixes two ways to bypass checks",
           "url": "https://github.com/stalniy/casl",
           "category": "enterprise"
+        },
+        {
+          "name": "OpenBao",
+          "repo": "openbao/openbao",
+          "capabilities": [
+            "secrets-management"
+          ],
+          "replaces": [
+            "HashiCorp Vault"
+          ],
+          "purpose": "Stores and hands out secrets, certificates and encryption keys",
+          "tags": [
+            "secrets",
+            "encryption",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (enterprise section)",
+          "notes": "License: MPL-2.0, commercial use OK; changes to its own files must stay open (checked 2026-12-29). Open-source fork of Vault. Use 2.7.4 or later, which has recent security fixes",
+          "url": "https://github.com/openbao/openbao",
+          "category": "enterprise"
+        },
+        {
+          "name": "Infisical",
+          "repo": "Infisical/infisical",
+          "capabilities": [
+            "secrets-management"
+          ],
+          "replaces": [
+            "Doppler"
+          ],
+          "purpose": "Secrets platform for teams, with a web dashboard, certificates and audit logs",
+          "tags": [
+            "secrets",
+            "certificates",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (enterprise section)",
+          "notes": "License: MIT, commercial use OK, except the ee folders, which need a paid license (checked 2026-12-29). Check that the features you need are in the free part",
+          "url": "https://github.com/Infisical/infisical",
+          "category": "enterprise"
+        },
+        {
+          "name": "HashiCorp Vault",
+          "repo": "hashicorp/vault",
+          "capabilities": [
+            "secrets-management"
+          ],
+          "limits": {
+            "commercial": "may not be sold in a product that competes with the maker's paid version"
+          },
+          "purpose": "Stores and hands out secrets, with encryption and short-lived credentials",
+          "tags": [
+            "secrets",
+            "encryption",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (enterprise section)",
+          "notes": "License: BUSL-1.1, not open source; internal production use is allowed, and each version becomes MPL-2.0 after four years (checked 2026-12-29). Now owned by IBM. OpenBao is the open-source alternative",
+          "url": "https://github.com/hashicorp/vault",
+          "category": "enterprise"
+        },
+        {
+          "name": "SOPS",
+          "repo": "getsops/sops",
+          "capabilities": [
+            "secrets-management"
+          ],
+          "purpose": "Encrypts secrets inside config files so they can be kept in Git",
+          "tags": [
+            "secrets",
+            "encryption",
+            "cli"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (enterprise section)",
+          "notes": "License: MPL-2.0, commercial use OK; changes to its own files must stay open (checked 2026-12-29). A command-line tool, no server to run. Use 3.13.2 or later and set SOPS_HC_VAULT_ALLOWLIST; by default, opening a malicious file can leak your Vault or OpenBao token",
+          "url": "https://github.com/getsops/sops",
+          "category": "enterprise"
+        },
+        {
+          "name": "External Secrets Operator",
+          "repo": "external-secrets/external-secrets",
+          "capabilities": [
+            "secrets-management"
+          ],
+          "purpose": "Copies secrets from an outside secrets manager into Kubernetes",
+          "tags": [
+            "secrets",
+            "kubernetes"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (enterprise section)",
+          "notes": "License: Apache-2.0, commercial use OK (checked 2026-12-29). Kubernetes only, and it needs a secrets manager behind it. Use 3.0.0 or later, which fixes a way around namespace isolation",
+          "url": "https://github.com/external-secrets/external-secrets",
+          "category": "enterprise"
+        },
+        {
+          "name": "pgAudit",
+          "repo": "pgaudit/pgaudit",
+          "capabilities": [
+            "audit-log"
+          ],
+          "purpose": "PostgreSQL extension that logs who read or changed what in the database",
+          "tags": [
+            "audit",
+            "postgresql"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (enterprise section)",
+          "notes": "License: PostgreSQL License, commercial use OK (checked 2026-12-29). Writes to the normal PostgreSQL log, so send that log somewhere safe. Can produce very large logs; choose what to record",
+          "url": "https://github.com/pgaudit/pgaudit",
+          "category": "enterprise"
+        },
+        {
+          "name": "immudb",
+          "repo": "codenotary/immudb",
+          "capabilities": [
+            "audit-log"
+          ],
+          "limits": {
+            "commercial": "may not be sold in a product that competes with the maker's paid version"
+          },
+          "purpose": "Database that keeps every change and can prove records were not altered",
+          "tags": [
+            "audit",
+            "database",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (enterprise section)",
+          "notes": "License: BUSL-1.1, not open source; internal production use is allowed (checked 2026-12-29). Use 1.12.5 or later, which has several recent security fixes",
+          "url": "https://github.com/codenotary/immudb",
+          "category": "enterprise"
+        },
+        {
+          "name": "Wazuh",
+          "repo": "wazuh/wazuh",
+          "capabilities": [
+            "audit-log"
+          ],
+          "replaces": [
+            "Splunk Enterprise Security"
+          ],
+          "purpose": "Security monitoring (SIEM) that collects logs from servers and cloud and raises alerts",
+          "tags": [
+            "audit",
+            "siem",
+            "security",
+            "self-hosted"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (enterprise section)",
+          "notes": "License: GPL-2.0, with an AGPL-3.0 engine; commercial use OK, but if you modify the engine and let others use it over a network, you must offer them your source (checked 2026-12-29). Records activity on servers and systems, not actions inside your own app. Version 5.0.0 came out in December 2026",
+          "url": "https://github.com/wazuh/wazuh",
+          "category": "enterprise"
+        },
+        {
+          "name": "Audit.NET",
+          "repo": "thepirat000/Audit.NET",
+          "capabilities": [
+            "audit-log"
+          ],
+          "purpose": "Library that records operations in .NET apps",
+          "tags": [
+            "audit",
+            "library",
+            "dotnet"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (enterprise section)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). .NET only",
+          "url": "https://github.com/thepirat000/Audit.NET",
+          "category": "enterprise"
+        },
+        {
+          "name": "PaperTrail",
+          "repo": "paper-trail-gem/paper_trail",
+          "capabilities": [
+            "audit-log"
+          ],
+          "purpose": "Library that keeps a history of changes to Ruby on Rails records",
+          "tags": [
+            "audit",
+            "library",
+            "rails"
+          ],
+          "status": "candidate",
+          "found": "2026-12-29",
+          "via": "manual (enterprise section)",
+          "notes": "License: MIT, commercial use OK (checked 2026-12-29). Rails only. Stores the history in your app's own database, so anyone who can edit that database can edit the history",
+          "url": "https://github.com/paper-trail-gem/paper_trail",
+          "category": "enterprise"
         }
       ]
     },
@@ -6779,6 +6983,16 @@
       "id": "authorization",
       "title": "Authorization",
       "description": "Decides what a signed-in user or service may do, from roles, attributes, relationships or policies."
+    },
+    {
+      "id": "secrets-management",
+      "title": "Secrets management",
+      "description": "Stores, encrypts and hands out the passwords, keys and certificates that apps and servers use."
+    },
+    {
+      "id": "audit-log",
+      "title": "Audit log",
+      "description": "Keeps a record of who did what and when, for security reviews and compliance."
     },
     {
       "id": "deploy-platform",

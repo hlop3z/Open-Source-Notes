@@ -276,6 +276,16 @@ _Generated from `data/` — do not edit._
 | [Cerbos](https://github.com/cerbos/cerbos) | Permission service for apps, with rules written in YAML files | candidate |  |
 | [Casbin](https://github.com/apache/casbin) | Authorization library supporting ACL, RBAC and ABAC | candidate |  |
 | [CASL](https://github.com/stalniy/casl) | JavaScript permission library that shares rules between frontend and backend | candidate |  |
+| [OpenBao](https://github.com/openbao/openbao) | HashiCorp Vault | candidate |  |
+| [Infisical](https://github.com/Infisical/infisical) | Doppler | candidate |  |
+| [HashiCorp Vault](https://github.com/hashicorp/vault) | Stores and hands out secrets, with encryption and short-lived credentials | candidate |  |
+| [SOPS](https://github.com/getsops/sops) | Encrypts secrets inside config files so they can be kept in Git | candidate |  |
+| [External Secrets Operator](https://github.com/external-secrets/external-secrets) | Copies secrets from an outside secrets manager into Kubernetes | candidate |  |
+| [pgAudit](https://github.com/pgaudit/pgaudit) | PostgreSQL extension that logs who read or changed what in the database | candidate |  |
+| [immudb](https://github.com/codenotary/immudb) | Database that keeps every change and can prove records were not altered | candidate |  |
+| [Wazuh](https://github.com/wazuh/wazuh) | Splunk Enterprise Security | candidate |  |
+| [Audit.NET](https://github.com/thepirat000/Audit.NET) | Library that records operations in .NET apps | candidate |  |
+| [PaperTrail](https://github.com/paper-trail-gem/paper_trail) | Library that keeps a history of changes to Ruby on Rails records | candidate |  |
 
 ## LLMs: Local Models, Inference, Gateways & Chat UIs
 

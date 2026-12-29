@@ -793,3 +793,18 @@ seen:
   - repo: cel-expr/cel-spec
     reason: language specification, not a tool you run
     date: '2026-12-29'
+  - repo: retracedhq/retraced
+    reason: no commits on its main branch since August 2025; last release November 2024
+    date: '2026-12-29'
+  - repo: supabase/supa_audit
+    reason: archived
+    date: '2026-12-29'
+  - repo: pgstack-io/bemi-io
+    reason: archived
+    date: '2026-12-29'
+  - repo: tellerops/teller
+    reason: abandoned; last push January 2026, last release May 2024
+    date: '2026-12-29'
+  - repo: phasehq/phase
+    reason: same job as Infisical, which is already in the catalog
+    date: '2026-12-29'
