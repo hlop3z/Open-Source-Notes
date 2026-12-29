@@ -343,7 +343,7 @@ projects:
     found: 2026-12-29
     via: "manual: local-stacks"
     usage: "Runs in the local-stacks repo, inside ComfyUI, to cut out products before making 3D models"
-    notes: "License: MIT, code and weights; its author says commercial use is OK, though some training data was non-commercial (checked 2026-12-29). ComfyUI runs it natively from a 0.44 GB file. Needs about 3.5 GB of VRAM at 1024x1024 (README). Used by us on product pictures, not on game art"
+    notes: "License: MIT, code and weights; its author says commercial use is OK, though some training data was non-commercial (checked 2026-12-29). ComfyUI runs it natively from a 0.44 GB file. Needs about 3.5 GB of VRAM at 1024x1024 (README). Used by us on product pictures, and once on cartoon game art, with clean edges; glass comes out solid (tested 2026-12-29). Not tried on pixel art"
   - name: rembg
     repo: danielgatis/rembg
     capabilities: [background-removal]

@@ -105,7 +105,7 @@ flowchart TD
    _game idea → style guide, sound guide_
 
 2. **List the assets** · human
-   List every asset with its file name, size, animations, directions, sounds and priority. Mark each character as 2D when it has few movements, or 3D when it needs many angles or animations. Cut anything the first playable version doesn't need.
+   List every asset with its file name, size, animations, directions, sounds and priority. Mark each character as 2D when it has few movements, or 3D when it needs many angles or animations. Give each object its own colors, or the style's colors can leak into it. Cut anything the first playable version doesn't need.
    _game idea, style guide → asset list_
 
 3. **Make a test scene** · tool · `media-engine`, `image-generation`
@@ -113,11 +113,11 @@ flowchart TD
    _style guide, asset list → test scene_
 
 4. **Approve the look** · human · `image-editor`, `model-finetuning`
-   Check that the pieces look like one game, that the character stands out from the background, and that sizes match. If not, change the style guide and make the scene again. Keep the approved pieces as references for everything that follows. Consider training a LoRA only if references don't hold the style.
+   Check that the pieces look like one game, that the character stands out from the background, and that sizes and camera angles match. If not, change the style guide and make the scene again. Keep the approved pieces as references for everything that follows. Consider training a LoRA only if references don't hold the style.
    _test scene, style guide → approved references_
 
 5. **Make the world** · tool · `media-engine`, `image-generation`, `agent-skills`
-   Make ground tiles, background layers, buildings and props as separate pieces. Keep the ground empty and props on their own, so they can be reused and moved.
+   Make ground tiles, background layers, buildings and props as separate pieces. One finished background picture is flat and can't scroll with depth. Keep the ground empty and props on their own, so they can be reused and moved.
    _approved references, asset list → world art_
 
 6. **Make items, interface and effects** · tool · `media-engine`, `image-generation`, `agent-skills`
@@ -129,7 +129,7 @@ flowchart TD
    _approved references, asset list → character options_
 
 8. **Approve characters** · human · `image-editor`
-   Choose one picture per character and repair it before any animation. Compare all characters side by side for size, style and outlines that are easy to tell apart.
+   Choose one picture per character and repair it before any animation. Look for gaps in the outline, above all where pale parts meet the background. Compare all characters side by side for size, style and outlines that are easy to tell apart.
    _character options, approved references → approved characters_
 
 9. **Animate in 2D** · tool · `media-engine`, `image-generation`, `agent-skills`
@@ -141,7 +141,7 @@ flowchart TD
    _approved characters, asset list → character frames, 3D models_
 
 11. **Clean up** · human · `background-removal`, `image-editor`, `game-art-editor`
-   Remove backgrounds in bulk, then check thin parts, glows and see-through areas by eye and repair them by hand. Match sizes, and give every frame of a character the same anchor point at the feet so it doesn't slide. Check that ground tiles repeat without visible seams.
+   Remove backgrounds in bulk, then check thin parts, glows and see-through areas by eye and repair them by hand. Glass comes out solid, so paint its transparency in. Match sizes, and give every frame of a character the same anchor point at the feet so it doesn't slide. Check that ground tiles repeat without visible seams.
    _world art, item art, interface art, effect art, character frames → clean assets_
 
 12. **Make sound** · tool · `music-generation`, `sound-effects`, `voice-generation`
@@ -188,5 +188,5 @@ The asset list already coordinates the work, and most steps need a person's eye.
 
 ## Notes
 
-2D comes first because it suits the widest range of small games. 3D helps where 2D is weakest: a finished model can be rendered from any angle, while keeping a character the same across many separate pictures is hard. World, items and characters can be made in any order after the look is approved. Pixelorama and Tiled are the first choices for sprites and maps; LDtk's last release is from January 2024. Both sprite editors are made for pixel art, so painted frames are better repaired in the image editor. BiRefNet has been used on product pictures, not on game art; pixel art may need its background removed by color instead. The four game art editors were reviewed from their documentation on 2026-12-29 and have not been run. Making 3D models from pictures was tested on 2026-12-27 on an RTX 4090 with two pictures. The local-stacks repo also cuts out products, corrects model colors and renders still models with Blender. Rigging, rendering animations to frames and the whole flow have not been run. The advice on pixel art comes from Agent Sprite Forge's documentation, read 2026-12-29.
+2D comes first because it suits the widest range of small games. 3D helps where 2D is weakest: a finished model can be rendered from any angle, while keeping a character the same across many separate pictures is hard. World, items and characters can be made in any order after the look is approved. Pixelorama and Tiled are the first choices for sprites and maps; LDtk's last release is from January 2024. Both sprite editors are made for pixel art, so painted frames are better repaired in the image editor. Pixel art may need its background removed by color instead. The Small set variant was tried once on 2026-12-29 with Z-Image Turbo and BiRefNet in ComfyUI on an RTX 4090: one character, four items and a background, two takes each, in 76 seconds. One shared style description kept the pieces matching, and the cut-outs were clean. The faults found are now checks in the steps. Keeping a character the same in new poses, 2D animation, sound and engine export were not tried. The four game art editors were reviewed from their documentation on 2026-12-29 and have not been run. Making 3D models from pictures was tested on 2026-12-27 on an RTX 4090 with two pictures. The local-stacks repo also cuts out products, corrects model colors and renders still models with Blender. Rigging, rendering animations to frames and the whole flow have not been run. The advice on pixel art comes from Agent Sprite Forge's documentation, read 2026-12-29.
 

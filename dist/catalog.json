@@ -5151,7 +5151,7 @@
           "found": "2026-12-29",
           "via": "manual: local-stacks",
           "usage": "Runs in the local-stacks repo, inside ComfyUI, to cut out products before making 3D models",
-          "notes": "License: MIT, code and weights; its author says commercial use is OK, though some training data was non-commercial (checked 2026-12-29). ComfyUI runs it natively from a 0.44 GB file. Needs about 3.5 GB of VRAM at 1024x1024 (README). Used by us on product pictures, not on game art",
+          "notes": "License: MIT, code and weights; its author says commercial use is OK, though some training data was non-commercial (checked 2026-12-29). ComfyUI runs it natively from a 0.44 GB file. Needs about 3.5 GB of VRAM at 1024x1024 (README). Used by us on product pictures, and once on cartoon game art, with clean edges; glass comes out solid (tested 2026-12-29). Not tried on pixel art",
           "url": "https://github.com/ZhengPeng7/BiRefNet",
           "category": "media"
         },
@@ -8240,7 +8240,7 @@
           "id": "list",
           "name": "List the assets",
           "executor": "human",
-          "does": "List every asset with its file name, size, animations, directions, sounds and priority. Mark each character as 2D when it has few movements, or 3D when it needs many angles or animations. Cut anything the first playable version doesn't need.\n",
+          "does": "List every asset with its file name, size, animations, directions, sounds and priority. Mark each character as 2D when it has few movements, or 3D when it needs many angles or animations. Give each object its own colors, or the style's colors can leak into it. Cut anything the first playable version doesn't need.\n",
           "in": [
             "game idea",
             "style guide"
@@ -8274,7 +8274,7 @@
             "image-editor",
             "model-finetuning"
           ],
-          "does": "Check that the pieces look like one game, that the character stands out from the background, and that sizes match. If not, change the style guide and make the scene again. Keep the approved pieces as references for everything that follows. Consider training a LoRA only if references don't hold the style.\n",
+          "does": "Check that the pieces look like one game, that the character stands out from the background, and that sizes and camera angles match. If not, change the style guide and make the scene again. Keep the approved pieces as references for everything that follows. Consider training a LoRA only if references don't hold the style.\n",
           "in": [
             "test scene",
             "style guide"
@@ -8292,7 +8292,7 @@
             "image-generation",
             "agent-skills"
           ],
-          "does": "Make ground tiles, background layers, buildings and props as separate pieces. Keep the ground empty and props on their own, so they can be reused and moved.\n",
+          "does": "Make ground tiles, background layers, buildings and props as separate pieces. One finished background picture is flat and can't scroll with depth. Keep the ground empty and props on their own, so they can be reused and moved.\n",
           "in": [
             "approved references",
             "asset list"
@@ -8345,7 +8345,7 @@
           "roles": [
             "image-editor"
           ],
-          "does": "Choose one picture per character and repair it before any animation. Compare all characters side by side for size, style and outlines that are easy to tell apart.\n",
+          "does": "Choose one picture per character and repair it before any animation. Look for gaps in the outline, above all where pale parts meet the background. Compare all characters side by side for size, style and outlines that are easy to tell apart.\n",
           "in": [
             "character options",
             "approved references"
@@ -8401,7 +8401,7 @@
             "image-editor",
             "game-art-editor"
           ],
-          "does": "Remove backgrounds in bulk, then check thin parts, glows and see-through areas by eye and repair them by hand. Match sizes, and give every frame of a character the same anchor point at the feet so it doesn't slide. Check that ground tiles repeat without visible seams.\n",
+          "does": "Remove backgrounds in bulk, then check thin parts, glows and see-through areas by eye and repair them by hand. Glass comes out solid, so paint its transparency in. Match sizes, and give every frame of a character the same anchor point at the feet so it doesn't slide. Check that ground tiles repeat without visible seams.\n",
           "in": [
             "world art",
             "item art",
@@ -8511,7 +8511,7 @@
       "related": [
         "local-media-studio"
       ],
-      "notes": "2D comes first because it suits the widest range of small games. 3D helps where 2D is weakest: a finished model can be rendered from any angle, while keeping a character the same across many separate pictures is hard. World, items and characters can be made in any order after the look is approved. Pixelorama and Tiled are the first choices for sprites and maps; LDtk's last release is from January 2024. Both sprite editors are made for pixel art, so painted frames are better repaired in the image editor. BiRefNet has been used on product pictures, not on game art; pixel art may need its background removed by color instead. The four game art editors were reviewed from their documentation on 2026-12-29 and have not been run. Making 3D models from pictures was tested on 2026-12-27 on an RTX 4090 with two pictures. The local-stacks repo also cuts out products, corrects model colors and renders still models with Blender. Rigging, rendering animations to frames and the whole flow have not been run. The advice on pixel art comes from Agent Sprite Forge's documentation, read 2026-12-29.\n",
+      "notes": "2D comes first because it suits the widest range of small games. 3D helps where 2D is weakest: a finished model can be rendered from any angle, while keeping a character the same across many separate pictures is hard. World, items and characters can be made in any order after the look is approved. Pixelorama and Tiled are the first choices for sprites and maps; LDtk's last release is from January 2024. Both sprite editors are made for pixel art, so painted frames are better repaired in the image editor. Pixel art may need its background removed by color instead. The Small set variant was tried once on 2026-12-29 with Z-Image Turbo and BiRefNet in ComfyUI on an RTX 4090: one character, four items and a background, two takes each, in 76 seconds. One shared style description kept the pieces matching, and the cut-outs were clean. The faults found are now checks in the steps. Keeping a character the same in new poses, 2D animation, sound and engine export were not tried. The four game art editors were reviewed from their documentation on 2026-12-29 and have not been run. Making 3D models from pictures was tested on 2026-12-27 on an RTX 4090 with two pictures. The local-stacks repo also cuts out products, corrects model colors and renders still models with Blender. Rigging, rendering animations to frames and the whole flow have not been run. The advice on pixel art comes from Agent Sprite Forge's documentation, read 2026-12-29.\n",
       "id": "game-asset-production"
     },
     {
