@@ -173,24 +173,6 @@ projects:
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: MIT, commercial use OK (checked 2026-12-27)"
-  - name: Strix
-    repo: usestrix/strix
-    capabilities: [security-testing]
-    purpose: "AI penetration testing"
-    tags: [agents, security]
-    status: idea
-    found: 2026-12-18
-    via: "search: stars:50000..100000"
-    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Needs Docker and a model; supports local models. Test only what you're authorized to"
-  - name: Shannon
-    repo: KeygraphHQ/shannon
-    capabilities: [security-testing]
-    purpose: "AI pentester for web apps and APIs"
-    tags: [agents, security]
-    status: idea
-    found: 2026-12-18
-    via: "search: stars:50000..100000"
-    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-27). Runs real exploits: use only on systems you own or may test in writing, never on production. Needs the source code"
   - name: Kortix CompanyOS
     repo: kortix-ai/CompanyOS
     limits: {commercial: "can't be offered as a hosted or managed service"}
@@ -218,23 +200,6 @@ projects:
     found: 2026-12-28
     via: "GitHub Trending (weekly)"
     notes: "License: MIT, commercial use OK (checked 2026-12-29). Use 0.1.7 or later, which fixes critical security problems. Can place real trades if you connect a broker and allow it, so start with research and paper trading"
-  - name: "Decepticon"
-    repo: BitterSecurity/Decepticon
-    purpose: "Autonomous red team agent"
-    tags: [agents, security, pentest]
-    status: dropped
-    found: 2026-12-28
-    via: "GitHub Trending (daily)"
-    notes: "Release 2.2.2 predates fixes for two security holes reported in December 2026, one of which could let the agent widen its own test limits in some setups. The installer turns on telemetry that includes commands and results (checked 2026-12-29). Strix and Shannon cover similar ground; look again after a new release"
-  - name: "OpenHack"
-    repo: openhackai/OpenHack
-    capabilities: [security-testing]
-    purpose: "Local AI scanner that reviews source code and tests web apps for security holes"
-    tags: [agents, security, pentest]
-    status: idea
-    found: 2026-12-28
-    via: "GitHub Trending (weekly)"
-    notes: "License: AGPL-3.0, commercial use OK; if you offer a modified version to others, even as a service, you must share its source (checked 2026-12-29). Test only apps you have permission to test. Its docs say the test sandbox can only reach the hosts you allow; not tested by us, so also block other networks yourself. Stores AI keys as plain text"
   - name: "Mika"
     repo: wangzan101/Mika
     purpose: "AI assistant that operates Android apps in the background"

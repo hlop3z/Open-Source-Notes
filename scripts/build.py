@@ -115,11 +115,12 @@ def to_markdown(cats, sources, used=None):
     used = used or {}
     out = ["# Open-Source Projects & Alternatives", "", "_Generated from `data/` — do not edit._", ""]
     for c in cats:
-        out += [f"## {c['title']}", "", "| Project | Alternative to / Purpose | Status | Blueprints |", "| --- | --- | --- | --- |"]
+        out += [f"## {c['title']}", "", "| Project | Alternative to / Purpose | Tags | Status | Blueprints |", "| --- | --- | --- | --- | --- |"]
         for p in c["projects"]:
             what = ", ".join(p.get("replaces", [])) or p.get("purpose", "")
             bps = ", ".join(f"[{blueprints.cell(t)}](blueprints/{i}.md)" for i, t in used.get(p.get("repo", "").lower(), []))
-            out.append(f"| [{p['name']}]({p['url']}) | {what} | {p['status']} | {bps} |")
+            tags = ", ".join(p.get("tags") or [])
+            out.append(f"| [{p['name']}]({p['url']}) | {what} | {tags} | {p['status']} | {bps} |")
         out.append("")
     out += [f"## {sources['title']}", ""]
     for s in sources["sources"]:

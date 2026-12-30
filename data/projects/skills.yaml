@@ -124,15 +124,6 @@ projects:
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-27). The prompts belong to other companies, so the repo's license may not cover them; read, don't reuse"
-  - name: Security Audit Skill
-    repo: cloudflare/security-audit-skill
-    capabilities: [agent-skills]
-    purpose: "Multi-phase security audit skill"
-    tags: [agents, skills, security]
-    status: idea
-    found: 2026-12-18
-    via: "search: stars:50000..100000"
-    notes: "License: MIT, commercial use OK (checked 2026-12-27)"
   - name: Hallmark
     repo: Nutlope/hallmark
     capabilities: [agent-skills]

@@ -191,15 +191,6 @@ projects:
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
-  - name: garak
-    repo: NVIDIA/garak
-    capabilities: [ai-red-teaming]
-    purpose: "Tests AI apps for prompt injection, data leaks and other weaknesses"
-    tags: [security, testing]
-    status: idea
-    found: 2026-12-27
-    via: "GitHub Trending (weekly)"
-    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: "MLflow"
     repo: mlflow/mlflow
     capabilities: [observability, llm-gateway]

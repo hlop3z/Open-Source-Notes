@@ -87,14 +87,6 @@ projects:
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
-  - name: Ghidra
-    repo: NationalSecurityAgency/ghidra
-    purpose: Software reverse engineering framework
-    tags: [reverse-engineering, security]
-    status: idea
-    found: 2026-12-18
-    via: "search: stars:>100000 (one-off 100K+ sweep)"
-    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
   - name: Public APIs
     repo: public-apis/public-apis
     purpose: List of free public APIs
@@ -278,24 +270,6 @@ projects:
     found: 2026-12-18
     via: "search: stars:50000..100000"
     notes: "License: MIT, commercial use OK (checked 2026-12-28). Good for schedules and alerts; not a job queue for an app's own background jobs"
-  - name: PayloadsAllTheThings
-    repo: swisskyrepo/PayloadsAllTheThings
-    capabilities: [security-reference]
-    purpose: "Web security payloads and bypasses"
-    tags: [security, pentest, reference]
-    status: idea
-    found: 2026-12-18
-    via: "search: stars:50000..100000"
-    notes: "License: MIT, commercial use OK (checked 2026-12-27). For authorized testing only"
-  - name: SecLists
-    repo: danielmiessler/SecLists
-    capabilities: [security-reference]
-    purpose: "Security testing wordlists"
-    tags: [security, pentest]
-    status: idea
-    found: 2026-12-18
-    via: "search: stars:50000..100000"
-    notes: "License: MIT, commercial use OK (checked 2026-12-27). For authorized testing only"
   - name: jadx
     repo: skylot/jadx
     purpose: "Android DEX to Java decompiler"
@@ -375,34 +349,6 @@ projects:
     found: 2026-12-27
     via: "search: blueprint gaps (one-off)"
     notes: "License: Apache-2.0 for the main branch, commercial use OK (checked 2026-12-27)"
-  - name: Trivy
-    repo: aquasecurity/trivy
-    capabilities: [security-scanning]
-    replaces: [Snyk]
-    purpose: "Scans packages, containers and setup files for known weaknesses and secrets"
-    tags: [security]
-    status: idea
-    found: 2026-12-27
-    via: "search: blueprint gaps (one-off)"
-    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27). Some releases were replaced with malware for a few hours in March 2026 (GHSA-69fq-xp46-6x23) and since removed; avoid 0.69.4 to 0.69.6, and pin a version by digest"
-  - name: Gitleaks
-    repo: gitleaks/gitleaks
-    capabilities: [security-scanning]
-    purpose: "Finds passwords and keys in code and its git history"
-    tags: [security]
-    status: idea
-    found: 2026-12-27
-    via: "search: blueprint gaps (one-off)"
-    notes: "License: MIT, commercial use OK (checked 2026-12-27). Feature complete: security patches only, as the author now works on Betterleaks"
-  - name: Betterleaks
-    repo: betterleaks/betterleaks
-    capabilities: [security-scanning]
-    purpose: "Finds leaked secrets; from the author of Gitleaks"
-    tags: [security]
-    status: idea
-    found: 2026-12-27
-    via: "search: blueprint gaps (one-off)"
-    notes: "License: MIT, commercial use OK (checked 2026-12-27). Newer project; can also test and revoke some keys, so read the options before using it on client keys"
   - name: "Rust Anything"
     repo: erkamyaman/rust-anything
     purpose: "Checks a Rust port against the original program"
