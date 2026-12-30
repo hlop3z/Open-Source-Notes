@@ -368,6 +368,10 @@ _Generated from `data/` — do not edit._
 | [Subfinder](https://github.com/projectdiscovery/subfinder) | Finds subdomains from public sources | security, pentest, recon | candidate |  |
 | [httpx](https://github.com/projectdiscovery/httpx) | Checks which web servers respond and what they run | security, pentest, recon, web | candidate |  |
 | [Katana](https://github.com/projectdiscovery/katana) | Crawls a web app to list its pages and endpoints | security, pentest, recon, web | candidate |  |
+| [theHarvester](https://github.com/laramies/theHarvester) | Collects a domain's emails, names and subdomains from public sources | security, pentest, recon, osint | candidate |  |
+| [BBOT](https://github.com/blacklanternsecurity/bbot) | Runs many recon steps in one scan and maps what it finds | security, pentest, recon, osint | candidate |  |
+| [Web Check](https://github.com/lissy93/web-check) | Report on a website: DNS, certificates, headers and technology | security, pentest, recon, web, osint, self-hosted | candidate |  |
+| [Maigret](https://github.com/soxoj/maigret) | Finds a person's public accounts from a username | security, osint | candidate |  |
 | [ZAP](https://github.com/zaproxy/zaproxy) | Burp Suite | security, pentest, web, api, dast | candidate |  |
 | [Nuclei](https://github.com/projectdiscovery/nuclei) | Checks targets for known weaknesses using shared templates | security, pentest, web, dast | candidate |  |
 | [sqlmap](https://github.com/sqlmapproject/sqlmap) | Finds and proves SQL injection | security, pentest, web, database | candidate |  |
@@ -375,6 +379,10 @@ _Generated from `data/` — do not edit._
 | [mitmproxy](https://github.com/mitmproxy/mitmproxy) | Reads and changes HTTPS traffic between an app and its server | security, pentest, web, network | candidate |  |
 | [jwt_tool](https://github.com/ticarpi/jwt_tool) | Tests login tokens (JWT) for weak checks and forged claims | security, pentest, auth, api | candidate |  |
 | [Schemathesis](https://github.com/schemathesis/schemathesis) | Generates API tests from an OpenAPI or GraphQL schema | security, api, fuzzing, dast, testing | candidate |  |
+| [Open Suite](https://github.com/open-web-security/open-suite) | Burp Suite | security, pentest, web, api, dast | candidate |  |
+| [Dalfox](https://github.com/hahwul/dalfox) | Finds cross-site scripting (XSS) holes | security, pentest, web, dast | candidate |  |
+| [Interactsh](https://github.com/projectdiscovery/interactsh) | Shows when a tested app secretly calls out, which helps prove SSRF and blind attacks | security, pentest, web, api | candidate |  |
+| [OWASP Noir](https://github.com/owasp-noir/noir) | Lists every API endpoint found in your source code | security, api, recon, sast | candidate |  |
 | [Metasploit Framework](https://github.com/rapid7/metasploit-framework) | Library of exploits for proving known weaknesses | security, pentest, exploitation, network | candidate |  |
 | [Impacket](https://github.com/fortra/impacket) | Python tools for Windows network protocols | security, pentest, network, windows | candidate |  |
 | [BloodHound](https://github.com/SpecterOps/BloodHound) | Maps risky permission paths in Active Directory and Entra ID | security, pentest, windows, identity | candidate |  |
@@ -382,22 +390,39 @@ _Generated from `data/` — do not edit._
 | [Wireshark](https://github.com/wireshark/wireshark) | Captures and inspects network traffic | security, pentest, network | candidate |  |
 | [Frida](https://github.com/frida/frida) | Inspects and changes running apps, including mobile ones | security, pentest, mobile, reverse-engineering | candidate |  |
 | [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Software reverse engineering framework | security, reverse-engineering | idea |  |
+| [NetExec](https://github.com/Pennyw0rth/NetExec) | Tests logins and settings across Windows networks; continues CrackMapExec | security, pentest, network, windows, passwords | candidate |  |
+| [Sliver](https://github.com/BishopFox/sliver) | Command and control framework for red-team exercises | security, pentest, exploitation, red-team | candidate |  |
+| [Caldera](https://github.com/apache/caldera) | Replays known attacker techniques to test your defenses | security, pentest, exploitation, red-team | candidate |  |
+| [Scapy](https://github.com/secdev/scapy) | Python library for building and reading network packets | security, pentest, network, library | candidate |  |
+| [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | Tests Android, iOS and Windows apps for security problems | security, pentest, mobile, sast, dast, self-hosted | candidate |  |
 | [Strix](https://github.com/usestrix/strix) | AI penetration testing | security, pentest, agents, web | idea | [App security check](blueprints/app-security-check.md) |
 | [Shannon](https://github.com/KeygraphHQ/shannon) | AI pentester for web apps and APIs | security, pentest, agents, web | idea | [App security check](blueprints/app-security-check.md) |
 | [OpenHack](https://github.com/openhackai/OpenHack) | Local AI scanner that reviews source code and tests web apps for security holes | security, pentest, agents, web, sast | idea | [App security check](blueprints/app-security-check.md) |
 | [PentestGPT](https://github.com/GreyDGL/PentestGPT) | AI agent that works through a penetration test | security, pentest, agents | candidate |  |
 | [Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous red team agent | security, pentest, agents | dropped |  |
+| [PentAGI](https://github.com/vxcontrol/pentagi) | Team of AI agents that runs a penetration test on your own server | security, pentest, agents, self-hosted | candidate |  |
+| [Xalgorix](https://github.com/xalgorix/xalgorix) | AI pentester for web apps and APIs that re-tests every finding | security, pentest, agents, web, api, self-hosted | candidate |  |
+| [Pentest-AI](https://github.com/0xSteph/pentest-ai) | AI pentester that counts a finding only when separate code proves it | security, pentest, agents, web, mcp | candidate |  |
 | [garak](https://github.com/NVIDIA/garak) | Tests AI apps for prompt injection, data leaks and other weaknesses | security, pentest, ai-red-team, testing | idea | [App security check](blueprints/app-security-check.md) |
 | [Promptfoo](https://github.com/promptfoo/promptfoo) | Tests prompts, agents and RAG apps, with red-team attacks and CI support | security, pentest, ai-red-team, testing | candidate |  |
 | [PyRIT](https://github.com/microsoft/PyRIT) | Microsoft's toolkit for multi-turn attacks on AI apps | security, pentest, ai-red-team, testing | candidate |  |
 | [DeepTeam](https://github.com/confident-ai/deepteam) | Red-team framework for AI apps and agents | security, pentest, ai-red-team, testing | candidate |  |
 | [Snyk Agent Scan](https://github.com/snyk/agent-scan) | Checks MCP servers, agents and skills for security problems | security, agents, mcp, supply-chain | candidate |  |
+| [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | Tencent's scanner for AI apps, agents, MCP servers and skills | security, pentest, ai-red-team, agents, mcp, self-hosted | candidate |  |
+| [Giskard](https://github.com/Giskard-AI/giskard-oss) | Tests AI agents over several turns, with a vulnerability scanner | security, pentest, ai-red-team, testing | candidate |  |
+| [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Rules that check an AI app's inputs, answers and tool calls | security, guardrails, agents, llm | candidate |  |
+| [Pipelock](https://github.com/pipelab-org/pipelock) | Checks an agent's network and MCP traffic for leaked secrets and blocked sites | security, guardrails, agents, mcp | candidate |  |
+| [nono](https://github.com/nolabs-ai/nono) | Sandbox that limits which files, sites and keys an agent can use | security, guardrails, agents, sandbox | candidate |  |
+| [GGUF Radar](https://github.com/Root0ne/gguf-radar) | Checks local AI model files for hidden malware without running them | security, llm, supply-chain, local | candidate |  |
 | [Semgrep](https://github.com/semgrep/semgrep) | Finds risky code patterns in many languages | security, sast | candidate |  |
 | [Trail of Bits Skills](https://github.com/trailofbits/skills) | Security audit skills for coding agents | security, agents, skills, sast | candidate |  |
 | [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | Multi-phase security audit skill | security, agents, skills, sast | idea | [App security check](blueprints/app-security-check.md) |
 | [Claude Code Security Review](https://github.com/anthropics/claude-code-security-review) | GitHub Action that reviews pull requests for security problems | security, agents, sast, ci | candidate |  |
 | [AFL++](https://github.com/AFLplusplus/AFLplusplus) | Finds crashes in native programs by feeding them unusual input | security, fuzzing | candidate |  |
 | [cargo-fuzz](https://github.com/rust-fuzz/cargo-fuzz) | Fuzz testing for Rust code | security, fuzzing, rust | candidate |  |
+| [Codex Security](https://github.com/openai/codex-security) | OpenAI's tool for finding, checking and fixing security holes in code | security, agents, sast, ci | candidate |  |
+| [Cybersecurity Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | More than 800 attack and defense skills for coding agents | security, pentest, agents, skills | candidate |  |
+| [gosec](https://github.com/securego/gosec) | Finds security mistakes in Go code | security, sast, go | candidate |  |
 | [Gitleaks](https://github.com/gitleaks/gitleaks) | Finds passwords and keys in code and its git history | security, secrets | idea | [App security check](blueprints/app-security-check.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [Betterleaks](https://github.com/betterleaks/betterleaks) | Finds leaked secrets; from the author of Gitleaks | security, secrets | idea | [App security check](blueprints/app-security-check.md), [Software delivery with coding agents](blueprints/software-delivery-with-agents.md) |
 | [TruffleHog](https://github.com/trufflesecurity/trufflehog) | Finds leaked secrets and checks whether they still work | security, secrets | candidate |  |
@@ -408,11 +433,25 @@ _Generated from `data/` — do not edit._
 | [zizmor](https://github.com/zizmorcore/zizmor) | Checks GitHub Actions workflows for security mistakes | security, supply-chain, ci | candidate |  |
 | [Cosign](https://github.com/sigstore/cosign) | Signs and verifies container images and release files | security, supply-chain, containers | candidate |  |
 | [Prowler](https://github.com/prowler-cloud/prowler) | Checks cloud accounts for unsafe settings and compliance gaps | security, cloud, compliance | candidate |  |
+| [Kingfisher](https://github.com/mongodb/kingfisher) | Finds leaked secrets, checks which still work and can revoke them | security, secrets | candidate |  |
+| [Dependency-Track](https://github.com/DependencyTrack/dependency-track) | Tracks known weaknesses across the packages in all your apps | security, supply-chain, monitoring, self-hosted | candidate |  |
+| [Vet](https://github.com/safedep/vet) | Blocks harmful or risky open-source packages | security, supply-chain, ci | candidate |  |
+| [Bumblebee](https://github.com/perplexityai/bumblebee) | Checks whether a computer has a package named in a security warning | security, supply-chain | candidate |  |
+| [Harden-Runner](https://github.com/step-security/harden-runner) | Watches and blocks network traffic during GitHub Actions runs | security, supply-chain, ci, monitoring | candidate |  |
+| [Pacu](https://github.com/RhinoSecurityLabs/pacu) | Tests what an attacker could do inside an AWS account | security, pentest, cloud, exploitation | candidate |  |
+| [Stratus Red Team](https://github.com/DataDog/stratus-red-team) | Runs known cloud attack techniques to test your alerts | security, pentest, cloud, red-team | candidate |  |
+| [DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | Collects findings from many scanners, removes duplicates and tracks fixes | security, reporting, self-hosted | candidate |  |
+| [Ghostwriter](https://github.com/GhostManager/Ghostwriter) | Manages penetration test projects and writes the reports | security, pentest, reporting, self-hosted | candidate |  |
+| [Lynis](https://github.com/CISOfy/lynis) | Checks a Linux or macOS server for weak settings | security, hardening, compliance | candidate |  |
+| [BunkerWeb](https://github.com/bunkerity/bunkerweb) | Web application firewall that sits in front of your sites | security, web, firewall, self-hosted | candidate |  |
+| [Beelzebub](https://github.com/beelzebub-labs/beelzebub) | Fake services that attract attackers and record what they do | security, honeypot, monitoring, self-hosted | candidate |  |
 | [OWASP Web Security Testing Guide](https://github.com/OWASP/wstg) | Step-by-step guide to testing web apps | security, pentest, web, reference | candidate |  |
 | [OWASP Cheat Sheets](https://github.com/OWASP/CheatSheetSeries) | Short guides to building apps securely | security, reference | candidate |  |
 | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Web security payloads and bypasses | security, pentest, web, reference | idea | [App security check](blueprints/app-security-check.md) |
 | [SecLists](https://github.com/danielmiessler/SecLists) | Security testing wordlists | security, pentest, reference | idea | [App security check](blueprints/app-security-check.md) |
 | [OWASP Juice Shop](https://github.com/juice-shop/juice-shop) | Deliberately unsafe web shop for practicing and trying out tools | security, training, web | candidate |  |
+| [OWASP Mobile Testing Guide](https://github.com/OWASP/mastg) | Step-by-step guide to testing mobile apps | security, pentest, mobile, reference | candidate |  |
+| [HackTricks](https://github.com/HackTricks-wiki/hacktricks) | Large wiki of penetration testing techniques | security, pentest, reference | candidate |  |
 
 ## Agent Skills, Plugins, Prompts & Resources
 

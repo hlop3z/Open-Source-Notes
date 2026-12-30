@@ -823,3 +823,30 @@ seen:
   - repo: Billionmail/BillionMail
     reason: abandoned; last push June 2026, last release December 2025
     date: '2026-12-29'
+  - repo: ChaoKapoor750/giskard-ai
+    reason: lookalike of Giskard; week-old account, no real code, stars but no forks
+    date: '2026-12-30'
+  - repo: parkeroleg/patronus-ai
+    reason: lookalike of Patronus AI; week-old account, no real code, stars but no forks
+    date: '2026-12-30'
+  - repo: elementalsouls/Claude-BugHunter
+    reason: a tested site can run commands on your computer (2026-11-29 notice, no fixed version listed); look again later
+    date: '2026-12-30'
+  - repo: google/mantis
+    reason: its docs say demonstration only, not for production; look again if that changes
+    date: '2026-12-30'
+  - repo: ultrasecurity/Storm-Breaker
+    reason: built to capture logins and sessions from page copies; no license
+    date: '2026-12-30'
+  - repo: caido/caido
+    reason: closed-source app; the repo only holds releases and a roadmap
+    date: '2026-12-30'
+  - repo: Checkmarx/kics
+    reason: Trivy covers the same checks; its releases were hijacked twice in 2026
+    date: '2026-12-30'
+  - repo: ethz-spylab/agentdojo
+    reason: research benchmark; no changes since June 2026
+    date: '2026-12-30'
+  - repo: github/codeql
+    reason: only the rules are open source; the engine has its own restrictive license
+    date: '2026-12-30'

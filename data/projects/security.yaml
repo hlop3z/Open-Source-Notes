@@ -5,7 +5,8 @@ title: Security & Penetration Testing
 #   (no pentest) related: code review, fuzzing, scanning, signing, guides
 #   Type of work: recon, web, api, network, exploitation, passwords, auth, dast,
 #   sast, fuzzing, secrets, supply-chain, containers, cloud, ai-red-team,
-#   reverse-engineering, reference, training. `agents` means AI-driven or for agents.
+#   guardrails, red-team, osint, mobile, reporting, reverse-engineering,
+#   reference, training. `agents` means AI-driven or for agents.
 projects:
   # Recon: find what is exposed
   - name: Nmap
@@ -48,6 +49,38 @@ projects:
     found: 2026-12-30
     via: "manual (security section)"
     notes: "License: MIT, commercial use OK (checked 2026-12-30). Use only on systems you own or may test in writing"
+  - name: theHarvester
+    repo: laramies/theHarvester
+    purpose: "Collects a domain's emails, names and subdomains from public sources"
+    tags: [security, pentest, recon, osint]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: GPL-2.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-30). Use only on systems you own or may test in writing"
+  - name: BBOT
+    repo: blacklanternsecurity/bbot
+    purpose: "Runs many recon steps in one scan and maps what it finds"
+    tags: [security, pentest, recon, osint]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-30). Use 3.1.1 or later, which fixes a hole that let a scanned site run code. Use only on systems you own or may test in writing"
+  - name: Web Check
+    repo: lissy93/web-check
+    purpose: "Report on a website: DNS, certificates, headers and technology"
+    tags: [security, pentest, recon, web, osint, self-hosted]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-30). Version 2.4.10 has a serious hole reported on 2026-12-29, with no fixed version named yet; use a later one and don't expose it to the internet"
+  - name: Maigret
+    repo: soxoj/maigret
+    purpose: "Finds a person's public accounts from a username"
+    tags: [security, osint]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-30). Similar to Sherlock, but collects more detail. Use lawfully; results can be the wrong person"
   # Web and API testing
   - name: ZAP
     repo: zaproxy/zaproxy
@@ -109,6 +142,41 @@ projects:
     found: 2026-12-30
     via: "manual (security section)"
     notes: "License: MIT, commercial use OK (checked 2026-12-30). Sends unusual and write requests, so run it on a test copy"
+  - name: Open Suite
+    repo: open-web-security/open-suite
+    capabilities: [security-testing]
+    replaces: [Burp Suite]
+    purpose: "Desktop proxy for changing and replaying web traffic, with the ZAP scanner built in"
+    tags: [security, pentest, web, api, dast]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source (checked 2026-12-30). Started October 2026, so still young. Use a release from 2026-12-16 or later, which fixes serious problems, and don't open project files from strangers. Use only on systems you own or may test in writing"
+  - name: Dalfox
+    repo: hahwul/dalfox
+    capabilities: [security-testing]
+    purpose: "Finds cross-site scripting (XSS) holes"
+    tags: [security, pentest, web, dast]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-30). Use 3.4.0 or later, which fixes holes that let a scanned site attack you. Use only on systems you own or may test in writing"
+  - name: Interactsh
+    repo: projectdiscovery/interactsh
+    purpose: "Shows when a tested app secretly calls out, which helps prove SSRF and blind attacks"
+    tags: [security, pentest, web, api]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-30). The default public servers belong to ProjectDiscovery; host your own for client work"
+  - name: OWASP Noir
+    repo: owasp-noir/noir
+    purpose: "Lists every API endpoint found in your source code"
+    tags: [security, api, recon, sast]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-30). Use 1.6.0 or later, which stops a scanned repo from running code on your computer"
   # Exploitation, networks, passwords and apps
   - name: Metasploit Framework
     repo: rapid7/metasploit-framework
@@ -166,6 +234,47 @@ projects:
     found: 2026-12-18
     via: "search: stars:>100000 (one-off 100K+ sweep)"
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-27)"
+  - name: NetExec
+    repo: Pennyw0rth/NetExec
+    purpose: "Tests logins and settings across Windows networks; continues CrackMapExec"
+    tags: [security, pentest, network, windows, passwords]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: BSD-2-Clause, commercial use OK (checked 2026-12-30). Use only on systems you own or may test in writing"
+  - name: Sliver
+    repo: BishopFox/sliver
+    purpose: "Command and control framework for red-team exercises"
+    tags: [security, pentest, exploitation, red-team]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-30). Use 1.7.7 or later, which fixes a serious problem. Use only on systems you own or may test in writing"
+  - name: Caldera
+    repo: apache/caldera
+    purpose: "Replays known attacker techniques to test your defenses"
+    tags: [security, pentest, exploitation, red-team]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Last stable release April 2025, though development is active. Use only on systems you own or may test in writing"
+  - name: Scapy
+    repo: secdev/scapy
+    purpose: "Python library for building and reading network packets"
+    tags: [security, pentest, network, library]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: GPL-2.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-30). Use 2.8.0 or later, which fixes serious problems"
+  - name: MobSF
+    repo: MobSF/Mobile-Security-Framework-MobSF
+    capabilities: [security-testing]
+    purpose: "Tests Android, iOS and Windows apps for security problems"
+    tags: [security, pentest, mobile, sast, dast, self-hosted]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-30). Use 4.7.0 or later, which fixes a login bypass"
   # AI pentesters: run real attacks
   - name: Strix
     repo: usestrix/strix
@@ -211,6 +320,33 @@ projects:
     found: 2026-12-28
     via: "GitHub Trending (daily)"
     notes: "Release 2.2.2 predates fixes for two security holes reported in December 2026, one of which could let the agent widen its own test limits in some setups. The installer turns on telemetry that includes commands and results (checked 2026-12-29). Strix and Shannon cover similar ground; look again after a new release"
+  - name: PentAGI
+    repo: vxcontrol/pentagi
+    capabilities: [security-testing]
+    purpose: "Team of AI agents that runs a penetration test on your own server"
+    tags: [security, pentest, agents, self-hosted]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-30). Supports local models. Its installer uses the Docker socket, which gives broad control of the machine, so use a separate one. Use only on systems you own or may test in writing"
+  - name: Xalgorix
+    repo: xalgorix/xalgorix
+    capabilities: [security-testing]
+    purpose: "AI pentester for web apps and APIs that re-tests every finding"
+    tags: [security, pentest, agents, web, api, self-hosted]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Supports local models; a paid cloud version also exists. Blocks local targets by default. Use only on systems you own or may test in writing"
+  - name: Pentest-AI
+    repo: 0xSteph/pentest-ai
+    capabilities: [security-testing]
+    purpose: "AI pentester that counts a finding only when separate code proves it"
+    tags: [security, pentest, agents, web, mcp]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-30). Installs as ptai and works through Claude Code or Codex. Nearly all work by one person. Use only on systems you own or may test in writing"
   # Red teaming for AI apps and agents
   - name: garak
     repo: NVIDIA/garak
@@ -257,6 +393,58 @@ projects:
     found: 2026-12-30
     via: "manual (security section)"
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Needs a Snyk account and sends component details to Snyk. Scanning can run the commands in your MCP config, so read each prompt before approving"
+  - name: AI-Infra-Guard
+    repo: Tencent/AI-Infra-Guard
+    capabilities: [ai-red-teaming]
+    purpose: "Tencent's scanner for AI apps, agents, MCP servers and skills"
+    tags: [security, pentest, ai-red-team, agents, mcp, self-hosted]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Has no login, so its docs say not to put it on a public network"
+  - name: Giskard
+    repo: Giskard-AI/giskard-oss
+    capabilities: [ai-red-teaming]
+    purpose: "Tests AI agents over several turns, with a vulnerability scanner"
+    tags: [security, pentest, ai-red-team, testing]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Version 3 is a rewrite and still in beta; version 2 is no longer maintained. Usage statistics can be turned off with DO_NOT_TRACK=1. The copy at ChaoKapoor750/giskard-ai is not theirs"
+  # Protecting AI agents
+  - name: NeMo Guardrails
+    repo: NVIDIA-NeMo/Guardrails
+    purpose: "Rules that check an AI app's inputs, answers and tool calls"
+    tags: [security, guardrails, agents, llm]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30)"
+  - name: Pipelock
+    repo: pipelab-org/pipelock
+    purpose: "Checks an agent's network and MCP traffic for leaked secrets and blocked sites"
+    tags: [security, guardrails, agents, mcp]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK; some dashboard features are paid (checked 2026-12-30). Only sees traffic you route through it. Use 3.9.0 or later, which fixes serious problems"
+  - name: nono
+    repo: nolabs-ai/nono
+    purpose: "Sandbox that limits which files, sites and keys an agent can use"
+    tags: [security, guardrails, agents, sandbox]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Several ways around it were reported in 2026, so use 0.83.0 or later and don't rely on it alone. On Windows it needs WSL2"
+  - name: GGUF Radar
+    repo: Root0ne/gguf-radar
+    capabilities: [security-scanning]
+    purpose: "Checks local AI model files for hidden malware without running them"
+    tags: [security, llm, supply-chain, local]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: MIT, commercial use OK (checked 2026-12-30). Young project, started November 2026"
   # Code review and fuzzing
   - name: Semgrep
     repo: semgrep/semgrep
@@ -309,6 +497,33 @@ projects:
     found: 2026-12-30
     via: "manual (security section)"
     notes: "License: MIT or Apache-2.0, your choice, commercial use OK (checked 2026-12-30)"
+  - name: Codex Security
+    repo: openai/codex-security
+    capabilities: [security-scanning]
+    purpose: "OpenAI's tool for finding, checking and fixing security holes in code"
+    tags: [security, agents, sast, ci]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Sends your code to the AI provider you choose"
+  - name: Cybersecurity Skills
+    repo: mukul975/Anthropic-Cybersecurity-Skills
+    capabilities: [agent-skills]
+    purpose: "More than 800 attack and defense skills for coding agents"
+    tags: [security, pentest, agents, skills]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Not made by Anthropic. Third-party instructions, some offensive: read each skill before use. Use only on systems you own or may test in writing"
+  - name: gosec
+    repo: securego/gosec
+    capabilities: [security-scanning]
+    purpose: "Finds security mistakes in Go code"
+    tags: [security, sast, go]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30)"
   # Secrets, packages, pipelines and cloud
   - name: Gitleaks
     repo: gitleaks/gitleaks
@@ -399,6 +614,108 @@ projects:
     found: 2026-12-30
     via: "manual (security section)"
     notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Use 5.45.0 or later, which fixes critical problems in its web app"
+  - name: Kingfisher
+    repo: mongodb/kingfisher
+    capabilities: [security-scanning]
+    purpose: "Finds leaked secrets, checks which still work and can revoke them"
+    tags: [security, secrets]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Checking a secret contacts the service it belongs to, so get permission before using it on client keys"
+  - name: Dependency-Track
+    repo: DependencyTrack/dependency-track
+    purpose: "Tracks known weaknesses across the packages in all your apps"
+    tags: [security, supply-chain, monitoring, self-hosted]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Use 5.2.3 or later; version 4 stopped getting security fixes in December 2026"
+  - name: Vet
+    repo: safedep/vet
+    capabilities: [security-scanning]
+    purpose: "Blocks harmful or risky open-source packages"
+    tags: [security, supply-chain, ci]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Version 2 is in alpha; use version 1 for now"
+  - name: Bumblebee
+    repo: perplexityai/bumblebee
+    capabilities: [security-scanning]
+    purpose: "Checks whether a computer has a package named in a security warning"
+    tags: [security, supply-chain]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). macOS and Linux only"
+  - name: Harden-Runner
+    repo: step-security/harden-runner
+    purpose: "Watches and blocks network traffic during GitHub Actions runs"
+    tags: [security, supply-chain, ci, monitoring]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Free only for public repositories; private ones need a paid plan"
+  - name: Pacu
+    repo: RhinoSecurityLabs/pacu
+    capabilities: [security-testing]
+    purpose: "Tests what an attacker could do inside an AWS account"
+    tags: [security, pentest, cloud, exploitation]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: BSD-3-Clause, commercial use OK (checked 2026-12-30). Follow AWS's testing rules. Use only on systems you own or may test in writing"
+  - name: Stratus Red Team
+    repo: DataDog/stratus-red-team
+    purpose: "Runs known cloud attack techniques to test your alerts"
+    tags: [security, pentest, cloud, red-team]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: Apache-2.0, commercial use OK (checked 2026-12-30). Creates real cloud resources, which can cost money. Use a separate test account"
+  # Defense, tracking and reports
+  - name: DefectDojo
+    repo: DefectDojo/django-DefectDojo
+    purpose: "Collects findings from many scanners, removes duplicates and tracks fixes"
+    tags: [security, reporting, self-hosted]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: BSD-3-Clause, commercial use OK; a paid Pro edition exists (checked 2026-12-30). Use 3.5.400 or later, which fixes a serious problem"
+  - name: Ghostwriter
+    repo: GhostManager/Ghostwriter
+    purpose: "Manages penetration test projects and writes the reports"
+    tags: [security, pentest, reporting, self-hosted]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: BSD-3-Clause, commercial use OK (checked 2026-12-30). Use the latest version; a serious problem was reported in August 2026"
+  - name: Lynis
+    repo: CISOfy/lynis
+    capabilities: [security-scanning]
+    purpose: "Checks a Linux or macOS server for weak settings"
+    tags: [security, hardening, compliance]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-30)"
+  - name: BunkerWeb
+    repo: bunkerity/bunkerweb
+    purpose: "Web application firewall that sits in front of your sites"
+    tags: [security, web, firewall, self-hosted]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: AGPL-3.0, commercial use OK; if you modify it and let others use it over a network, you must offer them your source. A paid Pro version exists (checked 2026-12-30). Use 1.6.15 or later, which fixes serious problems, and keep its admin page private"
+  - name: Beelzebub
+    repo: beelzebub-labs/beelzebub
+    purpose: "Fake services that attract attackers and record what they do"
+    tags: [security, honeypot, monitoring, self-hosted]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: GPL-3.0, commercial use OK; if you distribute a modified version you must share its source (checked 2026-12-30). Run it on a separate machine, away from real systems"
   # Guides, test data and practice
   - name: OWASP Web Security Testing Guide
     repo: OWASP/wstg
@@ -443,3 +760,21 @@ projects:
     found: 2026-12-30
     via: "manual (security section)"
     notes: "License: MIT, commercial use OK (checked 2026-12-30). Never put it on the internet"
+  - name: OWASP Mobile Testing Guide
+    repo: OWASP/mastg
+    capabilities: [security-reference]
+    purpose: "Step-by-step guide to testing mobile apps"
+    tags: [security, pentest, mobile, reference]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: CC-BY-SA-4.0, commercial use OK; credit them and share changes under the same license (checked 2026-12-30)"
+  - name: HackTricks
+    repo: HackTricks-wiki/hacktricks
+    capabilities: [security-reference]
+    purpose: "Large wiki of penetration testing techniques"
+    tags: [security, pentest, reference]
+    status: candidate
+    found: 2026-12-30
+    via: "search: security topics (one-off)"
+    notes: "License: none stated in the repo (checked 2026-12-30). Fine to read; check its website before reusing the text"

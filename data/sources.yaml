@@ -23,3 +23,6 @@ searches:
   - topic:claude-code created:>{since} stars:>200
   - topic:open-source-alternative stars:>500 pushed:>{since}
   - topic:generative-ai created:>{since} stars:>500
+  - topic:pentesting created:>{since} stars:>300
+  - topic:security-tools created:>{since} stars:>300
+  - topic:ai-security created:>{since} stars:>300
